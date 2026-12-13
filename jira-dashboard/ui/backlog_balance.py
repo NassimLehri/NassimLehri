@@ -106,9 +106,10 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
     m[0].metric(f"Stock actuel ({unit_word})", f"{last[COL_END]:g}",
                 delta=f"{last[COL_END] - first[COL_START]:+g} depuis le début de l'affichage", delta_color="inverse")
     entered = view[COL_CREATED].sum() + view[COL_REOPENED].sum()
-    if in_points:
-        entered += view[COL_REESTIMATED].sum()
-    m[1].metric("Entrées (créés + réouverts" + (" + ré-estimations)" if in_points else ")"), f"{entered:g}")
+    # Les ré-estimations nettes peuvent être négatives : elles ne sont pas mélangées aux entrées, mais affichées à part.
+    reestimated = view[COL_REESTIMATED].sum() if in_points and COL_REESTIMATED in view.columns else None
+    m[1].metric("Entrées (créés + réouverts)", f"{entered:g}",
+                delta=(f"{reestimated:+g} en ré-estimations" if reestimated else None), delta_color="inverse")
     m[2].metric("Sorties (livrés + annulés)", f"{view[COL_DONE].sum() + view[COL_CANCELLED].sum():g}")
     created_total = view[COL_CREATED].sum()
     m[3].metric("Créés puis annulés dans la période", f"{view[COL_CANCELLED_NEW].sum():g}",
@@ -129,7 +130,8 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
         if col in view.columns and view[col].abs().sum():
             fig.add_trace(go.Bar(x=labels, y=s * view[col], name=col if s > 0 else f"{col} (−)", marker_color=color),
                           row=2, col=1)
-    fig.update_yaxes(range=[0, max(float(view[COL_END].max()), 1.0) * 1.2], row=1, col=1)   # place des étiquettes
+    low = min(0.0, float(view[COL_END].min()))
+    fig.update_yaxes(range=[low * 1.2, max(float(view[COL_END].max()), 1.0) * 1.2], row=1, col=1)   # place des étiquettes
     fig.update_layout(barmode="relative", height=620, legend=dict(orientation="h", y=-0.12))
     st.plotly_chart(fig, width="stretch", key=f"{key}_chart")
 

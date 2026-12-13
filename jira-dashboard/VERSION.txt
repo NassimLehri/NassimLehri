@@ -1,3 +1,23 @@
+2026-12-13 - v198 (revue de code du bilan du backlog : 8 corrections)
+
+- Corrigé : granularité Semestre : le bilan affichait des trimestres mal étiquetés ; il affiche désormais de
+  vrais semestres (janvier–juin, juillet–décembre).
+- Corrigé : une ré-estimation faite à l'instant exact de la fermeture n'était pas comptée (stock en points
+  qui pouvait devenir négatif).
+- Corrigé : un changement de points sans date faussait les points d'un ticket ; il est ignoré.
+- Corrigé : si tous les tickets sont datés après aujourd'hui (horloge décalée), la page plantait ; le bilan
+  est désormais vide.
+- Corrigé : un ticket créé « dans le futur » était compté dans le stock actuel et créait un écart
+  impossible à lister ; il est exclu des deux.
+- Résolutions d'annulation : même valeur par défaut que le comité (Canceled, Abandoned), sans tenir compte
+  de la casse ni des espaces.
+- Indicateur « Entrées » en points : créés + réouverts seulement ; les ré-estimations nettes, qui peuvent
+  être négatives, s'affichent à part sous le chiffre.
+- Courbe du stock : l'axe descend sous zéro si le stock est négatif.
+- Vérifié sans régression : 483 tests, dont 6 nouveaux qui échouaient en v197 ; résultats identiques à
+  la v197 pour toutes les granularités sauf le semestre (corrigé volontairement) ; temps inchangés ;
+  les 18 pages ouvertes par lien direct, sans erreur.
+
 2026-12-13 - v197 (vérification : performances, régressions, bugs)
 
 - Bilan du backlog jusqu'à 40 fois plus rapide, résultats identiques (5 000 tickets, granularité Jour :

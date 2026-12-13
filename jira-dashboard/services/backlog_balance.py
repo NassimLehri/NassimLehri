@@ -58,6 +58,11 @@ COL_END = "Stock fin"
 COL_ESTIMATED = "Stock estimé (%)"
 
 
+def _norm(value: Any) -> str:
+    """Comme services/committee.py : casse et espaces ignorés."""
+    return " ".join(str(value or "").casefold().split())
+
+
 def _naive(value) -> Optional[pd.Timestamp]:
     """Horodatage sans fuseau, à l'heure locale (comme « Date création » dans le reste de l'application)."""
     if value is None:
@@ -121,11 +126,14 @@ def _points_timeline(changes: List[Dict[str, Any]], current) -> List[Tuple[Optio
             return float(str(v).replace(",", "."))
         except (TypeError, ValueError):
             return 0.0
-    if not changes:
+    # Un changement sans date lisible est ignoré : on ne saurait pas le placer dans le temps.
+    dated = sorted(((_naive(c.get("date")), c) for c in changes or [] if _naive(c.get("date")) is not None),
+                   key=lambda pair: pair[0])
+    if not dated:
         return [(None, num(current))]
-    out = [(None, num(changes[0].get("de")))]
-    for change in changes:
-        out.append((_naive(change.get("date")), num(change.get("vers"))))
+    out = [(None, num(dated[0][1].get("de")))]
+    for when, change in dated:
+        out.append((when, num(change.get("vers"))))
     return out
 
 
@@ -139,10 +147,21 @@ def _value_at(timeline, when: pd.Timestamp) -> float:
     return value
 
 
+def _period_of(dates: pd.Series, freq: str) -> pd.Series:
+    """Début de la période de chaque date BRUTE. period_start, lui, attend les étiquettes de fin de période de
+    pandas : pour le semestre (« 2QE »), il recule d'un trimestre, ce qui est faux sur une date brute."""
+    dates = pd.to_datetime(dates)
+    code = str(freq).upper()
+    if code == "D":
+        return dates.dt.normalize()
+    if code == "2QE":
+        return pd.to_datetime(pd.DataFrame({"year": dates.dt.year, "month": (dates.dt.month > 6) * 6 + 1, "day": 1}))
+    return period_start(dates, freq)
+
+
 def _period_labels(start: pd.Timestamp, end: pd.Timestamp, freq: str) -> List[pd.Timestamp]:
     days = pd.Series(pd.date_range(start.normalize(), end.normalize(), freq="D"))
-    labels = period_start(days, freq) if str(freq).upper() != "D" else days
-    return sorted(pd.to_datetime(pd.Series(labels)).drop_duplicates())
+    return sorted(_period_of(days, freq).drop_duplicates())
 
 
 def compute_backlog_balance(
@@ -168,7 +187,7 @@ def compute_backlog_balance(
         return empty
     closing = set(config.get("closing_statuses") or [])
     cancelled = set(config.get("cancelled_statuses") or [])
-    cancel_resolutions = {str(r).strip().lower() for r in (config.get("cancelled_resolutions") or [])}
+    cancel_resolutions = {_norm(r) for r in (config.get("cancelled_resolutions") or ["Canceled", "Abandoned"])}
     now = _naive(now) if now is not None else _naive(pd.Timestamp.now())
 
     tickets = df["Ticket"] if "Ticket" in df.columns else pd.Series(range(len(df)), index=df.index).astype(str)
@@ -179,13 +198,15 @@ def compute_backlog_balance(
     rows, gaps, open_now, per_ticket = [], [], 0, {}
     for key, created, status, trans, resolution, current_points in zip(
             tickets, df["Date création"], df["Statut"], transitions, resolutions, sp):
-        by_resolution = str(resolution or "").strip().lower() in cancel_resolutions
+        by_resolution = _norm(resolution) in cancel_resolutions
         events, state = ticket_events(created, status, trans, closing, cancelled, by_resolution)
         if not events:
             continue
         current_state = _state_of(status, closing, cancelled)
         if by_resolution and current_state == DONE:
             current_state = CANCELLED
+        if events[0][0] > now:   # créé « dans le futur » (horloges décalées) : pas encore dans le stock
+            continue
         open_now += current_state == OPEN
         # État reconstitué AUJOURD'HUI (comme le stock du bilan) : une transition datée dans le futur (horloge
         # décalée) ne compte pas encore.
@@ -213,18 +234,19 @@ def compute_backlog_balance(
             for i in range(1, len(timeline)):
                 since, value = timeline[i]
                 delta = value - timeline[i - 1][1]
-                if since is not None and delta and any(a < since < b for a, b in inside):
+                if since is not None and delta and any(a < since <= b for a, b in inside):
                     rows.append((key, since, "réestimé", delta, created_at))
 
     if not rows:
         return empty
     ev = pd.DataFrame(rows, columns=["Ticket", "Date", "Type", "Poids", "Créé le"])
     ev = ev[ev["Date"] <= now]
+    if ev.empty:   # tout est daté après maintenant (horloges décalées)
+        return {**empty, "stock_actuel": int(open_now)}
     labels = _period_labels(ev["Date"].min(), now, freq)
     bounds = labels[1:] + [pd.Timestamp.max]
-    ev["Période"] = period_start(ev["Date"], freq) if str(freq).upper() != "D" else ev["Date"].dt.normalize()
-    ev["Période création"] = (period_start(ev["Créé le"], freq) if str(freq).upper() != "D"
-                              else ev["Créé le"].dt.normalize())
+    ev["Période"] = _period_of(ev["Date"], freq).values
+    ev["Période création"] = _period_of(ev["Créé le"], freq).values
     sign = ev["Type"].map({"créé": 1, "réouvert": 1, "réestimé": 1, DONE: -1, CANCELLED: -1})
     ev["Δ"] = sign * ev["Poids"]
 
