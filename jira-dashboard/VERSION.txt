@@ -1,3 +1,16 @@
+2026-12-13 - v197 (vérification : performances, régressions, bugs)
+
+- Bilan du backlog jusqu'à 40 fois plus rapide, résultats identiques (5 000 tickets, granularité Jour :
+  1,0 s -> 0,06 s en tickets, 4,8 s -> 0,12 s en points ; vérifié sur 6 granularités x 2 unités), et mis
+  en cache : refait seulement si les tickets, la configuration, la granularité ou l'unité changent.
+- Corrigé : « Stock estimé (%) » comptait un événement tombant pile au début de la période suivante (minuit
+  le 1er) dans la période précédente ; règle désormais identique à « Stock fin ».
+- Corrigé : avec une transition datée dans le futur (horloge Jira décalée), le contrôle annonçait un écart
+  sans pouvoir lister le ticket ; l'état reconstitué est désormais celui d'aujourd'hui, comme le stock.
+- Vérifié sans régression : 477 tests ; les 18 pages ouvertes par lien direct sur un serveur neuf (données,
+  date des données, menu groupé, aucune erreur) ; temps d'affichage de Flux › Débit et Détail anomalies
+  inchangés par rapport à la v195 (+0,04 s au premier affichage).
+
 2026-12-13 - v196 (bilan du backlog rapproché)
 
 - Flux › Débit, sous le débit : bilan du backlog période par période (granularité de la page),

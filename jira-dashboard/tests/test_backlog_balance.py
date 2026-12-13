@@ -116,3 +116,17 @@ def test_anomalies_page_shows_the_balance(config, monkeypatch):
     assert not at.exception, [e.message for e in at.exception]
     assert at.selectbox(key="anos_bilan_env").value == "Production"   # environnement de production par défaut
     assert any("Bilan du backlog" in m.value for m in at.markdown)
+
+
+def test_event_exactly_at_period_start_belongs_to_the_new_period():
+    """Un ticket créé pile le 1er à minuit est dans le stock de fin du mois où il est créé, pas du précédent
+    (même règle pour « Stock fin » et « Stock estimé (%) »)."""
+    df = pd.DataFrame([
+        {"Ticket": "A", "Date création": pd.Timestamp("2026-01-10"), "Statut": "Open", "Story Points": 0,
+         "_transitions": []},
+        {"Ticket": "B", "Date création": pd.Timestamp("2026-02-01 00:00"), "Statut": "Open", "Story Points": 3,
+         "_transitions": []},
+    ])
+    bilan = compute_backlog_balance(df, CONFIG, freq="ME", now=NOW, points={})["bilan"].set_index("Période")
+    assert bilan.loc["2026-01-01", "Stock fin"] == 0 and bilan.loc["2026-01-01", "Stock estimé (%)"] == 0
+    assert bilan.loc["2026-02-01", "Stock fin"] == 3 and bilan.loc["2026-02-01", "Stock estimé (%)"] == 50

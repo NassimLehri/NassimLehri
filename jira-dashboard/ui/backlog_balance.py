@@ -18,6 +18,7 @@ from services.backlog_balance import (
     COL_CANCELLED, COL_CANCELLED_NEW, COL_CREATED, COL_DONE, COL_END, COL_ESTIMATED, COL_PERIOD,
     COL_REESTIMATED, COL_REOPENED, COL_START, compute_backlog_balance,
 )
+from services.df_fingerprint import HASH_FUNCS
 
 _PERIODS_SHOWN = {"6 dernières": 6, "12 dernières": 12, "24 dernières": 24, "Toutes": None}
 
@@ -37,10 +38,10 @@ def _label(period: pd.Timestamp, freq: str) -> str:
     return period.strftime("%d/%m/%Y")
 
 
-def _points_changes(df: pd.DataFrame, config: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
+def _points_changes(df: pd.DataFrame, config: Dict[str, Any], issues_list) -> Dict[str, List[Dict[str, Any]]]:
     """Changements d'estimation (Story Points) de chaque ticket, lus dans l'historique Jira chargé."""
     from services.estimation_stability import extract_story_points_changes
-    issues = {i.get("key"): i for i in (st.session_state.get("issues") or []) if isinstance(i, dict)}
+    issues = {i.get("key"): i for i in (issues_list or []) if isinstance(i, dict)}
     by_project = config.get("story_points_field_by_project") or {}
     names = config.get("story_points_changelog_field_names") or None
     out = {}
@@ -52,6 +53,15 @@ def _points_changes(df: pd.DataFrame, config: Dict[str, Any]) -> Dict[str, List[
         field = by_project.get(project) or config.get("story_points_field")
         out[key] = extract_story_points_changes(issue, field, names)
     return out
+
+
+@st.cache_data(hash_funcs=HASH_FUNCS, show_spinner=False, max_entries=20)
+def _balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, in_points: bool, today: str, _issues) -> Dict[str, Any]:
+    """Calcul mis en cache : refait seulement si les tickets (empreinte du tableau), la configuration, la
+    granularité, l'unité ou l'heure changent. `_issues` (historique Jira, non haché) suit toujours le tableau :
+    ils sont chargés ensemble."""
+    points = _points_changes(df, config, _issues) if in_points else None
+    return compute_backlog_balance(df, config, freq=freq, points=points)
 
 
 def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, granularite: str,
@@ -78,7 +88,8 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
                          "est donnée, car un stock en points qui baisse peut venir de tickets non estimés.")
     shown = c2.selectbox("Périodes affichées", list(_PERIODS_SHOWN), index=1, key=f"{key}_periodes")
     in_points = unit == "Story Points"
-    result = compute_backlog_balance(df, config, freq=freq, points=_points_changes(df, config) if in_points else None)
+    result = _balance(df, config, freq, in_points, pd.Timestamp.now().strftime("%Y-%m-%d %H"),
+                      st.session_state.get("issues"))
     bilan = result["bilan"]
     if bilan.empty:
         st.info("Aucun ticket daté dans la sélection actuelle.")

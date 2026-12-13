@@ -37,6 +37,7 @@ from __future__ import annotations
 
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
+import numpy as np
 import pandas as pd
 
 from services.periods import period_start
@@ -186,6 +187,10 @@ def compute_backlog_balance(
         if by_resolution and current_state == DONE:
             current_state = CANCELLED
         open_now += current_state == OPEN
+        # État reconstitué AUJOURD'HUI (comme le stock du bilan) : une transition datée dans le futur (horloge
+        # décalée) ne compte pas encore.
+        past = [kind for when, kind in events if when <= now]
+        state = OPEN if (past and past[-1] in ("créé", "réouvert")) else (past[-1] if past else OPEN)
         if (state == OPEN) != (current_state == OPEN):
             gaps.append({"Ticket": key, "Statut actuel": status, "État reconstitué": state})
         timeline = _points_timeline((points or {}).get(key) or [], current_points) if in_points else None
@@ -223,23 +228,26 @@ def compute_backlog_balance(
     sign = ev["Type"].map({"créé": 1, "réouvert": 1, "réestimé": 1, DONE: -1, CANCELLED: -1})
     ev["Δ"] = sign * ev["Poids"]
 
-    out, stock = [], 0.0
-    grouped = {label: g for label, g in ev.groupby("Période")}
-    for label, _end in zip(labels, bounds):
-        g = grouped.get(label, ev.iloc[0:0])
+    # Sommes par période et par type d'événement en un seul regroupement (et non un filtrage par période :
+    # 0,9 s pour 700 jours sur 5 000 tickets).
+    index = pd.DatetimeIndex(labels)
+    sums = ev.pivot_table(index="Période", columns="Type", values="Poids", aggfunc="sum").reindex(index).fillna(0.0)
 
-        def total(kind):
-            return float(g.loc[g["Type"] == kind, "Poids"].sum())
-        cancelled_new = float(g.loc[(g["Type"] == CANCELLED) & (g["Période création"] == label), "Poids"].sum())
-        row = {COL_PERIOD: label, COL_START: stock, COL_CREATED: total("créé"), COL_REOPENED: total("réouvert")}
-        if in_points:
-            row[COL_REESTIMATED] = total("réestimé")
-        row.update({COL_DONE: total(DONE), COL_CANCELLED: total(CANCELLED), COL_CANCELLED_NEW: cancelled_new})
-        row[COL_BALANCE] = float(g["Δ"].sum())
-        stock = stock + row[COL_BALANCE]
-        row[COL_END] = stock
-        out.append(row)
+    def total(kind):
+        return sums[kind] if kind in sums.columns else pd.Series(0.0, index=index)
+    new_cancel = ev[(ev["Type"] == CANCELLED) & (ev["Période création"] == ev["Période"])]
+    balance = ev.groupby("Période")["Δ"].sum().reindex(index).fillna(0.0)
+    end_stock = balance.cumsum()
+    data = {COL_PERIOD: index, COL_START: (end_stock - balance).values, COL_CREATED: total("créé").values,
+            COL_REOPENED: total("réouvert").values}
+    if in_points:
+        data[COL_REESTIMATED] = total("réestimé").values
+    data.update({COL_DONE: total(DONE).values, COL_CANCELLED: total(CANCELLED).values,
+                 COL_CANCELLED_NEW: new_cancel.groupby("Période")["Poids"].sum().reindex(index).fillna(0.0).values,
+                 COL_BALANCE: balance.values, COL_END: end_stock.values})
+    out = data
     bilan = pd.DataFrame(out, columns=[c for c in columns if c != COL_ESTIMATED])
+    bilan[COL_END] = bilan[COL_END].round(6)   # sommes cumulées en points : pas de 0,30000000004
     if in_points:
         bilan[COL_ESTIMATED] = _estimated_share(per_ticket, bounds, now)
     numeric = [c for c in bilan.columns if c not in (COL_PERIOD, COL_ESTIMATED)]
@@ -248,18 +256,49 @@ def compute_backlog_balance(
             "stock_actuel": int(open_now)}
 
 
+def _intervals_in_stock(events) -> List[Tuple[pd.Timestamp, pd.Timestamp]]:
+    """Séjours du ticket dans le stock : [(entrée, sortie)), sortie = +∞ s'il y est encore."""
+    out, since = [], None
+    for when, kind in events:
+        if kind in ("créé", "réouvert"):
+            since = when if since is None else since
+        elif kind in (DONE, CANCELLED) and since is not None:
+            out.append((since, when))
+            since = None
+    if since is not None:
+        out.append((since, pd.Timestamp.max))
+    return out
+
+
 def _estimated_share(per_ticket, bounds, now) -> List[Optional[float]]:
-    """Part des tickets du stock en fin de période qui ont une estimation (> 0 point)."""
-    shares = []
-    for end in [min(b, now) for b in bounds]:
-        inside = estimated = 0
-        for events, timeline in per_ticket.values():
-            last = None
-            for when, kind in events:
-                if when <= end:
-                    last = kind
-            if last in ("créé", "réouvert"):
-                inside += 1
-                estimated += _value_at(timeline, end) > 0
-        shares.append(round(100.0 * estimated / inside) if inside else None)
-    return shares
+    """Part des tickets du stock en fin de période qui ont une estimation (> 0 point).
+
+    Comptage sur des dates triées (au lieu de parcourir chaque ticket pour chaque période) : présent à
+    l'instant t  <=>  entré avant t et pas encore sorti. Même chose pour les séjours estimés (> 0 point)."""
+    in_starts, in_ends, est_starts, est_ends = [], [], [], []
+    for events, timeline in per_ticket.values():
+        stays = _intervals_in_stock(events)
+        positive = []
+        for i, (since, value) in enumerate(timeline):
+            if value > 0:
+                start = pd.Timestamp.min if since is None else since
+                end = timeline[i + 1][0] if i + 1 < len(timeline) else pd.Timestamp.max
+                positive.append((start, end))
+        for a, b in stays:
+            in_starts.append(a)
+            in_ends.append(b)
+            for c, d in positive:
+                lo, hi = max(a, c), min(b, d)
+                if lo < hi:
+                    est_starts.append(lo)
+                    est_ends.append(hi)
+
+    def counts(starts, ends, points):
+        s = np.sort(np.array(starts, dtype="datetime64[ns]"))
+        e = np.sort(np.array(ends, dtype="datetime64[ns]"))
+        return np.searchsorted(s, points, side="right") - np.searchsorted(e, points, side="right")
+
+    points = np.array([min(b, now) for b in bounds], dtype="datetime64[ns]") - np.timedelta64(1, "ns")
+    inside = counts(in_starts, in_ends, points)
+    estimated = counts(est_starts, est_ends, points)
+    return [round(100.0 * e / i) if i else None for i, e in zip(inside, estimated)]
