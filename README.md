@@ -19,4 +19,10 @@ This repo is intended to supplement training courses and external projects relat
 | 6 | [Be certified by simulating the PSM 2 exam in real conditions](https://www.udemy.com/course/be-certified-by-simulating-the-psm-2-exam-in-real-conditions/?couponCode=46A697691DE88471E22B) | 46A697691DE88471E22B | $12.99 | MAY 25 |
 | 7 | [Prepare the Professional Scrum Master II Exam](https://www.udemy.com/course/prepare-the-professional-scrum-master-ii-exam/?couponCode=1B508F1A965861F2EFBD) | 1B508F1A965861F2EFBD | $12.99 | MAY 25 |  
 
+### Projects
+
+| Project | Description |
+| ------ | ------ |
+| [Jira Analytics dashboard](https://github.com/NassimLehri/Jira-dashboard) | Streamlit app for Jira teams: flow metrics (Lead / Cycle Time, VSM, predictability), backlog balance, sprint reports, defect correction delays and monthly committee reports. Private repository. |
+
 Please feel free to reach to via [LinkedIn](https://www.linkedin.com/in/nassim-lehri-a99379a4/) for questions or comments.
