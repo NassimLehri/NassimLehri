@@ -32,6 +32,7 @@ from services.flow import (
 )
 from services.metrics import build_trend_alert, compute_latest_vs_previous_delta, load_workflow_config
 from services.formatting import fmt_days
+from ui.backlog_balance import render_backlog_balance
 from ui.flux_aging_wip import render_aging_wip
 from ui.flux_vsm import render_vsm
 from ui.flux_predictability import render_class_of_service, render_control_chart, render_predictability
@@ -335,6 +336,10 @@ with tabs[7]:
                 st.caption("La moyenne mobile inclut la période en cours (incomplète) : elle est donc tirée vers le bas.")
         else:
             st.info("Aucun ticket terminé dans la sélection actuelle.")
+
+        # Équilibre entrées / sorties : le débit seul ne dit pas si le stock se résorbe.
+        st.divider()
+        render_backlog_balance(filtered_df, config, freq, granularite, key="flux_bilan")
 
 
 with tabs[8]:

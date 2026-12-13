@@ -53,7 +53,11 @@ la vue exacte. En haut de chaque page, la date des données et un bouton « Mett
   priorité), diagramme de flux cumulé + WIP, aging WIP (avec repères de
   percentiles historiques), temps moyen par statut réel (goulots
   d'étranglement), efficacité de flux (avec tendance), débit (avec moyenne
-  mobile), **Flow Distribution** (mix du travail terminé par type dans le
+  mobile) et **bilan du backlog rapproché** (stock début + créés + réouverts − livrés − annulés
+  = stock fin, chaque période ; annulés toutes dates de création confondues, et part des créés
+  annulés dans la période ; en tickets ou en Story Points avec ré-estimations et part du stock
+  estimé ; contrôle avec les statuts actuels — repris par environnement dans Tests / Xray ›
+  Détail anomalies), **Flow Distribution** (mix du travail terminé par type dans le
   temps, concept Flow Framework) — granularité Jour/Semaine/Mois/
   Trimestre/Semestre/Année.
 - Prévisions Monte Carlo : combien de tickets probablement terminés d'ici

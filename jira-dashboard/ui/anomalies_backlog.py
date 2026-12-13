@@ -11,6 +11,7 @@ import plotly.express as px
 import streamlit as st
 
 from services.anomalies import (
+    NON_RENSEIGNE,
     SANS_VERSION,
     compute_anomalies_by_version,
     compute_backlog_age_by_priority,
@@ -18,6 +19,7 @@ from services.anomalies import (
     compute_backlog_by_environment,
     compute_backlog_history,
     compute_backlog_summary,
+    list_environments,
     open_anomalies,
     order_versions,
 )
@@ -25,6 +27,8 @@ from services.cache import config_signature, get_cached_version_dates
 from services.charts import scope_caption
 from services.colors import PRIORITY_COLORS, SEVERITY_COLORS
 from services.jira_client import JiraAPIError, JiraClient, JiraConfig, JiraConfigError
+from services.metrics import split_multivalue
+from ui.backlog_balance import render_backlog_balance
 
 
 def render_backlog_age(anos_df, config, _prio_options) -> None:
@@ -90,6 +94,14 @@ def render_backlog_by_environment(anos_df, config) -> None:
     else:
         nb_open = len(open_anomalies(anos_df, config))
         nb_env_filled = int(open_anomalies(anos_df, config)["Environnement"].notna().sum()) if "Environnement" in anos_df.columns else 0
+        hist_gran = st.radio(
+            "Évolution et bilan du backlog — granularité",
+            ["Semaine", "Mois", "Trimestre"],
+            index=1,
+            horizontal=True,
+            key="anos_backlog_granularite",
+        )
+        hist_freq = {"Semaine": "W", "Mois": "ME", "Trimestre": "QE"}[hist_gran]
         if nb_open == 0:
             st.success("Aucune anomalie ouverte dans cette sélection.")
         else:
@@ -119,14 +131,6 @@ def render_backlog_by_environment(anos_df, config) -> None:
             st.markdown("**Âge du backlog par environnement**")
             st.dataframe(compute_backlog_summary(anos_df, config), width="stretch", hide_index=True)
 
-            hist_gran = st.radio(
-                "Évolution du backlog — granularité",
-                ["Semaine", "Mois", "Trimestre"],
-                index=1,
-                horizontal=True,
-                key="anos_backlog_granularite",
-            )
-            hist_freq = {"Semaine": "W", "Mois": "ME", "Trimestre": "QE"}[hist_gran]
             history = compute_backlog_history(anos_df, config, freq=hist_freq)
             if not history.empty:
                 fig_hist = px.area(
@@ -141,6 +145,15 @@ def render_backlog_by_environment(anos_df, config) -> None:
                     "nombre d'anomalies ouvertes",
                     f"à la fin de chaque {hist_gran.lower()} (la dernière valeur est celle d'aujourd'hui)",
                 )
+
+        # Bilan rapproché (créées, réouvertes, corrigées, annulées) pour un environnement : le stock ne dit pas
+        # pourquoi il bouge. Mêmes règles que Flux › Débit.
+        environments = list_environments(anos_df)
+        env = st.selectbox("Bilan du backlog — environnement", ["Tous"] + environments, key="anos_bilan_env",
+                           index=(environments.index("Production") + 1) if "Production" in environments else 0)
+        scope_df = anos_df if env == "Tous" else anos_df[anos_df["Environnement"].map(
+            lambda v: env in (split_multivalue(v) or [NON_RENSEIGNE]))]
+        render_backlog_balance(scope_df, config, hist_freq, hist_gran, key="anos_bilan", scope="anomalies")
 
     st.divider()
 

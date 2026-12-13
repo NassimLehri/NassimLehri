@@ -1,3 +1,25 @@
+2026-12-13 - v196 (bilan du backlog rapproché)
+
+- Flux › Débit, sous le débit : bilan du backlog période par période (granularité de la page),
+  stock début + créés + réouverts − livrés − annulés = stock fin, exact à chaque période.
+  · Annulés : tous ceux sortis par annulation dans la période, quelle que soit leur date de création
+    (c'est ce qui fait tomber juste le stock) ; colonne « dont annulés créés dans la période » pour la
+    qualité des entrées (doublons, faux positifs), aussi en pourcentage des créés.
+  · Un ticket fermé avec une résolution d'annulation (cancelled_resolutions : Canceled, Abandoned) compte
+    comme annulé ; un ticket créé directement fermé entre et sort dans la même période ; un ticket
+    rouvert après sa sortie revient dans « Réouverts ».
+  · En Story Points (option, si des tickets sont estimés) : chaque ticket compte pour son estimation au
+    moment de l'événement ; les estimations modifiées pendant qu'il est dans le stock forment la colonne
+    « Ré-estimations » ; « Stock estimé (%) » donne la part du stock qui a une estimation.
+  · Contrôle : le stock reconstitué d'après l'historique est comparé aux tickets ouverts d'après leur
+    statut actuel ; les tickets en écart (historique incomplet) sont listés.
+  · Graphique : stock en fin de période en haut, entrées (+) et sorties (−) empilées en dessous.
+- Tests / Xray › Détail anomalies › Backlog par environnement : même bilan pour un environnement
+  (Production par défaut), avec la granularité de l'évolution du backlog, affiché aussi quand plus aucune
+  anomalie n'est ouverte.
+- Code restauré à partir du livrable v195 après changement de machine (les commits précédents n'avaient
+  pas été poussés).
+
 2026-12-11 - v195 (filtres dans l'adresse, date des données sur chaque page, mise à jour sans manipulation)
 
 - Les filtres de la barre latérale sont repris dans l'adresse de la page, tenue à jour à chaque choix
