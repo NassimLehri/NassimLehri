@@ -357,6 +357,14 @@ def build_committee_pdf(app_name: str, committee: Dict[str, Any], notes: Dict[st
                [[r["Ticket"], r["Priorité"], r["Délai (j)"], comments.get(r["Ticket"], "")] for _, r in atyp.iterrows()],
                [0.16, 0.12, 0.12, 0.6])
 
+    points = c.get("points_attention") or []
+    if points:
+        pdf.set_font("Helvetica", "B", 10); pdf.set_text_color(0, 0, 0)
+        pdf.cell(0, 6, _safe_text("Points d'attention sur les délais du mois"), new_x="LMARGIN", new_y="NEXT")
+        pdf.set_font("Helvetica", "", 9)
+        for point in points:
+            pdf.multi_cell(0, 5, _safe_text(f"- {point}"), new_x="LMARGIN", new_y="NEXT")
+
     _section_title(pdf, "Flux et livraisons")
     ct, ctp = c["cycle_time"], c["cycle_time_precedent"]
     lv, lvp = c["livraisons"], c["livraisons_precedent"]

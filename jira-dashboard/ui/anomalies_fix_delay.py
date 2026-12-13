@@ -22,6 +22,23 @@ from ui.date_columns import date_column_config, dates_as_text
 from ui.anomalies_priority_delay import render_priority_delay
 
 
+def _attention_block(anos: pd.DataFrame, config: dict, value_col: str, end_col: str) -> None:
+    """Points d'attention des rapports mensuels (fiabilité des données du délai affiché)."""
+    from services.errors import report
+    from services.history_quality import attention_points
+    try:
+        points = attention_points(anos, config, value_col, end_col=end_col)
+    except Exception as exc:   # un contrôle en erreur ne doit pas masquer le délai
+        report("Délai de correction : points d'attention", exc)
+        return
+    if not points:
+        return
+    with st.expander(f"⚠️ Points d'attention sur ces chiffres ({len(points)})"):
+        st.markdown("\n".join(f"- {p}" for p in points))
+        st.caption("Contrôles repris des rapports mensuels d'anomalies. Liste complète, tous tickets : Administration "
+                   "› Données › Qualité des historiques.")
+
+
 def render_fix_delay(anos_df, config, sel_prios, sel_envs, _env_options) -> None:
     """Délai de correction des anomalies (mesure, tendance, détail par anomalie, détail par priorité)."""
     # -------------------------------------------------------------
@@ -144,6 +161,7 @@ def render_fix_delay(anos_df, config, sel_prios, sel_envs, _env_options) -> None
                   "moyenne aux quelques anomalies très longues.")
         f3.metric("P85", f"{fix_summary['p85']:.1f} j", help="85 % des anomalies sont traitées en moins de ce délai.")
         f4.metric("Anomalies mesurées", fix_summary["nb"])
+        _attention_block(anos_delay_df, config, fix_col, _measures[fix_measure][1])
         fix_freq = {"Semaine": "W", "Mois": "ME", "Trimestre": "QE", "Année": "YE"}[fix_gran]
         fix_trend = compute_fix_delay_trend(
             anos_delay_df, freq=fix_freq, min_tickets=int(fix_min), value_col=fix_col,

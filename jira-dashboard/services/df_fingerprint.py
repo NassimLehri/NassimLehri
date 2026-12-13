@@ -18,7 +18,7 @@ import pickle
 
 import pandas as pd
 
-LIST_COLUMNS = ("_transitions", "_sprint_timeline", "_priority_changes")
+LIST_COLUMNS = ("_transitions", "_sprint_timeline", "_priority_changes", "_environment_changes")
 
 
 def fingerprint(df: pd.DataFrame) -> str:

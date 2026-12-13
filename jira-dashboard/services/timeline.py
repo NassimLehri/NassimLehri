@@ -60,6 +60,23 @@ def get_priority_changes(issue: Dict[str, Any]) -> List[Dict[str, Any]]:
     return out
 
 
+def get_field_changes(issue: Dict[str, Any], field_id: Optional[str] = None,
+                      names: Optional[List[str]] = None) -> List[Dict[str, Any]]:
+    """Changements d'un champ dans l'historique Jira, dans l'ordre : [{timestamp, from, to}, ...]. Reconnu par
+    son identifiant (fieldId, Jira Cloud) ou par son nom affiché (Jira Server / Data Center n'envoie que le nom)."""
+    wanted = {str(n).strip().casefold() for n in names or []}
+    out = []
+    for history in (issue.get("changelog") or {}).get("histories") or []:
+        created = parse_jira_date(history.get("created"))
+        if created is None:
+            continue
+        for item in history.get("items") or []:
+            if (field_id and item.get("fieldId") == field_id) or str(item.get("field") or "").strip().casefold() in wanted:
+                out.append({"timestamp": created, "from": item.get("fromString"), "to": item.get("toString")})
+    out.sort(key=lambda c: c["timestamp"])
+    return out
+
+
 def get_last_priority_change(
     issue: Dict[str, Any], target_priorities, before: Optional[pd.Timestamp] = None
 ) -> Optional[pd.Timestamp]:

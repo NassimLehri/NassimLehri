@@ -158,8 +158,9 @@ def render_data_tab() -> None:
     st.caption(
         "Tickets dont l'historique Jira fausse les délais, la VSM ou le flux, sans provoquer d'erreur : fermés "
         "sans passer par un statut de travail, réouverts, statuts enchaînés en rafale (régularisés après coup), "
-        "priorité changée après le début, dates incohérentes. À corriger dans Jira ou à garder en tête en "
-        "lisant les chiffres. Statuts absents de la configuration : onglet Configuration."
+        "priorité changée après le début (pour une anomalie : après le départ du délai), dates incohérentes, "
+        "délai de correction quasi nul (moins de 15 min), environnement modifié. À corriger dans Jira ou à garder en tête en lisant les chiffres. Statuts absents de la "
+        "configuration : onglet Configuration."
     )
     _scope_df = _tickets[~_tickets["Est sous-tâche"].fillna(False).astype(bool)] if "Est sous-tâche" in _tickets.columns else _tickets
     _issues = history_issues(_scope_df, _cfg)

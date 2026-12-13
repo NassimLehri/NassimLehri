@@ -347,6 +347,7 @@ rôles et phases restent dans le fichier.
 | `issue_types`, `excluded_issue_types` | groupes de types (anomaly, feature, task, test...) ; types exclus par défaut de toutes les analyses (case dans la barre latérale) |
 | `sprint_field`, `story_points_field`, `epic_field` | identifiants des champs. **Détectés automatiquement** (v191) au chargement s'ils sont absents : Sprint et Epic Link par leur type technique, Story Points par son nom exact ; rien n'est deviné en cas d'ambiguïté. Résultat dans `detected_fields.json` (dossier des données) ; la clé écrite l'emporte |
 | `sprint_field_by_project`, `story_points_field_by_project`, `environment_field_by_project` | même champ, identifiant différent selon le projet |
+| `environment_changelog_field_names` | nom du champ environnement dans l'historique Jira (défaut : Environnement, Environnement concerné, Environment) : signale les anomalies dont l'environnement a changé (v200) |
 | `story_points_changelog_field_names` | nom du champ Story Points dans l'historique, si l'identifiant n'y figure pas (ré-estimations, page Sprint) |
 | `team_field` | « Équipe » : projet Jira par défaut ; `Composant`, `Assigné` ou un customfield |
 | `severity_field`, `environment_field`, `detected_version_field` | sévérité (jamais remplacée par la priorité), environnement de l'anomalie, version détectée (défaut : Affects Version/s) |

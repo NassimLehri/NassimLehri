@@ -178,6 +178,9 @@ story_points_changelog_field_names:   # nom du champ Story Points dans l'histori
 team_field: customfield_20903          # « Équipe » ; défaut : le projet Jira
 severity_field: customfield_10404      # sévérité (distincte de la priorité)
 environment_field: customfield_10403   # environnement de l'anomalie
+# environment_changelog_field_names: [Environnement concerné]   # nom du champ dans l'historique (Jira Server /
+#   Data Center n'y met pas l'identifiant) ; défaut : Environnement, Environnement concerné, Environment.
+#   Sert à signaler les anomalies dont l'environnement a changé (Recette -> Production).
 epic_field: customfield_10000          # Epic Link (projets Jira classiques)
 epic_target_version_field: customfield_11205   # version souhaitée des Epics (Roadmap)
 

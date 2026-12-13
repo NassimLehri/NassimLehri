@@ -43,6 +43,7 @@ from services.status_loops import status_loops
 from services.timeline import (
     get_status_transitions,
     get_last_priority_change,
+    get_field_changes,
     get_priority_changes,
     build_status_timeline,
     first_transition_to_any,
@@ -320,6 +321,12 @@ def compute_issue_kpis(
         "environment_field"
     )
     environment = _extract_field_labels(fields.get(environment_field)) if environment_field else None
+    # Changements d'environnement (Recette -> Production...) : le ticket est compté dans l'environnement ACTUEL,
+    # un changement est donc signalé (Administration › Vérifier les données, délai de correction).
+    environment_changes = get_field_changes(
+        issue, environment_field,
+        config.get("environment_changelog_field_names") or ["Environnement", "Environnement concerné", "Environment"],
+    ) if environment_field else []
 
     # Version DÉTECTÉE (où l'anomalie a été constatée) : « Affects Version/s » natif par défaut,
     # ou champ personnalisé via detected_version_field. Distincte de « Version » (= fixVersions,
@@ -473,6 +480,7 @@ def compute_issue_kpis(
         "_t_approuve": t_approuve,
         "_transitions": transitions,
         "_priority_changes": get_priority_changes(issue),
+        "_environment_changes": environment_changes,
         # Appartenance aux sprints reconstruite depuis l'historique (services/sprint_membership.py).
         "_sprint_timeline": sprint_timeline(issue, sprint_field),
     }

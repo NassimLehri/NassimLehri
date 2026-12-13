@@ -1,3 +1,26 @@
+2026-12-13 - v200 (fiabilité des données : contrôles des rapports mensuels d'anomalies et Lean)
+
+- Administration › Vérifier les données › Qualité des historiques, nouveaux contrôles par ticket :
+  · « Délai quasi nul » : anomalie dont le départ (« prête ») et la fin (terminée ou livrée) s'enchaînent en
+    moins de 15 minutes (statuts régularisés après coup, délai de 0 j à lire avec prudence) ;
+  · « Environnement modifié » : changement du champ environnement (ex. Recette -> Production), lu dans
+    l'historique Jira ; l'anomalie est comptée dans l'environnement actuel ;
+  · « Priorité changée après le début » : pour une anomalie, comparée au DÉPART DU DÉLAI de correction (et
+    non plus au début du développement), avec la mention « reste dans les priorités urgentes : sans effet »
+    ou « entre ou sort des priorités urgentes : à examiner », comme la vérification des priorités des
+    rapports.
+- Délai de correction (Tests / Xray › Détail anomalies) et Comité mensuel (page, PDF et PowerPoint) :
+  « Points d'attention » sur les chiffres affichés, comme les rapports mensuels : échantillon réduit (moins
+  de 5 anomalies), anomalie qui pèse fortement sur la moyenne (« sans elle, la moyenne est de ... »), délais
+  quasi nuls, environnements modifiés, priorités changées en cours de délai.
+- workflow.yaml : environment_changelog_field_names (nom du champ environnement dans l'historique ; Jira
+  Server / Data Center n'y met pas l'identifiant du champ).
+- Écarté : le contrôle « statut hors colonnes du board » du rapport VSM ne s'applique pas ici (board_columns
+  regroupe des statuts, un statut non listé reste sa propre colonne).
+- Vérifié : 513 tests (7 nouveaux) ; les 18 pages ouvertes par lien direct sans erreur ; temps d'affichage
+  remesurés v198 / v199 / v200 (chaque version avec son propre code) : au plus +0,15 s au premier affichage
+  d'un onglet.
+
 2026-12-13 - v199 (indicateurs repris des rapports Lean et anomalies)
 
 Ajouts dans les onglets existants (aucune nouvelle page) :

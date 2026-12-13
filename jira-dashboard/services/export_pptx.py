@@ -204,6 +204,10 @@ def build_committee_pptx(app_name: str, committee: Dict[str, Any], notes: Dict[s
         _table(s, ["Ticket", "Priorité", "Délai (j)", "Commentaire"],
                [[r["Ticket"], r["Priorité"], r["Délai (j)"], comments.get(r["Ticket"], "")] for _, r in atyp.iterrows()],
                widths=[0.14, 0.12, 0.1, 0.64])
+    points = c.get("points_attention") or []
+    if points:
+        s = _slide(prs, "Points d'attention", "Fiabilité des délais du mois")
+        _text(s, Inches(0.5), Inches(1.5), Inches(12.3), Inches(5.5), "\n".join(f"• {p}" for p in points[:8]), 14)
 
     # 5. Flux et livraisons
     ct, ctp = c["cycle_time"], c["cycle_time_precedent"]

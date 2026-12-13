@@ -87,6 +87,16 @@ def _committee_vsm(df, config, start, end) -> pd.DataFrame:
         return pd.DataFrame()
 
 
+def _attention(rows: pd.DataFrame, config: Dict[str, Any], value_col: str, end_col: str) -> List[str]:
+    """Points d'attention (fiabilité) sur les anomalies mesurées du mois ; une erreur ne bloque pas le comité."""
+    try:
+        from services.history_quality import attention_points
+        return attention_points(rows, config, value_col, end_col=end_col)
+    except Exception as exc:
+        report("Comité mensuel : points d'attention", exc)
+        return []
+
+
 def compute_committee(
     df: pd.DataFrame,
     config: Dict[str, Any],
@@ -144,6 +154,7 @@ def compute_committee(
         "delais_precedent": compute_fix_delay_summary(rows_prev, value_col),
         "par_priorite": compute_fix_delay_by_group(rows, "Priorité", value_col),
         "atypiques": atypical_cases(rows, value_col),
+        "points_attention": _attention(rows, config, value_col, FIX_MEASURES[measure][1]),
         "cycle_time": {"mediane": _median(ct["Cycle Time (j)"]) if len(ct) else None, "nb": int(len(ct))},
         "cycle_time_precedent": {"mediane": _median(ct_prev["Cycle Time (j)"]) if len(ct_prev) else None,
                                  "nb": int(len(ct_prev))},

@@ -193,6 +193,9 @@ def _save_notes() -> None:
 st.divider()
 st.subheader("③ Cas à expliquer")
 atyp = c["atypiques"]
+if c.get("points_attention"):
+    with st.expander(f"⚠️ Points d'attention sur les délais du mois ({len(c['points_attention'])})", expanded=True):
+        st.markdown("\n".join(f"- {p}" for p in c["points_attention"]))
 if atyp.empty:
     st.caption("Aucune anomalie mesurée ce mois-ci sur ce périmètre.")
 else:
