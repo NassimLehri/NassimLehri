@@ -12,6 +12,12 @@ page où creuser. Inspiré des « constats » et « points d'attention » des ra
 - Stock qui grossit : plus de tickets créés que terminés sur 30 jours (écart d'au moins 5 et de 20 %).
 - Tickets ouverts plus vieux que le P85 du Lead Time de leur type (tickets terminés sur 6 mois) : bons
   candidats pour une revue de file.
+- Alertes de fiabilité (v199, « points d'attention » du rapport Lean) :
+  · séjours courts : au moins 30 % des séjours dans un statut durent moins d'une heure (statuts régularisés
+    après coup ?) : temps par statut et VSM peu fiables ;
+  · priorités : part des tickets créés en priorité haute sur 90 jours en hausse d'au moins 10 points (et
+    au moins 50 %) par rapport aux 90 jours précédents ;
+  · retours : part des tickets terminés avec un aller-retour sur 90 jours en hausse d'au moins 10 points.
 
 Seuils réglables dans workflow.yaml (clé home_signals, v193 ; valeurs par défaut ci-dessous, DEFAULTS) :
     home_signals:
@@ -21,8 +27,12 @@ Seuils réglables dans workflow.yaml (clé home_signals, v193 ; valeurs par déf
       stock_ecart_min: 5            # créés - terminés sur 30 j : au moins ... tickets
       stock_ecart_pct: 20           # ... et au moins ... % des terminés
       anciennete_percentile: 85     # ticket ouvert plus vieux que ce percentile du Lead Time de son type
+      sejours_courts_pct: 30        # part des séjours de moins d'une heure
+      priorites_hausse_points: 10   # hausse de la part créée en priorité haute (points de %)
+      retours_hausse_points: 10     # hausse de la part de tickets avec aller-retour (points de %)
       nb_max: 6                     # nombre de signaux affichés
-      desactives: [stock]           # signaux masqués : attente, seuil, anomalies, stock, anciennete
+      desactives: [stock]           # signaux masqués : attente, seuil, anomalies, stock, anciennete,
+                                    # sejours_courts, priorites, retours
 """
 
 from __future__ import annotations
@@ -40,9 +50,13 @@ DEFAULTS: Dict[str, float] = {
     "stock_ecart_min": 5,
     "stock_ecart_pct": 20,
     "anciennete_percentile": 85,
+    "sejours_courts_pct": 30,
+    "priorites_hausse_points": 10,
+    "retours_hausse_points": 10,
     "nb_max": 6,
 }
-SIGNAL_NAMES = ("attente", "seuil", "anomalies", "stock", "anciennete")
+SIGNAL_NAMES = ("attente", "seuil", "anomalies", "stock", "anciennete", "sejours_courts", "priorites", "retours")
+MIN_TICKETS = 10   # en dessous, une part en % ne veut rien dire
 
 
 def _key(text: Any) -> str:
@@ -170,28 +184,114 @@ def stock_signal(df: pd.DataFrame, now: pd.Timestamp, min_gap: float = 5, pct: f
     return []
 
 
-def aged_tickets_signal(df: pd.DataFrame, now: pd.Timestamp, percentile: float = 85) -> List[Dict[str, str]]:
-    if "Lead Time (j)" not in df.columns or "Type" not in df.columns or "Date fermeture" not in df.columns:
-        return []
+AGED_COLUMNS = ["Ticket", "Type", "Statut", "Priorité", "Âge (j)", "Repère P85 du type (j)", "Dépassement (j)"]
+
+
+def aged_open_tickets(df: pd.DataFrame, now: pd.Timestamp, percentile: float = 85, min_closed: int = 10,
+                      months: int = 6) -> pd.DataFrame:
+    """Tickets ouverts plus vieux que le P`percentile` du Lead Time de leur type (tickets terminés sur `months`
+    mois, au moins `min_closed` par type) : les candidats d'une revue de file (rapport Lean). Âge = depuis la
+    création, en jours calendaires (le Lead Time suit delay_days ; en jours ouvrés le repère est donc prudent)."""
+    if df is None or df.empty or not {"Lead Time (j)", "Type", "Date fermeture"} <= set(df.columns):
+        return pd.DataFrame(columns=AGED_COLUMNS)
+    now = _naive(now)
     done = _dates(df, "Date fermeture")
     created = _dates(df, "Date création")
-    recent = df[(done > now - pd.Timedelta(days=183)) & df["Lead Time (j)"].notna()]
-    p85 = recent.groupby("Type")["Lead Time (j)"].quantile(min(max(percentile, 1), 100) / 100)
+    q = min(max(float(percentile), 1), 100) / 100
+    recent = df[(done > now - pd.DateOffset(months=months)) & df["Lead Time (j)"].notna()]
     counts = recent.groupby("Type").size()
+    limits = recent.groupby("Type")["Lead Time (j)"].quantile(q)[counts >= min_closed]
     open_ = df[done.isna() & created.notna()]
-    parts, total = [], 0
-    for typ, limit in p85.items():
-        if counts.get(typ, 0) < 10:
-            continue
-        ages = (now - created[open_.index][open_["Type"] == typ]).dt.total_seconds() / 86400
-        n = int((ages > limit).sum())
-        if n:
-            total += n
-            parts.append(f"{typ} : {n} (P{percentile:g} {limit:.0f} j)")
-    if not total:
+    if open_.empty or limits.empty:
+        return pd.DataFrame(columns=AGED_COLUMNS)
+    ages = (now - created[open_.index]).dt.total_seconds() / 86400
+    limit = open_["Type"].map(limits)
+    late = open_[ages > limit]
+    if late.empty:
+        return pd.DataFrame(columns=AGED_COLUMNS)
+    out = pd.DataFrame({
+        "Ticket": late["Ticket"], "Type": late["Type"], "Statut": late.get("Statut"), "Priorité": late.get("Priorité"),
+        "Âge (j)": ages[late.index].round(1), "Repère P85 du type (j)": limit[late.index].round(1),
+    })
+    out["Dépassement (j)"] = (out["Âge (j)"] - out["Repère P85 du type (j)"]).round(1)
+    out = out.rename(columns={"Repère P85 du type (j)": f"Repère P{percentile:g} du type (j)"})
+    return out.sort_values("Dépassement (j)", ascending=False).reset_index(drop=True)
+
+
+def aged_tickets_signal(df: pd.DataFrame, now: pd.Timestamp, percentile: float = 85,
+                        config: Optional[Dict[str, Any]] = None) -> List[Dict[str, str]]:
+    from services.workflow_config import exclude_cancelled   # comme Flux › Aging WIP › Revue de file
+    late = aged_open_tickets(exclude_cancelled(df, config or {}), now, percentile)
+    if late.empty:
         return []
-    return [_signal(INFO, f"{total} ticket(s) ouvert(s) plus vieux que le P{percentile:g} du Lead Time de leur type, à revoir en "
-                          f"priorité : {' ; '.join(parts)}.", "vues/03_Flux.py", "aging")]
+    limit_col = late.columns[5]
+    parts = [f"{typ} : {len(part)} (P{percentile:g} {part[limit_col].iloc[0]:.0f} j)"
+             for typ, part in late.groupby("Type")]
+    return [_signal(INFO, f"{len(late)} ticket(s) ouvert(s) plus vieux que le P{percentile:g} du Lead Time de leur type, "
+                          f"à revoir en priorité : {' ; '.join(parts)}.", "vues/03_Flux.py", "aging")]
+
+
+def short_stays_signal(df: pd.DataFrame, config: Dict[str, Any], now: pd.Timestamp,
+                       pct: float = 30) -> List[Dict[str, str]]:
+    """Séjours de moins d'une heure, sur les tickets créés dans les 6 derniers mois."""
+    from services.time_per_status import compute_status_stays, fmt_pct, short_stays_summary
+    created = _dates(df, "Date création")
+    recent = df[created > now - pd.DateOffset(months=6)]
+    if recent.empty:
+        return []
+    summary = short_stays_summary(compute_status_stays(recent, config, now=now.floor("h")))
+    if summary["part"] is None or summary["sejours"] < 5 * MIN_TICKETS or summary["part"] < pct:
+        return []
+    return [_signal(INFO, f"Fiabilité : {fmt_pct(summary['part'])} des séjours dans un statut durent moins d'une heure "
+                          "(tickets créés sur 6 mois). Statuts régularisés après coup ? Le temps par statut et la VSM "
+                          "en sont faussés.", "vues/03_Flux.py", "goulot")]
+
+
+def _two_windows(dates: pd.Series, now: pd.Timestamp, days: int = 90):
+    recent = (dates > now - pd.Timedelta(days=days)) & (dates <= now)
+    before = (dates > now - pd.Timedelta(days=2 * days)) & (dates <= now - pd.Timedelta(days=days))
+    return recent, before
+
+
+def priority_inflation_signal(df: pd.DataFrame, now: pd.Timestamp, points: float = 10) -> List[Dict[str, str]]:
+    from services.priority_inflation import HIGH_RANK, initial_priority, priority_rank
+    if "Priorité" not in df.columns:
+        return []
+    created = _dates(df, "Date création")
+    changes = df["_priority_changes"] if "_priority_changes" in df.columns else pd.Series([None] * len(df), index=df.index)
+    ranks = pd.Series([priority_rank(initial_priority(p, c)) for p, c in zip(df["Priorité"], changes)],
+                      index=df.index, dtype="float")
+    recent, before = _two_windows(created, now)
+    known_recent, known_before = recent & ranks.notna(), before & ranks.notna()
+    if known_recent.sum() < MIN_TICKETS or known_before.sum() < MIN_TICKETS:
+        return []
+    share_recent = 100 * float((ranks[known_recent] <= HIGH_RANK).mean())
+    share_before = 100 * float((ranks[known_before] <= HIGH_RANK).mean())
+    if share_recent - share_before < points or share_recent < 50:
+        return []
+    return [_signal(INFO, f"Inflation des priorités : {share_recent:.0f} % des tickets créés sur 90 jours le sont en "
+                          f"priorité haute, contre {share_before:.0f} % les 90 jours précédents. Quand tout est "
+                          "prioritaire, la priorité ne trie plus rien.", "vues/03_Flux.py", "cos")]
+
+
+def rework_signal(df: pd.DataFrame, now: pd.Timestamp, points: float = 10,
+                  config: Optional[Dict[str, Any]] = None) -> List[Dict[str, str]]:
+    from services.workflow_config import exclude_cancelled   # un ticket annulé n'est pas livré
+    if "Allers-retours" not in df.columns or "Date fermeture" not in df.columns:
+        return []
+    df = exclude_cancelled(df, config or {})
+    done = _dates(df, "Date fermeture")
+    loops = pd.to_numeric(df["Allers-retours"], errors="coerce").fillna(0)
+    recent, before = _two_windows(done, now)
+    if recent.sum() < MIN_TICKETS or before.sum() < MIN_TICKETS:
+        return []
+    share_recent = 100 * float((loops[recent] > 0).mean())
+    share_before = 100 * float((loops[before] > 0).mean())
+    if share_recent - share_before < points:
+        return []
+    return [_signal(INFO, f"Retours en arrière en hausse : {share_recent:.0f} % des tickets terminés sur 90 jours ont "
+                          f"au moins un aller-retour, contre {share_before:.0f} % les 90 jours précédents (travail "
+                          "refait).", "vues/03_Flux.py", "vsm")]
 
 
 def compute_signals(df: pd.DataFrame, config: Dict[str, Any], now: Optional[pd.Timestamp] = None,
@@ -211,7 +311,13 @@ def compute_signals(df: pd.DataFrame, config: Dict[str, Any], now: Optional[pd.T
     if "stock" not in off:
         rules.append(lambda: stock_signal(df, now, opts["stock_ecart_min"], opts["stock_ecart_pct"]))
     if "anciennete" not in off:
-        rules.append(lambda: aged_tickets_signal(df, now, opts["anciennete_percentile"]))
+        rules.append(lambda: aged_tickets_signal(df, now, opts["anciennete_percentile"], config))
+    if "sejours_courts" not in off:
+        rules.append(lambda: short_stays_signal(df, config, now, opts["sejours_courts_pct"]))
+    if "priorites" not in off:
+        rules.append(lambda: priority_inflation_signal(df, now, opts["priorites_hausse_points"]))
+    if "retours" not in off:
+        rules.append(lambda: rework_signal(df, now, opts["retours_hausse_points"], config))
     out: List[Dict[str, str]] = []
     for rule in rules:
         try:

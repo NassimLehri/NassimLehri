@@ -181,6 +181,7 @@ jira-dashboard/
 │   ├── xray.py                # Anomalies liées, densité défauts, Xray
 │   ├── sprint.py               # Rapports de sprint (velocity, burndown...)
 │   ├── sprint_history.py      # Saisies manuelles par sprint (objectif, jours-dev, célérités de référence)
+│   ├── priority_inflation.py  # Inflation des priorités (priorité à la création, rehaussements)
 │   ├── programme.py           # Vue Programme (agrégation multi-projets)
 │   ├── epics.py               # Agrégation par epic (Product Owner / Product Manager)
 │   ├── versions.py            # Agrégation par version (avancement, burnup)
@@ -361,7 +362,7 @@ rôles et phases restent dans le fichier.
 | `team_aliases` | nom actuel d'une équipe : ses anciens noms |
 | `custom_ticket_queries` | JQL complet, ou un critère par projet ; JQL entre guillemets ; n'hérite pas des filtres |
 | `hidden_pages`, `home_cards`, `vsm_step_alert_days` | pages masquées ; cartes de l'Accueil et leur ordre ; seuils d'alerte par étape de la VSM |
-| `home_signals` | seuils des signaux « À regarder » de l'Accueil (défauts) : `attente_facteur` (2) et `attente_hausse_min_jours` (0,5) pour une attente en hausse ; `anomalie_inactive_jours` (10) ; `stock_ecart_min` (5) et `stock_ecart_pct` (20) pour un stock qui grossit ; `anciennete_percentile` (85) ; `nb_max` (6) ; `desactives` : liste parmi attente, seuil, anomalies, stock, anciennete |
+| `home_signals` | seuils des signaux « À regarder » de l'Accueil (défauts) : `attente_facteur` (2) et `attente_hausse_min_jours` (0,5) pour une attente en hausse ; `anomalie_inactive_jours` (10) ; `stock_ecart_min` (5) et `stock_ecart_pct` (20) pour un stock qui grossit ; `anciennete_percentile` (85) ; alertes de fiabilité : `sejours_courts_pct` (30), `priorites_hausse_points` (10), `retours_hausse_points` (10) ; `nb_max` (6) ; `desactives` : liste parmi attente, seuil, anomalies, stock, anciennete, sejours_courts, priorites, retours |
 
 ## Multi-projets / multi-équipes
 

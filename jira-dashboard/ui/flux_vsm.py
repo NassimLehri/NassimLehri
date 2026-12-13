@@ -167,10 +167,12 @@ def _rework_table(rework, key: str) -> None:
         st.dataframe(rework, width="stretch", hide_index=True, key=key)
 
 
-def _loops_block(df, tickets, key: str) -> None:
+def _loops_block(df, tickets, key: str, config=None) -> None:
     """Allers-retours par ticket (retours dans un statut déjà visité, services/status_loops.py), sur les tickets
     de la carte."""
-    from services.status_loops import loop_distribution, status_path
+    from services.charts import flag_partial_period
+    from services.status_loops import loop_distribution, loops_by_period, status_path
+    from services.workflow_config import exclude_cancelled
     if "Allers-retours" not in df.columns or tickets is None or tickets.empty or "Ticket" not in df.columns:
         return
     part = df[df["Ticket"].isin(set(tickets["Ticket"]))]
@@ -193,6 +195,18 @@ def _loops_block(df, tickets, key: str) -> None:
         fig.update_layout(height=260, margin=dict(t=40, b=10), title="Tickets par nombre d'allers-retours",
                           xaxis_title="Allers-retours", yaxis_title="Tickets")
         _plot(fig, f"vsm_loops_chart_{key}", "allers_retours")
+        by_month = loops_by_period(exclude_cancelled(part, config or {}), "ME")
+        if len(by_month) >= 2:
+            fig_m = go.Figure(go.Scatter(x=by_month["Période"], y=by_month["Avec aller-retour (%)"], mode="lines+markers",
+                                         customdata=by_month[["Tickets terminés", "Allers-retours"]],
+                                         hovertemplate="%{x|%m/%Y} : %{y:.0f} %<br>%{customdata[0]} tickets terminés, "
+                                                       "%{customdata[1]} allers-retours<extra></extra>",
+                                         line=dict(color="#d35400")))
+            fig_m.update_layout(height=260, margin=dict(t=40, b=10), yaxis=dict(range=[0, 105], title="% des tickets"),
+                                title="Part des tickets avec au moins un aller-retour, par mois de fermeture")
+            flag_partial_period(fig_m, "ME")
+            _plot(fig_m, f"vsm_loops_month_{key}", "allers_retours_par_mois")
+            st.caption("Les mois à peu de tickets terminés (survol : n) sont indicatifs.")
         top = part.assign(_n=loops).sort_values("_n", ascending=False)
         top = top[top["_n"] > 0].head(50)
         if not top.empty:
@@ -286,7 +300,7 @@ def render_vsm(filtered_df, config) -> None:
             _plot(fig, "vsm_compare_chart", "vsm_comparaison_periodes")
         st.dataframe(table.round(2), width="stretch", hide_index=True, key="vsm_compare_table")
         _rework_table(b_back, "vsm_rework_b")
-        _loops_block(after, b_tickets, "periode")
+        _loops_block(after, b_tickets, "periode", config)
         return
 
     if mode in GROUPINGS:
@@ -322,7 +336,7 @@ def render_vsm(filtered_df, config) -> None:
                   f"vsm_{key}")
             _caption(s, stat, len(g_steps) - len(shown))
             _rework_table(back, f"vsm_rework_{mode}_{key}")
-            _loops_block(filtered_df[mask], g_tickets, f"{mode}_{key}")
+            _loops_block(filtered_df[mask], g_tickets, f"{mode}_{key}", config)
         return
 
     steps, tickets, rework = compute_vsm(filtered_df, closed_only=closed_only, **options)
@@ -339,7 +353,7 @@ def render_vsm(filtered_df, config) -> None:
     _plot(_figure(shown, stat, back), "vsm_chart", "vsm")
     _caption(s, stat, len(steps) - len(shown))
     _rework_table(back, "vsm_rework")
-    _loops_block(filtered_df, tickets, "all")
+    _loops_block(filtered_df, tickets, "all", config)
     table = shown.copy()
     for col in ("Moyenne (j)", "Médiane (j)", "P85 (j)", "P95 (j)"):
         table[col] = table[col].round(2)

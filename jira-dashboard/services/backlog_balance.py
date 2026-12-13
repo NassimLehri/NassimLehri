@@ -40,7 +40,7 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 import numpy as np
 import pandas as pd
 
-from services.periods import period_start
+from services.periods import period_of_date as _period_of
 
 OPEN, DONE, CANCELLED = "ouvert", "livré", "annulé"
 
@@ -145,18 +145,6 @@ def _value_at(timeline, when: pd.Timestamp) -> float:
         else:
             break
     return value
-
-
-def _period_of(dates: pd.Series, freq: str) -> pd.Series:
-    """Début de la période de chaque date BRUTE. period_start, lui, attend les étiquettes de fin de période de
-    pandas : pour le semestre (« 2QE »), il recule d'un trimestre, ce qui est faux sur une date brute."""
-    dates = pd.to_datetime(dates)
-    code = str(freq).upper()
-    if code == "D":
-        return dates.dt.normalize()
-    if code == "2QE":
-        return pd.to_datetime(pd.DataFrame({"year": dates.dt.year, "month": (dates.dt.month > 6) * 6 + 1, "day": 1}))
-    return period_start(dates, freq)
 
 
 def _period_labels(start: pd.Timestamp, end: pd.Timestamp, freq: str) -> List[pd.Timestamp]:
@@ -324,3 +312,43 @@ def _estimated_share(per_ticket, bounds, now) -> List[Optional[float]]:
     inside = counts(in_starts, in_ends, points)
     estimated = counts(est_starts, est_ends, points)
     return [round(100.0 * e / i) if i else None for i, e in zip(inside, estimated)]
+
+
+def weeks_of_stock(bilan: pd.DataFrame, now: Optional[pd.Timestamp] = None) -> Dict[str, Any]:
+    """Semaines de stock (idée des rapports Lean) : stock actuel ÷ livrés par semaine, débit mesuré sur les
+    périodes COMPLÈTES du bilan reçu (la période en cours, partielle, est écartée). None si aucune période
+    complète ou aucun ticket livré."""
+    out = {"semaines": None, "debit_hebdo": None, "semaines_mesurees": 0.0}
+    if bilan is None or len(bilan) < 2:
+        return out
+    complete = bilan.iloc[:-1]
+    start, end = pd.Timestamp(complete[COL_PERIOD].iloc[0]), pd.Timestamp(bilan[COL_PERIOD].iloc[-1])
+    weeks = (end - start).total_seconds() / (7 * 86400)
+    delivered = float(complete[COL_DONE].sum())
+    out["semaines_mesurees"] = round(weeks, 1)
+    if weeks <= 0 or delivered <= 0:
+        return out
+    weekly = delivered / weeks
+    out["debit_hebdo"] = round(weekly, 2)
+    out["semaines"] = round(float(bilan[COL_END].iloc[-1]) / weekly, 1)
+    return out
+
+
+def nature_column(df: pd.DataFrame) -> Optional[str]:
+    """Colonne qui sert de « nature » au stock : le groupe de type (types_groups) s'il est renseigné, sinon le type."""
+    for col in ("Type Groupe", "Type"):
+        if col in df.columns and df[col].notna().any():
+            return col
+    return None
+
+
+def stock_by_nature(bilans: Dict[str, pd.DataFrame], periods: List[pd.Timestamp]) -> pd.DataFrame:
+    """Stock fin par nature, aligné sur les périodes du bilan global (0 avant le premier ticket d'une nature)."""
+    frame = pd.DataFrame(index=pd.DatetimeIndex(periods, name=COL_PERIOD))
+    for name, bilan in bilans.items():
+        if bilan is None or bilan.empty:
+            continue
+        frame[name] = bilan.set_index(COL_PERIOD)[COL_END].reindex(frame.index).fillna(0.0)
+    if frame.shape[1]:
+        frame = frame[frame.iloc[-1].sort_values(ascending=False).index]   # les natures les plus lourdes d'abord
+    return frame

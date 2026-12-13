@@ -272,5 +272,6 @@ custom_ticket_queries:
 # vsm_step_alert_days: {Livré (LIMU): 2, Go pour Dev: 5}   # seuils d'alerte de la VSM (jours)
 # home_signals: {anomalie_inactive_jours: 10, stock_ecart_min: 5, desactives: [stock]}   # signaux de l'Accueil
 #   clés : attente_facteur, attente_hausse_min_jours, anomalie_inactive_jours, stock_ecart_min, stock_ecart_pct,
-#   anciennete_percentile, nb_max, desactives (attente, seuil, anomalies, stock, anciennete)
+#   anciennete_percentile, sejours_courts_pct (30), priorites_hausse_points (10), retours_hausse_points (10),
+#   nb_max, desactives (attente, seuil, anomalies, stock, anciennete, sejours_courts, priorites, retours)
 # roadmap_version_dates: {v2.0: 2026-06-30}            # date d'une version sans date dans Jira

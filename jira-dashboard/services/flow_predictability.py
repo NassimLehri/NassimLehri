@@ -248,20 +248,30 @@ def compute_flow_distribution(df: pd.DataFrame, freq: str = "ME") -> pd.DataFram
 
 
 COMMITMENT_THRESHOLDS = (5, 10, 20, 40)
+# Seuils adaptés à chaque mesure : le Lead Time (depuis la création) est bien plus long que le Cycle Time.
+MEASURE_THRESHOLDS = {"Cycle Time (j)": COMMITMENT_THRESHOLDS, "Lead Time (j)": (10, 20, 40, 80)}
 
 
-def delivery_commitment_table(scatter_df: pd.DataFrame, thresholds=COMMITMENT_THRESHOLDS,
-                              group: str = "Type") -> pd.DataFrame:
-    """Engagement de délai par type de ticket (idée du rapport Lean LIVERUN) : n, P50, P85, P95, dispersion
-    P85 / P50 (proche de 1 = délais réguliers) et part des tickets terminés en au plus x jours."""
-    cols = ["Groupe", "n", "P50 (j)", "P85 (j)", "P95 (j)", "Dispersion P85/P50"] + [f"≤ {t} j (%)" for t in thresholds]
-    if scatter_df is None or scatter_df.empty or "Cycle Time (j)" not in scatter_df.columns:
+def delivery_commitment_table(scatter_df: pd.DataFrame, thresholds=None, group: str = "Type",
+                              measure: str = "Cycle Time (j)") -> pd.DataFrame:
+    """Engagement de délai (idée du rapport Lean LIVERUN) par valeur de `group` (Type, Priorité...) : n, P50, P85,
+    P95, dispersion P85 / P50 (proche de 1 = délais réguliers) et part des tickets terminés en au plus x jours,
+    sur la mesure choisie (Cycle Time ou Lead Time). Première ligne : tous les tickets."""
+    thresholds = tuple(thresholds or MEASURE_THRESHOLDS.get(measure, COMMITMENT_THRESHOLDS))
+    cols = ["Groupe", "n", "P50 (j)", "P85 (j)", "P95 (j)", "Dispersion P85/P50"] \
+        + [f"≤ {t} j (%)" for t in thresholds]
+    if scatter_df is None or scatter_df.empty or measure not in scatter_df.columns:
         return pd.DataFrame(columns=cols)
-    data = scatter_df[scatter_df["Cycle Time (j)"].notna()]
-    parts = [("Tous", data)] + ([(str(g), p) for g, p in data.groupby(group)] if group in data.columns else [])
+    values = pd.to_numeric(scatter_df[measure], errors="coerce")
+    data = scatter_df.assign(_v=values)[values.notna()]
+    parts = [("Tous", data)]
+    if group in data.columns:
+        labels = data[group].fillna("Non renseigné").astype(str).replace("", "Non renseigné")
+        parts += [(str(g), p) for g, p in data.groupby(labels, sort=False)]
+        parts = parts[:1] + sorted(parts[1:], key=lambda gp: -len(gp[1]))   # les groupes les plus fournis d'abord
     rows = []
     for name, part in parts:
-        v = part["Cycle Time (j)"].astype(float)
+        v = part["_v"].astype(float)
         if v.empty:
             continue
         p50, p85 = float(v.quantile(0.5)), float(v.quantile(0.85))

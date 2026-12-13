@@ -1,3 +1,26 @@
+2026-12-13 - v199 (indicateurs repris des rapports Lean et anomalies)
+
+Ajouts dans les onglets existants (aucune nouvelle page) :
+- Flux › Prévisibilité : le tableau d'engagement de délai devient un tableau de prévisibilité au choix en
+  Cycle Time ou en Lead Time (seuils 10 / 20 / 40 / 80 j), par type ou par priorité ; annulés exclus.
+  Disponible aussi sans aucun Cycle Time calculé.
+- Flux › Goulot d'étranglement : chaque statut gagne « Séjours terminés », « Séjours < 1 h (%) » (chaque
+  passage compte), « Tickets en cours » et « Ancienneté médiane dans le statut » ; alerte au-delà de 30 %
+  de séjours de moins d'une heure (statuts régularisés après coup).
+- Bilan du backlog (Flux › Débit et anomalies) : « Semaines de stock » (stock ÷ livrés par semaine sur les
+  périodes complètes) et bouton « Ventiler le stock par type » (stock par nature, la somme redonne le stock).
+- Flux › Aging WIP : « Revue de file », la liste des tickets ouverts plus vieux que le P85 du Lead Time de
+  leur type (même règle que le signal de l'Accueil).
+- Flux › Classe de service : « Inflation des priorités », priorité à la création par période et part des
+  tickets rehaussés ensuite.
+- Flux › VSM › Allers-retours : part des tickets avec au moins un aller-retour, par mois de fermeture.
+- Accueil : trois alertes de fiabilité (séjours de moins d'une heure, inflation des priorités, retours en
+  hausse), réglables et désactivables dans home_signals.
+Revue de code : 10 points corrigés avant livraison (ancienneté figée par le cache, libellés de priorité
+composés ou négatifs, priorité vide perdue, annulés comptés dans la revue de file et les retours, etc.).
+Vérifié : 506 tests (22 nouveaux) ; les 18 pages ouvertes par lien direct sans erreur ; onglets modifiés
+ouverts dans le navigateur sur 5 000 tickets ; temps d'affichage inchangés à 0,1 s près.
+
 2026-12-13 - v198 (revue de code du bilan du backlog : 8 corrections)
 
 - Corrigé : granularité Semestre : le bilan affichait des trimestres mal étiquetés ; il affiche désormais de

@@ -19,6 +19,8 @@ from __future__ import annotations
 from collections import Counter
 from typing import Any, Dict, Iterable, List, Optional
 
+import pandas as pd
+
 LOOP_COLUMNS = ["Changements de statut", "Allers-retours", "Statuts revisités"]
 
 
@@ -73,3 +75,24 @@ def loop_distribution(values) -> Dict[str, int]:
             continue
         out["3 et plus" if v >= 3 else str(v)] += 1
     return out
+
+
+def loops_by_period(df: pd.DataFrame, freq: str = "ME") -> pd.DataFrame:
+    """Par période de FERMETURE (mois de livraison du rapport Lean) : tickets terminés, part avec au moins un
+    aller-retour, allers-retours. Les périodes sans ticket terminé n'apparaissent pas."""
+    from services.periods import period_of_date
+    cols = ["Période", "Tickets terminés", "Avec aller-retour (%)", "Allers-retours"]
+    if df is None or df.empty or not {"Allers-retours", "Date fermeture"} <= set(df.columns):
+        return pd.DataFrame(columns=cols)
+    done = pd.to_datetime(df["Date fermeture"], errors="coerce")
+    if getattr(done.dt, "tz", None) is not None:
+        done = done.dt.tz_localize(None)
+    loops = pd.to_numeric(df["Allers-retours"], errors="coerce").fillna(0)
+    data = pd.DataFrame({"Période": done, "n": loops})[done.notna()]
+    if data.empty:
+        return pd.DataFrame(columns=cols)
+    data["Période"] = period_of_date(data["Période"], freq)
+    g = data.groupby("Période")["n"]
+    out = pd.DataFrame({"Tickets terminés": g.size(), "Avec aller-retour (%)": (100 * g.apply(lambda s: (s > 0).mean())).round(1),
+                        "Allers-retours": g.sum().astype(int)}).reset_index()
+    return out[cols]

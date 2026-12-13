@@ -34,3 +34,16 @@ def period_start(value, freq: str):
         return pd.to_datetime(value).dt.to_period(code).dt.start_time
     ts = pd.Timestamp(value)
     return ts.to_period(code).start_time
+
+
+def period_of_date(dates: pd.Series, freq: str) -> pd.Series:
+    """Début de la période de chaque date BRUTE (Series). period_start, lui, attend les étiquettes de fin de
+    période de pandas : pour le semestre (« 2QE »), il recule d'un trimestre, ce qui est faux sur une date brute."""
+    dates = pd.to_datetime(dates)
+    code = str(freq).upper()
+    if code == "D":
+        return dates.dt.normalize()
+    if code == "2QE":
+        return pd.to_datetime(pd.DataFrame({"year": dates.dt.year, "month": (dates.dt.month > 6) * 6 + 1, "day": 1}),
+                              errors="coerce")
+    return period_start(dates, freq)

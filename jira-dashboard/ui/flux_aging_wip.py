@@ -25,6 +25,24 @@ from services.metrics import build_board_column_lookup
 from services.status_diagnostics import find_unclassified_final_statuses
 
 
+def _aged_block(filtered_df: pd.DataFrame, config: dict) -> None:
+    """Revue de file (rapport Lean) : tickets ouverts plus vieux que le P85 du Lead Time de leur type."""
+    from services.home_signals import aged_open_tickets, settings
+    from services.jira_fields import now_local
+    from services.workflow_config import exclude_cancelled
+    percentile = settings(config)["anciennete_percentile"]
+    late = aged_open_tickets(exclude_cancelled(filtered_df, config), now_local(), percentile)
+    title = (f"🧹 Revue de file : {len(late)} ticket(s) ouvert(s) plus vieux que le P{percentile:g} du Lead Time de "
+             "leur type")
+    with st.expander(title if not late.empty else f"🧹 Revue de file : aucun ticket au-delà du P{percentile:g} de son type"):
+        st.caption(f"Âge depuis la création comparé au P{percentile:g} du Lead Time des tickets du même type terminés "
+                   f"sur 6 mois (au moins 10 par type) : ils ont déjà dépassé le délai de {percentile:g} % des tickets livrés. Bons "
+                   "candidats pour une revue de file : relancer, découper ou abandonner. Seuil réglable "
+                   "(home_signals › anciennete_percentile).")
+        if not late.empty:
+            st.dataframe(late, width="stretch", hide_index=True, key="aging_late_table")
+
+
 def render_aging_wip(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, config: dict, freq: str, granularite: str) -> None:
     """Onglet ⏳ Aging WIP."""
     st.subheader("⏳ Aging WIP — âge des tickets en cours")
@@ -190,6 +208,7 @@ def render_aging_wip(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, config
         st.plotly_chart(fig_bar, width="stretch", key="aging_wip_chart")
 
         st.dataframe(aging, width="stretch", hide_index=True, height=300)
+        _aged_block(filtered_df, config)
     else:
         st.info("Aucun ticket ouvert dans la sélection actuelle (tout est fermé, ou aucune donnée).")
 

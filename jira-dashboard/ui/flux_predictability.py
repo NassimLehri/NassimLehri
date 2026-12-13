@@ -7,6 +7,8 @@ page Flux, extraits tels quels de vues/03_Flux.py.
 
 from __future__ import annotations
 
+from typing import Optional
+
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -22,10 +24,41 @@ from services.flow import (
 )
 from services.metrics import build_trend_alert, compute_latest_vs_previous_delta
 from services.formatting import fmt_days
-from services.flow_predictability import delivery_commitment_table
+from services.workflow_config import exclude_cancelled
+from services.flow_predictability import MEASURE_THRESHOLDS, delivery_commitment_table
 
 
-def render_predictability(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, freq: str, granularite: str) -> None:
+def commitment_source(filtered_df: pd.DataFrame, config: Optional[dict] = None) -> pd.DataFrame:
+    """Tickets fermés de la sélection, annulés exclus (ils ne sont pas livrés), une ligne par ticket."""
+    if filtered_df is None or filtered_df.empty or "Date fermeture" not in filtered_df.columns:
+        return pd.DataFrame()
+    done = exclude_cancelled(filtered_df, config or {})
+    return done[pd.to_datetime(done["Date fermeture"], errors="coerce").notna()]
+
+
+def _commitment_block(filtered_df: pd.DataFrame, config: Optional[dict] = None) -> None:
+    """Tableau de prévisibilité (rapport Lean) : Cycle Time ou Lead Time, par type ou par priorité."""
+    st.markdown("**Tableau de prévisibilité : engagement de délai**")
+    c1, c2 = st.columns(2)
+    measure = c1.radio("Délai", list(MEASURE_THRESHOLDS), horizontal=True, key="commitment_measure",
+                       format_func=lambda m: m.replace(" (j)", ""),
+                       help="Cycle Time : du début du développement à la fermeture. Lead Time : de la création à "
+                            "la fermeture (ce que voit le demandeur).")
+    group = c2.radio("Par", ["Type", "Priorité"], horizontal=True, key="commitment_group",
+                     help="Priorité : valeur actuelle du ticket.")
+    table = delivery_commitment_table(commitment_source(filtered_df, config), group=group, measure=measure)
+    if table.empty:
+        st.info(f"Aucun ticket fermé avec un {measure.replace(' (j)', '')} calculé dans la sélection.")
+        return
+    st.caption("Part des tickets terminés en au plus x jours, et dispersion P85 / P50 : proche de 1, les délais "
+               "sont réguliers ; au-delà de 2, le pire cas raisonnable est loin du cas typique. Le P85 est le "
+               "meilleur repère pour s'engager sur un délai. À lire avec prudence sous 10 tickets (n).")
+    st.dataframe(table.rename(columns={"Groupe": group}), width="stretch", hide_index=True,
+                 key="delivery_commitment_table")
+
+
+def render_predictability(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, freq: str, granularite: str,
+                          config: Optional[dict] = None) -> None:
     """Onglet 🎯 Prévisibilité : Cycle Time par ticket, percentiles et tendance."""
     st.subheader("🎯 Prévisibilité — Cycle Time par ticket")
     st.caption(
@@ -63,13 +96,6 @@ def render_predictability(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, f
                 )
         st.plotly_chart(fig, width="stretch", key="cycle_time_scatter")
 
-        st.markdown("**Engagement de délai par type**")
-        st.caption("Part des tickets terminés en au plus x jours de Cycle Time, et dispersion P85 / P50 : proche de "
-                   "1, les délais sont réguliers ; au-delà de 2, le pire cas raisonnable est loin du cas typique. "
-                   "Le P85 est le meilleur repère pour s'engager sur un délai. À lire avec prudence sous 10 tickets.")
-        st.dataframe(delivery_commitment_table(scatter_df), width="stretch", hide_index=True,
-                     key="delivery_commitment_table")
-
         st.markdown("**Évolution de la prévisibilité dans le temps**")
         st.caption(
             "Prévisibilité = P50 ÷ P85 du Cycle Time, par période — proche de 100% signifie que le "
@@ -104,6 +130,9 @@ def render_predictability(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, f
             scope_caption("% (P50 / P85 du Cycle Time)", f"tickets fermés dans chaque {granularite.lower()} (date de fermeture)", _partial)
     else:
         st.info("Pas assez de tickets fermés avec un Cycle Time calculé pour cette sélection.")
+
+    # Hors de la condition : en Lead Time, le tableau reste utile même sans aucun Cycle Time calculé.
+    _commitment_block(filtered_df, config)
 
 
 def render_control_chart(filtered_df: pd.DataFrame, scatter_df: pd.DataFrame, freq: str) -> None:
@@ -215,7 +244,7 @@ comprendre ce qui s'est passé.*
         st.info("Pas assez de tickets fermés pour cette analyse.")
 
 
-def render_class_of_service(filtered_df: pd.DataFrame) -> None:
+def render_class_of_service(filtered_df: pd.DataFrame, freq: str = "ME", granularite: str = "Mois") -> None:
     """Onglet 🚦 Classe de Service : Cycle Time par priorité."""
     st.subheader("🚦 Classe de Service — Cycle Time par priorité")
     st.caption(
@@ -234,3 +263,44 @@ def render_class_of_service(filtered_df: pd.DataFrame) -> None:
         st.dataframe(cos_df, width="stretch", hide_index=True)
     else:
         st.info("Pas assez de données (Priorité et Cycle Time requis) pour cette analyse.")
+
+    _inflation_block(filtered_df, freq, granularite)
+
+
+def _inflation_block(filtered_df: pd.DataFrame, freq: str, granularite: str) -> None:
+    """Inflation des priorités : part des tickets créés en priorité haute, et part rehaussée ensuite."""
+    from services.priority_inflation import priority_inflation, priority_rank
+    st.markdown("**Inflation des priorités**")
+    st.caption(f"Par {granularite.lower()} de création : priorité à la création (avant tout changement dans Jira) "
+               "et part des tickets rehaussés ensuite. Quand presque tout est « haute », la priorité ne trie plus "
+               "rien et les tickets urgents ne vont plus plus vite (comparez avec le Cycle Time par priorité "
+               "ci-dessus).")
+    summary, mix = priority_inflation(filtered_df, freq)
+    if summary.empty:
+        st.info("Pas de ticket daté avec une priorité dans la sélection.")
+        return
+    fig = go.Figure()
+    palette = {0: "#c0392b", 1: "#e67e22", 2: "#5b8db8", 3: "#9ecae1", 4: "#d9e7f2"}   # du plus au moins urgent
+    for name in mix["Priorité à la création"].cat.categories:
+        part = mix[mix["Priorité à la création"] == name]
+        fig.add_trace(go.Bar(x=part["Période"], y=part["Tickets"], name=str(name),
+                             marker_color=palette.get(priority_rank(name), "#b0b0b0")))
+    fig.update_layout(barmode="stack", height=340, title="Tickets créés par priorité à la création",
+                      legend=dict(orientation="h", y=-0.2, traceorder="normal"), margin=dict(t=50))
+    _partial = flag_partial_period(fig, freq)
+    st.plotly_chart(fig, width="stretch", key="priority_mix_chart")
+    fig2 = go.Figure()
+    for col, color in (("Priorité haute à la création (%)", "#d62728"), ("Rehaussés ensuite (%)", "#ff7f0e")):
+        fig2.add_trace(go.Scatter(x=summary["Période"], y=summary[col], name=col.replace(" (%)", ""),
+                                  mode="lines+markers", line=dict(color=color)))
+    fig2.update_layout(height=300, yaxis=dict(range=[0, 105], title="% des tickets créés"),
+                       legend=dict(orientation="h", y=-0.25), margin=dict(t=30))
+    flag_partial_period(fig2, freq)
+    st.plotly_chart(fig2, width="stretch", key="priority_inflation_chart")
+    scope_caption("% des tickets créés", f"tickets créés dans chaque {granularite.lower()}", _partial)
+    if (summary["Priorités reconnues (%)"] < 100).any():
+        st.caption("« Priorité haute » : Highest, High, Bloquant, Critique, Haute, Majeure… La part haute est "
+                   "calculée sur les priorités reconnues ; les autres libellés sont écartés (voir « Priorités "
+                   "reconnues »).")
+    with st.expander("Tableau"):
+        st.dataframe(summary, width="stretch", hide_index=True)

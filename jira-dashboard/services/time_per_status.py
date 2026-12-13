@@ -396,3 +396,72 @@ def compute_time_per_status_trend(
             )
 
     return pd.DataFrame(rows, columns=columns)
+
+
+# ---------------------------------------------------------------------
+# Séjours par statut (rapport Lean : « Séjours < 1 h ouvrée », tickets en cours, ancienneté)
+# ---------------------------------------------------------------------
+STAYS_COLUMNS = ["Statut", "Séjours terminés", "Séjours < 1 h", "Séjours < 1 h (%)", "Tickets en cours",
+                 "Ancienneté médiane dans le statut (j)"]
+
+
+def compute_status_stays(df: pd.DataFrame, config: Dict[str, Any], minutes: float = 60.0,
+                         now: Optional[pd.Timestamp] = None) -> pd.DataFrame:
+    """Voir _status_stays. `now` fait partie de la clé de cache : sans valeur, l'heure en cours (arrondie à
+    l'heure) est prise, pour que l'ancienneté des séjours en cours ne reste pas figée."""
+    from services.jira_fields import now_local
+    return _status_stays(df, config, minutes, pd.Timestamp(now) if now is not None else now_local().floor("h"))
+
+
+@st.cache_data(hash_funcs=HASH_FUNCS, show_spinner=False, max_entries=20)
+def _status_stays(df: pd.DataFrame, config: Dict[str, Any], minutes: float, now: pd.Timestamp) -> pd.DataFrame:
+    """Par statut : séjours TERMINÉS (chaque passage compte, à la différence de compute_time_per_status qui cumule
+    par ticket), part de ceux de moins de `minutes` (statut franchi presque aussitôt, souvent régularisé après
+    coup), tickets qui y sont aujourd'hui et ancienneté médiane de leur séjour en cours. Durées en jours
+    calendaires ou ouvrés selon delay_days ; les statuts de fin et d'annulation ne sont pas des séjours."""
+    from services.metrics import normalize_team_key as _norm   # comme history_quality.short_stays_share
+    if df is None or df.empty or "_transitions" not in df.columns:
+        return pd.DataFrame(columns=STAYS_COLUMNS)
+    final = {_norm(s) for s in (config.get("closing_statuses") or []) + (config.get("cancelled_statuses") or [])}
+    limit = pd.Timedelta(minutes=minutes)
+    done: Dict[str, List[int]] = defaultdict(lambda: [0, 0])
+    current: Dict[str, List[float]] = defaultdict(list)
+    created_col = df["Date création"] if "Date création" in df.columns else pd.Series([None] * len(df))
+    statut_col = df["Statut"] if "Statut" in df.columns else pd.Series([None] * len(df))
+    for created, status_now, transitions in zip(created_col, statut_col, df["_transitions"]):
+        segments = build_status_timeline_from_values(created, None, transitions or [], status_now)
+        for i, seg in enumerate(segments):
+            status = seg["status"]
+            if not status or _norm(status) in final:
+                continue
+            if i == len(segments) - 1:   # séjour en cours (le ticket n'est pas dans un statut de fin)
+                if _norm(status_now) not in final:
+                    start = pd.Timestamp(seg["start"])
+                    ref = now.tz_localize(start.tzinfo) if start.tzinfo and not now.tzinfo else now
+                    current[status].append(elapsed(start, ref).total_seconds() / 86400)
+                continue
+            stat = done[status]
+            stat[0] += 1
+            stat[1] += elapsed(seg["start"], seg["end"]) < limit
+    rows = []
+    for status in set(done) | set(current):
+        n, short = done.get(status, (0, 0))
+        ages = current.get(status, [])
+        rows.append([status, n, short, round(100 * short / n, 1) if n else None, len(ages),
+                     round(float(np.median(ages)), 1) if ages else None])
+    out = pd.DataFrame(rows, columns=STAYS_COLUMNS)
+    return out.sort_values(["Séjours terminés", "Tickets en cours"], ascending=False).reset_index(drop=True)
+
+
+SHORT_STAYS_ALERT_PCT = 30   # au-delà : temps par statut peu fiables (rapport Lean : 51 % des séjours < 1 h)
+
+
+def fmt_pct(value: float) -> str:
+    return f"{value:.0f} %" if float(value).is_integer() or value >= 10 else f"{value:.1f} %".replace(".", ",")
+
+
+def short_stays_summary(stays: pd.DataFrame) -> Dict[str, Any]:
+    """Part globale des séjours de moins d'une heure (tous statuts)."""
+    total = int(stays["Séjours terminés"].sum()) if not stays.empty else 0
+    short = int(stays["Séjours < 1 h"].sum()) if not stays.empty else 0
+    return {"sejours": total, "courts": short, "part": round(100 * short / total, 1) if total else None}

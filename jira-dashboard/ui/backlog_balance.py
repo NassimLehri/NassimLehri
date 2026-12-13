@@ -16,7 +16,7 @@ import streamlit as st
 
 from services.backlog_balance import (
     COL_CANCELLED, COL_CANCELLED_NEW, COL_CREATED, COL_DONE, COL_END, COL_ESTIMATED, COL_PERIOD,
-    COL_REESTIMATED, COL_REOPENED, COL_START, compute_backlog_balance,
+    COL_REESTIMATED, COL_REOPENED, COL_START, compute_backlog_balance, nature_column, stock_by_nature, weeks_of_stock,
 )
 from services.df_fingerprint import HASH_FUNCS
 
@@ -64,6 +64,43 @@ def _balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, in_points: boo
     return compute_backlog_balance(df, config, freq=freq, points=points)
 
 
+@st.cache_data(hash_funcs=HASH_FUNCS, show_spinner=False, max_entries=10)
+def _nature_balances(df: pd.DataFrame, config: Dict[str, Any], freq: str, in_points: bool, today: str, col: str,
+                     _issues) -> Dict[str, pd.DataFrame]:
+    """Bilans de toutes les natures en UN appel mis en cache (une entrée par appel : beaucoup de types ne chassent
+    pas le bilan global du cache)."""
+    points = _points_changes(df, config, _issues) if in_points else None
+    return {str(name): compute_backlog_balance(part, config, freq=freq,
+                                               points=({k: v for k, v in points.items() if k in set(part["Ticket"])}
+                                                       if points is not None else None))["bilan"]
+            for name, part in df.groupby(df[col].fillna("Non renseigné"), sort=False)}
+
+
+def _nature_block(df, config, freq, in_points, view, labels, unit_word, key) -> None:
+    """Stock par nature (type ou groupe de type), sur les périodes affichées : même calcul que le bilan, par nature."""
+    col = nature_column(df)
+    if col is None or df[col].nunique(dropna=True) < 2:
+        return
+    if not st.toggle(f"Ventiler le stock par {'groupe de type' if col == 'Type Groupe' else 'type'}",
+                     key=f"{key}_nature",
+                     help="Même calcul que le bilan, nature par nature (valeurs actuelles des tickets) : la somme "
+                          "des natures redonne le stock."):
+        return
+    bilans = _nature_balances(df, config, freq, in_points, pd.Timestamp.now().strftime("%Y-%m-%d %H"), col,
+                              st.session_state.get("issues"))
+    frame = stock_by_nature(bilans, list(view[COL_PERIOD]))
+    if frame.empty or not frame.shape[1]:
+        return
+    fig = go.Figure([go.Bar(x=labels, y=frame[name].values, name=name) for name in frame.columns])
+    fig.update_layout(barmode="stack", height=360, title=f"Stock en fin de période par nature ({unit_word})",
+                      legend=dict(orientation="h", y=-0.15), margin=dict(t=50))
+    st.plotly_chart(fig, width="stretch", key=f"{key}_nature_chart")
+    last = frame.iloc[-1]
+    total = float(last.sum())
+    st.caption("Stock actuel : " + " · ".join(
+        f"{name} {value:g}" + (f" ({100 * value / total:.0f} %)" if total else "") for name, value in last.items()))
+
+
 def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, granularite: str,
                            key: str, scope: str = "tickets") -> None:
     """Bilan entrées / sorties du backlog, période par période, avec contrôle de rapprochement."""
@@ -102,7 +139,7 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
 
     last = view.iloc[-1]
     first = view.iloc[0]
-    m = st.columns(4)
+    m = st.columns(5)
     m[0].metric(f"Stock actuel ({unit_word})", f"{last[COL_END]:g}",
                 delta=f"{last[COL_END] - first[COL_START]:+g} depuis le début de l'affichage", delta_color="inverse")
     entered = view[COL_CREATED].sum() + view[COL_REOPENED].sum()
@@ -116,6 +153,14 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
                 delta=(f"{100 * view[COL_CANCELLED_NEW].sum() / created_total:.1f} % des créés".replace(".", ",")
                        if created_total else None),
                 delta_color="off")
+    stock_weeks = weeks_of_stock(view)
+    m[4].metric("Semaines de stock", "—" if stock_weeks["semaines"] is None else f"{stock_weeks['semaines']:g}".replace(".", ","),
+                delta=(None if stock_weeks["debit_hebdo"] is None
+                       else f"{stock_weeks['debit_hebdo']:g} livrés / semaine".replace(".", ",")),
+                delta_color="off",
+                help="Stock actuel ÷ livrés par semaine, débit mesuré sur les périodes complètes affichées (la "
+                     "période en cours est écartée) : le temps qu'il faudrait pour vider le stock au rythme actuel, "
+                     "sans nouvelle entrée. « — » : aucun ticket livré sur les périodes complètes.")
 
     # Deux graphiques sur le même axe des périodes : stock (haut), entrées / sorties (bas). Un second axe vertical
     # superposé alignait le zéro du stock sur celui des barres : la courbe semblait passer sous zéro.
@@ -134,6 +179,8 @@ def render_backlog_balance(df: pd.DataFrame, config: Dict[str, Any], freq: str, 
     fig.update_yaxes(range=[low * 1.2, max(float(view[COL_END].max()), 1.0) * 1.2], row=1, col=1)   # place des étiquettes
     fig.update_layout(barmode="relative", height=620, legend=dict(orientation="h", y=-0.12))
     st.plotly_chart(fig, width="stretch", key=f"{key}_chart")
+
+    _nature_block(df, config, freq, in_points, view, labels, unit_word, key)
 
     table = view.copy()
     table[COL_PERIOD] = labels

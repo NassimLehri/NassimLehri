@@ -32,6 +32,7 @@ from services.flow import (
 )
 from services.metrics import build_trend_alert, compute_latest_vs_previous_delta, load_workflow_config
 from services.formatting import fmt_days
+from services.time_per_status import SHORT_STAYS_ALERT_PCT, compute_status_stays, fmt_pct, short_stays_summary
 from ui.backlog_balance import render_backlog_balance
 from ui.flux_aging_wip import render_aging_wip
 from ui.flux_vsm import render_vsm
@@ -122,7 +123,7 @@ with tabs[11]:
 
 with tabs[0]:
     if show[0]:   # onglet fermé : rien n'est calculé
-        render_predictability(filtered_df, scatter_df, freq, granularite)
+        render_predictability(filtered_df, scatter_df, freq, granularite, config)
 
 
 with tabs[1]:
@@ -132,7 +133,7 @@ with tabs[1]:
 
 with tabs[2]:
     if show[2]:   # onglet fermé : rien n'est calculé
-        render_class_of_service(filtered_df)
+        render_class_of_service(filtered_df, freq, granularite)
 
 
 with tabs[3]:
@@ -246,7 +247,24 @@ with tabs[5]:
                 "tickets CRÉÉS dans la période de la barre latérale (tous leurs passages, quelle que soit la date) — "
                 "la granularité n'agit pas sur ce graphique",
             )
-            st.dataframe(display_df, width="stretch", hide_index=True)
+            stays = compute_status_stays(filtered_df, config)
+            short = short_stays_summary(stays)
+            if short["part"] is not None:
+                msg = (f"{fmt_pct(short['part'])} des {short['sejours']} séjours terminés durent moins d'une "
+                       "heure (statut franchi presque aussitôt).")
+                if short["part"] >= SHORT_STAYS_ALERT_PCT:
+                    st.warning(f"⚠️ {msg} Une partie correspond sans doute à des statuts régularisés après coup : "
+                               "les médianes sont tirées vers zéro, le temps par statut est à lire avec prudence. "
+                               "À vérifier avec l'équipe (colonne « Séjours < 1 h (%) » ci-dessous).")
+                else:
+                    st.caption(msg)
+            table = display_df.rename(columns={"Part < 1h (%)": "Tickets < 1 h au total (%)"})
+            if not stays.empty:
+                table = table.merge(stays.drop(columns=["Séjours < 1 h"]), on="Statut", how="left")
+            st.dataframe(table, width="stretch", hide_index=True)
+            st.caption("Temps : cumulés par ticket. Séjours : chaque passage dans le statut compte ; « Séjours < 1 h » "
+                       "signale les statuts franchis presque aussitôt. « Tickets en cours » : tickets qui y sont "
+                       "aujourd'hui, avec l'ancienneté médiane de leur séjour.")
         else:
             st.info("Pas de données de transitions disponibles pour ce calcul.")
 
