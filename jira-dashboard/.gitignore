@@ -1,0 +1,30 @@
+# Secrets — NE JAMAIS committer un vrai token Jira. Voir README.md.
+.env
+.streamlit/secrets.toml
+
+# Environnement virtuel Python (recréé par run.sh/run.bat, pas à versionner)
+.venv/
+venv/
+
+# Cache Python compilé
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache applicatif (données Jira mises en cache par Streamlit, purge via
+# la page Administration — voir services/cache.py, CACHE_DIR)
+cache/
+
+# Données manuelles saisies par l'utilisateur (objectif atteint, jours-
+# développeur, célérité de référence, historique de maturité) — propres
+# à chaque instance/équipe, pas à partager entre développeurs du projet
+config/maturity_history.yaml
+config/sprint_goals_history.yaml
+config/sprint_manual.yaml
+config/kpi_snapshots.json
+config/usage_stats.json
+
+# Artefacts système
+.DS_Store
+Thumbs.db
+*.log

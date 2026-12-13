@@ -1,0 +1,30 @@
+# Thème visuel de l'application — voir VERSION.txt (v70) pour le contexte.
+#
+# La couleur primaire (#1F4E79) reprend exactement celle déjà utilisée
+# comme couleur de marque dans le PDF de synthèse (services/export_report.py,
+# ACCENT_RGB) : plutôt que d'inventer une nouvelle identité, on installe
+# la même partout — l'app et ses exports doivent se reconnaître comme un
+# seul et même produit, pas deux styles différents.
+[theme]
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+# Menu en haut à droite réduit aux options utiles à l'utilisateur : plus de bouton « Deploy »
+# ni d'options de développement (l'application se recharge seule ; purge du cache dans Administration).
+[client]
+toolbarMode = "viewer"
+
+# Sécurité : l'application n'est accessible QUE depuis cet ordinateur.
+# Sans cette ligne, Streamlit écoute sur tout le réseau : n'importe qui sur le même réseau
+# (bureau, VPN, Wi-Fi) pourrait ouvrir l'application, voir les données Jira récupérées avec
+# votre token et modifier la configuration, sans mot de passe.
+# Pour la partager volontairement, remplacez "localhost" par "0.0.0.0" — et placez-la
+# derrière une authentification (l'application n'en a pas).
+[server]
+address = "localhost"
