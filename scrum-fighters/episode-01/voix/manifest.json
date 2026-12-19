@@ -219,5 +219,83 @@
     "sizeBytes": 67280,
     "intention": "en chuchotant",
     "text": "C’est lui, le nouveau ?"
+  },
+  {
+    "id": "E01-021",
+    "order": 18,
+    "character": "COLLÈGUE",
+    "voice": "Enceladus",
+    "intention": "en chuchotant",
+    "text": "Encore un consultant…",
+    "filename": "E01-021.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 13.122,
+    "durationMs": 13121,
+    "sizeBytes": 629884
+  },
+  {
+    "id": "E01-022",
+    "order": 19,
+    "character": "COLLÈGUE",
+    "voice": "Enceladus",
+    "intention": "en chuchotant",
+    "text": "Il tiendra un mois. Pas plus.",
+    "filename": "E01-022.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 11.042,
+    "durationMs": 11041,
+    "sizeBytes": 530044
+  },
+  {
+    "id": "E01-023",
+    "order": 20,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "débordée, rapide",
+    "text": "Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.",
+    "filename": "E01-023.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 14.172,
+    "durationMs": 14171,
+    "sizeBytes": 680284
+  },
+  {
+    "id": "E01-024",
+    "order": 21,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Toutes ?",
+    "filename": "E01-024.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 10.592,
+    "durationMs": 10591,
+    "sizeBytes": 508444
+  },
+  {
+    "id": "E01-025",
+    "order": 22,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "",
+    "text": "Le Codir les veut toutes pour juin.",
+    "filename": "E01-025.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 8.572,
+    "durationMs": 8571,
+    "sizeBytes": 411484
+  },
+  {
+    "id": "E01-026",
+    "order": 23,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Bonjour, je suis Ren.",
+    "filename": "E01-026.wav",
+    "model": "gemini-3.8-flash-tts",
+    "durationSeconds": 11.142,
+    "durationMs": 11141,
+    "sizeBytes": 534844
   }
 ]
