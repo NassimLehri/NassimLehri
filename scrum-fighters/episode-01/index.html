@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Scrum Fighters — Épisode 1 : Deux visions</title>
+<style>
+@font-face{font-family:Bangers;src:url(fonts/bangers.woff2) format("woff2")}
+@font-face{font-family:RC;font-weight:700;src:url(fonts/rc700.woff2) format("woff2")}
+@font-face{font-family:RC;font-weight:400;src:url(fonts/rc400.woff2) format("woff2")}
+html,body{margin:0;height:100%;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden}
+canvas{width:100vw;height:56.25vw;max-height:100vh;max-width:177.78vh;display:block}
+#play{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:700 32px RC,sans-serif;color:#fff;background:rgba(0,0,0,.6);cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c" width="1280" height="720"></canvas>
+<div id="play">▶ Lancer l'épisode 1</div>
+<audio id="snd" src="audio.wav" preload="auto"></audio>
+<script src="episode1.js"></script>
+<script>
+// Lecture temps réel (hors export) : synchronisée sur la bande-son.
+if (!location.search.includes('export')) {
+  const snd = document.getElementById('snd'), btn = document.getElementById('play');
+  document.fonts.ready.then(() => render(0));
+  btn.onclick = () => {
+    btn.style.display = 'none'; snd.currentTime = 0; snd.play().catch(() => {});
+    const t0 = performance.now();
+    const loop = () => {
+      const T = snd.readyState > 2 && !snd.paused ? snd.currentTime : (performance.now() - t0) / 1000;
+      render(Math.min(T, DURATION));
+      if (T < DURATION) requestAnimationFrame(loop); else btn.style.display = 'flex';
+    };
+    loop();
+  };
+} else { document.getElementById('play').remove(); }
+</script>
+</body>
+</html>
