@@ -66,7 +66,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', text: 'Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait.' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Et mes quatre cents exigences ?' },
     { k: 'say', who: 'MARCO', text: 'Et quand Gérard ajoutera ses urgences ?' }] },
-  { img: '24', desc: 'Même plan, resserré sur l’équipe silencieuse', cam: { z0: 1.4, x0: .62, y0: .62, z1: 1.5, x1: .6, y1: .62 }, mood: 'silence', lines: [
+  { img: '24', desc: 'Même plan, resserré sur l’équipe silencieuse', cam: { z0: 1.45, x0: .74, y0: .58, z1: 1.55, x1: .72, y1: .58 }, mood: 'silence', lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Silence.' },
     { k: 'say', who: 'REN', side: 'l', text: 'Qu’est-ce qui vous bloque, aujourd’hui ?' },
     { k: 'say', who: 'MARCO', text: 'Rien. Comme d’habitude.' }] },
@@ -75,7 +75,7 @@ window.SHOTS = [
   { img: '25', desc: 'Ren colle des post-its sur un tableau en trois colonnes', cam: 'panL', mood: 'hope', lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Sprint 0.' },
     { k: 'think', who: 'REN', text: 'Petit. Visible. Concret.' }] },
-  { img: '22', desc: 'Yuki, gros plan sur son visage', cam: { z0: 1.35, x0: .55, y0: .4, z1: 1.45, x1: .55, y1: .4 }, mood: 'soft', lines: [
+  { img: '22', desc: 'Yuki, gros plan sur son visage', cam: { z0: 1.45, x0: .6, y0: .42, z1: 1.55, x1: .6, y1: .42 }, mood: 'soft', lines: [
     { k: 'think', who: 'YUKI', text: 'Il… m’a demandé mon avis ?' }] },
 
   // ---------------- GÉRARD ----------------
