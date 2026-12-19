@@ -1,0 +1,552 @@
+[
+  {
+    "filename": "E01-021.wav",
+    "id": "E01-021",
+    "order": 18,
+    "character": "COLLÈGUE",
+    "voice": "Enceladus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "en chuchotant",
+    "text": "Encore un consultant…"
+  },
+  {
+    "filename": "E01-022.wav",
+    "id": "E01-022",
+    "order": 19,
+    "character": "COLLÈGUE",
+    "voice": "Enceladus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "en chuchotant",
+    "text": "Il tiendra un mois. Pas plus."
+  },
+  {
+    "filename": "E01-023.wav",
+    "id": "E01-023",
+    "order": 20,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "débordée, rapide",
+    "text": "Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires."
+  },
+  {
+    "filename": "E01-024.wav",
+    "id": "E01-024",
+    "order": 21,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Toutes ?"
+  },
+  {
+    "filename": "E01-025.wav",
+    "id": "E01-025",
+    "order": 22,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Le Codir les veut toutes pour juin."
+  },
+  {
+    "filename": "E01-026.wav",
+    "id": "E01-026",
+    "order": 23,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Bonjour, je suis Ren."
+  },
+  {
+    "filename": "E01-027.wav",
+    "id": "E01-027",
+    "order": 24,
+    "character": "YUKI",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "très timide, presque inaudible",
+    "text": "…Yuki. Développeuse."
+  },
+  {
+    "filename": "E01-028.wav",
+    "id": "E01-028",
+    "order": 25,
+    "character": "YUKI",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Je… je ne parle pas beaucoup en réunion."
+  },
+  {
+    "filename": "E01-029.wav",
+    "id": "E01-029",
+    "order": 26,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "blasé",
+    "text": "Un Scrum Master. Le troisième en cinq ans."
+  },
+  {
+    "filename": "E01-030.wav",
+    "id": "E01-030",
+    "order": 27,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Tu sais combien de sauveurs j’ai vus passer, petit ?"
+  },
+  {
+    "filename": "E01-031.wav",
+    "id": "E01-031",
+    "order": 28,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Je ne suis pas un sauveur."
+  },
+  {
+    "filename": "E01-032.wav",
+    "id": "E01-032",
+    "order": 29,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "C’est ce qu’ils disent tous."
+  },
+  {
+    "filename": "E01-033.wav",
+    "id": "E01-033",
+    "order": 30,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait."
+  },
+  {
+    "filename": "E01-034.wav",
+    "id": "E01-034",
+    "order": 31,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Et mes quatre cents exigences ?"
+  },
+  {
+    "filename": "E01-035.wav",
+    "id": "E01-035",
+    "order": 32,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Et quand Gérard ajoutera ses urgences ?"
+  },
+  {
+    "filename": "E01-037.wav",
+    "id": "E01-037",
+    "order": 33,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Qu’est-ce qui vous bloque, aujourd’hui ?"
+  },
+  {
+    "filename": "E01-038.wav",
+    "id": "E01-038",
+    "order": 34,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Rien. Comme d’habitude."
+  },
+  {
+    "filename": "E01-039.wav",
+    "id": "E01-039",
+    "order": 35,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "calme, déterminé",
+    "text": "Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre."
+  },
+  {
+    "filename": "E01-041.wav",
+    "id": "E01-041",
+    "order": 36,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Petit. Visible. Concret."
+  },
+  {
+    "filename": "E01-042.wav",
+    "id": "E01-042",
+    "order": 37,
+    "character": "YUKI",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Il… m’a demandé mon avis ?"
+  },
+  {
+    "filename": "E01-043.wav",
+    "id": "E01-043",
+    "order": 38,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "méprisant, à lui-même",
+    "text": "Un Scrum Master… Hélène s’amuse avec des gadgets."
+  },
+  {
+    "filename": "E01-044.wav",
+    "id": "E01-044",
+    "order": 39,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "faussement aimable",
+    "text": "Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029."
+  },
+  {
+    "filename": "E01-045.wav",
+    "id": "E01-045",
+    "order": 40,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Vous comprendrez qu’il serait… dommage de le perturber."
+  },
+  {
+    "filename": "E01-046.wav",
+    "id": "E01-046",
+    "order": 41,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Il serre beaucoup trop fort."
+  },
+  {
+    "filename": "E01-047.wav",
+    "id": "E01-047",
+    "order": 42,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure."
+  },
+  {
+    "filename": "E01-048.wav",
+    "id": "E01-048",
+    "order": 43,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard."
+  },
+  {
+    "filename": "E01-049.wav",
+    "id": "E01-049",
+    "order": 44,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "froid, souriant",
+    "text": "Nous verrons combien de temps vous tiendrez, Monsieur Takeda."
+  },
+  {
+    "filename": "E01-051.wav",
+    "id": "E01-051",
+    "order": 45,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Asseyez-vous. Nous n’avons pas de temps à perdre."
+  },
+  {
+    "filename": "E01-052.wav",
+    "id": "E01-052",
+    "order": 46,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "en colère",
+    "text": "Nos concurrents livrent en trois semaines. Nous, en dix-huit mois."
+  },
+  {
+    "filename": "E01-053.wav",
+    "id": "E01-053",
+    "order": 47,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Ça doit changer."
+  },
+  {
+    "filename": "E01-054.wav",
+    "id": "E01-054",
+    "order": 48,
+    "character": "DIRECTEUR FINANCIER",
+    "voice": "Sadachbia",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise."
+  },
+  {
+    "filename": "E01-055.wav",
+    "id": "E01-055",
+    "order": 49,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?"
+  },
+  {
+    "filename": "E01-056.wav",
+    "id": "E01-056",
+    "order": 50,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Commençons petit : une seule équipe pilote, en Scrum."
+  },
+  {
+    "filename": "E01-057.wav",
+    "id": "E01-057",
+    "order": 51,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes."
+  },
+  {
+    "filename": "E01-058.wav",
+    "id": "E01-058",
+    "order": 52,
+    "character": "DIRECTEUR",
+    "voice": "Zubenelgenubi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "sceptique, moqueur",
+    "text": "Une seule équipe ? Pour un groupe de douze mille personnes ?"
+  },
+  {
+    "filename": "E01-059.wav",
+    "id": "E01-059",
+    "order": 53,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance."
+  },
+  {
+    "filename": "E01-060.wav",
+    "id": "E01-060",
+    "order": 54,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Je propose de piloter personnellement le Release Train."
+  },
+  {
+    "filename": "E01-061.wav",
+    "id": "E01-061",
+    "order": 55,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "voix off, narrée, posée",
+    "text": "Quatre niveaux. Six comités de validation. Tout est sous contrôle."
+  },
+  {
+    "filename": "E01-062.wav",
+    "id": "E01-062",
+    "order": 56,
+    "character": "DIRECTEUR",
+    "voice": "Zubenelgenubi",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Voilà qui est rassurant."
+  },
+  {
+    "filename": "E01-063.wav",
+    "id": "E01-063",
+    "order": 57,
+    "character": "DIRECTRICE",
+    "voice": "Vindemiatrix",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Enfin du sérieux."
+  },
+  {
+    "filename": "E01-064.wav",
+    "id": "E01-064",
+    "order": 58,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Ce n’est pas de l’agilité… c’est du contrôle."
+  },
+  {
+    "filename": "E01-065.wav",
+    "id": "E01-065",
+    "order": 59,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance."
+  },
+  {
+    "filename": "E01-066.wav",
+    "id": "E01-066",
+    "order": 60,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres."
+  },
+  {
+    "filename": "E01-067.wav",
+    "id": "E01-067",
+    "order": 61,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Deux visions. Et je n’ai pas le droit de me tromper."
+  },
+  {
+    "filename": "E01-068.wav",
+    "id": "E01-068",
+    "order": 62,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Trois mois. Un pilote Scrum contre l’Agile Release Train."
+  },
+  {
+    "filename": "E01-069.wav",
+    "id": "E01-069",
+    "order": 63,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Les résultats décideront."
+  },
+  {
+    "filename": "E01-070.wav",
+    "id": "E01-070",
+    "order": 64,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Monsieur Takeda… ne me décevez pas."
+  },
+  {
+    "filename": "E01-071.wav",
+    "id": "E01-071",
+    "order": 65,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "sans le regarder",
+    "text": "Trois mois, c’est long."
+  },
+  {
+    "filename": "E01-072.wav",
+    "id": "E01-072",
+    "order": 66,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Il peut se passer… beaucoup de choses."
+  },
+  {
+    "filename": "E01-073.wav",
+    "id": "E01-073",
+    "order": 67,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Trois mois pour prouver qu’on peut travailler autrement."
+  },
+  {
+    "filename": "E01-074.wav",
+    "id": "E01-074",
+    "order": 68,
+    "character": "REN",
+    "voice": "Orus",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer."
+  },
+  {
+    "filename": "E01-075.wav",
+    "id": "E01-075",
+    "order": 69,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "C’est moi. Il a trois mois."
+  },
+  {
+    "filename": "E01-076.wav",
+    "id": "E01-076",
+    "order": 70,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "menaçant, calme",
+    "text": "…Non. Il ne les tiendra pas. Je m’en occupe personnellement."
+  },
+  {
+    "filename": "E01-077.wav",
+    "id": "E01-077",
+    "order": 71,
+    "character": "JO",
+    "voice": "Umbriel",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "amusé",
+    "text": "Tiens, tiens… Un nouveau."
+  },
+  {
+    "filename": "E01-078.wav",
+    "id": "E01-078",
+    "order": 72,
+    "character": "JO",
+    "voice": "Umbriel",
+    "model": "gemini-3.8-flash-tts",
+    "intention": "",
+    "text": "Ça va être intéressant."
+  }
+]

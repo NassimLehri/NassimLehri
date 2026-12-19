@@ -1,0 +1,18 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E01-001.wav,E01-001,1,NARRATEUR,Charon,gemini-3.8-flash-lite-tts,4.400,4400,218960,ton de bande-annonce,Dans un monde où les projets durent plus longtemps que les CDD…
+E01-002.wav,E01-002,2,NARRATEUR,Charon,gemini-3.8-flash-lite-tts,5.530,5530,273200,ton de bande-annonce,…un homme va oser poser une question interdite.
+E01-004.wav,E01-004,3,REN,Orus,gemini-3.8-flash-lite-tts,4.620,4620,229520,"voix off, narrée, posée, brisé, à voix basse",Je croyais pouvoir tout changer seul. J’avais tort.
+E01-006.wav,E01-006,4,NARRATEUR,Charon,gemini-3.8-flash-lite-tts,8.120,8120,397520,"voix off, narrée, posée",Groupe Monolithe. Douze mille salariés. Et un planning validé jusqu’en 2029.
+E01-007.wav,E01-007,5,REN,Orus,gemini-3.8-flash-lite-tts,3.230,3230,162800,"voix off, narrée, posée",Premier jour. Ils disent qu’ils veulent changer.
+E01-008.wav,E01-008,6,REN,Orus,gemini-3.8-flash-lite-tts,1.930,1930,100400,"voix off, narrée, posée",On va voir s’ils le pensent vraiment.
+E01-009.wav,E01-009,7,REN,Orus,gemini-3.8-flash-lite-tts,2.820,2820,143120,,Bon. Voyons ce qu’on peut faire ici.
+E01-010.wav,E01-010,8,GARDIEN,Schedar,gemini-3.8-flash-lite-tts,7.240,7240,355280,,Badge provisoire. Votre accès définitif sera validé… sous quinzaine.
+E01-011.wav,E01-011,9,REN,Orus,gemini-3.8-flash-lite-tts,2.160,2160,111440,,Quinze jours… pour un badge ?
+E01-012.wav,E01-012,10,GARDIEN,Schedar,gemini-3.8-flash-lite-tts,1.030,1030,57200,,Procédure.
+E01-014.wav,E01-014,11,REN,Orus,gemini-3.8-flash-lite-tts,2.400,2400,122960,"pensée intérieure, voix intime, proche du micro",Personne n’a lu tout ça. Personne.
+E01-015.wav,E01-015,12,REN,Orus,gemini-3.8-flash-tts,2.890,2890,146480,"pensée intérieure, voix intime, proche du micro",…Un fax. En 2026.
+E01-016.wav,E01-016,13,REN,Orus,gemini-3.8-flash-tts,2.650,2650,134960,,Depuis quand votre équipe n’a pas livré quelque chose à un client ?
+E01-017.wav,E01-017,14,EMPLOYÉ,Achird,gemini-3.8-flash-tts,6.530,6530,321200,résigné,"Livré ? La dernière mise en production… c’était en 2024, je crois."
+E01-018.wav,E01-018,15,REN,Orus,gemini-3.8-flash-tts,2.920,2920,147920,choqué,Impossible… Ce niveau est presque nul !
+E01-019.wav,E01-019,16,REN,Orus,gemini-3.8-flash-tts,4.800,4800,238160,"pensée intérieure, voix intime, proche du micro",Ils veulent évoluer… mais est-ce que quelqu’un ici y croit vraiment ?
+E01-020.wav,E01-020,17,COLLÈGUE,Enceladus,gemini-3.8-flash-tts,1.240,1240,67280,en chuchotant,"C’est lui, le nouveau ?"

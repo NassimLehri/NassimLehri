@@ -1,0 +1,56 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,intention,texte
+E01-021.wav,E01-021,18,COLLÈGUE,Enceladus,gemini-3.8-flash-tts,en chuchotant,Encore un consultant…
+E01-022.wav,E01-022,19,COLLÈGUE,Enceladus,gemini-3.8-flash-tts,en chuchotant,Il tiendra un mois. Pas plus.
+E01-023.wav,E01-023,20,SOFIA,Zephyr,gemini-3.8-flash-tts,"débordée, rapide",Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.
+E01-024.wav,E01-024,21,REN,Orus,gemini-3.8-flash-tts,,Toutes ?
+E01-025.wav,E01-025,22,SOFIA,Zephyr,gemini-3.8-flash-tts,,Le Codir les veut toutes pour juin.
+E01-026.wav,E01-026,23,REN,Orus,gemini-3.8-flash-tts,,"Bonjour, je suis Ren."
+E01-027.wav,E01-027,24,YUKI,Leda,gemini-3.8-flash-tts,"très timide, presque inaudible",…Yuki. Développeuse.
+E01-028.wav,E01-028,25,YUKI,Leda,gemini-3.8-flash-tts,,Je… je ne parle pas beaucoup en réunion.
+E01-029.wav,E01-029,26,MARCO,Rasalgethi,gemini-3.8-flash-tts,blasé,Un Scrum Master. Le troisième en cinq ans.
+E01-030.wav,E01-030,27,MARCO,Rasalgethi,gemini-3.8-flash-tts,,"Tu sais combien de sauveurs j’ai vus passer, petit ?"
+E01-031.wav,E01-031,28,REN,Orus,gemini-3.8-flash-tts,,Je ne suis pas un sauveur.
+E01-032.wav,E01-032,29,MARCO,Rasalgethi,gemini-3.8-flash-tts,,C’est ce qu’ils disent tous.
+E01-033.wav,E01-033,30,REN,Orus,gemini-3.8-flash-tts,,"Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait."
+E01-034.wav,E01-034,31,SOFIA,Zephyr,gemini-3.8-flash-tts,,Et mes quatre cents exigences ?
+E01-035.wav,E01-035,32,MARCO,Rasalgethi,gemini-3.8-flash-tts,,Et quand Gérard ajoutera ses urgences ?
+E01-037.wav,E01-037,33,REN,Orus,gemini-3.8-flash-tts,,"Qu’est-ce qui vous bloque, aujourd’hui ?"
+E01-038.wav,E01-038,34,MARCO,Rasalgethi,gemini-3.8-flash-tts,,Rien. Comme d’habitude.
+E01-039.wav,E01-039,35,REN,Orus,gemini-3.8-flash-tts,"calme, déterminé",Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.
+E01-041.wav,E01-041,36,REN,Orus,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Petit. Visible. Concret.
+E01-042.wav,E01-042,37,YUKI,Leda,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Il… m’a demandé mon avis ?
+E01-043.wav,E01-043,38,GÉRARD,Algenib,gemini-3.8-flash-tts,"méprisant, à lui-même",Un Scrum Master… Hélène s’amuse avec des gadgets.
+E01-044.wav,E01-044,39,GÉRARD,Algenib,gemini-3.8-flash-tts,faussement aimable,"Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029."
+E01-045.wav,E01-045,40,GÉRARD,Algenib,gemini-3.8-flash-tts,,Vous comprendrez qu’il serait… dommage de le perturber.
+E01-046.wav,E01-046,41,REN,Orus,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Il serre beaucoup trop fort.
+E01-047.wav,E01-047,42,GÉRARD,Algenib,gemini-3.8-flash-tts,,"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure."
+E01-048.wav,E01-048,43,REN,Orus,gemini-3.8-flash-tts,,"Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard."
+E01-049.wav,E01-049,44,GÉRARD,Algenib,gemini-3.8-flash-tts,"froid, souriant","Nous verrons combien de temps vous tiendrez, Monsieur Takeda."
+E01-051.wav,E01-051,45,HÉLÈNE,Kore,gemini-3.8-flash-tts,,Asseyez-vous. Nous n’avons pas de temps à perdre.
+E01-052.wav,E01-052,46,HÉLÈNE,Kore,gemini-3.8-flash-tts,en colère,"Nos concurrents livrent en trois semaines. Nous, en dix-huit mois."
+E01-053.wav,E01-053,47,HÉLÈNE,Kore,gemini-3.8-flash-tts,,Ça doit changer.
+E01-054.wav,E01-054,48,DIRECTEUR FINANCIER,Sadachbia,gemini-3.8-flash-tts,,Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.
+E01-055.wav,E01-055,49,HÉLÈNE,Kore,gemini-3.8-flash-tts,,J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?
+E01-056.wav,E01-056,50,REN,Orus,gemini-3.8-flash-tts,,"Commençons petit : une seule équipe pilote, en Scrum."
+E01-057.wav,E01-057,51,REN,Orus,gemini-3.8-flash-tts,,Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.
+E01-058.wav,E01-058,52,DIRECTEUR,Zubenelgenubi,gemini-3.8-flash-tts,"sceptique, moqueur",Une seule équipe ? Pour un groupe de douze mille personnes ?
+E01-059.wav,E01-059,53,GÉRARD,Algenib,gemini-3.8-flash-tts,,"Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance."
+E01-060.wav,E01-060,54,GÉRARD,Algenib,gemini-3.8-flash-tts,,Je propose de piloter personnellement le Release Train.
+E01-061.wav,E01-061,55,GÉRARD,Algenib,gemini-3.8-flash-tts,"voix off, narrée, posée",Quatre niveaux. Six comités de validation. Tout est sous contrôle.
+E01-062.wav,E01-062,56,DIRECTEUR,Zubenelgenubi,gemini-3.8-flash-tts,,Voilà qui est rassurant.
+E01-063.wav,E01-063,57,DIRECTRICE,Vindemiatrix,gemini-3.8-flash-tts,,Enfin du sérieux.
+E01-064.wav,E01-064,58,REN,Orus,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Ce n’est pas de l’agilité… c’est du contrôle.
+E01-065.wav,E01-065,59,REN,Orus,gemini-3.8-flash-tts,,"Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance."
+E01-066.wav,E01-066,60,GÉRARD,Algenib,gemini-3.8-flash-tts,,"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres."
+E01-067.wav,E01-067,61,HÉLÈNE,Kore,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Deux visions. Et je n’ai pas le droit de me tromper.
+E01-068.wav,E01-068,62,HÉLÈNE,Kore,gemini-3.8-flash-tts,,Trois mois. Un pilote Scrum contre l’Agile Release Train.
+E01-069.wav,E01-069,63,HÉLÈNE,Kore,gemini-3.8-flash-tts,,Les résultats décideront.
+E01-070.wav,E01-070,64,HÉLÈNE,Kore,gemini-3.8-flash-tts,,Monsieur Takeda… ne me décevez pas.
+E01-071.wav,E01-071,65,GÉRARD,Algenib,gemini-3.8-flash-tts,sans le regarder,"Trois mois, c’est long."
+E01-072.wav,E01-072,66,GÉRARD,Algenib,gemini-3.8-flash-tts,,Il peut se passer… beaucoup de choses.
+E01-073.wav,E01-073,67,REN,Orus,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Trois mois pour prouver qu’on peut travailler autrement.
+E01-074.wav,E01-074,68,REN,Orus,gemini-3.8-flash-tts,"pensée intérieure, voix intime, proche du micro",Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.
+E01-075.wav,E01-075,69,GÉRARD,Algenib,gemini-3.8-flash-tts,,C’est moi. Il a trois mois.
+E01-076.wav,E01-076,70,GÉRARD,Algenib,gemini-3.8-flash-tts,"menaçant, calme",…Non. Il ne les tiendra pas. Je m’en occupe personnellement.
+E01-077.wav,E01-077,71,JO,Umbriel,gemini-3.8-flash-tts,amusé,"Tiens, tiens… Un nouveau."
+E01-078.wav,E01-078,72,JO,Umbriel,gemini-3.8-flash-tts,,Ça va être intéressant.
