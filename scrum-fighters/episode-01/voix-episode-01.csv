@@ -1,0 +1,73 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E01-001;0:00;1;NARRATEUR;narrateur;"Dans un monde où les projets durent plus longtemps que les CDD…";
+E01-002;0:06;1;NARRATEUR;narrateur;"…un homme va oser poser une question interdite.";
+E01-004;0:16;2;REN;voix off;"Je croyais pouvoir tout changer seul. J’avais tort.";brisé, à voix basse
+E01-006;0:44;6;NARRATEUR;voix off;"Groupe Monolithe. Douze mille salariés. Et un planning validé jusqu’en 2029.";
+E01-007;0:52;7;REN;voix off;"Premier jour. Ils disent qu’ils veulent changer.";
+E01-008;0:58;7;REN;voix off;"On va voir s’ils le pensent vraiment.";
+E01-009;1:05;8;REN;dialogue;"Bon. Voyons ce qu’on peut faire ici.";
+E01-010;1:11;9;GARDIEN;dialogue;"Badge provisoire. Votre accès définitif sera validé… sous quinzaine.";
+E01-011;1:18;9;REN;dialogue;"Quinze jours… pour un badge ?";
+E01-012;1:22;9;GARDIEN;dialogue;"Procédure.";
+E01-014;1:31;10;REN;pensée;"Personne n’a lu tout ça. Personne.";
+E01-015;1:46;12;REN;pensée;"…Un fax. En 2026.";
+E01-016;1:51;13;REN;dialogue;"Depuis quand votre équipe n’a pas livré quelque chose à un client ?";
+E01-017;1:57;13;EMPLOYÉ;dialogue;"Livré ? La dernière mise en production… c’était en 2024, je crois.";résigné
+E01-018;2:05;14;REN;dialogue;"Impossible… Ce niveau est presque nul !";choqué
+E01-019;2:11;15;REN;pensée;"Ils veulent évoluer… mais est-ce que quelqu’un ici y croit vraiment ?";
+E01-020;2:20;16;COLLÈGUE;chuchotement;"C’est lui, le nouveau ?";
+E01-021;2:21;16;COLLÈGUE;chuchotement;"Encore un consultant…";
+E01-022;2:23;16;COLLÈGUE;chuchotement;"Il tiendra un mois. Pas plus.";
+E01-023;2:28;17;SOFIA;dialogue;"Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.";débordée, rapide
+E01-024;2:36;17;REN;dialogue;"Toutes ?";
+E01-025;2:39;17;SOFIA;dialogue;"Le Codir les veut toutes pour juin.";
+E01-026;2:44;18;REN;dialogue;"Bonjour, je suis Ren.";
+E01-027;2:48;18;YUKI;dialogue;"…Yuki. Développeuse.";très timide, presque inaudible
+E01-028;2:51;18;YUKI;dialogue;"Je… je ne parle pas beaucoup en réunion.";
+E01-029;2:57;19;MARCO;dialogue;"Un Scrum Master. Le troisième en cinq ans.";blasé
+E01-030;3:02;19;MARCO;dialogue;"Tu sais combien de sauveurs j’ai vus passer, petit ?";
+E01-031;3:07;19;REN;dialogue;"Je ne suis pas un sauveur.";
+E01-032;3:11;19;MARCO;dialogue;"C’est ce qu’ils disent tous.";
+E01-033;3:16;20;REN;dialogue;"Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait.";
+E01-034;3:25;20;SOFIA;dialogue;"Et mes quatre cents exigences ?";
+E01-035;3:29;20;MARCO;dialogue;"Et quand Gérard ajoutera ses urgences ?";
+E01-037;3:38;21;REN;dialogue;"Qu’est-ce qui vous bloque, aujourd’hui ?";
+E01-038;3:42;21;MARCO;dialogue;"Rien. Comme d’habitude.";
+E01-039;3:47;22;REN;dialogue;"Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.";calme, déterminé
+E01-041;3:58;23;REN;pensée;"Petit. Visible. Concret.";
+E01-042;4:03;24;YUKI;pensée;"Il… m’a demandé mon avis ?";
+E01-043;4:08;25;GÉRARD;dialogue;"Un Scrum Master… Hélène s’amuse avec des gadgets.";méprisant, à lui-même
+E01-044;4:16;26;GÉRARD;dialogue;"Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029.";faussement aimable
+E01-045;4:24;26;GÉRARD;dialogue;"Vous comprendrez qu’il serait… dommage de le perturber.";
+E01-046;4:32;27;REN;pensée;"Il serre beaucoup trop fort.";
+E01-047;4:37;28;GÉRARD;dialogue;"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.";
+E01-048;4:46;29;REN;dialogue;"Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard.";
+E01-049;4:55;30;GÉRARD;dialogue;"Nous verrons combien de temps vous tiendrez, Monsieur Takeda.";froid, souriant
+E01-051;5:08;32;HÉLÈNE;dialogue;"Asseyez-vous. Nous n’avons pas de temps à perdre.";
+E01-052;5:15;33;HÉLÈNE;dialogue;"Nos concurrents livrent en trois semaines. Nous, en dix-huit mois.";en colère
+E01-053;5:22;33;HÉLÈNE;dialogue;"Ça doit changer.";
+E01-054;5:26;34;DIRECTEUR FINANCIER;dialogue;"Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.";
+E01-055;5:34;35;HÉLÈNE;dialogue;"J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?";
+E01-056;5:43;36;REN;dialogue;"Commençons petit : une seule équipe pilote, en Scrum.";
+E01-057;5:49;36;REN;dialogue;"Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.";
+E01-058;5:59;37;DIRECTEUR;dialogue;"Une seule équipe ? Pour un groupe de douze mille personnes ?";sceptique, moqueur
+E01-059;6:06;38;GÉRARD;dialogue;"Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance.";
+E01-060;6:15;38;GÉRARD;dialogue;"Je propose de piloter personnellement le Release Train.";
+E01-061;6:22;39;GÉRARD;voix off;"Quatre niveaux. Six comités de validation. Tout est sous contrôle.";
+E01-062;6:30;40;DIRECTEUR;dialogue;"Voilà qui est rassurant.";
+E01-063;6:34;40;DIRECTRICE;dialogue;"Enfin du sérieux.";
+E01-064;6:46;41;REN;pensée;"Ce n’est pas de l’agilité… c’est du contrôle.";
+E01-065;6:52;42;REN;dialogue;"Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.";
+E01-066;7:02;43;GÉRARD;dialogue;"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.";
+E01-067;7:11;44;HÉLÈNE;pensée;"Deux visions. Et je n’ai pas le droit de me tromper.";
+E01-068;7:18;45;HÉLÈNE;dialogue;"Trois mois. Un pilote Scrum contre l’Agile Release Train.";
+E01-069;7:24;45;HÉLÈNE;dialogue;"Les résultats décideront.";
+E01-070;7:36;47;HÉLÈNE;dialogue;"Monsieur Takeda… ne me décevez pas.";
+E01-071;7:42;48;GÉRARD;dialogue;"Trois mois, c’est long.";sans le regarder
+E01-072;7:46;48;GÉRARD;dialogue;"Il peut se passer… beaucoup de choses.";
+E01-073;7:54;49;REN;pensée;"Trois mois pour prouver qu’on peut travailler autrement.";
+E01-074;8:00;49;REN;pensée;"Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.";
+E01-075;8:10;50;GÉRARD;dialogue;"C’est moi. Il a trois mois.";
+E01-076;8:14;50;GÉRARD;dialogue;"…Non. Il ne les tiendra pas. Je m’en occupe personnellement.";menaçant, calme
+E01-077;8:21;51;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
+E01-078;8:25;51;JO;dialogue;"Ça va être intéressant.";
