@@ -202,8 +202,13 @@ mix = bed * duck * .8 + voice
 mix[int((DUR - 2.5) * SR):] *= np.linspace(1, 0, N - int((DUR - 2.5) * SR))
 # Gain de rattrapage puis limiteur de crête (anticipation 5 ms, relâche 120 ms) : vise ≈ -16 LUFS, crêtes à -2 dBFS (marge pour les crêtes inter-échantillons).
 mix *= 10 ** (MAKEUP_DB / 20)
-blk = 220; nb = -(-N // blk); pk = np.zeros(nb * blk); pk[:N] = np.abs(mix); pk = pk.reshape(nb, blk).max(1)
-pk = np.maximum(pk, np.concatenate([pk[1:], [0]]))
+blk = 220; nb = -(-N // blk); pk = np.zeros(nb * blk); pk[:N] = np.abs(mix)
+C = blk * 1000  # crêtes vraies : on mesure sur le signal suréchantillonné ×4 (les bips carrés débordent entre les échantillons)
+for i in range(0, N, C):
+    seg = mix[max(0, i - 64):i + C + 64]; up = np.abs(np.fft.irfft(np.fft.rfft(seg), 4 * len(seg)) * 4)
+    up = up.reshape(-1, 4).max(1)[i - max(0, i - 64):][:C]; pk[i:i + len(up)] = np.maximum(pk[i:i + len(up)], up)
+pk = pk.reshape(nb, blk).max(1)
+pk = np.maximum.reduce([pk, np.concatenate([pk[1:], [0]]), np.concatenate([[0], pk[:-1]])])
 need = np.minimum(1, LIMIT / (pk + 1e-9)); gl = np.empty(nb); y = 1.0; rel = np.exp(-blk / (.12 * SR))
 for i, u in enumerate(need):
     y = u if u < y else u + (y - u) * rel; gl[i] = y

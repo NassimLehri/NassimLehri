@@ -228,10 +228,10 @@
     "intention": "en chuchotant",
     "text": "Encore un consultant…",
     "filename": "E01-021.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 13.122,
-    "durationMs": 13121,
-    "sizeBytes": 629884
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.931,
+    "durationMs": 1930,
+    "sizeBytes": 92730
   },
   {
     "id": "E01-022",
@@ -241,10 +241,10 @@
     "intention": "en chuchotant",
     "text": "Il tiendra un mois. Pas plus.",
     "filename": "E01-022.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 11.042,
-    "durationMs": 11041,
-    "sizeBytes": 530044
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.771,
+    "durationMs": 3770,
+    "sizeBytes": 181050
   },
   {
     "id": "E01-023",
@@ -254,10 +254,10 @@
     "intention": "débordée, rapide",
     "text": "Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.",
     "filename": "E01-023.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 14.172,
-    "durationMs": 14171,
-    "sizeBytes": 680284
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.651,
+    "durationMs": 4650,
+    "sizeBytes": 223290
   },
   {
     "id": "E01-024",
@@ -267,10 +267,10 @@
     "intention": "",
     "text": "Toutes ?",
     "filename": "E01-024.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 10.592,
-    "durationMs": 10591,
-    "sizeBytes": 508444
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.251,
+    "durationMs": 1250,
+    "sizeBytes": 60090
   },
   {
     "id": "E01-025",
@@ -280,10 +280,10 @@
     "intention": "",
     "text": "Le Codir les veut toutes pour juin.",
     "filename": "E01-025.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 8.572,
-    "durationMs": 8571,
-    "sizeBytes": 411484
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.531,
+    "durationMs": 1530,
+    "sizeBytes": 73530
   },
   {
     "id": "E01-026",
@@ -293,9 +293,152 @@
     "intention": "",
     "text": "Bonjour, je suis Ren.",
     "filename": "E01-026.wav",
-    "model": "gemini-3.8-flash-tts",
-    "durationSeconds": 11.142,
-    "durationMs": 11141,
-    "sizeBytes": 534844
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.491,
+    "durationMs": 2490,
+    "sizeBytes": 119610
+  },
+  {
+    "id": "E01-027",
+    "order": 24,
+    "character": "YUKI",
+    "voice": "Leda",
+    "intention": "très timide, presque inaudible",
+    "text": "…Yuki. Développeuse.",
+    "filename": "E01-027.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.851,
+    "durationMs": 2850,
+    "sizeBytes": 136890
+  },
+  {
+    "id": "E01-028",
+    "order": 25,
+    "character": "YUKI",
+    "voice": "Leda",
+    "intention": "",
+    "text": "Je… je ne parle pas beaucoup en réunion.",
+    "filename": "E01-028.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.211,
+    "durationMs": 3210,
+    "sizeBytes": 154170
+  },
+  {
+    "id": "E01-029",
+    "order": 26,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "blasé",
+    "text": "Un Scrum Master. Le troisième en cinq ans.",
+    "filename": "E01-029.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.091,
+    "durationMs": 4090,
+    "sizeBytes": 196410
+  },
+  {
+    "id": "E01-030",
+    "order": 27,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "",
+    "text": "Tu sais combien de sauveurs j’ai vus passer, petit ?",
+    "filename": "E01-030.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.68,
+    "durationMs": 4680,
+    "sizeBytes": 224684
+  },
+  {
+    "id": "E01-031",
+    "order": 28,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Je ne suis pas un sauveur.",
+    "filename": "E01-031.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.48,
+    "durationMs": 2480,
+    "sizeBytes": 119084
+  },
+  {
+    "id": "E01-032",
+    "order": 29,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "",
+    "text": "C’est ce qu’ils disent tous.",
+    "filename": "E01-032.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.08,
+    "durationMs": 3080,
+    "sizeBytes": 147884
+  },
+  {
+    "id": "E01-033",
+    "order": 30,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait.",
+    "filename": "E01-033.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 7.52,
+    "durationMs": 7520,
+    "sizeBytes": 361004
+  },
+  {
+    "id": "E01-034",
+    "order": 31,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "",
+    "text": "Et mes quatre cents exigences ?",
+    "filename": "E01-034.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.04,
+    "durationMs": 2040,
+    "sizeBytes": 97964
+  },
+  {
+    "id": "E01-035",
+    "order": 32,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "",
+    "text": "Et quand Gérard ajoutera ses urgences ?",
+    "filename": "E01-035.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.8,
+    "durationMs": 3800,
+    "sizeBytes": 182444
+  },
+  {
+    "id": "E01-037",
+    "order": 33,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Qu’est-ce qui vous bloque, aujourd’hui ?",
+    "filename": "E01-037.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.52,
+    "durationMs": 2520,
+    "sizeBytes": 121004
+  },
+  {
+    "id": "E01-038",
+    "order": 34,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "",
+    "text": "Rien. Comme d’habitude.",
+    "filename": "E01-038.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.24,
+    "durationMs": 3240,
+    "sizeBytes": 155564
   }
 ]

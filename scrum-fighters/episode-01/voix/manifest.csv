@@ -16,4 +16,20 @@ E01-017.wav,E01-017,14,EMPLOYÉ,Achird,gemini-3.8-flash-tts,6.530,6530,321200,r�
 E01-018.wav,E01-018,15,REN,Orus,gemini-3.8-flash-tts,2.920,2920,147920,choqué,Impossible… Ce niveau est presque nul !
 E01-019.wav,E01-019,16,REN,Orus,gemini-3.8-flash-tts,4.800,4800,238160,"pensée intérieure, voix intime, proche du micro",Ils veulent évoluer… mais est-ce que quelqu’un ici y croit vraiment ?
 E01-020.wav,E01-020,17,COLLÈGUE,Enceladus,gemini-3.8-flash-tts,1.240,1240,67280,en chuchotant,"C’est lui, le nouveau ?"
-E01-023.wav,E01-023,20,SOFIA,Zephyr,gemini-3.8-flash-tts,14.172,14171,680284,"débordée, rapide",Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.
+E01-021.wav,E01-021,18,COLLÈGUE,Enceladus,gemini-2.5-flash-preview-tts,1.931,1930,92730,en chuchotant,Encore un consultant…
+E01-022.wav,E01-022,19,COLLÈGUE,Enceladus,gemini-2.5-flash-preview-tts,3.771,3770,181050,en chuchotant,Il tiendra un mois. Pas plus.
+E01-023.wav,E01-023,20,SOFIA,Zephyr,gemini-2.5-flash-preview-tts,4.651,4650,223290,"débordée, rapide",Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.
+E01-024.wav,E01-024,21,REN,Orus,gemini-2.5-flash-preview-tts,1.251,1250,60090,,Toutes ?
+E01-025.wav,E01-025,22,SOFIA,Zephyr,gemini-2.5-flash-preview-tts,1.531,1530,73530,,Le Codir les veut toutes pour juin.
+E01-026.wav,E01-026,23,REN,Orus,gemini-2.5-flash-preview-tts,2.491,2490,119610,,"Bonjour, je suis Ren."
+E01-027.wav,E01-027,24,YUKI,Leda,gemini-2.5-flash-preview-tts,2.851,2850,136890,"très timide, presque inaudible",…Yuki. Développeuse.
+E01-028.wav,E01-028,25,YUKI,Leda,gemini-2.5-flash-preview-tts,3.211,3210,154170,,Je… je ne parle pas beaucoup en réunion.
+E01-029.wav,E01-029,26,MARCO,Rasalgethi,gemini-2.5-flash-preview-tts,4.091,4090,196410,blasé,Un Scrum Master. Le troisième en cinq ans.
+E01-030.wav,E01-030,27,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,4.680,4680,224684,,"Tu sais combien de sauveurs j’ai vus passer, petit ?"
+E01-031.wav,E01-031,28,REN,Orus,gemini-3.1-flash-tts-preview,2.480,2480,119084,,Je ne suis pas un sauveur.
+E01-032.wav,E01-032,29,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,3.080,3080,147884,,C’est ce qu’ils disent tous.
+E01-033.wav,E01-033,30,REN,Orus,gemini-3.1-flash-tts-preview,7.520,7520,361004,,"Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait."
+E01-034.wav,E01-034,31,SOFIA,Zephyr,gemini-3.1-flash-tts-preview,2.040,2040,97964,,Et mes quatre cents exigences ?
+E01-035.wav,E01-035,32,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,3.800,3800,182444,,Et quand Gérard ajoutera ses urgences ?
+E01-037.wav,E01-037,33,REN,Orus,gemini-3.1-flash-tts-preview,2.520,2520,121004,,"Qu’est-ce qui vous bloque, aujourd’hui ?"
+E01-038.wav,E01-038,34,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,3.240,3240,155564,,Rien. Comme d’habitude.
