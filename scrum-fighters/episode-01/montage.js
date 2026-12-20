@@ -22,12 +22,21 @@ window.READY = Promise.all([
 
 // ---------- planning (durées calculées à partir des répliques) ----------
 const NAMECOL = { 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555' };
-const lineDur = l => l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
-const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [];
-let TT = 0;
+// Voix : window.VOICES (voix/voices.js) = { 'E01-023': durée en secondes, … }.
+// Une réplique doublée dure exactement le temps de sa voix (+ un court souffle) ;
+// sans voix, on garde l'estimation d'après la longueur du texte.
+const VOICES = window.VOICES || {};
+const lineId = n => `E01-${String(n).padStart(3, '0')}`;
+const lineDur = l => VOICES[l.id] ? VOICES[l.id] + .25 : l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
+const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [], VOICE_CUES = [];
+let TT = 0, LN = 0;
 for (const [i, s] of window.SHOTS.entries()) {
   let t = s.lead ?? .5; const lines = [];
-  for (const l of (s.lines || [])) { const d = lineDur(l), st = l.at ?? t; lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .35); }
+  for (const l0 of (s.lines || [])) {
+    const l = { ...l0, id: lineId(++LN) }, d = lineDur(l), st = l.at ?? t;
+    lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .35);
+    if (VOICES[l.id]) VOICE_CUES.push({ id: l.id, t: TT + st, k: l.k, who: l.who || 'NARRATEUR' });
+  }
   const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8));
   const sh = { ...s, n: i + 1, t0: TT, dur, lines }; SCHED.push(sh);
   const fx = s.fx || {}, at = x => TT + x;
@@ -212,4 +221,4 @@ function render(T) {
   const g = c.createRadialGradient(W / 2, H / 2, H * .4, W / 2, H / 2, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.4)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   const f = Math.floor(T * 24); for (let i = 0; i < 200; i++) { c.fillStyle = rnd(i + f * 3.1) > .5 ? 'rgba(255,255,255,0.04)' : 'rgba(0,0,0,0.06)'; c.fillRect(rnd(i * 2.3 + f) * W, rnd(i * 5.7 + f * .7) * H, 2, 2); }
 }
-window.render = render; window.DURATION = DURATION; window.EVENTS = EVENTS; window.MOODS = MOODS; window.SCHED = SCHED;
+window.render = render; window.DURATION = DURATION; window.EVENTS = EVENTS; window.MOODS = MOODS; window.SCHED = SCHED; window.VOICE_CUES = VOICE_CUES;

@@ -1,25 +1,34 @@
 // Rendu de la version longue.
 // node render_long.js <dossier_episode> <sortie.mp4>            → vidéo complète + script + liste des voix
 // node render_long.js <dossier_episode> --snap <dossier> t1 t2…  → images de contrôle
+// node render_long.js <dossier_episode> --audio                   → bande-son seule (audio-long.wav + .m4a)
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path'), http = require('http');
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.wav': 'audio/wav' };
+const MIME = { '.json': 'application/json', '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.wav': 'audio/wav' };
 function serve(dir) {
   return new Promise(r => { const srv = http.createServer((q, res) => { const f = path.join(dir, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res); }); srv.listen(0, '127.0.0.1', () => r(srv)); });
 }
 
 const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
+// voix/voices.js : durée de chaque voix (lue par montage.js pour caler les répliques).
+function writeVoices(dir) {
+  const mf = path.join(dir, 'voix', 'manifest.json');
+  const man = fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8')) : [];
+  const v = {}; for (const d of man) if (fs.existsSync(path.join(dir, 'voix', d.filename))) v[d.id] = d.durationSeconds;
+  fs.writeFileSync(path.join(dir, 'voix', 'voices.js'), '// Généré par tools/render_long.js depuis voix/manifest.json\nwindow.VOICES = ' + JSON.stringify(v, null, 1) + ';\n');
+  return Object.keys(v).length;
+}
+
 function writeScript(dir, sched, dur) {
   const parts = [`# Scrum Fighters — Épisode 1 : « Deux visions » (version longue)\n`, `Durée : ${fmt(dur)} — ${sched.length} plans. Généré automatiquement depuis \`shots.js\`.\n`];
   const csv = ['id;minutage;plan;personnage;type;réplique;intention'];
-  let n = 0;
   for (const s of sched) {
     const img = s.img ? `illustration ${s.img}${s.desc ? ' — ' + s.desc : ''}` : s.type === 'vs' ? 'écran VS (13a / 13b)' : s.type === 'parallax' ? `parallaxe (${s.cut} sur ${s.bg})` : 'fond noir';
     parts.push(`\n### Plan ${s.n} — ${fmt(s.t0)} (${s.dur.toFixed(1)} s) — ${img}\n`);
     for (const l of s.lines) {
-      n++; const id = `E01-${String(n).padStart(3, '0')}`;
+      const id = l.id;
       const kind = { say: 'dialogue', think: 'pensée', whisper: 'chuchotement', off: 'voix off', narr: 'récitatif', center: 'narrateur' }[l.k];
       parts.push(`- **${l.who || 'NARRATEUR'}** (${kind}${l.em ? ', ' + l.em : ''}) : ${l.text}  \`${id}\``);
       if (l.k !== 'narr') csv.push([id, fmt(s.t0 + l.t0), s.n, l.who || 'NARRATEUR', kind, `"${l.text.replace(/"/g, '""')}"`, l.em || ''].join(';'));
@@ -32,12 +41,13 @@ function writeScript(dir, sched, dur) {
 (async () => {
   const dir = path.resolve(process.argv[2]);
   execFileSync('python3', [path.join(dir, 'tools', 'prepare_images.py'), dir], { stdio: 'inherit' });
+  console.log('voix :', writeVoices(dir));
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
   p.on('pageerror', e => { console.error('ERR', e.message); process.exit(1); });
   const srv = await serve(dir);
   await p.goto(`http://127.0.0.1:${srv.address().port}/montage.html?export`);
   await p.evaluate(() => window.READY);
-  const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, lines: s.lines })) }));
+  const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, voices: VOICE_CUES, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, lines: s.lines })) }));
   console.log('durée :', fmt(info.dur), '—', info.sched.length, 'plans');
 
   if (process.argv[3] === '--snap') {
@@ -48,11 +58,14 @@ function writeScript(dir, sched, dur) {
     }
     await b.close(); srv.close(); return;
   }
-  const outFile = path.resolve(process.argv[3]), fps = 24;
   writeScript(dir, info.sched, info.dur);
   const tl = path.join(dir, 'tools', 'timeline.json'), wav = path.join(dir, 'audio-long.wav');
-  fs.writeFileSync(tl, JSON.stringify({ duration: info.dur, moods: info.moods, events: info.events }));
+  fs.writeFileSync(tl, JSON.stringify({ duration: info.dur, moods: info.moods, events: info.events, voices: info.voices, voiceDir: path.join(dir, 'voix') }));
   execFileSync('python3', [path.join(dir, 'tools', 'audio_long.py'), tl, wav], { stdio: 'inherit' });
+  // version compressée pour le lecteur de montage.html
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '160k', path.join(dir, 'audio-long.m4a')]);
+  if (process.argv[3] === '--audio') { await b.close(); srv.close(); return; }
+  const outFile = path.resolve(process.argv[3]), fps = 24;
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-i', wav,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
   const total = Math.round(info.dur * fps);
