@@ -1,0 +1,70 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E02-002;0:04;1;GÉRARD;dialogue;"Trois mois, c’est long. Il peut se passer… beaucoup de choses.";sans le regarder
+E02-004;0:15;2;GÉRARD;pensée;"Hélène veut des résultats. Très bien.";
+E02-005;0:21;3;GÉRARD;voix off;"On ne combat pas une idée de front. On l’entoure.";
+E02-006;0:26;3;GÉRARD;voix off;"Sofia. Marco. Yuki.";lentement, savourant chaque nom
+E02-007;0:31;4;NARRATEUR;narrateur;"Dans une entreprise, une rumeur voyage plus vite qu’un projet.";
+E02-010;0:58;7;REN;dialogue;"Un seul objectif ce sprint : que nos clients retrouvent leurs dossiers en moins de trente secondes.";
+E02-011;1:07;7;SOFIA;dialogue;"Trente secondes ? Aujourd’hui, il leur faut trois jours.";
+E02-012;1:13;7;MARCO;dialogue;"Trois jours et un fax.";pince-sans-rire
+E02-013;1:17;8;YUKI;dialogue;"Je… j’ai peut-être une idée. Un index de recherche. Je l’ai testé chez moi, le soir.";timide, qui prend son courage
+E02-014;1:25;8;REN;dialogue;"Montre-nous.";
+E02-015;1:29;9;REN;pensée;"Premier post-it. Premier pas.";
+E02-017;1:37;10;MARCO;dialogue;"Bon. Ça compile. C’est déjà plus que l’an dernier.";
+E02-018;1:42;10;SOFIA;dialogue;"Le client pilote veut voir une démo vendredi.";
+E02-019;1:49;11;YUKI;pensée;"Pour la première fois… j’ai envie de venir au travail.";
+E02-021;1:59;12;GÉRARD;dialogue;"Bonjour Martine ! Comment va votre fils ?";chaleureux, trop chaleureux
+E02-022;2:04;12;GÉRARD;dialogue;"Toujours le meilleur café de l’étage, Patrick !";
+E02-023;2:10;13;GÉRARD;pensée;"Un sourire, une main sur l’épaule… et ils vous donnent leur confiance.";
+E02-025;2:21;14;GÉRARD;chuchotement;"Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?";chuchoté, complice
+E02-026;2:28;14;EMPLOYÉ;dialogue;"Sérieux ?";
+E02-027;2:30;14;GÉRARD;chuchotement;"Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein.";
+E02-028;2:39;15;COLLÈGUE;chuchotement;"Il paraît qu’il s’est fait virer…";
+E02-029;2:41;15;COLLÈGUE;chuchotement;"Une équipe entière a démissionné !";
+E02-030;2:43;15;COLLÈGUE;chuchotement;"Moi, je l’ai trouvé bizarre dès le premier jour.";
+E02-031;2:49;16;REN;pensée;"…Pourquoi tout le monde se tait quand j’arrive ?";
+E02-033;2:58;17;GÉRARD;dialogue;"Sofia, je vais être honnête avec toi, parce que je t’apprécie.";paternel, désolé
+E02-034;3:05;17;GÉRARD;dialogue;"Ren m’a dit qu’il te trouvait… trop junior pour être PO.";
+E02-035;3:11;17;SOFIA;dialogue;"Il a dit ça ?";blessée, incrédule
+E02-036;3:15;18;SOFIA;pensée;"Trop junior… Je travaille ici depuis six ans.";
+E02-037;3:21;19;GÉRARD;dialogue;"Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.";séducteur, généreux
+E02-038;3:30;20;GÉRARD;pensée;"Et d’une.";
+E02-040;3:42;22;SOFIA;pensée;"…Il nous espionne ?";
+E02-041;3:45;22;YUKI;pensée;"Ce n’est pas vrai… si ?";
+E02-042;3:50;23;MARCO;dialogue;"J’en ai vu passer, des consultants. Mais des mouchards…";à voix basse, amer
+E02-044;4:01;24;REN;dialogue;"Bonjour à tous. On fait le point ? Qui veut commencer ?";
+E02-046;4:10;25;MARCO;dialogue;"Rien à signaler.";sec, sans le regarder
+E02-047;4:15;26;REN;dialogue;"Qu’est-ce qui vous bloque, en ce moment ?";
+E02-048;4:21;27;SOFIA;dialogue;"Toi, peut-être ?";glaciale
+E02-049;4:32;29;SOFIA;dialogue;"Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait.";
+E02-050;4:40;29;REN;dialogue;"Je n’ai jamais—";
+E02-051;4:43;29;MARCO;dialogue;"Laisse tomber. Le Daily est fini.";
+E02-052;4:48;30;REN;pensée;"Une semaine. Il a suffi d’une semaine pour tout défaire.";
+E02-053;4:56;31;YUKI;dialogue;"Ren… ?";à peine audible
+E02-054;5:00;32;YUKI;chuchotement;"Je ne crois pas à ce qu’on raconte sur toi.";chuchoté, inquiète
+E02-055;5:05;32;YUKI;chuchotement;"Mais fais attention… Gérard parle à tout le monde.";
+E02-056;5:10;32;YUKI;chuchotement;"Sauf à toi.";
+E02-057;5:13;32;REN;dialogue;"Merci, Yuki.";touché, doux
+E02-058;5:17;33;REN;dialogue;"Gérard. Il faut qu’on parle.";
+E02-059;5:21;33;GÉRARD;dialogue;"Toujours, Ren. Ma porte est toujours ouverte.";
+E02-060;5:26;33;REN;dialogue;"Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…";
+E02-061;5:35;34;GÉRARD;dialogue;"Des rumeurs ? Ici ? Voyons, Ren…";faussement surpris
+E02-062;5:40;34;GÉRARD;dialogue;"Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi.";
+E02-063;5:49;35;GÉRARD;chuchotement;"Un conseil d’ami : on ne gagne rien à jouer les victimes.";chuchoté, menaçant
+E02-064;5:55;35;REN;pensée;"Il sait. Il sait exactement ce qui se passe.";
+E02-066;6:05;36;GÉRARD;dialogue;"Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète.";faussement préoccupé
+E02-067;6:12;36;GÉRARD;dialogue;"Ambiance tendue, Daily écourté. On parle même de… surveillance.";
+E02-068;6:19;36;HÉLÈNE;dialogue;"Des faits, Gérard. Pas des impressions.";
+E02-069;6:23;36;GÉRARD;dialogue;"Bien sûr. Je vous en apporterai.";
+E02-070;6:29;37;HÉLÈNE;pensée;"Trois mois… Ai-je misé sur le mauvais cheval ?";
+E02-072;6:38;38;JO;dialogue;"Tiens… un message anonyme sur le canal de l’équipe pilote.";amusé, curieux
+E02-073;6:44;38;JO;dialogue;"Posté depuis l’étage de la direction. À 23h12.";
+E02-074;6:49;38;JO;dialogue;"Anonyme, mon œil.";
+E02-075;6:57;39;JO;pensée;"Je garde ça au chaud.";
+E02-076;7:02;40;REN;pensée;"Je pourrais me défendre. Expliquer. Démentir.";
+E02-077;7:07;40;REN;pensée;"Mais une rumeur… plus on la combat, plus elle grossit.";
+E02-079;7:18;41;GÉRARD;dialogue;"Les rumeurs, c’était l’échauffement.";
+E02-080;7:23;42;GÉRARD;voix off;"Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.";calme, comme une liste de courses
+E02-081;7:33;43;GÉRARD;dialogue;"On ne bat pas un idéaliste en l’attaquant.";
+E02-082;7:38;43;GÉRARD;dialogue;"On le laisse s’user… jusqu’à ce qu’il se brise tout seul.";murmuré, satisfait
+E02-083;7:55;45;REN;pensée;"Tenir. Il faut juste tenir.";
