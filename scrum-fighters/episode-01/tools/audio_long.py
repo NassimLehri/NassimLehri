@@ -169,9 +169,17 @@ bed = np.tanh(bed / (np.percentile(np.abs(bed), 99.9) + 1e-9) * .9) * .89
 # ---------- voix ----------
 # Chaque voix est normalisée sur le niveau RMS de ses passages parlés (les pensées
 # sortent ~8 dB plus bas du TTS, les chuchotements aussi), puis posée à son repère.
-MAKEUP_DB, LIMIT = 6.0, 10 ** (-2 / 20)
+MAKEUP_DB, LIMIT = 3.5, 10 ** (-2 / 20)
 VOICE_RMS = {'say': -19.0, 'off': -19.5, 'center': -19.0, 'think': -21.0, 'whisper': -22.0}
+VOICE_CREST = 15.0  # dB au-dessus du RMS visé : coupe les pics de souffle des prises très faibles (ex. E01-042)
 voice = np.zeros(N)
+def peak_limit(x, thr, blk=110, rel=.08):
+    nb = -(-len(x) // blk); pk = np.zeros(nb * blk); pk[:len(x)] = np.abs(x); pk = pk.reshape(nb, blk).max(1)
+    pk = np.maximum.reduce([pk, np.concatenate([pk[1:], [0]]), np.concatenate([[0], pk[:-1]])])
+    need = np.minimum(1, thr / (pk + 1e-9)); gl = np.empty(nb); y = 1.0; r = np.exp(-blk / (rel * SR))
+    for i, u in enumerate(need):
+        y = u if u < y else u + (y - u) * r; gl[i] = y
+    return x * np.interp(np.arange(len(x)), np.arange(nb) * blk + blk / 2, gl)
 def load_voice(f):
     with wave.open(f) as w:
         sr, ch = w.getframerate(), w.getnchannels()
@@ -187,7 +195,7 @@ for v in data.get('voices', []):
     rms = np.sqrt((x[:fr].reshape(-1, 1024) ** 2).mean(1)) if fr else np.array([np.sqrt((x ** 2).mean())])
     act = rms[rms > rms.max() * .1]
     g = 10 ** (VOICE_RMS.get(v['k'], -19.0) / 20) / (np.sqrt((act ** 2).mean()) + 1e-9)
-    x = x * g; n = len(x); e = np.ones(n); k = min(n // 4, int(.008 * SR)); e[:k] = np.linspace(0, 1, k); e[n - k:] = np.linspace(1, 0, k)
+    x = peak_limit(x * g, 10 ** ((VOICE_RMS.get(v['k'], -19.0) + VOICE_CREST) / 20)); n = len(x); e = np.ones(n); k = min(n // 4, int(.008 * SR)); e[:k] = np.linspace(0, 1, k); e[n - k:] = np.linspace(1, 0, k)
     add(voice, v['t'], x * e)
 
 # Ducking : la musique et les bruitages baissent d'environ 10 dB sous les voix
@@ -214,7 +222,7 @@ for i, u in enumerate(need):
     y = u if u < y else u + (y - u) * rel; gl[i] = y
 mix = mix * np.interp(np.arange(N), np.arange(nb) * blk + blk / 2, gl)
 mix = np.clip(mix, -LIMIT, LIMIT)
-print('voix posées :', len(data.get('voices', [])), '— réduction max du limiteur', round(20 * np.log10(gl.min()), 1), 'dB')
+print('voix posées :', len(data.get('voices', [])), '— réduction max du limiteur', round(20 * np.log10(gl.min()), 1), 'dB à', round(gl.argmin() * blk / SR, 1), 's')
 pcm = (np.stack([mix, np.concatenate([np.zeros(200), mix[:-200]])], 1) * 32767).astype(np.int16)
 with wave.open(sys.argv[2], 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())

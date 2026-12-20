@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 1 : « Deux visions » (version longue)
 
-Durée : 8:20 — 52 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:16 — 52 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (12.4 s) — fond noir
@@ -104,41 +104,41 @@ Durée : 8:20 — 52 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (dialogue) : Qu’est-ce qui vous bloque, aujourd’hui ?  `E01-037`
 - **MARCO** (dialogue) : Rien. Comme d’habitude.  `E01-038`
 
-### Plan 22 — 3:25 (8.7 s) — illustration 29 — Gros plan de Ren, demi-sourire déterminé
+### Plan 22 — 3:25 (7.3 s) — illustration 29 — Gros plan de Ren, demi-sourire déterminé
 
 - **REN** (dialogue, calme, déterminé) : Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.  `E01-039`
 
-### Plan 23 — 3:33 (7.4 s) — illustration 25 — Ren colle des post-its sur un tableau en trois colonnes
+### Plan 23 — 3:32 (9.5 s) — illustration 25 — Ren colle des post-its sur un tableau en trois colonnes
 
 - **NARRATEUR** (récitatif) : Sprint 0.  `E01-040`
 - **REN** (pensée) : Petit. Visible. Concret.  `E01-041`
 
-### Plan 24 — 3:41 (5.0 s) — illustration 22 — Yuki, gros plan sur son visage
+### Plan 24 — 3:41 (4.5 s) — illustration 22 — Yuki, gros plan sur son visage
 
 - **YUKI** (pensée) : Il… m’a demandé mon avis ?  `E01-042`
 
-### Plan 25 — 3:46 (6.6 s) — illustration 26 — Gérard derrière les stores de son bureau, observe l’open space
+### Plan 25 — 3:46 (7.3 s) — illustration 26 — Gérard derrière les stores de son bureau, observe l’open space
 
 - **GÉRARD** (dialogue, méprisant, à lui-même) : Un Scrum Master… Hélène s’amuse avec des gadgets.  `E01-043`
 
-### Plan 26 — 3:52 (16.0 s) — illustration 06
+### Plan 26 — 3:53 (17.6 s) — illustration 06
 
 - **GÉRARD** (dialogue, faussement aimable) : Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029.  `E01-044`
 - **GÉRARD** (dialogue) : Vous comprendrez qu’il serait… dommage de le perturber.  `E01-045`
 
-### Plan 27 — 4:08 (6.5 s) — illustration 07
+### Plan 27 — 4:11 (5.6 s) — illustration 07
 
 - **REN** (pensée) : Il serre beaucoup trop fort.  `E01-046`
 
-### Plan 28 — 4:15 (8.8 s) — illustration 31 — Très gros plan sur les yeux plissés de Gérard
+### Plan 28 — 4:16 (8.2 s) — illustration 31 — Très gros plan sur les yeux plissés de Gérard
 
 - **GÉRARD** (dialogue) : Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.  `E01-047`
 
-### Plan 29 — 4:24 (9.2 s) — illustration 29 — Gros plan de Ren, calme
+### Plan 29 — 4:25 (8.1 s) — illustration 29 — Gros plan de Ren, calme
 
 - **REN** (dialogue) : Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard.  `E01-048`
 
-### Plan 30 — 4:33 (7.5 s) — illustration 06b
+### Plan 30 — 4:33 (6.8 s) — illustration 06b
 
 - **GÉRARD** (dialogue, froid, souriant) : Nous verrons combien de temps vous tiendrez, Monsieur Takeda.  `E01-049`
 
@@ -146,93 +146,93 @@ Durée : 8:20 — 52 plans. Généré automatiquement depuis `shots.js`.
 
 - **NARRATEUR** (récitatif) : Comité de Direction — 17h00.  `E01-050`
 
-### Plan 32 — 4:46 (6.6 s) — illustration 27 — Hélène entre dans la salle du conseil, les directeurs se lèvent
+### Plan 32 — 4:45 (4.8 s) — illustration 27 — Hélène entre dans la salle du conseil, les directeurs se lèvent
 
 - **HÉLÈNE** (dialogue) : Asseyez-vous. Nous n’avons pas de temps à perdre.  `E01-051`
 
-### Plan 33 — 4:52 (11.3 s) — illustration 09
+### Plan 33 — 4:49 (9.7 s) — illustration 09
 
 - **HÉLÈNE** (dialogue, en colère) : Nos concurrents livrent en trois semaines. Nous, en dix-huit mois.  `E01-052`
 - **HÉLÈNE** (dialogue) : Ça doit changer.  `E01-053`
 
-### Plan 34 — 5:04 (8.4 s) — illustration 08
+### Plan 34 — 4:59 (7.3 s) — illustration 08
 
 - **DIRECTEUR FINANCIER** (dialogue) : Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.  `E01-054`
 
-### Plan 35 — 5:12 (8.6 s) — illustration 32 — Hélène, la main sous le menton, pèse deux options
+### Plan 35 — 5:06 (7.0 s) — illustration 32 — Hélène, la main sous le menton, pèse deux options
 
 - **HÉLÈNE** (dialogue) : J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?  `E01-055`
 
-### Plan 36 — 5:20 (15.8 s) — illustration 10
+### Plan 36 — 5:13 (14.3 s) — illustration 10
 
 - **REN** (dialogue) : Commençons petit : une seule équipe pilote, en Scrum.  `E01-056`
 - **REN** (dialogue) : Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.  `E01-057`
 
-### Plan 37 — 5:36 (7.4 s) — illustration 08
+### Plan 37 — 5:28 (6.8 s) — illustration 08
 
 - **DIRECTEUR** (dialogue, sceptique, moqueur) : Une seule équipe ? Pour un groupe de douze mille personnes ?  `E01-058`
 
-### Plan 38 — 5:44 (16.3 s) — illustration 11
+### Plan 38 — 5:34 (21.1 s) — illustration 11
 
 - **GÉRARD** (dialogue) : Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance.  `E01-059`
 - **GÉRARD** (dialogue) : Je propose de piloter personnellement le Release Train.  `E01-060`
 
-### Plan 39 — 6:00 (7.9 s) — illustration 11b
+### Plan 39 — 5:56 (9.5 s) — illustration 11b
 
 - **GÉRARD** (voix off) : Quatre niveaux. Six comités de validation. Tout est sous contrôle.  `E01-061`
 
-### Plan 40 — 6:08 (7.9 s) — illustration 28 — Les directeurs hochent la tête, rassurés
+### Plan 40 — 6:05 (6.9 s) — illustration 28 — Les directeurs hochent la tête, rassurés
 
 - **DIRECTEUR** (dialogue) : Voilà qui est rassurant.  `E01-062`
 - **DIRECTRICE** (dialogue) : Enfin du sérieux.  `E01-063`
 
-### Plan 41 — 6:16 (13.7 s) — illustration 06b
+### Plan 41 — 6:12 (13.7 s) — illustration 06b
 
 - **REN** (pensée) : Ce n’est pas de l’agilité… c’est du contrôle.  `E01-064`
 
-### Plan 42 — 6:30 (10.2 s) — illustration 10
+### Plan 42 — 6:26 (10.2 s) — illustration 10
 
 - **REN** (dialogue) : Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.  `E01-065`
 
-### Plan 43 — 6:40 (9.0 s) — illustration 31 — Les yeux de Gérard, glacials
+### Plan 43 — 6:36 (9.0 s) — illustration 31 — Les yeux de Gérard, glacials
 
 - **GÉRARD** (dialogue) : Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.  `E01-066`
 
-### Plan 44 — 6:49 (6.9 s) — illustration 32 — Hélène, pensive
+### Plan 44 — 6:45 (6.9 s) — illustration 32 — Hélène, pensive
 
 - **HÉLÈNE** (pensée) : Deux visions. Et je n’ai pas le droit de me tromper.  `E01-067`
 
-### Plan 45 — 6:56 (10.9 s) — illustration 12
+### Plan 45 — 6:52 (10.9 s) — illustration 12
 
 - **HÉLÈNE** (dialogue) : Trois mois. Un pilote Scrum contre l’Agile Release Train.  `E01-068`
 - **HÉLÈNE** (dialogue) : Les résultats décideront.  `E01-069`
 
-### Plan 46 — 7:06 (7.0 s) — écran VS (13a / 13b)
+### Plan 46 — 7:03 (7.0 s) — écran VS (13a / 13b)
 
 
-### Plan 47 — 7:13 (5.6 s) — illustration 32 — Hélène s’adresse à Ren, seule
+### Plan 47 — 7:10 (5.6 s) — illustration 32 — Hélène s’adresse à Ren, seule
 
 - **HÉLÈNE** (dialogue) : Monsieur Takeda… ne me décevez pas.  `E01-070`
 
-### Plan 48 — 7:19 (13.0 s) — illustration 14
+### Plan 48 — 7:15 (13.0 s) — illustration 14
 
 - **GÉRARD** (dialogue, sans le regarder) : Trois mois, c’est long.  `E01-071`
 - **GÉRARD** (dialogue) : Il peut se passer… beaucoup de choses.  `E01-072`
 
-### Plan 49 — 7:32 (15.6 s) — illustration 33 — Ren sur le toit au coucher du soleil, le vent dans la veste
+### Plan 49 — 7:28 (15.6 s) — illustration 33 — Ren sur le toit au coucher du soleil, le vent dans la veste
 
 - **REN** (pensée) : Trois mois pour prouver qu’on peut travailler autrement.  `E01-073`
 - **REN** (pensée) : Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.  `E01-074`
 
-### Plan 50 — 7:48 (11.2 s) — illustration 34 — Gérard au téléphone dans son bureau sombre, la nuit
+### Plan 50 — 7:44 (11.2 s) — illustration 34 — Gérard au téléphone dans son bureau sombre, la nuit
 
 - **GÉRARD** (dialogue) : C’est moi. Il a trois mois.  `E01-075`
 - **GÉRARD** (dialogue, menaçant, calme) : …Non. Il ne les tiendra pas. Je m’en occupe personnellement.  `E01-076`
 
-### Plan 51 — 7:59 (8.4 s) — illustration 35 — Jo dans la salle des serveurs, devant les caméras de surveillance
+### Plan 51 — 7:55 (8.4 s) — illustration 35 — Jo dans la salle des serveurs, devant les caméras de surveillance
 
 - **JO** (dialogue, amusé) : Tiens, tiens… Un nouveau.  `E01-077`
 - **JO** (dialogue) : Ça va être intéressant.  `E01-078`
 
-### Plan 52 — 8:07 (13.0 s) — illustration 15
+### Plan 52 — 8:03 (13.0 s) — illustration 15
 

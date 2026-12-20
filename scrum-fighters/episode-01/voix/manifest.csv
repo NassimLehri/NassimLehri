@@ -33,3 +33,27 @@ E01-034.wav,E01-034,31,SOFIA,Zephyr,gemini-3.1-flash-tts-preview,2.040,2040,9796
 E01-035.wav,E01-035,32,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,3.800,3800,182444,,Et quand Gérard ajoutera ses urgences ?
 E01-037.wav,E01-037,33,REN,Orus,gemini-3.1-flash-tts-preview,2.520,2520,121004,,"Qu’est-ce qui vous bloque, aujourd’hui ?"
 E01-038.wav,E01-038,34,MARCO,Rasalgethi,gemini-3.1-flash-tts-preview,3.240,3240,155564,,Rien. Comme d’habitude.
+E01-039.wav,E01-039,35,REN,Orus,gemini-2.5-flash-preview-tts,5.371,5370,257850,"calme, déterminé",Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.
+E01-041.wav,E01-041,36,REN,Orus,gemini-2.5-flash-preview-tts,5.051,5050,242490,"pensée intérieure, voix intime, proche du micro",Petit. Visible. Concret.
+E01-042.wav,E01-042,37,YUKI,Leda,gemini-2.5-flash-preview-tts,2.531,2530,121530,"pensée intérieure, voix intime, proche du micro",Il… m’a demandé mon avis ?
+E01-043.wav,E01-043,38,GÉRARD,Algenib,gemini-2.5-flash-preview-tts,5.411,5410,259770,"méprisant, à lui-même",Un Scrum Master… Hélène s’amuse avec des gadgets.
+E01-044.wav,E01-044,39,GÉRARD,Algenib,gemini-2.5-flash-preview-tts,8.491,8490,407610,faussement aimable,"Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029."
+E01-045.wav,E01-045,40,GÉRARD,Algenib,gemini-2.5-flash-preview-tts,5.731,5730,275130,,Vous comprendrez qu’il serait… dommage de le perturber.
+E01-046.wav,E01-046,41,REN,Orus,gemini-2.5-flash-preview-tts,2.331,2330,111930,"pensée intérieure, voix intime, proche du micro",Il serre beaucoup trop fort.
+E01-047.wav,E01-047,42,GÉRARD,Algenib,gemini-2.5-flash-preview-tts,6.251,6250,300090,,"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure."
+E01-048.wav,E01-048,43,REN,Orus,gemini-2.5-flash-preview-tts,6.211,6210,298170,,"Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard."
+E01-049.wav,E01-049,44,GÉRARD,Algenib,gemini-2.5-flash-preview-tts,4.891,4890,234810,"froid, souriant","Nous verrons combien de temps vous tiendrez, Monsieur Takeda."
+E01-051.wav,E01-051,45,HÉLÈNE,Kore,gemini-2.5-flash-preview-tts,2.851,2850,136890,,Asseyez-vous. Nous n’avons pas de temps à perdre.
+E01-052.wav,E01-052,46,HÉLÈNE,Kore,gemini-3.1-flash-tts-preview,5.000,5000,240044,en colère,"Nos concurrents livrent en trois semaines. Nous, en dix-huit mois."
+E01-053.wav,E01-053,47,HÉLÈNE,Kore,gemini-3.1-flash-tts-preview,1.760,1760,84524,,Ça doit changer.
+E01-054.wav,E01-054,48,DIRECTEUR FINANCIER,Sadachbia,gemini-3.1-flash-tts-preview,5.360,5360,257324,,Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.
+E01-055.wav,E01-055,49,HÉLÈNE,Kore,gemini-3.1-flash-tts-preview,5.120,5120,245804,,J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?
+E01-056.wav,E01-056,50,REN,Orus,gemini-3.1-flash-tts-preview,5.240,5240,251564,,"Commençons petit : une seule équipe pilote, en Scrum."
+E01-057.wav,E01-057,51,REN,Orus,gemini-3.1-flash-tts-preview,6.560,6560,314924,,Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.
+E01-058.wav,E01-058,52,DIRECTEUR,Zubenelgenubi,gemini-3.1-flash-tts-preview,4.880,4880,234284,"sceptique, moqueur",Une seule équipe ? Pour un groupe de douze mille personnes ?
+E01-059.wav,E01-059,53,GÉRARD,Algenib,gemini-3.1-flash-tts-preview,12.600,12600,604844,,"Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance."
+E01-060.wav,E01-060,54,GÉRARD,Algenib,gemini-3.1-flash-tts-preview,5.560,5560,266924,,Je propose de piloter personnellement le Release Train.
+E01-061.wav,E01-061,55,GÉRARD,Algenib,gemini-3.1-flash-tts-preview,7.640,7640,366764,"voix off, narrée, posée",Quatre niveaux. Six comités de validation. Tout est sous contrôle.
+E01-062.wav,E01-062,56,DIRECTEUR,Zubenelgenubi,gemini-3.1-flash-tts-preview,2.040,2040,97964,,Voilà qui est rassurant.
+E01-063.wav,E01-063,57,DIRECTRICE,Vindemiatrix,gemini-3.1-flash-tts-preview,2.400,2400,115244,,Enfin du sérieux.
+E01-064.wav,E01-064,58,REN,Orus,gemini-3.1-flash-tts-preview,4.480,4480,215084,"pensée intérieure, voix intime, proche du micro",Ce n’est pas de l’agilité… c’est du contrôle.

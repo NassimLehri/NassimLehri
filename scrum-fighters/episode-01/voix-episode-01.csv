@@ -34,40 +34,40 @@ E01-035;3:09;20;MARCO;dialogue;"Et quand Gérard ajoutera ses urgences ?";
 E01-037;3:17;21;REN;dialogue;"Qu’est-ce qui vous bloque, aujourd’hui ?";
 E01-038;3:20;21;MARCO;dialogue;"Rien. Comme d’habitude.";
 E01-039;3:25;22;REN;dialogue;"Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.";calme, déterminé
-E01-041;3:36;23;REN;pensée;"Petit. Visible. Concret.";
-E01-042;3:41;24;YUKI;pensée;"Il… m’a demandé mon avis ?";
+E01-041;3:35;23;REN;pensée;"Petit. Visible. Concret.";
+E01-042;3:42;24;YUKI;pensée;"Il… m’a demandé mon avis ?";
 E01-043;3:46;25;GÉRARD;dialogue;"Un Scrum Master… Hélène s’amuse avec des gadgets.";méprisant, à lui-même
-E01-044;3:54;26;GÉRARD;dialogue;"Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029.";faussement aimable
-E01-045;4:02;26;GÉRARD;dialogue;"Vous comprendrez qu’il serait… dommage de le perturber.";
-E01-046;4:10;27;REN;pensée;"Il serre beaucoup trop fort.";
-E01-047;4:15;28;GÉRARD;dialogue;"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.";
-E01-048;4:24;29;REN;dialogue;"Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard.";
+E01-044;3:55;26;GÉRARD;dialogue;"Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029.";faussement aimable
+E01-045;4:04;26;GÉRARD;dialogue;"Vous comprendrez qu’il serait… dommage de le perturber.";
+E01-046;4:13;27;REN;pensée;"Il serre beaucoup trop fort.";
+E01-047;4:17;28;GÉRARD;dialogue;"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.";
+E01-048;4:25;29;REN;dialogue;"Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard.";
 E01-049;4:33;30;GÉRARD;dialogue;"Nous verrons combien de temps vous tiendrez, Monsieur Takeda.";froid, souriant
-E01-051;4:46;32;HÉLÈNE;dialogue;"Asseyez-vous. Nous n’avons pas de temps à perdre.";
-E01-052;4:53;33;HÉLÈNE;dialogue;"Nos concurrents livrent en trois semaines. Nous, en dix-huit mois.";en colère
-E01-053;5:00;33;HÉLÈNE;dialogue;"Ça doit changer.";
-E01-054;5:04;34;DIRECTEUR FINANCIER;dialogue;"Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.";
-E01-055;5:12;35;HÉLÈNE;dialogue;"J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?";
-E01-056;5:21;36;REN;dialogue;"Commençons petit : une seule équipe pilote, en Scrum.";
-E01-057;5:27;36;REN;dialogue;"Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.";
-E01-058;5:37;37;DIRECTEUR;dialogue;"Une seule équipe ? Pour un groupe de douze mille personnes ?";sceptique, moqueur
-E01-059;5:45;38;GÉRARD;dialogue;"Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance.";
-E01-060;5:53;38;GÉRARD;dialogue;"Je propose de piloter personnellement le Release Train.";
-E01-061;6:01;39;GÉRARD;voix off;"Quatre niveaux. Six comités de validation. Tout est sous contrôle.";
-E01-062;6:08;40;DIRECTEUR;dialogue;"Voilà qui est rassurant.";
-E01-063;6:12;40;DIRECTRICE;dialogue;"Enfin du sérieux.";
-E01-064;6:24;41;REN;pensée;"Ce n’est pas de l’agilité… c’est du contrôle.";
-E01-065;6:30;42;REN;dialogue;"Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.";
-E01-066;6:40;43;GÉRARD;dialogue;"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.";
-E01-067;6:49;44;HÉLÈNE;pensée;"Deux visions. Et je n’ai pas le droit de me tromper.";
-E01-068;6:56;45;HÉLÈNE;dialogue;"Trois mois. Un pilote Scrum contre l’Agile Release Train.";
-E01-069;7:02;45;HÉLÈNE;dialogue;"Les résultats décideront.";
-E01-070;7:14;47;HÉLÈNE;dialogue;"Monsieur Takeda… ne me décevez pas.";
-E01-071;7:20;48;GÉRARD;dialogue;"Trois mois, c’est long.";sans le regarder
-E01-072;7:24;48;GÉRARD;dialogue;"Il peut se passer… beaucoup de choses.";
-E01-073;7:32;49;REN;pensée;"Trois mois pour prouver qu’on peut travailler autrement.";
-E01-074;7:38;49;REN;pensée;"Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.";
-E01-075;7:48;50;GÉRARD;dialogue;"C’est moi. Il a trois mois.";
-E01-076;7:52;50;GÉRARD;dialogue;"…Non. Il ne les tiendra pas. Je m’en occupe personnellement.";menaçant, calme
-E01-077;7:59;51;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
-E01-078;8:03;51;JO;dialogue;"Ça va être intéressant.";
+E01-051;4:45;32;HÉLÈNE;dialogue;"Asseyez-vous. Nous n’avons pas de temps à perdre.";
+E01-052;4:50;33;HÉLÈNE;dialogue;"Nos concurrents livrent en trois semaines. Nous, en dix-huit mois.";en colère
+E01-053;4:56;33;HÉLÈNE;dialogue;"Ça doit changer.";
+E01-054;5:00;34;DIRECTEUR FINANCIER;dialogue;"Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.";
+E01-055;5:07;35;HÉLÈNE;dialogue;"J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?";
+E01-056;5:14;36;REN;dialogue;"Commençons petit : une seule équipe pilote, en Scrum.";
+E01-057;5:20;36;REN;dialogue;"Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.";
+E01-058;5:28;37;DIRECTEUR;dialogue;"Une seule équipe ? Pour un groupe de douze mille personnes ?";sceptique, moqueur
+E01-059;5:35;38;GÉRARD;dialogue;"Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance.";
+E01-060;5:49;38;GÉRARD;dialogue;"Je propose de piloter personnellement le Release Train.";
+E01-061;5:56;39;GÉRARD;voix off;"Quatre niveaux. Six comités de validation. Tout est sous contrôle.";
+E01-062;6:06;40;DIRECTEUR;dialogue;"Voilà qui est rassurant.";
+E01-063;6:08;40;DIRECTRICE;dialogue;"Enfin du sérieux.";
+E01-064;6:20;41;REN;pensée;"Ce n’est pas de l’agilité… c’est du contrôle.";
+E01-065;6:26;42;REN;dialogue;"Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.";
+E01-066;6:36;43;GÉRARD;dialogue;"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.";
+E01-067;6:45;44;HÉLÈNE;pensée;"Deux visions. Et je n’ai pas le droit de me tromper.";
+E01-068;6:52;45;HÉLÈNE;dialogue;"Trois mois. Un pilote Scrum contre l’Agile Release Train.";
+E01-069;6:58;45;HÉLÈNE;dialogue;"Les résultats décideront.";
+E01-070;7:10;47;HÉLÈNE;dialogue;"Monsieur Takeda… ne me décevez pas.";
+E01-071;7:16;48;GÉRARD;dialogue;"Trois mois, c’est long.";sans le regarder
+E01-072;7:20;48;GÉRARD;dialogue;"Il peut se passer… beaucoup de choses.";
+E01-073;7:29;49;REN;pensée;"Trois mois pour prouver qu’on peut travailler autrement.";
+E01-074;7:35;49;REN;pensée;"Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.";
+E01-075;7:44;50;GÉRARD;dialogue;"C’est moi. Il a trois mois.";
+E01-076;7:48;50;GÉRARD;dialogue;"…Non. Il ne les tiendra pas. Je m’en occupe personnellement.";menaçant, calme
+E01-077;7:55;51;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
+E01-078;7:59;51;JO;dialogue;"Ça va être intéressant.";
