@@ -1,0 +1,65 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E03-001;0:03;1;GÉRARD;voix off;"On ne casse pas un homme en un jour.";calme, presque tendre
+E03-002;0:07;1;GÉRARD;voix off;"On lui retire ses nuits. Une par une.";
+E03-004;0:31;4;REN;pensée;"Deux minutes. Il a posé la réunion hier à 22h. Deux minutes.";
+E03-005;0:39;5;REN;pensée;"Il va venir. Il a forcément une raison.";
+E03-006;0:43;5;REN;pensée;"…Il a forcément une raison.";
+E03-007;0:48;6;GÉRARD;dialogue;"Ah, Ren ! Toujours le premier. J’admire.";jovial, pas pressé
+E03-008;0:53;6;GÉRARD;dialogue;"Petit imprévu, on décale à demain. Même heure. Ça ne vous dérange pas, j’espère ?";
+E03-009;1:01;6;REN;dialogue;"…Non. Bien sûr.";
+E03-012;1:17;8;GÉRARD;dialogue;"À partir d’aujourd’hui, Ren, vous m’envoyez votre emploi du temps. Heure par heure.";fort, pour que tout l’étage entende
+E03-013;1:24;8;GÉRARD;dialogue;"Pour la transparence. Vous aimez la transparence, non ? C’est agile, la transparence.";
+E03-014;1:32;8;REN;dialogue;"Personne d’autre ne fait de reporting horaire.";
+E03-015;1:37;8;GÉRARD;dialogue;"Personne d’autre n’a besoin d’être surveillé.";
+E03-016;1:44;9;COLLÈGUE;chuchotement;"Heure par heure… sérieux ?";
+E03-017;1:48;9;COLLÈGUE;chuchotement;"S’il le surveille, c’est qu’il y a une raison.";
+E03-018;1:54;10;REN;pensée;"Ne réagis pas. C’est exactement ce qu’il veut.";
+E03-020;2:06;12;GARDIEN;dialogue;"Un souci informatique, monsieur. Votre badge a été désactivé. Ça arrive.";indifférent
+E03-021;2:13;12;REN;pensée;"Désactivé. Le jour du point d’avancement avec la direction. Comme par hasard.";
+E03-022;2:24;13;REN;pensée;"Toutes les équipes… Pour demain neuf heures.";
+E03-023;2:29;13;REN;pensée;"Ça prend une semaine, ce travail.";
+E03-025;2:40;14;REN;pensée;"Encore une slide. Juste une. Et après, je dors une heure.";
+E03-027;2:50;15;REN;dialogue;"Voici la roadmap revue, équipe par équipe, avec les dépendances, comme demandé cette nuit.";voix enrouée, il tient bon
+E03-028;3:00;16;GÉRARD;dialogue;"Comme demandé ? Mais… je ne vous ai jamais demandé ça, Ren.";surpris, désolé, parfait
+E03-029;3:06;16;GÉRARD;dialogue;"Vous avez l’air fatigué. Vous dormez bien, en ce moment ?";
+E03-030;3:14;17;DIRECTEUR;chuchotement;"Il a inventé la demande ?";
+E03-031;3:18;17;DIRECTEUR FINANCIER;chuchotement;"Il n’a pas l’air bien…";
+E03-032;3:24;18;REN;pensée;"Il était là. 23h47. Je l’ai lu dix fois.";
+E03-033;3:29;18;REN;pensée;"…Est-ce que je suis en train de devenir fou ?";
+E03-034;3:35;19;NARRATEUR;narrateur;"L’usure ne fait pas de bruit.";
+E03-036;3:45;20;COLLÈGUE;chuchotement;"On va manger ? …Non, pas lui.";
+E03-039;4:03;22;REN;pensée;"Tiens bon. Encore un sprint. Après, ils verront les résultats.";
+E03-041;4:15;23;GÉRARD;dialogue;"Release Train Engineer, Marco. Un vrai titre. Une vraie prime.";chaleureux, la main sur son épaule
+E03-042;4:21;23;GÉRARD;dialogue;"En échange… pas de zèle sur les tests du pilote. Rien d’illégal. Juste… pas de zèle.";
+E03-043;4:30;24;MARCO;pensée;"Des années que je teste des logiciels que personne ne regarde.";
+E03-044;4:36;24;MARCO;pensée;"Pour une fois, quelqu’un me remarque. Pourquoi ça a ce goût-là ?";
+E03-045;4:46;25;MARCO;pensée;"Juste celui-là. Et celui-là. Ça ne change rien.";
+E03-047;4:55;26;SOFIA;dialogue;"Une story sur sept. Les tests n’ont jamais été faits.";amère
+E03-048;5:01;26;REN;dialogue;"Marco, qu’est-ce qui s’est passé ?";
+E03-049;5:05;26;MARCO;dialogue;"Manque de temps.";sans le regarder
+E03-051;5:19;28;HÉLÈNE;dialogue;"Une story sur sept, Ren.";
+E03-052;5:23;28;HÉLÈNE;dialogue;"Et on me rapporte certaines choses. Des réunions manquées. Des demandes inventées. Une équipe qui s’inquiète.";
+E03-053;5:33;29;REN;dialogue;"Ces choses… elles viennent de qui ?";mâchoire serrée, il se retient
+E03-054;5:38;30;HÉLÈNE;dialogue;"Peu importe d’où elles viennent.";froide
+E03-055;5:43;30;HÉLÈNE;dialogue;"Je vous ai donné trois mois. Il en reste deux. Les résultats parleront.";
+E03-056;5:51;31;YUKI;dialogue;"Tiens. Tu as dormi combien d’heures, cette nuit ?";inquiète, douce
+E03-057;5:56;31;REN;dialogue;"Assez.";
+E03-058;5:59;31;YUKI;dialogue;"Ren. Combien ?";
+E03-059;6:03;32;REN;dialogue;"Ça va, Yuki. Vraiment. Je gère.";sourire forcé
+E03-060;6:07;32;YUKI;pensée;"Tu mens tellement mal, Ren.";
+E03-062;6:17;33;REN;pensée;"Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »";
+E03-063;6:25;33;REN;pensée;"Je les ai laissés tomber. Tous.";
+E03-064;6:30;34;JO;voix off;"Il pleut, Scrum Master. Même les héros rentrent quand il pleut.";calme, amusé
+E03-065;6:36;34;REN;dialogue;"Qui… qui êtes-vous ?";
+E03-066;6:40;34;JO;voix off;"Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.";
+E03-067;6:47;35;JO;voix off;"Ton message de 23h47 ? Effacé de ta boîte.";
+E03-068;6:52;35;JO;voix off;"Pas de mes serveurs.";
+E03-069;6:57;36;REN;dialogue;"Alors je ne suis pas fou.";souffle coupé
+E03-070;7:00;36;JO;voix off;"Non. Tu es fatigué. Ce n’est pas pareil.";
+E03-071;7:05;36;JO;voix off;"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.";
+E03-073;7:20;38;REN;voix off;"Yuki ! Attends !";il arrive en courant, trop tard
+E03-074;7:23;38;YUKI;chuchotement;"Il a dit que j’étais « trop proche du Scrum Master ».";la voix qui tremble
+E03-075;7:29;38;YUKI;chuchotement;"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.";
+E03-076;7:37;39;GÉRARD;pensée;"Isoler, ce sera pour la semaine prochaine.";
+E03-077;7:42;39;GÉRARD;pensée;"Mais on peut prendre un peu d’avance.";
+E03-078;8:04;42;REN;pensée;"La moitié. Il m’en reste la moitié.";
