@@ -39,11 +39,11 @@ window.SHOTS = [
     { k: 'think', who: 'YUKI', text: 'Pour la première fois… j’ai envie de venir au travail.' }] },
 
   // ---------------- ACTE 2 : LES RUMEURS ----------------
-  { img: '07', desc: 'Gérard traverse l’open space en serrant des mains', cam: 'panR', mood: 'villain', min: 7, lines: [
+  { img: '07', desc: 'Gérard traverse l’open space en serrant des mains (cadré au-dessus des mains)', cam: { z0: 1.75, x0: .3, y0: .28, z1: 1.75, x1: .55, y1: .28 }, mood: 'villain', min: 7, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Pendant ce temps…' },
     { k: 'say', who: 'GÉRARD', text: 'Bonjour Martine ! Comment va votre fils ?', em: 'chaleureux, trop chaleureux' },
     { k: 'say', who: 'GÉRARD', text: 'Toujours le meilleur café de l’étage, Patrick !' }] },
-  { img: '07', desc: 'Même plan, resserré sur le sourire de Gérard', cam: { z0: 1.9, x0: .4, y0: .32, z1: 2.1, x1: .4, y1: .32 }, mood: 'villain', lines: [
+  { img: '07', desc: 'Même plan, resserré sur le sourire de Gérard', cam: { z0: 2.25, x0: .41, y0: .36, z1: 2.35, x1: .41, y1: .36 }, mood: 'villain', lines: [
     { k: 'think', who: 'GÉRARD', text: 'Un sourire, une main sur l’épaule… et ils vous donnent leur confiance.' }] },
   { img: '08', desc: 'Machine à café : Gérard chuchote à trois employés', cam: 'push', mood: 'tension', lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Rumeur n°1.' },
