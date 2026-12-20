@@ -1,8 +1,8 @@
 // SCRUM FIGHTERS — moteur de montage « motion comic » à partir d'illustrations.
 // Lit window.SHOTS (shots.js) et window.IMAGES / window.CUTS (images/manifest.js).
 'use strict';
-const W = 1280, H = 720;
-const cv = document.getElementById('c'), c = cv.getContext('2d');
+const W = 1280, H = 720;  // coordonnées logiques ; la toile peut être plus grande (?hd → 1920×1080)
+const cv = document.getElementById('c'), c = cv.getContext('2d'), S = cv.width / W;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
 const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
@@ -214,7 +214,7 @@ function drawShot(sh, T) {
 
 function shakeAt(T) { let dx = 0, dy = 0; for (const [t, a, d] of SHAKES) if (T >= t && T < t + d) { const k = a * (1 - (T - t) / d); dx += (rnd(T * 91.7) - .5) * 2 * k; dy += (rnd(T * 53.3 + 7) - .5) * 2 * k; } return [dx, dy]; }
 function render(T) {
-  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.filter = 'none'; c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
+  c.setTransform(S, 0, 0, S, 0, 0); c.globalAlpha = 1; c.imageSmoothingQuality = 'high'; c.filter = 'none'; c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
   const sh = SCHED.find(s => T >= s.t0 && T < s.t0 + s.dur) || SCHED[SCHED.length - 1];
   const [dx, dy] = shakeAt(T); c.save(); c.translate(dx, dy); c.scale(1.02, 1.02); c.translate(-W * .01, -H * .01); drawShot(sh, T); c.restore();
   for (const [t, d, k] of FLASHES) if (T >= t && T < t + d) { c.fillStyle = `rgba(255,255,255,${k * (1 - (T - t) / d)})`; c.fillRect(0, 0, W, H); }

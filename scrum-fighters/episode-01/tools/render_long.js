@@ -1,6 +1,7 @@
 // Rendu de la version longue.
 // node render_long.js <dossier_episode> <sortie.mp4>            → vidéo complète + script + liste des voix
 // node render_long.js <dossier_episode> --snap <dossier> t1 t2…  → images de contrôle
+// node render_long.js <dossier_episode> <sortie.mp4> --hd       → version YouTube 1080p (≈ 10 Mbit/s, ne pas commiter)
 // node render_long.js <dossier_episode> --audio                   → bande-son seule (audio-long.wav + .m4a)
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
@@ -42,17 +43,18 @@ function writeScript(dir, sched, dur) {
   const dir = path.resolve(process.argv[2]);
   execFileSync('python3', [path.join(dir, 'tools', 'prepare_images.py'), dir], { stdio: 'inherit' });
   console.log('voix :', writeVoices(dir));
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+  const HD = process.argv.includes('--hd'), [VW, VH] = HD ? [1920, 1080] : [1280, 720];
+  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: VW, height: VH } });
   p.on('pageerror', e => { console.error('ERR', e.message); process.exit(1); });
   const srv = await serve(dir);
-  await p.goto(`http://127.0.0.1:${srv.address().port}/montage.html?export`);
+  await p.goto(`http://127.0.0.1:${srv.address().port}/montage.html?export${HD ? '&hd' : ''}`);
   await p.evaluate(() => window.READY);
   const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, voices: VOICE_CUES, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, lines: s.lines })) }));
   console.log('durée :', fmt(info.dur), '—', info.sched.length, 'plans');
 
   if (process.argv[3] === '--snap') {
     const out = process.argv[4]; fs.mkdirSync(out, { recursive: true });
-    for (const t of process.argv.slice(5)) {
+    for (const t of process.argv.slice(5).filter(x => x !== '--hd')) {
       const d = await p.evaluate(t => { render(+t); return document.getElementById('c').toDataURL('image/jpeg', .85); }, t);
       fs.writeFileSync(path.join(out, `s_${t}.jpg`), Buffer.from(d.split(',')[1], 'base64'));
     }
@@ -67,7 +69,8 @@ function writeScript(dir, sched, dur) {
   if (process.argv[3] === '--audio') { await b.close(); srv.close(); return; }
   const outFile = path.resolve(process.argv[3]), fps = 24;
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-i', wav,
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
+    ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '10M', '-maxrate', '12M', '-bufsize', '20M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
+      : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k']), '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
   const total = Math.round(info.dur * fps);
   for (let i = 0; i < total; i++) {
     const d = await p.evaluate(t => { render(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, i / fps);
