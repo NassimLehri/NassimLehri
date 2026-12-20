@@ -752,5 +752,44 @@
     "durationSeconds": 4.48,
     "durationMs": 4480,
     "sizeBytes": 215084
+  },
+  {
+    "id": "E01-065",
+    "order": 59,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.",
+    "filename": "E01-065.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.971,
+    "durationMs": 6970,
+    "sizeBytes": 334650
+  },
+  {
+    "id": "E01-066",
+    "order": 60,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "",
+    "text": "Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.",
+    "filename": "E01-066.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.211,
+    "durationMs": 6210,
+    "sizeBytes": 298170
+  },
+  {
+    "id": "E01-067",
+    "order": 61,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Deux visions. Et je n’ai pas le droit de me tromper.",
+    "filename": "E01-067.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.131,
+    "durationMs": 4130,
+    "sizeBytes": 198330
   }
 ]

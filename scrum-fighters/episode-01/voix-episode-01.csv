@@ -58,16 +58,16 @@ E01-062;6:06;40;DIRECTEUR;dialogue;"Voilà qui est rassurant.";
 E01-063;6:08;40;DIRECTRICE;dialogue;"Enfin du sérieux.";
 E01-064;6:20;41;REN;pensée;"Ce n’est pas de l’agilité… c’est du contrôle.";
 E01-065;6:26;42;REN;dialogue;"Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.";
-E01-066;6:36;43;GÉRARD;dialogue;"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.";
-E01-067;6:45;44;HÉLÈNE;pensée;"Deux visions. Et je n’ai pas le droit de me tromper.";
-E01-068;6:52;45;HÉLÈNE;dialogue;"Trois mois. Un pilote Scrum contre l’Agile Release Train.";
-E01-069;6:58;45;HÉLÈNE;dialogue;"Les résultats décideront.";
-E01-070;7:10;47;HÉLÈNE;dialogue;"Monsieur Takeda… ne me décevez pas.";
-E01-071;7:16;48;GÉRARD;dialogue;"Trois mois, c’est long.";sans le regarder
-E01-072;7:20;48;GÉRARD;dialogue;"Il peut se passer… beaucoup de choses.";
-E01-073;7:29;49;REN;pensée;"Trois mois pour prouver qu’on peut travailler autrement.";
-E01-074;7:35;49;REN;pensée;"Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.";
-E01-075;7:44;50;GÉRARD;dialogue;"C’est moi. Il a trois mois.";
-E01-076;7:48;50;GÉRARD;dialogue;"…Non. Il ne les tiendra pas. Je m’en occupe personnellement.";menaçant, calme
-E01-077;7:55;51;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
-E01-078;7:59;51;JO;dialogue;"Ça va être intéressant.";
+E01-066;6:35;43;GÉRARD;dialogue;"Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.";
+E01-067;6:43;44;HÉLÈNE;pensée;"Deux visions. Et je n’ai pas le droit de me tromper.";
+E01-068;6:49;45;HÉLÈNE;dialogue;"Trois mois. Un pilote Scrum contre l’Agile Release Train.";
+E01-069;6:55;45;HÉLÈNE;dialogue;"Les résultats décideront.";
+E01-070;7:07;47;HÉLÈNE;dialogue;"Monsieur Takeda… ne me décevez pas.";
+E01-071;7:13;48;GÉRARD;dialogue;"Trois mois, c’est long.";sans le regarder
+E01-072;7:17;48;GÉRARD;dialogue;"Il peut se passer… beaucoup de choses.";
+E01-073;7:26;49;REN;pensée;"Trois mois pour prouver qu’on peut travailler autrement.";
+E01-074;7:32;49;REN;pensée;"Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.";
+E01-075;7:41;50;GÉRARD;dialogue;"C’est moi. Il a trois mois.";
+E01-076;7:45;50;GÉRARD;dialogue;"…Non. Il ne les tiendra pas. Je m’en occupe personnellement.";menaçant, calme
+E01-077;7:52;51;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
+E01-078;7:56;51;JO;dialogue;"Ça va être intéressant.";
