@@ -1,0 +1,28 @@
+[
+  {
+    "id": "E02-002",
+    "order": 1,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "sans le regarder",
+    "text": "Trois mois, c’est long. Il peut se passer… beaucoup de choses.",
+    "filename": "E02-002.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 5.6,
+    "durationMs": 5600,
+    "sizeBytes": 268878
+  },
+  {
+    "id": "E02-004",
+    "order": 2,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "",
+    "text": "Hélène veut des résultats. Très bien.",
+    "filename": "E02-004.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.76,
+    "durationMs": 3760,
+    "sizeBytes": 180558
+  }
+]
