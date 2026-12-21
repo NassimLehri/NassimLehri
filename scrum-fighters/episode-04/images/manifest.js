@@ -1,0 +1,2 @@
+window.IMAGES = {"01": "01_Appartement_nuit_ecran.png", "02": "02_Ren_yeux_rouges_repete.png", "03": "03_Ren_endormi_clavier.png", "04": "04_Ren_main_tremble_veste.png", "05": "05_Tour_aube_banniere.png", "06": "06_Auditorium_vide_Gerard_general.png", "07": "07_Gerard_place_Kevin_camera.png", "08": "08_Objectif_camera_REC.png", "09": "09_Ren_ascenseur_message_Yuki.png", "10": "10_Portes_Gerard_attend.png", "R01": "R01_Gratte_ciel_orage.png"};
+window.CUTS = {};
