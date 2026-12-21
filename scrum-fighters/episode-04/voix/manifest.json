@@ -58,5 +58,50 @@
     "sizeBytes": 247758,
     "fidelity": 0.81,
     "heard": "Les chaise en renseiller. Je veux voir toutes les équipes depuis l'Estrade."
+  },
+  {
+    "id": "E04-010",
+    "order": 5,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "",
+    "text": "Et le pupitre bien au centre. Bien en lumière.",
+    "filename": "E04-010.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.04,
+    "durationMs": 4040,
+    "sizeBytes": 193998,
+    "fidelity": 1.0,
+    "heard": "et le pupitre bien au centre, bien en lumière."
+  },
+  {
+    "id": "E04-011",
+    "order": 6,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "",
+    "text": "Kevin, je veux la caméra ici. Cadrée sur le pupitre. Pas sur moi : sur le pupitre.",
+    "filename": "E04-011.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 6.48,
+    "durationMs": 6480,
+    "sizeBytes": 311118,
+    "fidelity": 0.91,
+    "heard": "que vingt. Je veux la caméra ici, cadrée sur le pupitre.  Pas sur moi, sur le pupitre."
+  },
+  {
+    "id": "E04-012",
+    "order": 7,
+    "character": "KEVIN",
+    "voice": "KEVIN.wav",
+    "intention": "hésitant",
+    "text": "Euh… d’accord. C’est pour la vidéo de com ?",
+    "filename": "E04-012.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.88,
+    "durationMs": 2880,
+    "sizeBytes": 138318,
+    "fidelity": 0.84,
+    "heard": "D'accord, c'est pour la vidéo de camp ?"
   }
 ]
