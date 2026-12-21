@@ -21,7 +21,7 @@ window.SHOTS = [
   { img: '05', desc: 'Jo remonte du sous-sol avec trois cafés', cam: 'push', mood: 'comedy', min: 6, lines: [
     { k: 'say', who: 'JO', side: 'r', text: 'Trois cafés. Le quatrième, c’est pour moi. Je l’ai déjà bu.', at: 1.0 }] },
   { img: '06', desc: 'Ren seul devant le tableau blanc, une phrase écrite', cam: 'push', mood: 'hero', min: 9, fx: {
-    rain: .15, board: { t: 1.0, u0: .1, v0: .38, u1: .46, v1: .62, size: 28, text: 'Cette nuit, personne ne se bat seul.' } }, lines: [
+    rain: .15, board: { t: 1.0, u0: .2, v0: .38, u1: .47, v1: .62, size: 28, text: 'Cette nuit, personne ne se bat seul.' } }, lines: [
     { k: 'think', who: 'REN', text: 'La dernière fois, j’ai voulu tout porter seul. J’ai perdu.', at: 3.6 }] },
   { img: '07', desc: 'L’équipe entre, essoufflée', cam: 'pull', mood: 'tension', min: 9, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'On est là. Dis-nous quoi faire.', at: .8, em: 'essoufflée' },

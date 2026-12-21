@@ -1,0 +1,95 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E07-003;0:14;2;YUKI;dialogue;"Gardez la monnaie !";en courant
+E07-004;0:20;3;MARCO;pensée;"Trente ans de carrière. Et je cours encore la nuit pour un gamin.";
+E07-005;0:28;4;SOFIA;pensée;"Trente-huit étages. L’ascenseur est bloqué la nuit. Évidemment.";
+E07-006;0:37;5;JO;dialogue;"Trois cafés. Le quatrième, c’est pour moi. Je l’ai déjà bu.";
+E07-007;0:47;6;REN;pensée;"La dernière fois, j’ai voulu tout porter seul. J’ai perdu.";
+E07-008;0:55;7;SOFIA;dialogue;"On est là. Dis-nous quoi faire.";essoufflée
+E07-009;0:59;7;REN;dialogue;"Non. Pas cette fois.";calme
+E07-010;1:02;7;REN;dialogue;"C’est votre produit. Vous savez mieux que moi par où commencer.";
+E07-011;1:16;9;SOFIA;dialogue;"Huit fonctionnalités. On n’en remet que deux en ligne : la connexion et le paiement.";
+E07-012;1:24;9;SOFIA;dialogue;"Le reste attendra. Les clients veulent juste que ça marche.";
+E07-013;1:34;10;JO;dialogue;"Il a effacé la prod. Pas mes sauvegardes de 22 heures.";sourire de vieux briscard
+E07-014;1:39;10;JO;dialogue;"Douze ans de nuits. Je ne fais confiance à personne.";
+E07-015;1:46;11;MARCO;dialogue;"Je prends les tests. Rien ne repart sans mon feu vert.";
+E07-016;1:52;11;MARCO;pensée;"Pour une fois, personne ne me demande de signer sans regarder.";
+E07-020;2:23;14;YUKI;dialogue;"Ça ne marchera pas. Ça fait trois heures que je tourne en rond.";la voix qui tremble
+E07-021;2:29;14;YUKI;dialogue;"C’est moi qui vais tout faire rater.";
+E07-022;2:35;15;REN;dialogue;"Yuki. Tu n’as pas à trouver seule.";doucement
+E07-023;2:39;15;REN;dialogue;"Explique-moi le bug comme si j’avais cinq ans.";
+E07-024;2:44;15;YUKI;dialogue;"La session… elle cherche l’ancienne base. Celle qui… attends.";
+E07-025;2:51;15;YUKI;dialogue;"Celle qui n’existe plus.";elle comprend
+E07-026;2:56;16;JO;dialogue;"L’ancienne base ? Je connais l’adresse par cœur. Pousse-toi, petite.";
+E07-027;3:03;16;YUKI;dialogue;"C’est « Yuki ». Et c’est mon clavier.";avec un sourire
+E07-028;3:19;18;GÉRARD;chuchotement;"Ils vont lâcher. Ils lâchent toujours.";murmure
+E07-029;3:25;19;MARCO;dialogue;"« Faute grave »… Il a mis les RH en copie.";
+E07-030;3:30;19;SOFIA;dialogue;"Il fait exactement ce qu’il t’a fait. Il nous isole.";
+E07-031;3:40;20;REN;dialogue;"Les messages, c’est mon travail. Le vôtre, c’est le produit.";calme
+E07-034;4:01;22;REN;pensée;"Respire. Ce n’est pas toi qu’il attaque. C’est la peur de perdre le contrôle.";
+E07-036;4:31;26;GÉRARD;dialogue;"Enfin. Vous allez leur dire de rentrer, Takeda ?";au téléphone
+E07-037;4:36;26;REN;dialogue;"Non. Je vous appelle pour vous dire qu’ils ne répondront plus. C’est moi qui réponds pour eux.";parfaitement calme
+E07-038;4:45;26;REN;dialogue;"Et je vous invite à 10 heures. Vous verrez le produit. En direct.";
+E07-039;4:53;27;GÉRARD;dialogue;"Vous n’avez rien à montrer. Il n’y a plus rien.";
+E07-040;4:58;27;REN;voix off;"Justement. Bonne nuit, Gérard.";
+E07-044;5:28;30;MARCO;dialogue;"Là. La ligne 212. Tu compares une date d’hier avec une date de demain.";
+E07-045;5:34;30;YUKI;dialogue;"Oh non… J’ai changé le fuseau horaire à trois heures du matin.";
+E07-046;5:41;30;MARCO;dialogue;"Tout le monde fait ça à trois heures du matin.";
+E07-047;5:48;31;SOFIA;dialogue;"Tout est vert.";
+E07-048;5:51;31;SOFIA;dialogue;"On remet les clients. C’est ma décision.";sans trembler
+E07-049;6:05;33;YUKI;dialogue;"Ils sont tous revenus… Les trois cent douze.";en larmes
+E07-050;6:10;33;MARCO;dialogue;"Tu vois, petite ? Personne n’a rien fait rater.";
+E07-051;6:15;33;JO;dialogue;"Café pour tout le monde ! Le vrai, cette fois !";
+E07-054;6:34;35;REN;pensée;"Ils n’ont plus besoin de moi pour se battre.";
+E07-055;6:39;35;REN;pensée;"C’est exactement ce que je voulais.";
+E07-056;6:45;36;KEVIN;pensée;"Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.";
+E07-057;6:52;36;KEVIN;pensée;"Et moi, j’ai effacé le début de la vidéo.";
+E07-058;6:58;37;KEVIN;dialogue;"Monsieur Takeda… C’est moi qui ai coupé la vidéo du PI Planning. Il me l’a demandé.";voix tremblante
+E07-059;7:06;37;KEVIN;dialogue;"J’ai gardé l’original. Les six minutes. Tout ce qu’il vous a dit avant.";
+E07-060;7:13;37;REN;dialogue;"Tu sais ce que ça peut te coûter, Kevin ?";
+E07-061;7:17;37;KEVIN;dialogue;"Mon stage. Je sais. Mais je ne veux pas devenir comme lui.";
+E07-062;7:25;38;GÉRARD;dialogue;"Mesdames, messieurs. Hier soir, l’équipe pilote a subi un incident majeur.";
+E07-063;7:33;38;GÉRARD;dialogue;"Le produit est perdu. Je recommande la fin de l’expérimentation.";
+E07-064;7:41;39;GÉRARD;dialogue;"Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.";
+E07-066;7:54;40;SOFIA;dialogue;"Désolés pour le retard. On remettait le produit en ligne.";
+E07-068;8:09;41;GÉRARD;dialogue;"Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge.";
+E07-069;8:26;43;REN;dialogue;"Ce n’est pas moi qui vais présenter.";après trois secondes de silence
+E07-070;8:32;44;REN;dialogue;"C’est leur produit. C’est à eux de parler.";
+E07-072;8:43;45;SOFIA;dialogue;"Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même.";
+E07-073;8:50;45;SOFIA;dialogue;"Remis en ligne cette nuit. En sept heures.";
+E07-074;8:57;46;YUKI;dialogue;"J’ai… j’ai corrigé le bug de connexion. Avec Jo.";la voix tremblante
+E07-075;9:02;46;YUKI;dialogue;"Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question.";de plus en plus assurée
+E07-076;9:11;47;HÉLÈNE;pensée;"En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle.";
+E07-077;9:20;48;JO;dialogue;"Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.";dans un costume trop grand
+E07-078;9:28;48;JO;dialogue;"Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là.";
+E07-079;9:34;48;JO;dialogue;"Le « incident majeur », il a un nom d’utilisateur.";
+E07-080;9:41;49;GÉRARD;dialogue;"C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…";la voix serrée
+E07-081;9:50;50;MARCO;dialogue;"Mon badge de Release Train Engineer. Il me l’a offert trois semaines avant le craquage de Ren.";
+E07-082;9:58;50;MARCO;dialogue;"« Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. » Ce sont ses mots.";
+E07-083;10:06;50;MARCO;dialogue;"Je le lui rends.";
+E07-084;10:12;51;KEVIN;dialogue;"C’est la version complète. Celle d’avant le montage. C’est moi qui avais coupé le début.";les mains qui tremblent
+E07-085;10:20;51;GÉRARD;voix off;"…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.";enregistrement, chuchoté
+E07-087;10:37;53;GÉRARD;pensée;"Non. Non, non, non. Pas comme ça. Pas devant eux.";
+E07-088;10:50;55;GÉRARD;dialogue;"ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !";hurlant
+E07-089;10:57;55;GÉRARD;dialogue;"Ces gens-là ne sont RIEN sans un chef !";hurlant
+E07-091;11:18;58;GÉRARD;pensée;"C’est ce que je lui ai fait. Exactement ça.";
+E07-092;11:25;59;REN;dialogue;"Buvez un peu d’eau, Gérard.";doucement, sans triomphe
+E07-093;11:29;59;REN;dialogue;"Ça m’a aidé, la dernière fois.";
+E07-095;11:48;62;HÉLÈNE;dialogue;"Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne.";froide, sans hausser le ton
+E07-096;11:55;62;HÉLÈNE;dialogue;"Vous avez détruit le produit de votre propre entreprise pour gagner une réunion.";
+E07-097;12:03;62;HÉLÈNE;dialogue;"La sécurité vous raccompagnera.";
+E07-099;12:16;64;HÉLÈNE;dialogue;"Monsieur Takeda. Je vous dois des excuses. À vous tous.";sincère
+E07-100;12:22;64;REN;dialogue;"Ne me les faites pas à moi. Ce sont eux qui ont tout fait cette nuit.";
+E07-101;12:29;64;HÉLÈNE;dialogue;"Alors c’est eux qui décideront de la suite. Pas un comité.";
+E07-103;12:46;66;MARCO;dialogue;"C’est vous qui fixez vos objectifs. Moi, je tiens juste les post-its !";
+E07-105;13:01;67;SOFIA;dialogue;"Règle numéro un : un PO dit non. Souvent. Et poliment.";
+E07-106;13:08;68;YUKI;dialogue;"Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines.";un peu nerveuse, mais souriante
+E07-107;13:18;69;JO;dialogue;"C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.";ébloui
+E07-108;13:26;70;KEVIN;pensée;"CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.";
+E07-109;13:40;72;SOFIA;dialogue;"Et maintenant, Ren ? Tu vas partir sauver une autre boîte ?";
+E07-110;13:46;72;REN;dialogue;"Un Scrum Master réussit quand on n’a plus besoin de lui.";
+E07-111;13:52;72;MARCO;dialogue;"Alors t’as raté. On a encore besoin de toi pour les cafés.";
+E07-114;14:09;74;NARRATEUR;narrateur;"SCRUM FIGHTERS — FIN DE LA SAISON 1";
+E07-115;14:14;74;NARRATEUR;narrateur;"Merci d’avoir suivi Ren, Sofia, Marco, Yuki, Jo et Kevin.";
+E07-117;14:36;77;GÉRARD;chuchotement;"Nouvelle entreprise. Nouveau Gantt. Et cette fois… pas de Scrum Master.";sourire froid
+E07-118;14:46;78;???;dialogue;"Bienvenue chez Hegemon, monsieur Bastion.";voix grave, très calme
+E07-119;14:51;78;???;dialogue;"Ici, ce n’est pas vous qui tenez le Gantt.";
