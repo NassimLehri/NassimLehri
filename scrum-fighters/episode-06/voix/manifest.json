@@ -298,5 +298,50 @@
     "sizeBytes": 349518,
     "fidelity": 0.94,
     "heard": "Rennes, pourquoi avez-vous présenté des chiffres de velocité au comité ? Je ne vous ai jamais demandé ça."
+  },
+  {
+    "id": "E06-027",
+    "order": 21,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "il tourne l’écran",
+    "text": "Votre mail de mardi, 14h02 : « Merci d’ajouter vos chiffres de vélocité pour le comité de jeudi. »",
+    "filename": "E06-027.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 6.84,
+    "durationMs": 6840,
+    "sizeBytes": 328398,
+    "fidelity": 0.97,
+    "heard": "votre mail de mardi 14.02.  Merci d'ajouter vos chiffres de velocité pour le comité de jeudi."
+  },
+  {
+    "id": "E06-028",
+    "order": 22,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Je peux le transférer à tout le monde, si c’est utile.",
+    "filename": "E06-028.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.08,
+    "durationMs": 3080,
+    "sizeBytes": 147918,
+    "fidelity": 1.0,
+    "heard": "Je peux le transférer à tout le monde si c'est utile."
+  },
+  {
+    "id": "E06-029",
+    "order": 23,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "assez fort pour tout le monde",
+    "text": "Ah, notre coach du bonheur est de retour ! Pas trop dure, la reprise ?",
+    "filename": "E06-029.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 5.32,
+    "durationMs": 5320,
+    "sizeBytes": 255438,
+    "fidelity": 0.92,
+    "heard": "Ah, notre coach du bonheur est de retour.  Pas trop dur la reprise ?"
   }
 ]
