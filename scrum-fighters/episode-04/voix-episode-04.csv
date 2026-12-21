@@ -1,0 +1,53 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E04-002;0:09;2;REN;chuchotement;"Faits. Seulement des faits.";murmure
+E04-003;0:13;2;REN;chuchotement;"Ne pas réagir. Ne pas réagir…";
+E04-004;0:32;5;REN;pensée;"C’est qui, ce type ?";
+E04-009;1:18;9;GÉRARD;dialogue;"Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.";satisfait, autoritaire
+E04-010;1:26;9;GÉRARD;dialogue;"Et le pupitre bien au centre. Bien en lumière.";
+E04-011;1:32;10;GÉRARD;dialogue;"Kevin, je veux la caméra ici. Cadrée sur le pupitre. Pas sur moi : sur le pupitre.";
+E04-012;1:40;10;KEVIN;dialogue;"Euh… d’accord. C’est pour la vidéo de com ?";hésitant
+E04-013;1:45;10;GÉRARD;dialogue;"On ne sait jamais quels moments forts on va capturer.";sourire
+E04-014;2:01;12;REN;pensée;"Promis.";petit sourire triste
+E04-016;2:11;13;GÉRARD;dialogue;"Ren ! Quelle bonne surprise. Vous avez une mine… épouvantable.";
+E04-017;2:18;13;GÉRARD;dialogue;"Vous êtes sûr d’être en état ?";
+E04-018;2:22;13;REN;dialogue;"Je vais très bien.";
+E04-019;2:25;13;GÉRARD;chuchotement;"Bien sûr.";à mi-voix, en passant
+E04-020;2:34;15;GÉRARD;dialogue;"Bienvenue à tous dans notre Train ! Aujourd’hui, nous planifions ensemble les dix prochaines semaines.";voix de tribun
+E04-021;2:43;15;GÉRARD;dialogue;"Ensemble. Alignés. Vers l’excellence.";
+E04-023;3:05;17;REN;pensée;"C’est une illusion. Tout est déjà décidé.";
+E04-024;3:10;17;REN;pensée;"Ils planifient… ce qu’on leur a ordonné de planifier.";
+E04-025;3:18;18;REN;dialogue;"Excusez-moi. Une question aux équipes.";fort, sans micro
+E04-026;3:28;20;GÉRARD;pensée;"Enfin.";
+E04-027;3:32;21;REN;dialogue;"Qui, ici, a choisi les objectifs que vous venez de planifier ?";
+E04-030;3:53;23;GÉRARD;dialogue;"Merci, Ren. Très bonne question.";sourire bienveillant
+E04-031;3:57;23;GÉRARD;dialogue;"Venez donc nous rejoindre sur l’estrade. Ce sera plus convivial.";
+E04-033;4:13;25;GÉRARD;dialogue;"Puisque vous êtes là, expliquez-nous pourquoi votre pilote n’a livré qu’une seule story ce sprint.";courtoisie appuyée
+E04-034;4:23;26;REN;dialogue;"Parce que quatorze demandes urgentes ont été ajoutées en plein sprint.";calme, il inspire
+E04-035;4:30;26;REN;dialogue;"Et que ma développeuse a été réaffectée sans concertation.";
+E04-036;4:37;27;GÉRARD;dialogue;"Quatorze urgences… La réalité du métier, en somme.";doucement
+E04-037;4:42;27;GÉRARD;dialogue;"Les autres équipes y arrivent, elles.";
+E04-038;4:48;28;REN;dialogue;"Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.";
+E04-039;4:57;29;GÉRARD;dialogue;"Toujours la faute des autres, Ren. N’est-ce pas ?";voix basse au micro
+E04-040;5:03;29;GÉRARD;dialogue;"Comme dans votre ancienne entreprise.";
+E04-041;5:14;31;YUKI;chuchotement;"Ne le laisse pas te provoquer.";souvenir
+E04-042;5:19;32;GÉRARD;chuchotement;"Personne ne vous croit, Ren. Même pas votre équipe.";chuchoté, hors micro
+E04-043;5:25;32;GÉRARD;chuchotement;"Regardez-les.";
+E04-044;5:39;35;GÉRARD;dialogue;"Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.";
+E04-045;6:06;39;REN;voix off;"VOUS SABOTEZ TOUT DEPUIS LE PREMIER JOUR !";la voix qui se brise
+E04-046;6:11;39;REN;voix off;"LES MESSAGES À MINUIT, LES RÉUNIONS FANTÔMES, LES RUMEURS !!!";
+E04-047;6:17;39;REN;voix off;"ET TOUT LE MONDE VOUS LAISSE FAIRE !!!";
+E04-048;6:29;41;REN;pensée;"…Qu’est-ce que j’ai fait ?";à peine audible
+E04-049;6:39;43;GÉRARD;dialogue;"Ren… je pense que vous devriez prendre du repos.";voix douce, au micro
+E04-050;6:44;43;GÉRARD;dialogue;"On s’inquiète tous beaucoup pour vous.";
+E04-052;6:59;45;GÉRARD;dialogue;"Coupez ici. Et ici.";
+E04-054;7:11;46;KEVIN;dialogue;"Monsieur, c’est… c’est pas un peu sorti de son contexte ?";mal à l’aise
+E04-055;7:17;46;GÉRARD;voix off;"Votre stage se termine bien en juin, Kevin ?";sans le regarder
+E04-056;7:22;46;GÉRARD;voix off;"Ce serait dommage de ne pas avoir de lettre de recommandation.";
+E04-057;7:39;48;SOFIA;chuchotement;"…Il manque le début.";murmure
+E04-059;7:50;49;HÉLÈNE;dialogue;"Expliquez-moi ça, Ren.";
+E04-060;7:54;49;REN;dialogue;"Il m’a provoqué. Il y avait tout un contexte, la vidéo est coupée…";
+E04-061;8:00;49;HÉLÈNE;dialogue;"J’ai cent vingt témoins qui vous ont vu hurler sur un collègue en public.";
+E04-062;8:07;49;REN;dialogue;"Et aucun ne vous dira ce qu’il m’a chuchoté.";
+E04-063;8:12;49;HÉLÈNE;dialogue;"Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.";fatiguée
+E04-064;8:22;50;COLLÈGUE;chuchotement;"C’est lui, celui de la vidéo…";
+E04-065;8:25;50;GÉRARD;pensée;"À la vôtre, Scrum Master.";
