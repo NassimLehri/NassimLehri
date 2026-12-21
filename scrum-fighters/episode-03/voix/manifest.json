@@ -373,5 +373,50 @@
     "sizeBytes": 76878,
     "fidelity": 1.0,
     "heard": "Il n'a pas l'air bien."
+  },
+  {
+    "id": "E03-032",
+    "order": 26,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Il était là. 23h47. Je l’ai lu dix fois.",
+    "filename": "E03-032.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 5.76,
+    "durationMs": 5760,
+    "sizeBytes": 276558,
+    "fidelity": 1.0,
+    "heard": "Il était là.  23h47.  Je l'ai lu dix fois."
+  },
+  {
+    "id": "E03-033",
+    "order": 27,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "…Est-ce que je suis en train de devenir fou ?",
+    "filename": "E03-033.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.52,
+    "durationMs": 3520,
+    "sizeBytes": 169038,
+    "fidelity": 1.0,
+    "heard": "Est-ce que je suis en train de devenir fou ?"
+  },
+  {
+    "id": "E03-034",
+    "order": 28,
+    "character": "NARRATEUR",
+    "voice": "NARRATEUR.wav",
+    "intention": "",
+    "text": "L’usure ne fait pas de bruit.",
+    "filename": "E03-034.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.12,
+    "durationMs": 3120,
+    "sizeBytes": 149838,
+    "fidelity": 0.88,
+    "heard": "L'usure ne fait pas de bruit.  L'air."
   }
 ]
