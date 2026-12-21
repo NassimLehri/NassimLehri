@@ -1,6 +1,6 @@
 // SCRUM FIGHTERS — Épisode 3 « L'usure » — découpage plan par plan
 // img : numéro de l'illustration (images/NN_xxx.png). R01, R04, R26 = épisode 1 ; RJO = Jo (ép. 1) ;
-// RYU = Yuki (ép. 2) ; RV1/RV2 = fonds verts de l'ép. 2. Ces reprises remplacent provisoirement les plans 30 à 36.
+// RYU = Yuki (ép. 1) ; RV1/RV2 = fonds verts de l'ép. 2. Ces reprises remplacent provisoirement les plans 30 à 36.
 window.EP_TITLE = 'L’usure';
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE ----------------
@@ -159,7 +159,7 @@ window.SHOTS = [
     darken: .3, labels: [{ t: 1.0, x: .06, y: .14, text: 'NOTE DE SERVICE — EFFET IMMÉDIAT' }, { t: 2.2, x: .06, y: .24, text: 'Yuki (équipe pilote) : réaffectée à la maintenance Paie (bât. B).' }, { t: 3.4, x: .06, y: .34, text: 'Signé : G. Bastion' }],
     sfx: [{ t: 1.0, type: 'fax', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Lundi matin.', at: .2 }] },
-  { img: 'RYU', desc: 'Yuki s’éloigne avec ses affaires (reprise ép. 2, en attendant les plans 32-33)', cam: 'pull', mood: 'drama', min: 7, lines: [
+  { img: 'RYU', desc: 'Yuki à son bureau, une dernière fois (reprise ép. 1, en attendant les plans 32-33)', cam: 'pull', mood: 'drama', min: 7, lines: [
     { k: 'off', who: 'REN', text: 'Yuki ! Attends !', em: 'il arrive en courant, trop tard' },
     { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Il a dit que j’étais « trop proche du Scrum Master ».', em: 'la voix qui tremble' },
     { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.' }] },
