@@ -1,0 +1,173 @@
+"""Bande-son de la version longue : musique par ambiances (moods) + bruitages.
+Usage : python3 audio_long.py timeline.json sortie.wav
+timeline.json = {"duration": s, "moods": [[t0, t1, mood], ...], "events": [{t, type, amp}, ...]}
+"""
+import json, sys, wave
+import numpy as np
+
+SR = 44100
+data = json.load(open(sys.argv[1]))
+DUR = data['duration'] + 1.0
+N = int(SR * DUR)
+rng = np.random.default_rng(11)
+music = np.zeros(N); sfx = np.zeros(N)
+
+
+def ta(d): return np.arange(int(SR * d)) / SR
+def env(n, a=.01, r=.3):
+    e = np.ones(n); na, nr = int(SR * a), int(SR * r)
+    if na: e[:na] = np.linspace(0, 1, na)
+    if 0 < nr < n: e[-nr:] *= np.linspace(1, 0, nr)
+    return e
+def add(buf, t0, sig, g=1.0):
+    i = int(t0 * SR)
+    if i >= N or i < 0: return
+    j = min(N, i + len(sig)); buf[i:j] += sig[:j - i] * g
+def smooth(x, k):
+    k = max(1, int(k)); return np.convolve(x, np.ones(k) / k, mode='same')
+def note(f, d, harm=8, roll=1.0, a=.02, r=.4, vib=0.0):
+    t = ta(d); ph = 2 * np.pi * f * t + (vib * np.sin(2 * np.pi * 5 * t) if vib else 0)
+    return sum(np.sin(n * ph) / n ** roll for n in range(1, harm + 1)) * env(len(t), a, r) / 2
+def pad(fs, d, g=.12):
+    return sum(note(f, d, 5, 1.4, d * .3, d * .4) + note(f * 1.003, d, 5, 1.4, d * .3, d * .4) for f in fs) * g / len(fs)
+def taiko(g=1.0):
+    t = ta(.7); f = 55 + 75 * np.exp(-t * 18)
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 6) + smooth(rng.standard_normal(len(t)), 30) * np.exp(-t * 30) * .8) * g
+def noise(d): return rng.standard_normal(int(SR * d))
+def mtof(m): return 440 * 2 ** ((m - 69) / 12)
+
+
+# ---------- ambiances musicales ----------
+CUR = None; CUR_OFF = 0.0
+def addm(t0, sig, g=1.0):
+    i = int((t0 - CUR_OFF) * SR)
+    if i < 0 or i >= len(CUR): return
+    j = min(len(CUR), i + len(sig)); CUR[i:j] += sig[:j - i] * g
+def seg_pad(t0, t1, chords, g, step=8.0):
+    t, i = t0, 0
+    while t < t1 - .5:
+        d = min(step, t1 - t) + 1.5; addm(t, pad([mtof(m) for m in chords[i % len(chords)]], d, g)); t += step; i += 1
+def pulse(t0, t1, ms, period, g=.08):
+    t, i = t0, 0
+    while t < t1:
+        addm(t, note(mtof(ms[i % len(ms)]), period * .75, 6, 1.1, .005, period * .5), g); t += period; i += 1
+def drums(t0, t1, period, g=.3, accent=4):
+    t, i = t0, 0
+    while t < t1:
+        addm(t, taiko(g * (1.6 if i % accent == 0 else 1))); t += period; i += 1
+def melody(t0, t1, seq, beat, g=.05, harm=3, roll=2.0, vib=0):
+    t, i = t0, 0
+    while t < t1 - beat:
+        m, d = seq[i % len(seq)]
+        if m: addm(t, note(mtof(m), d * beat * .95, harm, roll, .03, d * beat * .5, vib), g)
+        t += d * beat; i += 1
+
+def mood_fill(t0, t1, m):
+    if m == 'dark': seg_pad(t0, t1, [[45, 52, 57], [44, 51, 56]], .16, 6)
+    elif m == 'epic':
+        seg_pad(t0, t1, [[45, 52, 57]], .1, 8); drums(t0, t1, .5, .35)
+        for t in np.arange(t0, t1 - 1, 2.0):
+            for f in (45, 52, 57): addm(t, note(mtof(f), 1.9, 10, .9, .02, .4), .055)
+    elif m == 'calm': seg_pad(t0, t1, [[48, 55, 60, 64], [45, 52, 57, 60]], .1, 6); melody(t0 + 1, t1, [(72, 2), (71, 1), (67, 3), (69, 2), (64, 4)], .5, .035, 4, 1.5)
+    elif m == 'tension': seg_pad(t0, t1, [[45, 48, 52]], .1, 8); pulse(t0, t1, [45, 45, 45, 45, 45, 45, 48, 45], .3, .085)
+    elif m == 'hero': seg_pad(t0, t1, [[45, 52, 57, 61], [50, 57, 62, 66]], .12, 4); drums(t0, t1, .5, .25); melody(t0, t1, [(69, 1), (72, 1), (74, 1), (76, 2), (74, 1), (76, 1), (81, 3)], .4, .06, 8, 1.0, .3)
+    elif m == 'comedy':
+        seg_pad(t0, t1, [[48, 52, 55], [53, 57, 60]], .07, 4)
+        t, i = t0, 0
+        while t < t1:
+            addm(t, note(mtof([60, 64, 67, 64, 62, 65, 69, 65][i % 8]), .12, 3, 2.0, .002, .1), .09); t += .35; i += 1
+    elif m == 'analysis':
+        seg_pad(t0, t1, [[45, 51]], .1, 8); t = t0
+        while t < t1: addm(t, note(mtof(69), .08, 4, 1.0, .002, .05), .1); t += max(.1, .45 - (t - t0) * .04)
+    elif m == 'sting': addm(t0, pad([mtof(x) for x in (45, 46, 52, 51)], t1 - t0 + 1, .16)); [addm(t0, note(mtof(f), 2.5, 9, .9, .005, 2.0), .05) for f in (57, 58, 63, 64)]
+    elif m == 'doubt': seg_pad(t0, t1, [[45, 48, 52, 55]], .11, 8); melody(t0 + .5, t1, [(64, 3), (62, 3), (60, 6)], .5, .03, 3, 2.0)
+    elif m == 'soft': seg_pad(t0, t1, [[53, 57, 60, 64]], .1, 6); melody(t0 + .5, t1, [(76, 1), (72, 1), (69, 1), (72, 1), (74, 2), (0, 2)], .45, .035, 2, 2.5)
+    elif m == 'hope': seg_pad(t0, t1, [[53, 57, 60, 64], [48, 55, 60, 64], [50, 57, 62, 65]], .12, 4); melody(t0 + .5, t1, [(65, 1), (69, 1), (72, 1), (76, 2), (74, 1), (72, 2)], .5, .045, 3, 2.0)
+    elif m == 'villain':
+        seg_pad(t0, t1, [[50, 53, 56]], .1, 8)
+        for i, t in enumerate(np.arange(t0, t1, 1.75)): addm(t, note(mtof([38, 44][i % 2]), 1.6, 7, 1.0, .05, .6), .14)
+    elif m == 'drama': seg_pad(t0, t1, [[48, 51, 55], [44, 48, 51], [46, 50, 53]], .13, 4); drums(t0, t1, 1.0, .2, 2)
+    elif m == 'pompous':
+        for i, t in enumerate(np.arange(t0, t1 - .5, 1.2)):
+            root = [48, 53, 55, 48][i % 4]
+            for k, f in enumerate((root, root + 4, root + 7)): addm(t, note(mtof(f) * (1.012 if (i % 3 == 2 and k == 2) else 1), 1.1, 9, .9, .03, .3), .045)
+            addm(t, taiko(.18))
+    elif m == 'silence': addm(t0, pad([mtof(33), mtof(34)], t1 - t0 + 1, .15))
+    elif m == 'night': seg_pad(t0, t1, [[38, 45, 50], [37, 44, 49]], .12, 6); melody(t0 + 1, t1, [(74, 2), (73, 2), (0, 4)], .5, .025, 2, 2.5)
+    elif m == 'teaser':
+        seg_pad(t0, t0 + 6, [[45, 51, 56]], .14, 6)
+        melody(t0 + 6.5, t1 - 1, [(57, 1), (60, 1), (62, 1), (64, 2), (62, 1), (64, 1), (69, 4)], .4, .08, 8, 1.0, .4)
+        addm(t0 + 6.5, pad([mtof(x) for x in (45, 52, 57, 61)], t1 - t0 - 6, .14)); drums(t0 + 6.5, t1 - 1.5, .5, .28)
+    else: seg_pad(t0, t1, [[45, 52]], .1, 8)
+
+for t0, t1, m in data['moods']:
+    CUR = np.zeros(int((t1 - t0 + 4) * SR)); CUR_OFF = t0
+    mood_fill(t0, t1, m)
+    n1 = min(len(CUR), int((t1 - t0 + 1.2) * SR)); e = np.zeros(len(CUR)); e[:n1] = 1
+    fi, fo = int(.4 * SR), int(1.2 * SR); e[:fi] = np.linspace(0, 1, fi); e[n1 - fo:n1] *= np.linspace(1, 0, fo)
+    add(music, t0, CUR * e)
+
+# ---------- bruitages ----------
+def s_impact(a):
+    t = ta(1.6); boom = np.sin(2 * np.pi * np.cumsum(40 + 80 * np.exp(-t * 10)) / SR) * np.exp(-t * 2.5)
+    tk = np.zeros(len(t)); k = taiko(); tk[:len(k)] = k
+    return (boom + smooth(noise(1.6), 8) * np.exp(-t * 9) * .7 + tk) * a
+def s_whoosh(a): d = .7; t = ta(d); n = noise(d); return (smooth(n, 6) - smooth(n, 60)) * np.sin(np.pi * t / d) ** 2 * .8 * a
+def s_beep(a): t = ta(.09); return np.sign(np.sin(2 * np.pi * 1760 * t)) * env(len(t), .002, .02) * .18 * a
+def s_alarm(a):
+    out = np.zeros(int(SR * 1.5))
+    for k in range(3):
+        t = ta(.22); s = np.sign(np.sin(2 * np.pi * (880 if k % 2 else 660) * t)) * env(len(t), .005, .03) * .14; i = int(k * .4 * SR); out[i:i + len(s)] += s
+    return out * a
+def s_thunder(a): d = 3.0; t = ta(d); n = noise(d); return ((n - smooth(n, 4)) * np.exp(-t * 25) * .6 + smooth(n, 220) * 12 * np.exp(-t * 1.2) * (1 + .5 * np.sin(2 * np.pi * 3 * t))) * a
+def s_gong(a):
+    t = ta(3.0); return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * g for f, d, g in ((110, 1.1, 1), (164, 1.6, .6), (231, 2.2, .45), (297, 3, .3), (412, 4, .2))) * (1 - np.exp(-t * 300)) * .55 * a
+def s_glint(a): t = ta(.5); return np.sin(2 * np.pi * np.cumsum(2500 + 6000 * t) / SR) * np.exp(-t * 7) * .12 * a
+def s_crunch(a):
+    out = np.zeros(int(SR * .6))
+    for k in range(6):
+        t = ta(.05); n = noise(.05); s = (n - smooth(n, 3)) * np.exp(-t * 60) * .5; i = int((k * .035 + rng.random() * .02) * SR); out[i:i + len(s)] += s
+    return out * a
+def s_sting(a): return sum(note(mtof(f), 2.5, 9, .9, .005, 2.0) for f in (57, 58, 63, 64)) * .06 * a
+def s_fanfare(a):
+    out = np.zeros(int(SR * 1.6))
+    for i, m in enumerate((60, 64, 67, 72)):
+        s = note(mtof(m), 1.3 - i * .1, 10, .85, .01, .3) * .07; j = int(i * .08 * SR); out[j:j + len(s)] += s
+    return out * a
+def s_riser(a): d = 2.1; t = ta(d); n = noise(d); return ((n - smooth(n, 10)) * .25 + np.sin(2 * np.pi * np.cumsum(200 + 1800 * (t / d) ** 2) / SR) * .1) * (t / d) ** 2 * a
+def s_glass(a):
+    d = 1.6; t = ta(d); n = noise(d); s = (n - smooth(n, 3)) * np.exp(-t * 8) * .6
+    for k in range(14):
+        f = 2500 + rng.random() * 4500; tt = ta(.3); tone = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 18) * .12; i = int(rng.random() * .6 * SR); s[i:i + len(tone)] += tone[:len(s) - i]
+    return s * a
+def s_clunk(a): t = ta(1.0); return (np.sin(2 * np.pi * 70 * t) * np.exp(-t * 9) + np.sin(2 * np.pi * 210 * t) * np.exp(-t * 14) * .4 + smooth(noise(1.0), 15) * np.exp(-t * 30)) * .8 * a
+def s_heartbeat(a):
+    out = np.zeros(int(SR * .6))
+    for k, g in ((0, 1.0), (.22, .7)):
+        t = ta(.25); s = np.sin(2 * np.pi * (55 + 30 * np.exp(-t * 30)) * t) * np.exp(-t * 18) * g; i = int(k * SR); out[i:i + len(s)] += s
+    return out * .9 * a
+def s_fax(a):
+    t = ta(1.8); f = np.where((t * 6).astype(int) % 2 == 0, 1100, 2100) + 300 * np.sin(2 * np.pi * 7 * t)
+    return (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * .06 + (noise(1.8) - smooth(noise(1.8), 4)) * .04) * env(len(t), .01, .3) * a
+def s_murmur(a):
+    d = 2.5; t = ta(d); s = np.zeros(len(t))
+    for k in range(6):
+        n = noise(d); f0 = 140 + rng.random() * 120
+        s += smooth(n, 40) * 6 * (0.5 + 0.5 * np.sin(2 * np.pi * (3 + rng.random() * 3) * t + k)) * np.sin(2 * np.pi * f0 * t) * .3
+    return s * env(len(t), .4, .8) * .5 * a
+
+SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint, gong=s_gong,
+           crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur)
+for e in data['events']:
+    add(sfx, e['t'], SFX[e['type']](e.get('amp', 1)))
+
+ir_t = ta(1.8); ir = rng.standard_normal(len(ir_t)) * np.exp(-ir_t * 3.2); ir[0] = 1
+L = 1 << int(np.ceil(np.log2(N + len(ir))))
+wet = np.fft.irfft(np.fft.rfft(music, L) * np.fft.rfft(ir / np.abs(ir).sum() * 8, L), L)[:N]
+mix = .75 * music + .35 * wet + .9 * sfx
+mix[int((DUR - 2.5) * SR):] *= np.linspace(1, 0, N - int((DUR - 2.5) * SR))
+mix = np.tanh(mix / (np.percentile(np.abs(mix), 99.9) + 1e-9) * .9) * .89
+pcm = (np.stack([mix, np.concatenate([np.zeros(200), mix[:-200]])], 1) * 32767).astype(np.int16)
+with wave.open(sys.argv[2], 'wb') as w:
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+print('audio ok', round(DUR, 1), 's')

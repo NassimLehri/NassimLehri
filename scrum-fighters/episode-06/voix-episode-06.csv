@@ -1,0 +1,63 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+E06-002;0:06;1;REN;dialogue;"Je te préviens. Je ne suis pas fier de ce que tu vas voir.";dos tourné
+E06-003;0:12;1;SOFIA;dialogue;"Je l’ai déjà vue cinquante fois. C’est ce que je n’ai PAS vu qui m’intéresse.";
+E06-004;0:26;3;GÉRARD;voix off;"…Comme dans votre ancienne entreprise.";haut-parleur, lointain
+E06-005;0:31;3;GÉRARD;chuchotement;"…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.";chuchoté, à peine audible
+E06-006;0:44;5;SOFIA;dialogue;"Il t’a dit ça. Juste avant.";voix blanche
+E06-007;0:48;5;SOFIA;dialogue;"Et c’est là qu’ils ont coupé.";
+E06-008;0:53;6;REN;dialogue;"Ça n’excuse pas ce que j’ai fait. J’ai hurlé sur quelqu’un devant cent vingt personnes.";
+E06-009;1:01;6;SOFIA;voix off;"Ren… il t’a poussé jusqu’au bord. Et il avait installé la caméra pour filmer ta chute.";
+E06-010;1:11;7;SOFIA;dialogue;"Il m’a dit que tu me trouvais trop junior pour être PO. Je l’ai cru.";
+E06-011;1:17;7;SOFIA;dialogue;"Je t’ai traité comme un ennemi pendant des semaines.";
+E06-012;1:25;8;REN;dialogue;"Je ne t’ai jamais rien reproché, Sofia.";doucement
+E06-013;1:29;8;SOFIA;voix off;"Je sais. Maintenant, je sais.";
+E06-014;1:35;9;SOFIA;dialogue;"Qu’est-ce qu’on fait ? On envoie ça à Hélène ? À tout le monde ?";
+E06-015;1:41;9;REN;dialogue;"Non. Si je balance ça demain, ce sera ma parole contre la sienne. Il retournera tout, encore une fois.";calmement
+E06-016;1:50;9;SOFIA;dialogue;"Alors quoi ?";
+E06-017;1:53;9;REN;dialogue;"Alors je reviens. Et je le laisse se montrer tel qu’il est.";
+E06-019;2:24;13;REN;pensée;"Toujours valide.";léger sourire
+E06-023;2:53;15;REN;chuchotement;"Trace numéro 14.";murmure
+E06-024;3:23;19;GÉRARD;chuchotement;"Il se croit guéri. On va voir combien de temps ça tient.";murmure
+E06-026;4:09;26;GÉRARD;dialogue;"Ren, pourquoi avez-vous présenté des chiffres de vélocité au comité ? Je ne vous ai jamais demandé ça.";
+E06-027;4:18;26;REN;dialogue;"Votre mail de mardi, 14h02 : « Merci d’ajouter vos chiffres de vélocité pour le comité de jeudi. »";il tourne l’écran
+E06-028;4:27;26;REN;dialogue;"Je peux le transférer à tout le monde, si c’est utile.";
+E06-029;4:43;29;GÉRARD;dialogue;"Ah, notre coach du bonheur est de retour ! Pas trop dure, la reprise ?";assez fort pour tout le monde
+E06-030;4:50;29;GÉRARD;dialogue;"Vous ne nous ferez pas une petite crise aujourd’hui, j’espère ?";
+E06-032;5:05;30;REN;dialogue;"C’est gentil de t’inquiéter, Gérard.";sourire tranquille
+E06-033;5:10;30;REN;dialogue;"Si tu as quelque chose à me dire sur ma santé, on peut en parler en tête-à-tête. Ou avec les RH, si tu préfères.";
+E06-035;5:27;31;GÉRARD;dialogue;"Je… plaisantais.";il cherche ses mots
+E06-036;5:30;31;REN;voix off;"Je sais.";
+E06-038;5:51;33;GÉRARD;chuchotement;"Qu’est-ce qui lui est arrivé ?";au miroir, entre ses dents
+E06-040;6:06;35;MARCO;dialogue;"Sofia m’a dit de venir. J’ai vingt minutes.";méfiant
+E06-041;6:13;36;YUKI;dialogue;"J’ai dit à mon nouveau chef que j’avais rendez-vous chez le dentiste.";essoufflée
+E06-043;6:28;37;JO;dialogue;"Je commence ma nuit dans une heure. Faites vite.";
+E06-045;6:41;39;REN;dialogue;"Avant toute chose, je vous dois des excuses.";
+E06-046;6:46;39;REN;dialogue;"Au PI Planning, j’ai perdu le contrôle. J’ai hurlé devant tout le monde.";
+E06-047;6:53;39;REN;dialogue;"Quelles que soient les raisons, ce n’est pas celui que je veux être. Ni ce qu’un Scrum Master doit faire.";
+E06-048;7:02;39;REN;dialogue;"Je suis désolé.";
+E06-050;7:13;41;REN;dialogue;"Maintenant, je vais vous montrer ce que j’ai. Je ne vous demande pas de me croire.";
+E06-051;7:21;41;REN;dialogue;"Je vous demande de regarder. Et de décider par vous-mêmes.";
+E06-052;7:46;44;JO;dialogue;"Et ce n’est pas la première fois. Sept personnes avant Ren, en douze ans.";
+E06-053;7:53;44;JO;dialogue;"Même schéma : épuisement, rumeurs, départ. Toutes dans l’équipe de Gérard.";
+E06-054;8:02;45;MARCO;dialogue;"Il m’a promis ce poste trois semaines avant ton craquage.";
+E06-055;8:08;45;MARCO;dialogue;"Il m’a dit : « Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. »";
+E06-056;8:16;45;MARCO;dialogue;"J’ai cru que c’était une façon de parler.";un temps
+E06-057;8:22;46;SOFIA;dialogue;"Il m’a montée contre toi. Il a joué avec Marco. Il a écarté Yuki. Il a essayé de te détruire.";
+E06-058;8:31;46;SOFIA;dialogue;"Et on l’a tous laissé faire.";aux autres
+E06-059;8:39;48;REN;dialogue;"Je ne veux pas qu’on se venge. Si on fait ça par vengeance, on devient comme lui.";
+E06-060;8:47;48;REN;dialogue;"Je veux qu’on finisse ce qu’on a commencé : livrer quelque chose de vrai, ensemble.";
+E06-061;8:55;48;REN;dialogue;"Et dire la vérité au bon moment, aux bonnes personnes.";
+E06-062;9:02;49;MARCO;dialogue;"Tu sais combien de sauveurs j’ai vus passer, petit ?";
+E06-063;9:08;49;MARCO;dialogue;"T’es le premier qui s’excuse.";presque un sourire
+E06-064;9:29;52;REN;dialogue;"Je ne viens pas me justifier. Je viens vous demander une chose.";
+E06-065;9:36;52;REN;dialogue;"Laissez l’équipe pilote présenter au Codir final. Vingt minutes.";
+E06-066;9:42;52;REN;dialogue;"Elle a des choses à vous montrer. Et pas seulement un produit.";
+E06-067;9:50;53;HÉLÈNE;dialogue;"Vous n’êtes plus le même homme qu’au PI Planning.";
+E06-068;9:56;53;REN;voix off;"Non. J’ai appris à ne plus me battre seul.";
+E06-069;10:01;53;HÉLÈNE;dialogue;"Vingt minutes. Vendredi, 10h. Après la présentation de Gérard.";un temps
+E06-070;10:20;56;HÉLÈNE;voix off;"…l’équipe pilote présentera vendredi…";étouffé, à travers la vitre
+E06-073;10:40;57;GÉRARD;chuchotement;"Vingt minutes… pour présenter un produit qui n’existe plus.";murmure
+E06-074;11:05;60;JO;dialogue;"…Oh, le salaud.";le visage fermé
+E06-076;11:18;61;JO;voix off;"Ren. Il a effacé la prod. Tout. Les clients sont déconnectés.";au téléphone
+E06-077;11:24;61;JO;voix off;"Le Codir est dans onze heures.";
+E06-078;11:33;62;REN;dialogue;"Appelle les autres. J’arrive.";calme
