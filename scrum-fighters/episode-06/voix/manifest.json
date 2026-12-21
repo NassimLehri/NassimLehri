@@ -478,5 +478,20 @@
     "sizeBytes": 150798,
     "fidelity": 0.89,
     "heard": "Je commence ma nuit dans une heure. Faites jitte!"
+  },
+  {
+    "id": "E06-045",
+    "order": 33,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Avant toute chose, je vous dois des excuses.",
+    "filename": "E06-045.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.4,
+    "durationMs": 3400,
+    "sizeBytes": 163278,
+    "fidelity": 1.0,
+    "heard": "Avant toute chose, je vous dois des excuses."
   }
 ]
