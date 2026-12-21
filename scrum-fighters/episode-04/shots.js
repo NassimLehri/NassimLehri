@@ -104,7 +104,7 @@ window.SHOTS = [
   { img: '21', desc: 'La main de Ren se crispe sur le pupitre', cam: 'push', mood: 'drama', min: 5, fx: {
     heartbeat: [.2, 5] }, lines: [
     { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Ne le laisse pas te provoquer.', at: .6, em: 'souvenir' }] },
-  { img: '18', desc: 'Gérard chuchote à l’oreille de Ren (provisoire : plan 22 à venir)', cam: { z0: 1.6, x0: .51, y0: .3, z1: 1.8, x1: .51, y1: .28 }, mood: 'villain', min: 7, fx: {
+  { img: '22', desc: 'Gérard chuchote à l’oreille de Ren', cam: 'push', mood: 'villain', min: 7, fx: {
     heartbeat: [.2, 7] }, lines: [
     { k: 'whisper', who: 'GÉRARD', pos: [.3, .74], text: 'Personne ne vous croit, Ren. Même pas votre équipe.', em: 'chuchoté, hors micro', at: .8 },
     { k: 'whisper', who: 'GÉRARD', pos: [.3, .74], text: 'Regardez-les.' }] },

@@ -200,7 +200,7 @@ Durée : 9:25 — 58 plans. Généré automatiquement depuis `shots.js`.
 ### Plan 47 — 7:29 (8.0 s) — illustration 34 — Mur de téléphones et d’écrans qui diffusent la vidéo
 
 
-### Plan 48 — 7:37 (12.6 s) — illustration 34 — Sofia regarde la vidéo (provisoire : plan 35 à venir)
+### Plan 48 — 7:37 (12.6 s) — illustration 35 — Sofia regarde la vidéo et fronce les sourcils
 
 - **SOFIA** (chuchotement, murmure) : …Il manque le début.  `E04-057`
 - **NARRATEUR** (récitatif) : Elle hésite. Puis elle verrouille son téléphone. Elle ne dit rien.  `E04-058`
