@@ -178,5 +178,50 @@
     "sizeBytes": 222798,
     "fidelity": 1.0,
     "heard": "Personne d'autre n'a besoin d'être surveillé."
+  },
+  {
+    "id": "E03-016",
+    "order": 13,
+    "character": "COLLÈGUE",
+    "voice": "COLLÈGUE.wav",
+    "intention": "",
+    "text": "Heure par heure… sérieux ?",
+    "filename": "E03-016.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.0,
+    "durationMs": 4000,
+    "sizeBytes": 192078,
+    "fidelity": 0.75,
+    "heard": "Alors, par heure, sérieux ?"
+  },
+  {
+    "id": "E03-017",
+    "order": 14,
+    "character": "COLLÈGUE",
+    "voice": "COLLÈGUE.wav",
+    "intention": "",
+    "text": "S’il le surveille, c’est qu’il y a une raison.",
+    "filename": "E03-017.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.12,
+    "durationMs": 4120,
+    "sizeBytes": 197838,
+    "fidelity": 0.96,
+    "heard": "S'il surveille, c'est qu'il y a une raison."
+  },
+  {
+    "id": "E03-018",
+    "order": 15,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Ne réagis pas. C’est exactement ce qu’il veut.",
+    "filename": "E03-018.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.4,
+    "durationMs": 3400,
+    "sizeBytes": 163278,
+    "fidelity": 0.9,
+    "heard": "ne réagit pas. C'est exactement ce qu'il veut."
   }
 ]
