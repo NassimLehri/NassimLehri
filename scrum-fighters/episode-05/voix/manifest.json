@@ -898,5 +898,20 @@
     "sizeBytes": 293838,
     "fidelity": 0.85,
     "heard": "Et ce planning s'enrène dedans, il est daté de trois semaines avant."
+  },
+  {
+    "id": "E05-070",
+    "order": 61,
+    "character": "MARCO",
+    "voice": "MARCO.wav",
+    "intention": "glacé",
+    "text": "Comme s’il savait.",
+    "filename": "E05-070.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 1.56,
+    "durationMs": 1560,
+    "sizeBytes": 74958,
+    "fidelity": 1.0,
+    "heard": "Comme s'il savait."
   }
 ]
