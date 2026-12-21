@@ -223,5 +223,20 @@
     "sizeBytes": 163278,
     "fidelity": 0.9,
     "heard": "ne réagit pas. C'est exactement ce qu'il veut."
+  },
+  {
+    "id": "E03-020",
+    "order": 16,
+    "character": "GARDIEN",
+    "voice": "GARDIEN.wav",
+    "intention": "indifférent",
+    "text": "Un souci informatique, monsieur. Votre badge a été désactivé. Ça arrive.",
+    "filename": "E03-020.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 5.34,
+    "durationMs": 5340,
+    "sizeBytes": 256398,
+    "fidelity": 1.0,
+    "heard": "Un souci informatique monsieur.  Votre badge a été désactivé. Ça arrive."
   }
 ]
