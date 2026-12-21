@@ -1,0 +1,53 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E04-002.wav,E04-002,1,REN,REN.wav,chatterbox-multilingual,3.480,3480,167118,murmure,Faits. Seulement des faits.
+E04-003.wav,E04-003,2,REN,REN.wav,chatterbox-multilingual,3.360,3360,161358,,Ne pas réagir. Ne pas réagir…
+E04-004.wav,E04-004,3,REN,REN.wav,chatterbox-multilingual,2.400,2400,115278,,"C’est qui, ce type ?"
+E04-009.wav,E04-009,4,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.160,5160,247758,"satisfait, autoritaire",Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.
+E04-010.wav,E04-010,5,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.040,4040,193998,,Et le pupitre bien au centre. Bien en lumière.
+E04-011.wav,E04-011,6,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.480,6480,311118,,"Kevin, je veux la caméra ici. Cadrée sur le pupitre. Pas sur moi : sur le pupitre."
+E04-012.wav,E04-012,7,KEVIN,KEVIN.wav,chatterbox-multilingual,2.880,2880,138318,hésitant,Euh… d’accord. C’est pour la vidéo de com ?
+E04-013.wav,E04-013,8,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.840,3840,184398,sourire,On ne sait jamais quels moments forts on va capturer.
+E04-014.wav,E04-014,9,REN,REN.wav,chatterbox-multilingual,1.480,1480,71118,petit sourire triste,Promis.
+E04-016.wav,E04-016,10,GÉRARD,GÉRARD.wav,chatterbox-multilingual,7.360,7360,353358,,Ren ! Quelle bonne surprise. Vous avez une mine… épouvantable.
+E04-017.wav,E04-017,11,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.240,4240,203598,,Vous êtes sûr d’être en état ?
+E04-018.wav,E04-018,12,REN,REN.wav,chatterbox-multilingual,2.240,2240,107598,,Je vais très bien.
+E04-019.wav,E04-019,13,GÉRARD,GÉRARD.wav,chatterbox-multilingual,1.080,1080,51918,"à mi-voix, en passant",Bien sûr.
+E04-020.wav,E04-020,14,GÉRARD,GÉRARD.wav,chatterbox-multilingual,7.400,7400,355278,voix de tribun,"Bienvenue à tous dans notre Train ! Aujourd’hui, nous planifions ensemble les dix prochaines semaines."
+E04-021.wav,E04-021,15,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.280,4280,205518,,Ensemble. Alignés. Vers l’excellence.
+E04-023.wav,E04-023,16,REN,REN.wav,chatterbox-multilingual,3.360,3360,161358,,C’est une illusion. Tout est déjà décidé.
+E04-024.wav,E04-024,17,REN,REN.wav,chatterbox-multilingual,3.320,3320,159438,,Ils planifient… ce qu’on leur a ordonné de planifier.
+E04-025.wav,E04-025,18,REN,REN.wav,chatterbox-multilingual,4.000,4000,192078,"fort, sans micro",Excusez-moi. Une question aux équipes.
+E04-026.wav,E04-026,19,GÉRARD,GÉRARD.wav,chatterbox-multilingual,1.160,1160,55758,,Enfin.
+E04-027.wav,E04-027,20,REN,REN.wav,chatterbox-multilingual,4.760,4760,228558,,"Qui, ici, a choisi les objectifs que vous venez de planifier ?"
+E04-030.wav,E04-030,21,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.480,3480,167118,sourire bienveillant,"Merci, Ren. Très bonne question."
+E04-031.wav,E04-031,22,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.520,5520,265038,,Venez donc nous rejoindre sur l’estrade. Ce sera plus convivial.
+E04-033.wav,E04-033,23,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.920,5920,284238,courtoisie appuyée,"Puisque vous êtes là, expliquez-nous pourquoi votre pilote n’a livré qu’une seule story ce sprint."
+E04-034.wav,E04-034,24,REN,REN.wav,chatterbox-multilingual,3.800,3800,182478,"calme, il inspire",Parce que quatorze demandes urgentes ont été ajoutées en plein sprint.
+E04-035.wav,E04-035,25,REN,REN.wav,chatterbox-multilingual,3.280,3280,157518,,Et que ma développeuse a été réaffectée sans concertation.
+E04-036.wav,E04-036,26,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.400,4400,211278,doucement,"Quatorze urgences… La réalité du métier, en somme."
+E04-037.wav,E04-037,27,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.040,3040,145998,,"Les autres équipes y arrivent, elles."
+E04-038.wav,E04-038,28,REN,REN.wav,chatterbox-multilingual,4.760,4760,228558,,Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.
+E04-039.wav,E04-039,29,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.320,5320,255438,voix basse au micro,"Toujours la faute des autres, Ren. N’est-ce pas ?"
+E04-040.wav,E04-040,30,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.800,2800,134478,,Comme dans votre ancienne entreprise.
+E04-041.wav,E04-041,31,YUKI,YUKI.wav,chatterbox-multilingual,2.900,2900,139278,souvenir,Ne le laisse pas te provoquer.
+E04-042.wav,E04-042,32,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.440,5440,261198,"chuchoté, hors micro","Personne ne vous croit, Ren. Même pas votre équipe."
+E04-043.wav,E04-043,33,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.680,2680,128718,,Regardez-les.
+E04-044.wav,E04-044,34,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.320,5320,255438,,"Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance."
+E04-045.wav,E04-045,35,REN,REN.wav,chatterbox-multilingual,3.280,3280,157518,la voix qui se brise,VOUS SABOTEZ TOUT DEPUIS LE PREMIER JOUR !
+E04-046.wav,E04-046,36,REN,REN.wav,chatterbox-multilingual,7.200,7200,345678,,"LES MESSAGES À MINUIT, LES RÉUNIONS FANTÔMES, LES RUMEURS !!!"
+E04-047.wav,E04-047,37,REN,REN.wav,chatterbox-multilingual,2.160,2160,103758,,ET TOUT LE MONDE VOUS LAISSE FAIRE !!!
+E04-048.wav,E04-048,38,REN,REN.wav,chatterbox-multilingual,2.560,2560,122958,à peine audible,…Qu’est-ce que j’ai fait ?
+E04-049.wav,E04-049,39,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.240,5240,251598,"voix douce, au micro",Ren… je pense que vous devriez prendre du repos.
+E04-050.wav,E04-050,40,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.000,2000,96078,,On s’inquiète tous beaucoup pour vous.
+E04-052.wav,E04-052,41,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.560,3560,170958,,Coupez ici. Et ici.
+E04-054.wav,E04-054,42,KEVIN,KEVIN.wav,chatterbox-multilingual,3.280,3280,157518,mal à l’aise,"Monsieur, c’est… c’est pas un peu sorti de son contexte ?"
+E04-055.wav,E04-055,43,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.320,4320,207438,sans le regarder,"Votre stage se termine bien en juin, Kevin ?"
+E04-056.wav,E04-056,44,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.280,3280,157518,,Ce serait dommage de ne pas avoir de lettre de recommandation.
+E04-057.wav,E04-057,45,SOFIA,SOFIA.wav,chatterbox-multilingual,1.460,1460,70158,murmure,…Il manque le début.
+E04-059.wav,E04-059,46,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,2.640,2640,126798,,"Expliquez-moi ça, Ren."
+E04-060.wav,E04-060,47,REN,REN.wav,chatterbox-multilingual,5.040,5040,241998,,"Il m’a provoqué. Il y avait tout un contexte, la vidéo est coupée…"
+E04-061.wav,E04-061,48,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,4.720,4720,226638,,J’ai cent vingt témoins qui vous ont vu hurler sur un collègue en public.
+E04-062.wav,E04-062,49,REN,REN.wav,chatterbox-multilingual,3.840,3840,184398,,Et aucun ne vous dira ce qu’il m’a chuchoté.
+E04-063.wav,E04-063,50,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,5.760,5760,276558,fatiguée,Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.
+E04-064.wav,E04-064,51,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,4.200,4200,201678,,"C’est lui, celui de la vidéo…"
+E04-065.wav,E04-065,52,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.720,2720,130638,,"À la vôtre, Scrum Master."
