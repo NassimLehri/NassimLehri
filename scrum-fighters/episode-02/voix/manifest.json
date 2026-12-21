@@ -535,7 +535,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.28,
     "durationMs": 3280,
-    "sizeBytes": 157518
+    "sizeBytes": 157518,
+    "fidelity": 1.0,
+    "heard": "Qu'est-ce qui vous bloque en ce moment ?"
   },
   {
     "id": "E02-048",
@@ -548,7 +550,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.18,
     "durationMs": 1180,
-    "sizeBytes": 56718
+    "sizeBytes": 56718,
+    "fidelity": 1.0,
+    "heard": "Toi peut-être ?"
   },
   {
     "id": "E02-049",
@@ -561,7 +565,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.22,
     "durationMs": 4220,
-    "sizeBytes": 202638
+    "sizeBytes": 202638,
+    "fidelity": 1.0,
+    "heard": "Tu notes tout ce qu'on dit en rétro et tu l'envoies à la direction.  Tout le monde le sait."
   },
   {
     "id": "E02-050",
