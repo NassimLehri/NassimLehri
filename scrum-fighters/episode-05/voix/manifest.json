@@ -1318,5 +1318,20 @@
     "sizeBytes": 122958,
     "fidelity": 0.8,
     "heard": "Avant, ce message m'aurait volé manu."
+  },
+  {
+    "id": "E05-103",
+    "order": 89,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Ce n’est qu’un message. Je répondrai lundi. À 9h30.",
+    "filename": "E05-103.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.56,
+    "durationMs": 4560,
+    "sizeBytes": 218958,
+    "fidelity": 0.9,
+    "heard": "Ce n'est qu'un message.  Je répondrai lundi."
   }
 ]
