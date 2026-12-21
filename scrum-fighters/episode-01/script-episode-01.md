@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 1 : « Deux visions » (version longue)
 
-Durée : 8:13 — 52 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:07 — 52 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (12.4 s) — fond noir
@@ -202,37 +202,37 @@ Durée : 8:13 — 52 plans. Généré automatiquement depuis `shots.js`.
 
 - **HÉLÈNE** (pensée) : Deux visions. Et je n’ai pas le droit de me tromper.  `E01-067`
 
-### Plan 45 — 6:49 (10.9 s) — illustration 12
+### Plan 45 — 6:49 (9.0 s) — illustration 12
 
 - **HÉLÈNE** (dialogue) : Trois mois. Un pilote Scrum contre l’Agile Release Train.  `E01-068`
 - **HÉLÈNE** (dialogue) : Les résultats décideront.  `E01-069`
 
-### Plan 46 — 7:00 (7.0 s) — écran VS (13a / 13b)
+### Plan 46 — 6:58 (7.0 s) — écran VS (13a / 13b)
 
 
-### Plan 47 — 7:07 (5.6 s) — illustration 32 — Hélène s’adresse à Ren, seule
+### Plan 47 — 7:05 (4.7 s) — illustration 32 — Hélène s’adresse à Ren, seule
 
 - **HÉLÈNE** (dialogue) : Monsieur Takeda… ne me décevez pas.  `E01-070`
 
-### Plan 48 — 7:12 (13.0 s) — illustration 14
+### Plan 48 — 7:09 (14.0 s) — illustration 14
 
 - **GÉRARD** (dialogue, sans le regarder) : Trois mois, c’est long.  `E01-071`
 - **GÉRARD** (dialogue) : Il peut se passer… beaucoup de choses.  `E01-072`
 
-### Plan 49 — 7:25 (15.6 s) — illustration 33 — Ren sur le toit au coucher du soleil, le vent dans la veste
+### Plan 49 — 7:23 (12.8 s) — illustration 33 — Ren sur le toit au coucher du soleil, le vent dans la veste
 
 - **REN** (pensée) : Trois mois pour prouver qu’on peut travailler autrement.  `E01-073`
 - **REN** (pensée) : Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.  `E01-074`
 
-### Plan 50 — 7:41 (11.2 s) — illustration 34 — Gérard au téléphone dans son bureau sombre, la nuit
+### Plan 50 — 7:36 (10.8 s) — illustration 34 — Gérard au téléphone dans son bureau sombre, la nuit
 
 - **GÉRARD** (dialogue) : C’est moi. Il a trois mois.  `E01-075`
 - **GÉRARD** (dialogue, menaçant, calme) : …Non. Il ne les tiendra pas. Je m’en occupe personnellement.  `E01-076`
 
-### Plan 51 — 7:52 (8.4 s) — illustration 35 — Jo dans la salle des serveurs, devant les caméras de surveillance
+### Plan 51 — 7:47 (7.0 s) — illustration 35 — Jo dans la salle des serveurs, devant les caméras de surveillance
 
 - **JO** (dialogue, amusé) : Tiens, tiens… Un nouveau.  `E01-077`
 - **JO** (dialogue) : Ça va être intéressant.  `E01-078`
 
-### Plan 52 — 8:00 (13.0 s) — illustration 15
+### Plan 52 — 7:54 (13.0 s) — illustration 15
 

@@ -1,6 +1,6 @@
 # Suite : génération et intégration des voix (épisode 1)
 
-État : 61 voix sur 72 dans `voix/`. Les 11 manquantes sont dans `voix-restantes.json` ; le script saute celles qui existent déjà.
+État : les 72 voix sont dans `voix/` et intégrées au montage. Pour refaire une prise : voir l'étape 3.
 
 Important : `gemini-3.8-flash-tts` lit la consigne de style à voix haute. Le script utilise donc `gemini-2.5-flash-preview-tts` puis `gemini-3.1-flash-tts-preview` (format « Say …: "réplique" »). Le niveau gratuit accorde environ 10 requêtes par jour et par modèle, réinitialisées à minuit heure du Pacifique (8 h UTC).
 
