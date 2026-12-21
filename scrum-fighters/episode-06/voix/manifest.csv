@@ -1,0 +1,63 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E06-002.wav,E06-002,1,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,dos tourné,Je te préviens. Je ne suis pas fier de ce que tu vas voir.
+E06-003.wav,E06-003,2,SOFIA,SOFIA.wav,chatterbox-multilingual,3.860,3860,185358,,Je l’ai déjà vue cinquante fois. C’est ce que je n’ai PAS vu qui m’intéresse.
+E06-004.wav,E06-004,3,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.040,2040,97998,"haut-parleur, lointain",…Comme dans votre ancienne entreprise.
+E06-005.wav,E06-005,4,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.880,5880,282318,"chuchoté, à peine audible","…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les."
+E06-006.wav,E06-006,5,SOFIA,SOFIA.wav,chatterbox-multilingual,3.060,3060,146958,voix blanche,Il t’a dit ça. Juste avant.
+E06-007.wav,E06-007,6,SOFIA,SOFIA.wav,chatterbox-multilingual,2.620,2620,125838,,Et c’est là qu’ils ont coupé.
+E06-008.wav,E06-008,7,REN,REN.wav,chatterbox-multilingual,4.200,4200,201678,,Ça n’excuse pas ce que j’ai fait. J’ai hurlé sur quelqu’un devant cent vingt personnes.
+E06-009.wav,E06-009,8,SOFIA,SOFIA.wav,chatterbox-multilingual,5.380,5380,258318,,Ren… il t’a poussé jusqu’au bord. Et il avait installé la caméra pour filmer ta chute.
+E06-010.wav,E06-010,9,SOFIA,SOFIA.wav,chatterbox-multilingual,3.740,3740,179598,,Il m’a dit que tu me trouvais trop junior pour être PO. Je l’ai cru.
+E06-011.wav,E06-011,10,SOFIA,SOFIA.wav,chatterbox-multilingual,3.540,3540,169998,,Je t’ai traité comme un ennemi pendant des semaines.
+E06-012.wav,E06-012,11,REN,REN.wav,chatterbox-multilingual,2.360,2360,113358,doucement,"Je ne t’ai jamais rien reproché, Sofia."
+E06-013.wav,E06-013,12,SOFIA,SOFIA.wav,chatterbox-multilingual,2.900,2900,139278,,"Je sais. Maintenant, je sais."
+E06-014.wav,E06-014,13,SOFIA,SOFIA.wav,chatterbox-multilingual,3.180,3180,152718,,Qu’est-ce qu’on fait ? On envoie ça à Hélène ? À tout le monde ?
+E06-015.wav,E06-015,14,REN,REN.wav,chatterbox-multilingual,6.840,6840,328398,calmement,"Non. Si je balance ça demain, ce sera ma parole contre la sienne. Il retournera tout, encore une fois."
+E06-016.wav,E06-016,15,SOFIA,SOFIA.wav,chatterbox-multilingual,2.020,2020,97038,,Alors quoi ?
+E06-017.wav,E06-017,16,REN,REN.wav,chatterbox-multilingual,5.640,5640,270798,,Alors je reviens. Et je le laisse se montrer tel qu’il est.
+E06-019.wav,E06-019,17,REN,REN.wav,chatterbox-multilingual,1.440,1440,69198,léger sourire,Toujours valide.
+E06-023.wav,E06-023,18,REN,REN.wav,chatterbox-multilingual,1.320,1320,63438,murmure,Trace numéro 14.
+E06-024.wav,E06-024,19,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.440,4440,213198,murmure,Il se croit guéri. On va voir combien de temps ça tient.
+E06-026.wav,E06-026,20,GÉRARD,GÉRARD.wav,chatterbox-multilingual,7.280,7280,349518,,"Ren, pourquoi avez-vous présenté des chiffres de vélocité au comité ? Je ne vous ai jamais demandé ça."
+E06-027.wav,E06-027,21,REN,REN.wav,chatterbox-multilingual,6.840,6840,328398,il tourne l’écran,"Votre mail de mardi, 14h02 : « Merci d’ajouter vos chiffres de vélocité pour le comité de jeudi. »"
+E06-028.wav,E06-028,22,REN,REN.wav,chatterbox-multilingual,3.080,3080,147918,,"Je peux le transférer à tout le monde, si c’est utile."
+E06-029.wav,E06-029,23,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.320,5320,255438,assez fort pour tout le monde,"Ah, notre coach du bonheur est de retour ! Pas trop dure, la reprise ?"
+E06-030.wav,E06-030,24,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.440,4440,213198,,"Vous ne nous ferez pas une petite crise aujourd’hui, j’espère ?"
+E06-032.wav,E06-032,25,REN,REN.wav,chatterbox-multilingual,1.920,1920,92238,sourire tranquille,"C’est gentil de t’inquiéter, Gérard."
+E06-033.wav,E06-033,26,REN,REN.wav,chatterbox-multilingual,5.880,5880,282318,,"Si tu as quelque chose à me dire sur ma santé, on peut en parler en tête-à-tête. Ou avec les RH, si tu préfères."
+E06-035.wav,E06-035,27,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.200,3200,153678,il cherche ses mots,Je… plaisantais.
+E06-036.wav,E06-036,28,REN,REN.wav,chatterbox-multilingual,0.840,840,40398,,Je sais.
+E06-038.wav,E06-038,29,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.520,3520,169038,"au miroir, entre ses dents",Qu’est-ce qui lui est arrivé ?
+E06-040.wav,E06-040,30,MARCO,MARCO.wav,chatterbox-multilingual,4.360,4360,209358,méfiant,Sofia m’a dit de venir. J’ai vingt minutes.
+E06-041.wav,E06-041,31,YUKI,YUKI.wav,chatterbox-multilingual,3.740,3740,179598,essoufflée,J’ai dit à mon nouveau chef que j’avais rendez-vous chez le dentiste.
+E06-043.wav,E06-043,32,JO,JO.wav,chatterbox-multilingual,3.140,3140,150798,,Je commence ma nuit dans une heure. Faites vite.
+E06-045.wav,E06-045,33,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,"Avant toute chose, je vous dois des excuses."
+E06-046.wav,E06-046,34,REN,REN.wav,chatterbox-multilingual,4.760,4760,228558,,"Au PI Planning, j’ai perdu le contrôle. J’ai hurlé devant tout le monde."
+E06-047.wav,E06-047,35,REN,REN.wav,chatterbox-multilingual,7.720,7720,370638,,"Quelles que soient les raisons, ce n’est pas celui que je veux être. Ni ce qu’un Scrum Master doit faire."
+E06-048.wav,E06-048,36,REN,REN.wav,chatterbox-multilingual,2.160,2160,103758,,Je suis désolé.
+E06-050.wav,E06-050,37,REN,REN.wav,chatterbox-multilingual,4.720,4720,226638,,"Maintenant, je vais vous montrer ce que j’ai. Je ne vous demande pas de me croire."
+E06-051.wav,E06-051,38,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,Je vous demande de regarder. Et de décider par vous-mêmes.
+E06-052.wav,E06-052,39,JO,JO.wav,chatterbox-multilingual,3.780,3780,181518,,"Et ce n’est pas la première fois. Sept personnes avant Ren, en douze ans."
+E06-053.wav,E06-053,40,JO,JO.wav,chatterbox-multilingual,4.860,4860,233358,,"Même schéma : épuisement, rumeurs, départ. Toutes dans l’équipe de Gérard."
+E06-054.wav,E06-054,41,MARCO,MARCO.wav,chatterbox-multilingual,3.800,3800,182478,,Il m’a promis ce poste trois semaines avant ton craquage.
+E06-055.wav,E06-055,42,MARCO,MARCO.wav,chatterbox-multilingual,6.080,6080,291918,,Il m’a dit : « Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. »
+E06-056.wav,E06-056,43,MARCO,MARCO.wav,chatterbox-multilingual,3.640,3640,174798,un temps,J’ai cru que c’était une façon de parler.
+E06-057.wav,E06-057,44,SOFIA,SOFIA.wav,chatterbox-multilingual,5.820,5820,279438,,Il m’a montée contre toi. Il a joué avec Marco. Il a écarté Yuki. Il a essayé de te détruire.
+E06-058.wav,E06-058,45,SOFIA,SOFIA.wav,chatterbox-multilingual,2.700,2700,129678,aux autres,Et on l’a tous laissé faire.
+E06-059.wav,E06-059,46,REN,REN.wav,chatterbox-multilingual,5.000,5000,240078,,"Je ne veux pas qu’on se venge. Si on fait ça par vengeance, on devient comme lui."
+E06-060.wav,E06-060,47,REN,REN.wav,chatterbox-multilingual,5.640,5640,270798,,"Je veux qu’on finisse ce qu’on a commencé : livrer quelque chose de vrai, ensemble."
+E06-061.wav,E06-061,48,REN,REN.wav,chatterbox-multilingual,3.240,3240,155598,,"Et dire la vérité au bon moment, aux bonnes personnes."
+E06-062.wav,E06-062,49,MARCO,MARCO.wav,chatterbox-multilingual,4.520,4520,217038,,"Tu sais combien de sauveurs j’ai vus passer, petit ?"
+E06-063.wav,E06-063,50,MARCO,MARCO.wav,chatterbox-multilingual,1.760,1760,84558,presque un sourire,T’es le premier qui s’excuse.
+E06-064.wav,E06-064,51,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,Je ne viens pas me justifier. Je viens vous demander une chose.
+E06-065.wav,E06-065,52,REN,REN.wav,chatterbox-multilingual,6.080,6080,291918,,Laissez l’équipe pilote présenter au Codir final. Vingt minutes.
+E06-066.wav,E06-066,53,REN,REN.wav,chatterbox-multilingual,3.280,3280,157518,,Elle a des choses à vous montrer. Et pas seulement un produit.
+E06-067.wav,E06-067,54,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,2.760,2760,132558,,Vous n’êtes plus le même homme qu’au PI Planning.
+E06-068.wav,E06-068,55,REN,REN.wav,chatterbox-multilingual,2.840,2840,136398,,Non. J’ai appris à ne plus me battre seul.
+E06-069.wav,E06-069,56,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,4.760,4760,228558,un temps,"Vingt minutes. Vendredi, 10h. Après la présentation de Gérard."
+E06-070.wav,E06-070,57,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,3.040,3040,145998,"étouffé, à travers la vitre",…l’équipe pilote présentera vendredi…
+E06-073.wav,E06-073,58,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.000,5000,240078,murmure,Vingt minutes… pour présenter un produit qui n’existe plus.
+E06-074.wav,E06-074,59,JO,JO.wav,chatterbox-multilingual,1.580,1580,75918,le visage fermé,"…Oh, le salaud."
+E06-076.wav,E06-076,60,JO,JO.wav,chatterbox-multilingual,5.660,5660,271758,au téléphone,Ren. Il a effacé la prod. Tout. Les clients sont déconnectés.
+E06-077.wav,E06-077,61,JO,JO.wav,chatterbox-multilingual,2.340,2340,112398,,Le Codir est dans onze heures.
+E06-078.wav,E06-078,62,REN,REN.wav,chatterbox-multilingual,2.360,2360,113358,calme,Appelle les autres. J’arrive.
