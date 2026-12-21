@@ -39,6 +39,7 @@ function writeScript(dir, sched, dur, ep, title) {
   await p.evaluate(() => window.READY);
   const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, lines: s.lines })) }));
   console.log('durée :', fmt(info.dur), '—', info.sched.length, 'plans');
+  if (process.env.SCHED) info.sched.forEach(s => console.log(s.n, s.t0.toFixed(1), s.img || s.type, s.desc || ''));
 
   if (process.argv[3] === '--snap') {
     const out = process.argv[4]; fs.mkdirSync(out, { recursive: true });
