@@ -1,0 +1,70 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E02-002.wav,E02-002,1,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.600,5600,268878,sans le regarder,"Trois mois, c’est long. Il peut se passer… beaucoup de choses."
+E02-004.wav,E02-004,2,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.760,3760,180558,,Hélène veut des résultats. Très bien.
+E02-005.wav,E02-005,3,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.920,2920,140238,,On ne combat pas une idée de front. On l’entoure.
+E02-006.wav,E02-006,4,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.320,3320,159438,"lentement, savourant chaque nom",Sofia. Marco. Yuki.
+E02-007.wav,E02-007,5,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,5.280,5280,253518,,"Dans une entreprise, une rumeur voyage plus vite qu’un projet."
+E02-010.wav,E02-010,6,REN,REN.wav,chatterbox-multilingual,5.440,5440,261198,,Un seul objectif ce sprint : que nos clients retrouvent leurs dossiers en moins de trente secondes.
+E02-011.wav,E02-011,7,SOFIA,SOFIA.wav,chatterbox-multilingual,3.220,3220,154638,,"Trente secondes ? Aujourd’hui, il leur faut trois jours."
+E02-012.wav,E02-012,8,MARCO,MARCO.wav,chatterbox-multilingual,1.240,1240,59598,pince-sans-rire,Trois jours et un fax.
+E02-013.wav,E02-013,9,YUKI,YUKI.wav,chatterbox-multilingual,5.460,5460,262158,"timide, qui prend son courage","Je… j’ai peut-être une idée. Un index de recherche. Je l’ai testé chez moi, le soir."
+E02-014.wav,E02-014,10,REN,REN.wav,chatterbox-multilingual,1.680,1680,80718,,Montre-nous.
+E02-015.wav,E02-015,11,REN,REN.wav,chatterbox-multilingual,2.640,2640,126798,,Premier post-it. Premier pas.
+E02-017.wav,E02-017,12,MARCO,MARCO.wav,chatterbox-multilingual,3.200,3200,153678,,Bon. Ça compile. C’est déjà plus que l’an dernier.
+E02-018.wav,E02-018,13,SOFIA,SOFIA.wav,chatterbox-multilingual,3.740,3740,179598,,Le client pilote veut voir une démo vendredi.
+E02-019.wav,E02-019,14,YUKI,YUKI.wav,chatterbox-multilingual,4.140,4140,198798,,Pour la première fois… j’ai envie de venir au travail.
+E02-021.wav,E02-021,15,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.280,3280,157518,"chaleureux, trop chaleureux",Bonjour Martine ! Comment va votre fils ?
+E02-022.wav,E02-022,16,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.600,3600,172878,,"Toujours le meilleur café de l’étage, Patrick !"
+E02-023.wav,E02-023,17,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.560,5560,266958,,"Un sourire, une main sur l’épaule… et ils vous donnent leur confiance."
+E02-025.wav,E02-025,18,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.240,5240,251598,"chuchoté, complice",Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?
+E02-026.wav,E02-026,19,EMPLOYÉ,EMPLOYÉ.wav,chatterbox-multilingual,1.680,1680,80718,,Sérieux ?
+E02-027.wav,E02-027,20,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.080,6080,291918,,"Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein."
+E02-028.wav,E02-028,21,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,2.160,2160,103758,,Il paraît qu’il s’est fait virer…
+E02-029.wav,E02-029,22,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,3.480,3480,167118,,Une équipe entière a démissionné !
+E02-030.wav,E02-030,23,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,3.920,3920,188238,,"Moi, je l’ai trouvé bizarre dès le premier jour."
+E02-031.wav,E02-031,24,REN,REN.wav,chatterbox-multilingual,2.640,2640,126798,,…Pourquoi tout le monde se tait quand j’arrive ?
+E02-033.wav,E02-033,25,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.160,5160,247758,"paternel, désolé","Sofia, je vais être honnête avec toi, parce que je t’apprécie."
+E02-034.wav,E02-034,26,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.880,4880,234318,,Ren m’a dit qu’il te trouvait… trop junior pour être PO.
+E02-035.wav,E02-035,27,SOFIA,SOFIA.wav,chatterbox-multilingual,1.860,1860,89358,"blessée, incrédule",Il a dit ça ?
+E02-036.wav,E02-036,28,SOFIA,SOFIA.wav,chatterbox-multilingual,3.660,3660,175758,,Trop junior… Je travaille ici depuis six ans.
+E02-037.wav,E02-037,29,GÉRARD,GÉRARD.wav,chatterbox-multilingual,9.160,9160,439758,"séducteur, généreux","Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe."
+E02-038.wav,E02-038,30,GÉRARD,GÉRARD.wav,chatterbox-multilingual,1.000,1000,48078,,Et d’une.
+E02-040.wav,E02-040,31,SOFIA,SOFIA.wav,chatterbox-multilingual,2.420,2420,116238,,…Il nous espionne ?
+E02-041.wav,E02-041,32,YUKI,YUKI.wav,chatterbox-multilingual,2.660,2660,127758,,Ce n’est pas vrai… si ?
+E02-042.wav,E02-042,33,MARCO,MARCO.wav,chatterbox-multilingual,3.160,3160,151758,"à voix basse, amer","J’en ai vu passer, des consultants. Mais des mouchards…"
+E02-044.wav,E02-044,34,REN,REN.wav,chatterbox-multilingual,4.920,4920,236238,,Bonjour à tous. On fait le point ? Qui veut commencer ?
+E02-046.wav,E02-046,35,MARCO,MARCO.wav,chatterbox-multilingual,1.640,1640,78798,"sec, sans le regarder",Rien à signaler.
+E02-047.wav,E02-047,36,REN,REN.wav,chatterbox-multilingual,3.280,3280,157518,,"Qu’est-ce qui vous bloque, en ce moment ?"
+E02-048.wav,E02-048,37,SOFIA,SOFIA.wav,chatterbox-multilingual,1.180,1180,56718,glaciale,"Toi, peut-être ?"
+E02-049.wav,E02-049,38,SOFIA,SOFIA.wav,chatterbox-multilingual,4.220,4220,202638,,Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait.
+E02-050.wav,E02-050,39,REN,REN.wav,chatterbox-multilingual,1.080,1080,51918,,Je n’ai jamais—
+E02-051.wav,E02-051,40,MARCO,MARCO.wav,chatterbox-multilingual,2.320,2320,111438,,Laisse tomber. Le Daily est fini.
+E02-052.wav,E02-052,41,REN,REN.wav,chatterbox-multilingual,4.000,4000,192078,,Une semaine. Il a suffi d’une semaine pour tout défaire.
+E02-053.wav,E02-053,42,YUKI,YUKI.wav,chatterbox-multilingual,1.660,1660,79758,à peine audible,Ren… ?
+E02-054.wav,E02-054,43,YUKI,YUKI.wav,chatterbox-multilingual,2.740,2740,131598,"chuchoté, inquiète",Je ne crois pas à ce qu’on raconte sur toi.
+E02-055.wav,E02-055,44,YUKI,YUKI.wav,chatterbox-multilingual,3.900,3900,187278,,Mais fais attention… Gérard parle à tout le monde.
+E02-056.wav,E02-056,45,YUKI,YUKI.wav,chatterbox-multilingual,2.340,2340,112398,,Sauf à toi.
+E02-057.wav,E02-057,46,REN,REN.wav,chatterbox-multilingual,1.400,1400,67278,"touché, doux","Merci, Yuki."
+E02-058.wav,E02-058,47,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,Gérard. Il faut qu’on parle.
+E02-059.wav,E02-059,48,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.000,4000,192078,,"Toujours, Ren. Ma porte est toujours ouverte."
+E02-060.wav,E02-060,49,REN,REN.wav,chatterbox-multilingual,5.520,5520,265038,,"Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…"
+E02-061.wav,E02-061,50,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.320,3320,159438,faussement surpris,"Des rumeurs ? Ici ? Voyons, Ren…"
+E02-062.wav,E02-062,51,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.400,5400,259278,,"Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi."
+E02-063.wav,E02-063,52,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.320,5320,255438,"chuchoté, menaçant",Un conseil d’ami : on ne gagne rien à jouer les victimes.
+E02-064.wav,E02-064,53,REN,REN.wav,chatterbox-multilingual,3.720,3720,178638,,Il sait. Il sait exactement ce qui se passe.
+E02-066.wav,E02-066,54,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.280,6280,301518,faussement préoccupé,"Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète."
+E02-067.wav,E02-067,55,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.640,5640,270798,,"Ambiance tendue, Daily écourté. On parle même de… surveillance."
+E02-068.wav,E02-068,56,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,3.400,3400,163278,,"Des faits, Gérard. Pas des impressions."
+E02-069.wav,E02-069,57,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.280,3280,157518,,Bien sûr. Je vous en apporterai.
+E02-070.wav,E02-070,58,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,3.240,3240,155598,,Trois mois… Ai-je misé sur le mauvais cheval ?
+E02-072.wav,E02-072,59,JO,JO.wav,chatterbox-multilingual,4.260,4260,204558,"amusé, curieux",Tiens… un message anonyme sur le canal de l’équipe pilote.
+E02-073.wav,E02-073,60,JO,JO.wav,chatterbox-multilingual,3.940,3940,189198,,Posté depuis l’étage de la direction. À 23h12.
+E02-074.wav,E02-074,61,JO,JO.wav,chatterbox-multilingual,2.100,2100,100878,,"Anonyme, mon œil."
+E02-075.wav,E02-075,62,JO,JO.wav,chatterbox-multilingual,1.420,1420,68238,,Je garde ça au chaud.
+E02-076.wav,E02-076,63,REN,REN.wav,chatterbox-multilingual,3.440,3440,165198,,Je pourrais me défendre. Expliquer. Démentir.
+E02-077.wav,E02-077,64,REN,REN.wav,chatterbox-multilingual,3.760,3760,180558,,"Mais une rumeur… plus on la combat, plus elle grossit."
+E02-079.wav,E02-079,65,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.320,3320,159438,,"Les rumeurs, c’était l’échauffement."
+E02-080.wav,E02-080,66,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.720,6720,322638,"calme, comme une liste de courses",Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.
+E02-081.wav,E02-081,67,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.080,3080,147918,,On ne bat pas un idéaliste en l’attaquant.
+E02-082.wav,E02-082,68,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.880,3880,186318,"murmuré, satisfait",On le laisse s’user… jusqu’à ce qu’il se brise tout seul.
+E02-083.wav,E02-083,69,REN,REN.wav,chatterbox-multilingual,3.240,3240,155598,,Tenir. Il faut juste tenir.

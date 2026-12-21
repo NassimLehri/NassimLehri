@@ -869,5 +869,31 @@
     "durationSeconds": 3.08,
     "durationMs": 3080,
     "sizeBytes": 147918
+  },
+  {
+    "id": "E02-082",
+    "order": 68,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "murmuré, satisfait",
+    "text": "On le laisse s’user… jusqu’à ce qu’il se brise tout seul.",
+    "filename": "E02-082.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.88,
+    "durationMs": 3880,
+    "sizeBytes": 186318
+  },
+  {
+    "id": "E02-083",
+    "order": 69,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Tenir. Il faut juste tenir.",
+    "filename": "E02-083.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.24,
+    "durationMs": 3240,
+    "sizeBytes": 155598
   }
 ]

@@ -54,6 +54,25 @@ def emotion(kind, intention):
     return 0.5, 0.5
 
 
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize('NFD', s.lower())
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return re.sub(r"[^a-z ]", " ", s).split()
+
+
+def fidelity(asr, wav, sr, text):
+    """Retranscrit la prise et renvoie sa ressemblance au texte (0 à 1). Les chiffres sont ignorés."""
+    import difflib, numpy as np
+    x = wav.squeeze().numpy()
+    n = int(len(x) * 16000 / sr)
+    x = np.interp(np.arange(n) * sr / 16000, np.arange(len(x)), x).astype(np.float32)
+    segs, _ = asr.transcribe(x, language='fr', beam_size=1)
+    heard = ' '.join(sg.text for sg in segs)
+    a = [w for w in _norm(text)]; b = [w for w in _norm(heard)]
+    return difflib.SequenceMatcher(None, a, b).ratio(), heard.strip()
+
+
 def ref_for(char):
     p = os.path.join(REF, char + '.wav')
     if os.path.exists(p):
@@ -66,6 +85,7 @@ def main():
     ap.add_argument('episode')
     ap.add_argument('--redo', default='')
     ap.add_argument('--redo-ren', action='store_true')
+    ap.add_argument('--recheck', action='store_true', help='refaire les prises Chatterbox jamais vérifiées')
     ap.add_argument('--redo-chars', default='', help='refaire les répliques de ces personnages (séparés par des virgules)')
     args = ap.parse_args()
 
@@ -89,7 +109,9 @@ def main():
     if chars:
         redo |= {r['id'] for r in rows if r['character'] in chars and os.path.exists(os.path.join(vdir, r['id'] + '.wav'))
                  and manifest.get(r['id'], {}).get('model') == MODEL}
-    todo = [r for in rows if r['id'] in redo or not os.path.exists(os.path.join(vdir, r['id'] + '.wav'))]
+    if args.recheck:
+        redo |= {i for i, v in manifest.items() if v.get('model') == MODEL and 'fidelity' not in v}
+    todo = [r for r in rows if r['id'] in redo or not os.path.exists(os.path.join(vdir, r['id'] + '.wav'))]
     print(f'{len(todo)} répliques à générer dans {ep}', flush=True)
     if not todo:
         return write_csv(vdir, manifest)
@@ -97,36 +119,39 @@ def main():
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     torch.set_num_threads(os.cpu_count() or 4)
     m = ChatterboxMultilingualTTS.from_pretrained(device='cpu')
+    from faster_whisper import WhisperModel
+    asr = WhisperModel('small', device='cpu', compute_type='int8')
 
     for n, d in enumerate(todo, 1):
         text = spoken(d['text'])
         ex, cfg = emotion(d['kind'], d['intention'])
         expect = max(1.0, len(text) / 14.0)  # ~14 caractères par seconde
         best = None
-        for attempt in range(3):
+        for attempt in range(4):
             torch.manual_seed(1234 + attempt)
             t0 = time.time()
             w = m.generate(text, language_id='fr', audio_prompt_path=ref_for(d['character']),
                            exaggeration=ex, cfg_weight=cfg)
             dur = w.shape[-1] / m.sr
             ratio = dur / expect
-            score = abs(1 - ratio)
-            if best is None or score < best[0]:
-                best = (score, w, dur)
-            if 0.6 <= ratio <= 2.0:
+            fid, heard = fidelity(asr, w, m.sr, text)
+            score = fid - (0.3 if not 0.6 <= ratio <= 2.2 else 0)
+            if best is None or score > best[0]:
+                best = (score, w, dur, fid, heard)
+            if score >= 0.8:
                 break
-            print(f'   durée suspecte ({dur:.1f}s pour ~{expect:.1f}s), nouvel essai', flush=True)
-        _, w, dur = best
+            print(f'   prise {attempt + 1} douteuse (fidélité {fid:.2f}, {dur:.1f}s) : « {heard[:60]} »', flush=True)
+        _, w, dur, fid, heard = best
         out = os.path.join(vdir, d['id'] + '.wav')
         ta.save(out, w, m.sr)
         manifest[d['id']] = {'id': d['id'], 'order': d['order'], 'character': d['character'],
                              'voice': os.path.basename(ref_for(d['character'])), 'intention': d['intention'],
                              'text': d['text'], 'filename': d['id'] + '.wav', 'model': MODEL,
                              'durationSeconds': round(dur, 3), 'durationMs': int(dur * 1000),
-                             'sizeBytes': os.path.getsize(out)}
+                             'sizeBytes': os.path.getsize(out), 'fidelity': round(fid, 2), 'heard': heard}
         json.dump(sorted(manifest.values(), key=lambda x: x['order']), open(manp, 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=2)
-        print(f'[{n}/{len(todo)}] {d["id"]} {d["character"]} ex={ex} {dur:.1f}s ({time.time()-t0:.0f}s) : {text[:60]}',
+        print(f'[{n}/{len(todo)}] {d["id"]} {d["character"]} ex={ex} fid={fid:.2f} {dur:.1f}s ({time.time()-t0:.0f}s) : {text[:60]}',
               flush=True)
     write_csv(vdir, manifest)
 
