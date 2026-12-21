@@ -913,5 +913,35 @@
     "sizeBytes": 74958,
     "fidelity": 1.0,
     "heard": "Comme s'il savait."
+  },
+  {
+    "id": "E05-071",
+    "order": 62,
+    "character": "SOFIA",
+    "voice": "SOFIA.wav",
+    "intention": "à voix basse",
+    "text": "Et si… c’était Ren qui avait raison ?",
+    "filename": "E05-071.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.3,
+    "durationMs": 3300,
+    "sizeBytes": 158478,
+    "fidelity": 0.88,
+    "heard": "Et si, c'était Rennes qui avait raison ?"
+  },
+  {
+    "id": "E05-072",
+    "order": 63,
+    "character": "KEVIN",
+    "voice": "KEVIN.wav",
+    "intention": "",
+    "text": "Il manque le début…",
+    "filename": "E05-072.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 1.6,
+    "durationMs": 1600,
+    "sizeBytes": 76878,
+    "fidelity": 1.0,
+    "heard": "Il manque le début."
   }
 ]
