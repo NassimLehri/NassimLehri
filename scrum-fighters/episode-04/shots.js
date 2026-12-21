@@ -117,7 +117,7 @@ window.SHOTS = [
   { type: 'parallax', bg: '11', cut: '42', mood: 'drama', min: 6, fx: {
     darken: .55, gauge: { t: .3, from: .15, to: 0, ...G },
     impact: [{ t: 3.0, text: '0 %', x: .5, y: .3, size: 140, sfx: 'glass', shake: 18, flash: .2, grad: ['#ffffff', '#ff8080', '#900000'] }] } },
-  { img: '25', desc: 'L’aura rouge sombre et chaotique jaillit', cam: 'up', mood: 'drama', min: 5, fx: {
+  { img: '25', desc: 'L’aura rouge sombre et chaotique jaillit', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .55, y1: .35 }, mood: 'drama', min: 5, fx: {
     sfx: [{ t: .2, type: 'thunder', amp: .8 }, { t: .4, type: 'riser', amp: .6 }] } },
   { img: '26', desc: 'BAM : Ren frappe le pupitre et hurle', cam: 'still', mood: 'drama', min: 6.5, fx: {
     impact: [{ t: .3, text: 'BAM !', x: .8, y: .2, size: 120, rot: .12, sfx: 'bam', shake: 22, flash: .15 },
@@ -133,8 +133,8 @@ window.SHOTS = [
     { k: 'think', who: 'REN', text: '…Qu’est-ce que j’ai fait ?', at: 3.6, em: 'à peine audible' }] },
   { img: '29', desc: 'Sofia, la main sur la bouche', cam: 'push', mood: 'silence', min: 4.5 },
   { img: '30', desc: 'Gérard, compassion parfaite, main sur l’épaule de Ren', cam: 'push', mood: 'villain', min: 9, lines: [
-    { k: 'say', who: 'GÉRARD', text: 'Ren… je pense que vous devriez prendre du repos.', em: 'voix douce, au micro', at: .8 },
-    { k: 'say', who: 'GÉRARD', text: 'On s’inquiète tous beaucoup pour vous.' }] },
+    { k: 'say', who: 'GÉRARD', side: 'l', y: 560, text: 'Ren… je pense que vous devriez prendre du repos.', em: 'voix douce, au micro', at: .8 },
+    { k: 'say', who: 'GÉRARD', side: 'l', y: 560, text: 'On s’inquiète tous beaucoup pour vous.' }] },
   { img: '31', desc: 'Plongée zénithale : Ren tout petit au centre de l’estrade', cam: 'pull', mood: 'silence', min: 8, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Il pose le micro au sol. Il sort par la porte latérale.', at: 2.4 }] },
 
