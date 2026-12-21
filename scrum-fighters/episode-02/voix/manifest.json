@@ -188,9 +188,11 @@
     "text": "Le client pilote veut voir une démo vendredi.",
     "filename": "E02-018.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.74,
-    "durationMs": 3740,
-    "sizeBytes": 179598
+    "durationSeconds": 3.22,
+    "durationMs": 3220,
+    "sizeBytes": 154638,
+    "fidelity": 0.88,
+    "heard": "Le crayon pilote veut voir une démo vendredi."
   },
   {
     "id": "E02-019",
@@ -201,9 +203,11 @@
     "text": "Pour la première fois… j’ai envie de venir au travail.",
     "filename": "E02-019.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 4.14,
-    "durationMs": 4140,
-    "sizeBytes": 198798
+    "durationSeconds": 4.66,
+    "durationMs": 4660,
+    "sizeBytes": 223758,
+    "fidelity": 1.0,
+    "heard": "Pour la première fois, j'ai envie de venir au travail."
   },
   {
     "id": "E02-021",
@@ -216,7 +220,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.28,
     "durationMs": 3280,
-    "sizeBytes": 157518
+    "sizeBytes": 157518,
+    "fidelity": 0.83,
+    "heard": "Bonjour Martin. Comment va votre fils ?"
   },
   {
     "id": "E02-022",
@@ -229,7 +235,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.6,
     "durationMs": 3600,
-    "sizeBytes": 172878
+    "sizeBytes": 172878,
+    "fidelity": 1.0,
+    "heard": "Toujours le meilleur café de l'étage, Patrick."
   },
   {
     "id": "E02-023",
@@ -242,7 +250,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.56,
     "durationMs": 5560,
-    "sizeBytes": 266958
+    "sizeBytes": 266958,
+    "fidelity": 0.92,
+    "heard": "à sourire une main sur l'épaule et ils vous donnent leur confiance"
   },
   {
     "id": "E02-025",
@@ -255,7 +265,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.24,
     "durationMs": 5240,
-    "sizeBytes": 251598
+    "sizeBytes": 251598,
+    "fidelity": 0.93,
+    "heard": "Entre nous, vous saviez que Rennes s'est fait virer de sa dernière boîte."
   },
   {
     "id": "E02-026",
@@ -268,7 +280,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.68,
     "durationMs": 1680,
-    "sizeBytes": 80718
+    "sizeBytes": 80718,
+    "fidelity": 1.0,
+    "heard": "Serieux ?"
   },
   {
     "id": "E02-027",
