@@ -24,10 +24,14 @@ window.READY = Promise.all([
 const NAMECOL = { 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555' };
 const lineDur = l => l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
 const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [];
-let TT = 0;
+let TT = 0, NL = 0; const VOIX = window.VOIX || {};
 for (const [i, s] of window.SHOTS.entries()) {
   let t = s.lead ?? .5; const lines = [];
-  for (const l of (s.lines || [])) { const d = lineDur(l), st = l.at ?? t; lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .35); }
+  for (const l of (s.lines || [])) {
+    const id = `E01-${String(++NL).padStart(3, '0')}`, v = VOIX[id];
+    const d = v ? Math.max(v + .3, 1.6) : lineDur(l), st = l.at ?? t; lines.push({ ...l, id, t0: st, t1: st + d }); t = Math.max(t, st + d + .35);
+    if (v) EVENTS.push({ t: TT + st + .1, type: 'voice', id, k: l.k });
+  }
   const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8));
   const sh = { ...s, n: i + 1, t0: TT, dur, lines }; SCHED.push(sh);
   const fx = s.fx || {}, at = x => TT + x;

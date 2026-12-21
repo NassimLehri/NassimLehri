@@ -156,15 +156,32 @@ def s_murmur(a):
 
 SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint,
            crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur)
+import os
+VDIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[1]))), 'voix')
+vox = np.zeros(N); duck = np.zeros(N)
 for e in data['events']:
+    if e['type'] == 'voice':
+        f = os.path.join(VDIR, e['id'] + '.wav')
+        if not os.path.exists(f): continue
+        with wave.open(f) as w:
+            sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+            if w.getnchannels() > 1: x = x.reshape(-1, w.getnchannels()).mean(1)
+        x = np.interp(np.arange(int(len(x) * SR / sr)) * sr / SR, np.arange(len(x)), x)
+        rms = np.sqrt(np.mean(x[np.abs(x) > .01] ** 2) + 1e-12) if np.any(np.abs(x) > .01) else 1
+        g = {'think': .5, 'whisper': .6}.get(e.get('k'), 1.0) * .2 / rms
+        add(vox, e['t'], x, g); add(duck, e['t'] - .15, np.ones(len(x) + int(.4 * SR)))
+        continue
     add(sfx, e['t'], SFX[e['type']](e.get('amp', 1)))
+duck = 1 - .6 * np.clip(smooth(np.clip(duck, 0, 1), SR * .25), 0, 1)
 
 ir_t = ta(1.8); ir = rng.standard_normal(len(ir_t)) * np.exp(-ir_t * 3.2); ir[0] = 1
 L = 1 << int(np.ceil(np.log2(N + len(ir))))
 wet = np.fft.irfft(np.fft.rfft(music, L) * np.fft.rfft(ir / np.abs(ir).sum() * 8, L), L)[:N]
-mix = .75 * music + .35 * wet + .9 * sfx
+bed = .75 * music + .35 * wet + .9 * sfx
+bed = bed / (np.percentile(np.abs(bed), 99.9) + 1e-9) * .9
+mix = bed * duck * (.55 if vox.any() else 1) + vox * .9
 mix[int((DUR - 2.5) * SR):] *= np.linspace(1, 0, N - int((DUR - 2.5) * SR))
-mix = np.tanh(mix / (np.percentile(np.abs(mix), 99.9) + 1e-9) * .9) * .89
+mix = np.tanh(mix * 1.0) * .89
 pcm = (np.stack([mix, np.concatenate([np.zeros(200), mix[:-200]])], 1) * 32767).astype(np.int16)
 with wave.open(sys.argv[2], 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())

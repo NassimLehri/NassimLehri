@@ -15,7 +15,7 @@ import argparse, base64, csv, json, os, sys, time, wave, urllib.request, urllib.
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://generativelanguage.googleapis.com/v1beta"
-DEFAULT_MODEL = "gemini-3.8-flash-tts"
+DEFAULT_MODEL = "gemini-3.1-flash-tts-preview"  # les modèles 3.8 lisent la consigne à voix haute
 
 DESC = {
     'REN': "homme de 30 ans, voix posée, calme et déterminée, tension retenue",
