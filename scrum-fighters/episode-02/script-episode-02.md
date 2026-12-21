@@ -55,7 +55,7 @@ Durée : 8:12 — 46 plans. Généré automatiquement depuis `shots.js`.
 
 - **YUKI** (pensée) : Pour la première fois… j’ai envie de venir au travail.  `E02-019`
 
-### Plan 12 — 1:55 (14.4 s) — illustration 07 — Gérard traverse l’open space en serrant des mains (cadré au-dessus des mains)
+### Plan 12 — 1:55 (14.4 s) — illustration 07 — Gérard traverse l’open space en serrant des mains
 
 - **NARRATEUR** (récitatif) : Pendant ce temps…  `E02-020`
 - **GÉRARD** (dialogue, chaleureux, trop chaleureux) : Bonjour Martine ! Comment va votre fils ?  `E02-021`
