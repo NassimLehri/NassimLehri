@@ -151,7 +151,7 @@ window.SHOTS = [
   { img: '34', desc: 'Mur de téléphones et d’écrans qui diffusent la vidéo', cam: 'pull', mood: 'tension', min: 8, fx: {
     sfx: [{ t: .3, type: 'beep' }, { t: .8, type: 'beep' }, { t: 1.2, type: 'beep' }, { t: 1.5, type: 'beep' }, { t: 1.8, type: 'beep' }, { t: 2.0, type: 'beep' }, { t: 2.2, type: 'beep' }],
     labels: [{ t: 1.0, x: .05, y: .12, text: '« Le Scrum Master a pété les plombs »' }, { t: 2.4, x: .4, y: .3, text: '« Je vous avais dit qu’il était instable »' }, { t: 3.8, x: .1, y: .7, text: '« Pauvre Gérard, il est resté super calme »' }] } },
-  { img: '34', desc: 'Sofia regarde la vidéo (provisoire : plan 35 à venir)', cam: { z0: 1.8, x0: .55, y0: .45, z1: 2.1, x1: .55, y1: .45 }, mood: 'doubt', min: 7, lines: [
+  { img: '35', desc: 'Sofia regarde la vidéo et fronce les sourcils', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .38 }, mood: 'doubt', min: 7, lines: [
     { k: 'whisper', who: 'SOFIA', pos: [.06, .1], text: '…Il manque le début.', at: 2.0, em: 'murmure' },
     { k: 'narr', who: 'NARRATEUR', text: 'Elle hésite. Puis elle verrouille son téléphone. Elle ne dit rien.' }] },
   { img: '36', desc: 'Bureau d’Hélène : Ren debout, Hélène assise, vidéo en pause', cam: 'push', mood: 'drama', min: 12, lines: [
