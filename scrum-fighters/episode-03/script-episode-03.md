@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 3 : « L’usure »
 
-Durée : 8:21 — 43 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:25 — 45 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (12.9 s) — illustration 01 — Gérard coche « Phase 1 : Épuiser » au feutre rouge
@@ -165,47 +165,53 @@ Durée : 8:21 — 43 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (pensée) : Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »  `E03-062`
 - **REN** (pensée) : Je les ai laissés tomber. Tous.  `E03-063`
 
-### Plan 34 — 6:29 (17.4 s) — illustration 29 — Même plan, resserré : une voix derrière Ren
+### Plan 34 — 6:29 (10.9 s) — illustration 29 — Même plan, resserré : une voix derrière Ren
 
 - **JO** (voix off, calme, amusé) : Il pleut, Scrum Master. Même les héros rentrent quand il pleut.  `E03-064`
 - **REN** (dialogue) : Qui… qui êtes-vous ?  `E03-065`
-- **JO** (voix off) : Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.  `E03-066`
 
-### Plan 35 — 6:47 (9.4 s) — illustration RJO — Jo dans sa salle des serveurs (reprise ép. 1, en attendant le plan 30)
+### Plan 35 — 6:40 (15.9 s) — illustration 30 — Jo apparaît sous un auvent, cigarette électronique à la main
 
-- **JO** (voix off) : Ton message de 23h47 ? Effacé de ta boîte.  `E03-067`
-- **JO** (voix off) : Pas de mes serveurs.  `E03-068`
+- **JO** (dialogue, calme) : Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.  `E03-066`
+- **JO** (dialogue) : Ton message de 23h47 ? Effacé de ta boîte.  `E03-067`
+- **JO** (dialogue) : Pas de mes serveurs.  `E03-068`
 
-### Plan 36 — 6:56 (16.6 s) — illustration 29 — Retour au toit
+### Plan 36 — 6:56 (9.6 s) — illustration 29 — Retour au toit
 
 - **REN** (dialogue, souffle coupé) : Alors je ne suis pas fou.  `E03-069`
 - **JO** (voix off) : Non. Tu es fatigué. Ce n’est pas pareil.  `E03-070`
-- **JO** (voix off) : Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.  `E03-071`
 
-### Plan 37 — 7:13 (7.0 s) — illustration R04 — Lundi : l’open space, une note de service
+### Plan 37 — 7:06 (8.5 s) — illustration 31 — Gros plan sur Jo sous la pluie
+
+- **JO** (dialogue) : Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.  `E03-071`
+
+### Plan 38 — 7:14 (7.0 s) — illustration R04 — Lundi : l’open space, une note de service
 
 - **NARRATEUR** (récitatif) : Lundi matin.  `E03-072`
 
-### Plan 38 — 7:20 (16.3 s) — illustration RYU — Yuki à son bureau, une dernière fois (reprise ép. 1, en attendant les plans 32-33)
+### Plan 39 — 7:21 (7.6 s) — illustration 32 — Yuki vide son bureau dans un carton, en larmes
 
-- **REN** (voix off, il arrive en courant, trop tard) : Yuki ! Attends !  `E03-073`
-- **YUKI** (chuchotement, la voix qui tremble) : Il a dit que j’étais « trop proche du Scrum Master ».  `E03-074`
-- **YUKI** (chuchotement) : Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.  `E03-075`
+- **YUKI** (chuchotement, la voix qui tremble) : Il a dit que j’étais « trop proche du Scrum Master ».  `E03-073`
 
-### Plan 39 — 7:36 (11.3 s) — illustration R26 — Gérard derrière ses stores (reprise ép. 1, en attendant le plan 34)
+### Plan 40 — 7:29 (10.7 s) — illustration 33 — Ren arrive trop tard, Yuki s’éloigne dans le couloir
+
+- **REN** (dialogue, trop tard) : Yuki ! Attends !  `E03-074`
+- **YUKI** (dialogue) : Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.  `E03-075`
+
+### Plan 41 — 7:40 (11.3 s) — illustration 34 — Gérard observe la scène derrière ses stores
 
 - **GÉRARD** (pensée) : Isoler, ce sera pour la semaine prochaine.  `E03-076`
 - **GÉRARD** (pensée) : Mais on peut prendre un peu d’avance.  `E03-077`
 
-### Plan 40 — 7:48 (6.0 s) — fond noir
+### Plan 42 — 7:51 (6.0 s) — fond noir
 
 
-### Plan 41 — 7:54 (7.0 s) — écran VS (13a / 13b)
+### Plan 43 — 7:57 (7.0 s) — écran VS (13a / 13b)
 
 
-### Plan 42 — 8:01 (8.8 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
+### Plan 44 — 8:04 (8.8 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
 
 - **REN** (pensée) : La moitié. Il m’en reste la moitié.  `E03-078`
 
-### Plan 43 — 8:09 (12.0 s) — illustration R01
+### Plan 45 — 8:13 (12.0 s) — illustration R01
 

@@ -51,15 +51,15 @@ E03-062;6:17;33;REN;pensée;"Les post-its de la première rétro. « On veut êt
 E03-063;6:25;33;REN;pensée;"Je les ai laissés tomber. Tous.";
 E03-064;6:30;34;JO;voix off;"Il pleut, Scrum Master. Même les héros rentrent quand il pleut.";calme, amusé
 E03-065;6:36;34;REN;dialogue;"Qui… qui êtes-vous ?";
-E03-066;6:40;34;JO;voix off;"Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.";
-E03-067;6:47;35;JO;voix off;"Ton message de 23h47 ? Effacé de ta boîte.";
-E03-068;6:52;35;JO;voix off;"Pas de mes serveurs.";
+E03-066;6:41;35;JO;dialogue;"Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.";calme
+E03-067;6:47;35;JO;dialogue;"Ton message de 23h47 ? Effacé de ta boîte.";
+E03-068;6:52;35;JO;dialogue;"Pas de mes serveurs.";
 E03-069;6:57;36;REN;dialogue;"Alors je ne suis pas fou.";souffle coupé
 E03-070;7:00;36;JO;voix off;"Non. Tu es fatigué. Ce n’est pas pareil.";
-E03-071;7:05;36;JO;voix off;"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.";
-E03-073;7:20;38;REN;voix off;"Yuki ! Attends !";il arrive en courant, trop tard
-E03-074;7:23;38;YUKI;chuchotement;"Il a dit que j’étais « trop proche du Scrum Master ».";la voix qui tremble
-E03-075;7:29;38;YUKI;chuchotement;"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.";
-E03-076;7:37;39;GÉRARD;pensée;"Isoler, ce sera pour la semaine prochaine.";
-E03-077;7:42;39;GÉRARD;pensée;"Mais on peut prendre un peu d’avance.";
-E03-078;8:04;42;REN;pensée;"La moitié. Il m’en reste la moitié.";
+E03-071;7:07;37;JO;dialogue;"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.";
+E03-073;7:23;39;YUKI;chuchotement;"Il a dit que j’étais « trop proche du Scrum Master ».";la voix qui tremble
+E03-074;7:30;40;REN;dialogue;"Yuki ! Attends !";trop tard
+E03-075;7:33;40;YUKI;dialogue;"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.";
+E03-076;7:41;41;GÉRARD;pensée;"Isoler, ce sera pour la semaine prochaine.";
+E03-077;7:46;41;GÉRARD;pensée;"Mais on peut prendre un peu d’avance.";
+E03-078;8:08;44;REN;pensée;"La moitié. Il m’en reste la moitié.";
