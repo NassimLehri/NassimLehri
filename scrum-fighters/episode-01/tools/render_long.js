@@ -70,7 +70,7 @@ function writeScript(dir, sched, dur) {
   const outFile = path.resolve(process.argv[3]), fps = 24;
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-i', wav,
     ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '10M', '-maxrate', '12M', '-bufsize', '20M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
-      : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k']), '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
+      : ['-c:v', 'libx264', '-preset', 'slow', '-b:v', '1350k', '-maxrate', '2500k', '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k']),  // < 100 Mo pour GitHub '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
   const total = Math.round(info.dur * fps);
   for (let i = 0; i < total; i++) {
     const d = await p.evaluate(t => { render(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, i / fps);
