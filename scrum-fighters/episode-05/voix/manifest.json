@@ -853,5 +853,50 @@
     "sizeBytes": 210318,
     "fidelity": 0.8,
     "heard": "La vidéo du codire, celle où Rennes explose.  Regarde bien."
+  },
+  {
+    "id": "E05-067",
+    "order": 58,
+    "character": "SOFIA",
+    "voice": "SOFIA.wav",
+    "intention": "",
+    "text": "Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.",
+    "filename": "E05-067.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.42,
+    "durationMs": 4420,
+    "sizeBytes": 212238,
+    "fidelity": 1.0,
+    "heard": "Elle commence pile quand il se lève.  On ne voit pas ce que Gérard lui a dit avant."
+  },
+  {
+    "id": "E05-068",
+    "order": 59,
+    "character": "MARCO",
+    "voice": "MARCO.wav",
+    "intention": "",
+    "text": "Il manque le début.",
+    "filename": "E05-068.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.6,
+    "durationMs": 2600,
+    "sizeBytes": 124878,
+    "fidelity": 1.0,
+    "heard": "Il manque le début."
+  },
+  {
+    "id": "E05-069",
+    "order": 60,
+    "character": "MARCO",
+    "voice": "MARCO.wav",
+    "intention": "",
+    "text": "Et ce planning… sans Ren dedans… il est daté de trois semaines avant.",
+    "filename": "E05-069.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 6.12,
+    "durationMs": 6120,
+    "sizeBytes": 293838,
+    "fidelity": 0.85,
+    "heard": "Et ce planning s'enrène dedans, il est daté de trois semaines avant."
   }
 ]
