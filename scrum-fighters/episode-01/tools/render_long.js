@@ -1,7 +1,7 @@
 // Rendu de la version longue.
 // node render_long.js <dossier_episode> <sortie.mp4>            → vidéo complète + script + liste des voix
 // node render_long.js <dossier_episode> --snap <dossier> t1 t2…  → images de contrôle
-// node render_long.js <dossier_episode> <sortie.mp4> --hd       → version YouTube 1080p (≈ 10 Mbit/s, ne pas commiter)
+// node render_long.js <dossier_episode> <sortie.mp4> --hd       → version YouTube 1080p (≈ 6,5 Mbit/s : < 400 Mio pour l'envoi, ne pas commiter)
 // node render_long.js <dossier_episode> --audio                   → bande-son seule (audio-long.wav + .m4a)
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
@@ -69,7 +69,7 @@ function writeScript(dir, sched, dur) {
   if (process.argv[3] === '--audio') { await b.close(); srv.close(); return; }
   const outFile = path.resolve(process.argv[3]), fps = 24;
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-i', wav,
-    ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '10M', '-maxrate', '12M', '-bufsize', '20M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
+    ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '6100k', '-maxrate', '9M', '-bufsize', '14M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
       : ['-c:v', 'libx264', '-preset', 'slow', '-b:v', '1350k', '-maxrate', '2500k', '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k']),  // < 100 Mo pour GitHub '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
   const total = Math.round(info.dur * fps);
   for (let i = 0; i < total; i++) {

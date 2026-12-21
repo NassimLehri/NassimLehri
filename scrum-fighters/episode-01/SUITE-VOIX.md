@@ -9,4 +9,4 @@ Important : `gemini-3.8-flash-tts` lit la consigne de style à voix haute. Le sc
 3. Pour refaire une prise ratée : `python3 tools/gen_voices.py --redo E01-0XX`.
 4. Intégration (déjà en place) : `node tools/render_long.js . --audio` reconstruit `voix/voices.js`, cale chaque réplique sur la durée de son WAV, mixe les voix (normalisées par type ; les pensées sortent environ 8 dB plus bas du TTS), applique le ducking de la musique (−10 dB) un limiteur par voix contre les pics de souffle, et un limiteur final (environ −16 LUFS, crête vraie < −1 dBFS), puis écrit `audio-long.m4a`.
 5. Rendu de contrôle : `node tools/render_long.js . scrum-fighters-episode-01-long.mp4`.
-6. Version YouTube en 1080p (environ 8 à 12 Mbit/s) : ne pas la commiter (fichier de plus de 100 Mo), l'envoyer directement.
+6. Version YouTube en 1080p : `node tools/render_long.js . scrum-fighters-episode-01-long-1080p.mp4 --hd` (environ 6,5 Mbit/s pour rester sous la limite d'envoi de 400 Mio). Ne pas la commiter (plus de 100 Mo) : l'envoyer directement.
