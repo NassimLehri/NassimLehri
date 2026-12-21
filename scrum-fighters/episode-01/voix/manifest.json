@@ -228,10 +228,10 @@
     "intention": "en chuchotant",
     "text": "Encore un consultant…",
     "filename": "E01-021.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 2.16,
-    "durationMs": 2160,
-    "sizeBytes": 103724
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.931,
+    "durationMs": 1930,
+    "sizeBytes": 92730
   },
   {
     "id": "E01-022",
@@ -242,9 +242,9 @@
     "text": "Il tiendra un mois. Pas plus.",
     "filename": "E01-022.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 2.891,
-    "durationMs": 2890,
-    "sizeBytes": 138810
+    "durationSeconds": 3.771,
+    "durationMs": 3770,
+    "sizeBytes": 181050
   },
   {
     "id": "E01-023",
@@ -255,9 +255,9 @@
     "text": "Vous êtes le Scrum Master ? Parfait. J’ai quatre cents exigences. Toutes prioritaires.",
     "filename": "E01-023.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 4.091,
-    "durationMs": 4090,
-    "sizeBytes": 196410
+    "durationSeconds": 4.651,
+    "durationMs": 4650,
+    "sizeBytes": 223290
   },
   {
     "id": "E01-024",
@@ -268,9 +268,9 @@
     "text": "Toutes ?",
     "filename": "E01-024.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 1.291,
-    "durationMs": 1290,
-    "sizeBytes": 62010
+    "durationSeconds": 1.251,
+    "durationMs": 1250,
+    "sizeBytes": 60090
   },
   {
     "id": "E01-025",
@@ -281,399 +281,399 @@
     "text": "Le Codir les veut toutes pour juin.",
     "filename": "E01-025.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 1.771,
-    "durationMs": 1770,
-    "sizeBytes": 85050
+    "durationSeconds": 1.531,
+    "durationMs": 1530,
+    "sizeBytes": 73530
   },
   {
     "id": "E01-026",
     "order": 23,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Bonjour, je suis Ren.",
     "filename": "E01-026.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.56,
-    "durationMs": 3560,
-    "sizeBytes": 170958
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.491,
+    "durationMs": 2490,
+    "sizeBytes": 119610
   },
   {
     "id": "E01-027",
     "order": 24,
     "character": "YUKI",
-    "voice": "YUKI.wav",
+    "voice": "Leda",
     "intention": "très timide, presque inaudible",
     "text": "…Yuki. Développeuse.",
     "filename": "E01-027.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.26,
-    "durationMs": 2260,
-    "sizeBytes": 108558
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.851,
+    "durationMs": 2850,
+    "sizeBytes": 136890
   },
   {
     "id": "E01-028",
     "order": 25,
     "character": "YUKI",
-    "voice": "YUKI.wav",
+    "voice": "Leda",
     "intention": "",
     "text": "Je… je ne parle pas beaucoup en réunion.",
     "filename": "E01-028.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.26,
-    "durationMs": 2260,
-    "sizeBytes": 108558
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.211,
+    "durationMs": 3210,
+    "sizeBytes": 154170
   },
   {
     "id": "E01-029",
     "order": 26,
     "character": "MARCO",
-    "voice": "MARCO.wav",
+    "voice": "Rasalgethi",
     "intention": "blasé",
     "text": "Un Scrum Master. Le troisième en cinq ans.",
     "filename": "E01-029.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.52,
-    "durationMs": 2520,
-    "sizeBytes": 121038
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.091,
+    "durationMs": 4090,
+    "sizeBytes": 196410
   },
   {
     "id": "E01-030",
     "order": 27,
     "character": "MARCO",
-    "voice": "MARCO.wav",
+    "voice": "Rasalgethi",
     "intention": "",
     "text": "Tu sais combien de sauveurs j’ai vus passer, petit ?",
     "filename": "E01-030.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.52,
-    "durationMs": 2520,
-    "sizeBytes": 121038
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.68,
+    "durationMs": 4680,
+    "sizeBytes": 224684
   },
   {
     "id": "E01-031",
     "order": 28,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Je ne suis pas un sauveur.",
     "filename": "E01-031.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.8,
-    "durationMs": 1800,
-    "sizeBytes": 86478
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.48,
+    "durationMs": 2480,
+    "sizeBytes": 119084
   },
   {
     "id": "E01-032",
     "order": 29,
     "character": "MARCO",
-    "voice": "MARCO.wav",
+    "voice": "Rasalgethi",
     "intention": "",
     "text": "C’est ce qu’ils disent tous.",
     "filename": "E01-032.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.6,
-    "durationMs": 1600,
-    "sizeBytes": 76878
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.08,
+    "durationMs": 3080,
+    "sizeBytes": 147884
   },
   {
     "id": "E01-033",
     "order": 30,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Je vous propose quelque chose de simple : on travaille par cycles de deux semaines. Et à la fin, on montre ce qu’on a fait.",
     "filename": "E01-033.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 7.24,
-    "durationMs": 7240,
-    "sizeBytes": 347598
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 7.52,
+    "durationMs": 7520,
+    "sizeBytes": 361004
   },
   {
     "id": "E01-034",
     "order": 31,
     "character": "SOFIA",
-    "voice": "SOFIA.wav",
+    "voice": "Zephyr",
     "intention": "",
     "text": "Et mes quatre cents exigences ?",
     "filename": "E01-034.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.9,
-    "durationMs": 1900,
-    "sizeBytes": 91278
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.04,
+    "durationMs": 2040,
+    "sizeBytes": 97964
   },
   {
     "id": "E01-035",
     "order": 32,
     "character": "MARCO",
-    "voice": "MARCO.wav",
+    "voice": "Rasalgethi",
     "intention": "",
     "text": "Et quand Gérard ajoutera ses urgences ?",
     "filename": "E01-035.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.04,
-    "durationMs": 2040,
-    "sizeBytes": 97998
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.8,
+    "durationMs": 3800,
+    "sizeBytes": 182444
   },
   {
     "id": "E01-037",
     "order": 33,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Qu’est-ce qui vous bloque, aujourd’hui ?",
     "filename": "E01-037.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.84,
-    "durationMs": 2840,
-    "sizeBytes": 136398
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.52,
+    "durationMs": 2520,
+    "sizeBytes": 121004
   },
   {
     "id": "E01-038",
     "order": 34,
     "character": "MARCO",
-    "voice": "MARCO.wav",
+    "voice": "Rasalgethi",
     "intention": "",
     "text": "Rien. Comme d’habitude.",
     "filename": "E01-038.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.92,
-    "durationMs": 1920,
-    "sizeBytes": 92238
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.24,
+    "durationMs": 3240,
+    "sizeBytes": 155564
   },
   {
     "id": "E01-039",
     "order": 35,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "calme, déterminé",
     "text": "Alors on commence par ce qui compte vraiment. Une seule chose. Et on la livre.",
     "filename": "E01-039.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.08,
-    "durationMs": 4080,
-    "sizeBytes": 195918
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.371,
+    "durationMs": 5370,
+    "sizeBytes": 257850
   },
   {
     "id": "E01-041",
     "order": 36,
     "character": "REN",
-    "voice": "REN.wav",
-    "intention": "",
+    "voice": "Orus",
+    "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Petit. Visible. Concret.",
     "filename": "E01-041.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.08,
-    "durationMs": 3080,
-    "sizeBytes": 147918
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.051,
+    "durationMs": 5050,
+    "sizeBytes": 242490
   },
   {
     "id": "E01-042",
     "order": 37,
     "character": "YUKI",
-    "voice": "YUKI.wav",
-    "intention": "",
+    "voice": "Leda",
+    "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Il… m’a demandé mon avis ?",
     "filename": "E01-042.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.98,
-    "durationMs": 2980,
-    "sizeBytes": 143118
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.531,
+    "durationMs": 2530,
+    "sizeBytes": 121530
   },
   {
     "id": "E01-043",
     "order": 38,
     "character": "GÉRARD",
-    "voice": "GÉRARD.wav",
+    "voice": "Algenib",
     "intention": "méprisant, à lui-même",
     "text": "Un Scrum Master… Hélène s’amuse avec des gadgets.",
     "filename": "E01-043.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.04,
-    "durationMs": 4040,
-    "sizeBytes": 193998
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.411,
+    "durationMs": 5410,
+    "sizeBytes": 259770
   },
   {
     "id": "E01-044",
     "order": 39,
     "character": "GÉRARD",
-    "voice": "GÉRARD.wav",
+    "voice": "Algenib",
     "intention": "faussement aimable",
     "text": "Bienvenue, Monsieur le Scrum Master. Ici, nous avons un planning validé jusqu’en 2029.",
     "filename": "E01-044.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 6.12,
-    "durationMs": 6120,
-    "sizeBytes": 293838
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 8.491,
+    "durationMs": 8490,
+    "sizeBytes": 407610
   },
   {
     "id": "E01-045",
     "order": 40,
     "character": "GÉRARD",
-    "voice": "GÉRARD.wav",
+    "voice": "Algenib",
     "intention": "",
     "text": "Vous comprendrez qu’il serait… dommage de le perturber.",
     "filename": "E01-045.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.8,
-    "durationMs": 3800,
-    "sizeBytes": 182478
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.731,
+    "durationMs": 5730,
+    "sizeBytes": 275130
   },
   {
     "id": "E01-046",
     "order": 41,
     "character": "REN",
-    "voice": "REN.wav",
-    "intention": "",
+    "voice": "Orus",
+    "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Il serre beaucoup trop fort.",
     "filename": "E01-046.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.68,
-    "durationMs": 1680,
-    "sizeBytes": 80718
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.331,
+    "durationMs": 2330,
+    "sizeBytes": 111930
   },
   {
     "id": "E01-047",
     "order": 42,
     "character": "GÉRARD",
-    "voice": "GÉRARD.wav",
+    "voice": "Algenib",
     "intention": "",
     "text": "Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.",
     "filename": "E01-047.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.68,
-    "durationMs": 4680,
-    "sizeBytes": 224718
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.251,
+    "durationMs": 6250,
+    "sizeBytes": 300090
   },
   {
     "id": "E01-048",
     "order": 43,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Les trains, peut-être. Mais vos produits, eux, arrivent avec dix-huit mois de retard.",
     "filename": "E01-048.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.36,
-    "durationMs": 5360,
-    "sizeBytes": 257358
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.211,
+    "durationMs": 6210,
+    "sizeBytes": 298170
   },
   {
     "id": "E01-049",
     "order": 44,
     "character": "GÉRARD",
-    "voice": "GÉRARD.wav",
+    "voice": "Algenib",
     "intention": "froid, souriant",
     "text": "Nous verrons combien de temps vous tiendrez, Monsieur Takeda.",
     "filename": "E01-049.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.52,
-    "durationMs": 3520,
-    "sizeBytes": 169038
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.891,
+    "durationMs": 4890,
+    "sizeBytes": 234810
   },
   {
     "id": "E01-051",
     "order": 45,
     "character": "HÉLÈNE",
-    "voice": "HÉLÈNE.wav",
+    "voice": "Kore",
     "intention": "",
     "text": "Asseyez-vous. Nous n’avons pas de temps à perdre.",
     "filename": "E01-051.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 6.88,
-    "durationMs": 6880,
-    "sizeBytes": 330318
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.851,
+    "durationMs": 2850,
+    "sizeBytes": 136890
   },
   {
     "id": "E01-052",
     "order": 46,
     "character": "HÉLÈNE",
-    "voice": "HÉLÈNE.wav",
+    "voice": "Kore",
     "intention": "en colère",
     "text": "Nos concurrents livrent en trois semaines. Nous, en dix-huit mois.",
     "filename": "E01-052.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 6.28,
-    "durationMs": 6280,
-    "sizeBytes": 301518
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.0,
+    "durationMs": 5000,
+    "sizeBytes": 240044
   },
   {
     "id": "E01-053",
     "order": 47,
     "character": "HÉLÈNE",
-    "voice": "HÉLÈNE.wav",
+    "voice": "Kore",
     "intention": "",
     "text": "Ça doit changer.",
     "filename": "E01-053.wav",
-    "model": "chatterbox-multilingual",
+    "model": "gemini-3.1-flash-tts-preview",
     "durationSeconds": 1.76,
     "durationMs": 1760,
-    "sizeBytes": 84558
+    "sizeBytes": 84524
   },
   {
     "id": "E01-054",
     "order": 48,
     "character": "DIRECTEUR FINANCIER",
-    "voice": "DIRECTEUR FINANCIER.wav",
+    "voice": "Sadachbia",
     "intention": "",
     "text": "Notre dernier projet a coûté quatorze millions. Et personne ne l’utilise.",
     "filename": "E01-054.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.24,
-    "durationMs": 5240,
-    "sizeBytes": 251598
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.36,
+    "durationMs": 5360,
+    "sizeBytes": 257324
   },
   {
     "id": "E01-055",
     "order": 49,
     "character": "HÉLÈNE",
-    "voice": "HÉLÈNE.wav",
+    "voice": "Kore",
     "intention": "",
     "text": "J’ai deux propositions sur la table. Je veux les entendre. Monsieur Takeda ?",
     "filename": "E01-055.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.72,
-    "durationMs": 5720,
-    "sizeBytes": 274638
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.12,
+    "durationMs": 5120,
+    "sizeBytes": 245804
   },
   {
     "id": "E01-056",
     "order": 50,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Commençons petit : une seule équipe pilote, en Scrum.",
     "filename": "E01-056.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.28,
-    "durationMs": 3280,
-    "sizeBytes": 157518
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.24,
+    "durationMs": 5240,
+    "sizeBytes": 251564
   },
   {
     "id": "E01-057",
     "order": 51,
     "character": "REN",
-    "voice": "REN.wav",
+    "voice": "Orus",
     "intention": "",
     "text": "Elle livre toutes les deux semaines. On apprend des retours des clients. Puis on étend à d’autres équipes.",
     "filename": "E01-057.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 6.08,
-    "durationMs": 6080,
-    "sizeBytes": 291918
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 6.56,
+    "durationMs": 6560,
+    "sizeBytes": 314924
   },
   {
     "id": "E01-058",
     "order": 52,
     "character": "DIRECTEUR",
-    "voice": "DIRECTEUR.wav",
+    "voice": "Zubenelgenubi",
     "intention": "sceptique, moqueur",
     "text": "Une seule équipe ? Pour un groupe de douze mille personnes ?",
     "filename": "E01-058.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.6,
-    "durationMs": 4600,
-    "sizeBytes": 220878
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.88,
+    "durationMs": 4880,
+    "sizeBytes": 234284
   },
   {
     "id": "E01-059",
@@ -684,9 +684,9 @@
     "text": "Madame, nous sommes un grand groupe. Il nous faut un framework sérieux : des rôles, des niveaux, de la gouvernance.",
     "filename": "E01-059.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 13.96,
-    "durationMs": 13960,
-    "sizeBytes": 670124
+    "durationSeconds": 12.6,
+    "durationMs": 12600,
+    "sizeBytes": 604844
   },
   {
     "id": "E01-060",
@@ -697,9 +697,9 @@
     "text": "Je propose de piloter personnellement le Release Train.",
     "filename": "E01-060.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 5.8,
-    "durationMs": 5800,
-    "sizeBytes": 278444
+    "durationSeconds": 5.56,
+    "durationMs": 5560,
+    "sizeBytes": 266924
   },
   {
     "id": "E01-061",
@@ -710,9 +710,9 @@
     "text": "Quatre niveaux. Six comités de validation. Tout est sous contrôle.",
     "filename": "E01-061.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 7.24,
-    "durationMs": 7240,
-    "sizeBytes": 347564
+    "durationSeconds": 7.64,
+    "durationMs": 7640,
+    "sizeBytes": 366764
   },
   {
     "id": "E01-062",
@@ -723,9 +723,9 @@
     "text": "Voilà qui est rassurant.",
     "filename": "E01-062.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 3.48,
-    "durationMs": 3480,
-    "sizeBytes": 167084
+    "durationSeconds": 2.04,
+    "durationMs": 2040,
+    "sizeBytes": 97964
   },
   {
     "id": "E01-063",
@@ -736,9 +736,9 @@
     "text": "Enfin du sérieux.",
     "filename": "E01-063.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 2.68,
-    "durationMs": 2680,
-    "sizeBytes": 128684
+    "durationSeconds": 2.4,
+    "durationMs": 2400,
+    "sizeBytes": 115244
   },
   {
     "id": "E01-064",
@@ -749,9 +749,9 @@
     "text": "Ce n’est pas de l’agilité… c’est du contrôle.",
     "filename": "E01-064.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.12,
-    "durationMs": 4120,
-    "sizeBytes": 197804
+    "durationSeconds": 4.48,
+    "durationMs": 4480,
+    "sizeBytes": 215084
   },
   {
     "id": "E01-065",
@@ -761,10 +761,10 @@
     "intention": "",
     "text": "Un framework n’a jamais transformé une entreprise. Ce sont les équipes qui le font, quand on leur fait confiance.",
     "filename": "E01-065.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 7.12,
-    "durationMs": 7120,
-    "sizeBytes": 341804
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.971,
+    "durationMs": 6970,
+    "sizeBytes": 334650
   },
   {
     "id": "E01-066",
@@ -774,10 +774,10 @@
     "intention": "",
     "text": "Les équipes ont besoin d’être tenues, Monsieur Takeda. Pas d’être laissées libres.",
     "filename": "E01-066.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 7.28,
-    "durationMs": 7280,
-    "sizeBytes": 349484
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.211,
+    "durationMs": 6210,
+    "sizeBytes": 298170
   },
   {
     "id": "E01-067",
@@ -787,10 +787,10 @@
     "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Deux visions. Et je n’ai pas le droit de me tromper.",
     "filename": "E01-067.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.12,
-    "durationMs": 4120,
-    "sizeBytes": 197804
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.131,
+    "durationMs": 4130,
+    "sizeBytes": 198330
   },
   {
     "id": "E01-068",
@@ -800,10 +800,10 @@
     "intention": "",
     "text": "Trois mois. Un pilote Scrum contre l’Agile Release Train.",
     "filename": "E01-068.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.72,
-    "durationMs": 4720,
-    "sizeBytes": 226604
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.451,
+    "durationMs": 4450,
+    "sizeBytes": 213690
   },
   {
     "id": "E01-069",
@@ -813,10 +813,10 @@
     "intention": "",
     "text": "Les résultats décideront.",
     "filename": "E01-069.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 2.52,
-    "durationMs": 2520,
-    "sizeBytes": 121004
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.011,
+    "durationMs": 2010,
+    "sizeBytes": 96570
   },
   {
     "id": "E01-070",
@@ -826,10 +826,10 @@
     "intention": "",
     "text": "Monsieur Takeda… ne me décevez pas.",
     "filename": "E01-070.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 3.68,
-    "durationMs": 3680,
-    "sizeBytes": 176684
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.811,
+    "durationMs": 2810,
+    "sizeBytes": 134970
   },
   {
     "id": "E01-071",
@@ -839,10 +839,10 @@
     "intention": "sans le regarder",
     "text": "Trois mois, c’est long.",
     "filename": "E01-071.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.32,
-    "durationMs": 4320,
-    "sizeBytes": 207404
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.211,
+    "durationMs": 2210,
+    "sizeBytes": 106170
   },
   {
     "id": "E01-072",
@@ -852,10 +852,10 @@
     "intention": "",
     "text": "Il peut se passer… beaucoup de choses.",
     "filename": "E01-072.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.96,
-    "durationMs": 4960,
-    "sizeBytes": 238124
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.971,
+    "durationMs": 4970,
+    "sizeBytes": 238650
   },
   {
     "id": "E01-073",
@@ -865,10 +865,10 @@
     "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Trois mois pour prouver qu’on peut travailler autrement.",
     "filename": "E01-073.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.52,
-    "durationMs": 4520,
-    "sizeBytes": 217004
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.451,
+    "durationMs": 4450,
+    "sizeBytes": 213690
   },
   {
     "id": "E01-074",
@@ -879,9 +879,9 @@
     "text": "Avec une équipe qui ne me fait pas encore confiance… et un manager qui veut me voir échouer.",
     "filename": "E01-074.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 5.571,
-    "durationMs": 5570,
-    "sizeBytes": 267450
+    "durationSeconds": 5.851,
+    "durationMs": 5850,
+    "sizeBytes": 280890
   },
   {
     "id": "E01-075",
@@ -892,9 +892,9 @@
     "text": "C’est moi. Il a trois mois.",
     "filename": "E01-075.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 3.131,
-    "durationMs": 3130,
-    "sizeBytes": 150330
+    "durationSeconds": 3.171,
+    "durationMs": 3170,
+    "sizeBytes": 152250
   },
   {
     "id": "E01-076",
@@ -905,9 +905,9 @@
     "text": "…Non. Il ne les tiendra pas. Je m’en occupe personnellement.",
     "filename": "E01-076.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 6.171,
-    "durationMs": 6170,
-    "sizeBytes": 296250
+    "durationSeconds": 5.171,
+    "durationMs": 5170,
+    "sizeBytes": 248250
   },
   {
     "id": "E01-077",
@@ -918,9 +918,9 @@
     "text": "Tiens, tiens… Un nouveau.",
     "filename": "E01-077.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 1.691,
-    "durationMs": 1690,
-    "sizeBytes": 81210
+    "durationSeconds": 2.811,
+    "durationMs": 2810,
+    "sizeBytes": 134970
   },
   {
     "id": "E01-078",
@@ -931,8 +931,8 @@
     "text": "Ça va être intéressant.",
     "filename": "E01-078.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 2.851,
-    "durationMs": 2850,
-    "sizeBytes": 136890
+    "durationSeconds": 1.651,
+    "durationMs": 1650,
+    "sizeBytes": 79290
   }
 ]

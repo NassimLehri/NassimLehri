@@ -1,8 +1,8 @@
 // SCRUM FIGHTERS — moteur de montage « motion comic » à partir d'illustrations.
 // Lit window.SHOTS (shots.js) et window.IMAGES / window.CUTS (images/manifest.js).
 'use strict';
-const W = 1280, H = 720;
-const cv = document.getElementById('c'), c = cv.getContext('2d');
+const W = 1280, H = 720;  // coordonnées logiques ; la toile peut être plus grande (?hd → 1920×1080)
+const cv = document.getElementById('c'), c = cv.getContext('2d'), S = cv.width / W;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
 const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
@@ -22,15 +22,20 @@ window.READY = Promise.all([
 
 // ---------- planning (durées calculées à partir des répliques) ----------
 const NAMECOL = { 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555' };
-const lineDur = l => l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
-const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [];
-let TT = 0, NL = 0; const VOIX = window.VOIX || {};
+// Voix : window.VOICES (voix/voices.js) = { 'E01-023': durée en secondes, … }.
+// Une réplique doublée dure exactement le temps de sa voix (+ un court souffle) ;
+// sans voix, on garde l'estimation d'après la longueur du texte.
+const VOICES = window.VOICES || {};
+const lineId = n => `E01-${String(n).padStart(3, '0')}`;
+const lineDur = l => VOICES[l.id] ? VOICES[l.id] + .25 : l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
+const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [], VOICE_CUES = [];
+let TT = 0, LN = 0;
 for (const [i, s] of window.SHOTS.entries()) {
   let t = s.lead ?? .5; const lines = [];
-  for (const l of (s.lines || [])) {
-    const id = `E01-${String(++NL).padStart(3, '0')}`, v = VOIX[id];
-    const d = v ? Math.max(v + .3, 1.6) : lineDur(l), st = l.at ?? t; lines.push({ ...l, id, t0: st, t1: st + d }); t = Math.max(t, st + d + .35);
-    if (v) EVENTS.push({ t: TT + st + .1, type: 'voice', id, k: l.k });
+  for (const l0 of (s.lines || [])) {
+    const l = { ...l0, id: lineId(++LN) }, d = lineDur(l), st = l.at ?? t;
+    lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .35);
+    if (VOICES[l.id]) VOICE_CUES.push({ id: l.id, t: TT + st, k: l.k, who: l.who || 'NARRATEUR' });
   }
   const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8));
   const sh = { ...s, n: i + 1, t0: TT, dur, lines }; SCHED.push(sh);
@@ -209,11 +214,11 @@ function drawShot(sh, T) {
 
 function shakeAt(T) { let dx = 0, dy = 0; for (const [t, a, d] of SHAKES) if (T >= t && T < t + d) { const k = a * (1 - (T - t) / d); dx += (rnd(T * 91.7) - .5) * 2 * k; dy += (rnd(T * 53.3 + 7) - .5) * 2 * k; } return [dx, dy]; }
 function render(T) {
-  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.filter = 'none'; c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
+  c.setTransform(S, 0, 0, S, 0, 0); c.globalAlpha = 1; c.imageSmoothingQuality = 'high'; c.filter = 'none'; c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
   const sh = SCHED.find(s => T >= s.t0 && T < s.t0 + s.dur) || SCHED[SCHED.length - 1];
   const [dx, dy] = shakeAt(T); c.save(); c.translate(dx, dy); c.scale(1.02, 1.02); c.translate(-W * .01, -H * .01); drawShot(sh, T); c.restore();
   for (const [t, d, k] of FLASHES) if (T >= t && T < t + d) { c.fillStyle = `rgba(255,255,255,${k * (1 - (T - t) / d)})`; c.fillRect(0, 0, W, H); }
   const g = c.createRadialGradient(W / 2, H / 2, H * .4, W / 2, H / 2, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.4)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   const f = Math.floor(T * 24); for (let i = 0; i < 200; i++) { c.fillStyle = rnd(i + f * 3.1) > .5 ? 'rgba(255,255,255,0.04)' : 'rgba(0,0,0,0.06)'; c.fillRect(rnd(i * 2.3 + f) * W, rnd(i * 5.7 + f * .7) * H, 2, 2); }
 }
-window.render = render; window.DURATION = DURATION; window.EVENTS = EVENTS; window.MOODS = MOODS; window.SCHED = SCHED;
+window.render = render; window.DURATION = DURATION; window.EVENTS = EVENTS; window.MOODS = MOODS; window.SCHED = SCHED; window.VOICE_CUES = VOICE_CUES;

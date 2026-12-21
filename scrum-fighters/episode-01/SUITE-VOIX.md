@@ -1,14 +1,12 @@
 # Suite : génération et intégration des voix (épisode 1)
 
-État : 37 voix sur 72 dans `voix/` (17 d'AI Studio, 20 générées par l'API). Il en reste 35 (E01-021 à E01-058).
+État : les 72 voix sont dans `voix/` et intégrées au montage. Pour refaire une prise : voir l'étape 3.
 
-Attention : les modèles gemini-3.8-flash-tts et gemini-3.8-flash-lite-tts lisent la consigne à voix haute. Utiliser gemini-3.1-flash-tts-preview (par défaut), gemini-2.5-flash-preview-tts ou gemini-2.5-pro-preview-tts. Le quota gratuit est d'environ 15 répliques par modèle et par jour : lancer `python3 tools/gen_voices.py --model <modèle>` avec chacun des trois.
-
-Le montage est prêt : `python3 tools/voice_durations.py .` rogne les silences et écrit `voix/durees.js`, puis le rendu cale chaque réplique sur sa voix et baisse la musique pendant les dialogues.
+Important : `gemini-3.8-flash-tts` lit la consigne de style à voix haute. Le script utilise donc `gemini-2.5-flash-preview-tts` puis `gemini-3.1-flash-tts-preview` (format « Say …: "réplique" »). Le niveau gratuit accorde environ 10 requêtes par jour et par modèle, réinitialisées à minuit heure du Pacifique (8 h UTC).
 
 1. Vérifier que `GEMINI_API_KEY` est définie (ne jamais l'afficher).
-2. `python3 tools/gen_voices.py --list-models`, pour vérifier que le modèle TTS existe (par défaut gemini-3.8-flash-tts).
-3. `python3 tools/gen_voices.py --only E01-023`, pour faire un test et écouter.
-4. `python3 tools/gen_voices.py`, pour générer les 54 autres (le script reprend où il s'est arrêté).
-5. Intégrer au montage : durée de chaque réplique = durée du WAV, ducking de la musique, normalisation des niveaux (les pensées sont environ 8 dB plus faibles), puis un rendu de contrôle.
-6. Faire la version YouTube en 1080p (environ 8 à 12 Mbit/s), sans la commiter (fichier de plus de 100 Mo), et l'envoyer directement.
+2. `python3 tools/gen_voices.py` génère les voix manquantes et s'arrête proprement quand les quotas sont épuisés. Relancer le lendemain.
+3. Pour refaire une prise ratée : `python3 tools/gen_voices.py --redo E01-0XX`.
+4. Intégration (déjà en place) : `node tools/render_long.js . --audio` reconstruit `voix/voices.js`, cale chaque réplique sur la durée de son WAV, mixe les voix (normalisées par type ; les pensées sortent environ 8 dB plus bas du TTS), applique le ducking de la musique (−10 dB) un limiteur par voix contre les pics de souffle, et un limiteur final (environ −16 LUFS, crête vraie < −1 dBFS), puis écrit `audio-long.m4a`.
+5. Rendu de contrôle : `node tools/render_long.js . scrum-fighters-episode-01-long.mp4`.
+6. Version YouTube en 1080p : `node tools/render_long.js . scrum-fighters-episode-01-long-1080p.mp4 --hd` (environ 6,5 Mbit/s pour rester sous la limite d'envoi de 400 Mio). Ne pas la commiter (plus de 100 Mo) : l'envoyer directement.
