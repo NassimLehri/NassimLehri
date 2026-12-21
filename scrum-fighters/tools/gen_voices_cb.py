@@ -87,6 +87,7 @@ def main():
     ap.add_argument('--redo-ren', action='store_true')
     ap.add_argument('--recheck', action='store_true', help='refaire les prises Chatterbox jamais vérifiées')
     ap.add_argument('--redo-chars', default='', help='refaire les répliques de ces personnages (séparés par des virgules)')
+    ap.add_argument('--seed', type=int, default=1234, help='graine de départ (changer pour obtenir d\'autres prises)')
     args = ap.parse_args()
 
     ep = os.path.abspath(args.episode)
@@ -128,14 +129,19 @@ def main():
         expect = max(1.0, len(text) / 14.0)  # ~14 caractères par seconde
         best = None
         for attempt in range(4):
-            torch.manual_seed(1234 + attempt)
+            torch.manual_seed(args.seed + attempt)
             t0 = time.time()
             w = m.generate(text, language_id='fr', audio_prompt_path=ref_for(d['character']),
                            exaggeration=ex, cfg_weight=cfg)
+            pk = float(w.abs().max())
+            if pk > 0.89:  # évite la saturation à l'enregistrement en 16 bits
+                w = w * (0.89 / pk)
             dur = w.shape[-1] / m.sr
             ratio = dur / expect
             fid, heard = fidelity(asr, w, m.sr, text)
             score = fid - (0.3 if not 0.6 <= ratio <= 2.2 else 0)
+            if len(_norm(heard)) > 1.3 * len(_norm(text)) + 2:  # mots répétés ou ajoutés
+                score -= 0.3
             if best is None or score > best[0]:
                 best = (score, w, dur, fid, heard)
             if score >= 0.8:
