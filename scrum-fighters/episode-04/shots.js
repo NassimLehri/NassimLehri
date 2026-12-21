@@ -76,9 +76,9 @@ window.SHOTS = [
   { img: '16', desc: 'Panoramique : visages figés, Marco baisse les yeux', cam: 'panR', mood: 'silence', min: 7.5, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Une développeuse ouvre la bouche. Croise le regard de son manager. La referme.', at: 1.6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Marco baisse les yeux.' }] },
-  { img: '11', desc: 'Gérard au micro, bienveillant', cam: { z0: 1.8, x0: .5, y0: .4, z1: 1.9, x1: .5, y1: .38 }, mood: 'villain', min: 7, lines: [
-    { k: 'say', who: 'GÉRARD', text: 'Merci, Ren. Très bonne question.', em: 'sourire bienveillant' },
-    { k: 'say', who: 'GÉRARD', text: 'Venez donc nous rejoindre sur l’estrade. Ce sera plus convivial.' }] },
+  { img: '11', desc: 'Gérard au micro, bienveillant', cam: { z0: 1.9, x0: .66, y0: .46, z1: 2.0, x1: .66, y1: .44 }, mood: 'villain', min: 7, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Merci, Ren. Très bonne question.', em: 'sourire bienveillant' },
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Venez donc nous rejoindre sur l’estrade. Ce sera plus convivial.' }] },
   { img: '17', desc: 'Ren descend l’allée centrale, 120 regards le suivent', cam: 'down', mood: 'drama', min: 8, fx: {
     heartbeat: [.3, 7], gauge: { t: 3.0, from: .38, to: .31, ...G } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Ses pas résonnent. Cent vingt regards le suivent.', at: .8 }] },
@@ -87,18 +87,18 @@ window.SHOTS = [
   { img: '18', desc: 'Ren et Gérard côte à côte sur l’estrade', cam: 'push', mood: 'tension', min: 7, lines: [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Puisque vous êtes là, expliquez-nous pourquoi votre pilote n’a livré qu’une seule story ce sprint.', em: 'courtoisie appuyée' }] },
   { img: '20', desc: 'Gros plan Ren, il essaie de rester calme', cam: 'push', mood: 'tension', min: 7, lines: [
-    { k: 'say', who: 'REN', text: 'Parce que quatorze demandes urgentes ont été ajoutées en plein sprint.', em: 'calme, il inspire' },
-    { k: 'say', who: 'REN', text: 'Et que ma développeuse a été réaffectée sans concertation.' }] },
+    { k: 'say', who: 'REN', y: 560, text: 'Parce que quatorze demandes urgentes ont été ajoutées en plein sprint.', em: 'calme, il inspire' },
+    { k: 'say', who: 'REN', y: 560, text: 'Et que ma développeuse a été réaffectée sans concertation.' }] },
   { img: '19', desc: 'Gérard se tourne vers la salle comme un comédien', cam: 'pull', mood: 'villain', min: 7, fx: {
     sfx: [{ t: 4.0, type: 'murmur', amp: .5 }], gauge: { t: 4.6, from: .31, to: .24, ...G } }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Quatorze urgences… La réalité du métier, en somme.', em: 'doucement' },
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Les autres équipes y arrivent, elles.' }] },
+    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Quatorze urgences… La réalité du métier, en somme.', em: 'doucement' },
+    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Les autres équipes y arrivent, elles.' }] },
   { img: '20', desc: 'Ren répond', cam: { z0: 1.2, x0: .5, y0: .42, z1: 1.3, x1: .5, y1: .4 }, mood: 'tension', min: 5.5, lines: [
-    { k: 'say', who: 'REN', text: 'Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.' }] },
+    { k: 'say', who: 'REN', y: 560, text: 'Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.' }] },
   { img: '19', desc: 'Gérard, faussement peiné, en confidence', cam: { z0: 1.5, x0: .42, y0: .36, z1: 1.6, x1: .42, y1: .34 }, mood: 'villain', min: 7, fx: {
     sfx: [{ t: .2, type: 'murmur', amp: .4 }] }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Toujours la faute des autres, Ren. N’est-ce pas ?', em: 'voix basse au micro' },
-    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Comme dans votre ancienne entreprise.' }] },
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Toujours la faute des autres, Ren. N’est-ce pas ?', em: 'voix basse au micro' },
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Comme dans votre ancienne entreprise.' }] },
   { img: '20', desc: 'Acouphène : le son de la salle s’étouffe', cam: { z0: 1.4, x0: .5, y0: .42, z1: 1.6, x1: .5, y1: .42 }, mood: 'silence', min: 5, fx: {
     darken: .3, sfx: [{ t: .2, type: 'glint', amp: 1.5 }], gauge: { t: 1.0, from: .24, to: .15, ...G } } },
   { img: '21', desc: 'La main de Ren se crispe sur le pupitre', cam: 'push', mood: 'drama', min: 5, fx: {
@@ -113,7 +113,7 @@ window.SHOTS = [
   { img: '24', desc: 'Très gros plan : yeux de Ren, pupilles rétractées', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'drama', min: 4.5, fx: {
     heartbeat: [.1, 4.5] } },
   { img: '19', desc: 'Gérard reprend le micro, voix forte et compatissante', cam: 'push', mood: 'villain', min: 6.5, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.' }] },
+    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.' }] },
   { type: 'parallax', bg: '11', cut: '42', mood: 'drama', min: 6, fx: {
     darken: .55, gauge: { t: .3, from: .15, to: 0, ...G },
     impact: [{ t: 3.0, text: '0 %', x: .5, y: .3, size: 140, sfx: 'glass', shake: 18, flash: .2, grad: ['#ffffff', '#ff8080', '#900000'] }] } },
