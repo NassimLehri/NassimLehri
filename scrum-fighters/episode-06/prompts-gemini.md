@@ -110,10 +110,10 @@ Style de chaque image : 1990s Japanese shonen anime style, clean confident bold 
 [50_Gerard_fond_vert] Medium shot of Gérard Bastion standing stiffly, a faint flickering steel grey aura, cold tense smile, full body, isolated on a flat pure green background (chroma key green #00FF00), no shadow on the background.
 ```
 
-## Corrections : plans 04, 06, 07, 10, 18, 20 + plans manquants 11 à 14 (références : Ren normal, Sofia, Gérard)
+## Corrections : plans 04, 06, 07, 10, 18, 20 + plans manquants 11 à 14 et 50 (références : Ren normal, Sofia, Gérard)
 
 ```
-Génère 10 images séparées, une par une, format 16:9, sans aucun texte ni lettre dans l'image.
+Génère 11 images séparées, une par une, format 16:9, sans aucun texte ni lettre dans l'image.
 Personnages, à respecter exactement d'après les images jointes :
 - Ren Takeda : 30 ans, cheveux noir-bleu en pointes, yeux bleus, visage REPOSÉ, AUCUN cerne, posture droite et détendue, expression calme et sereine, veste de costume bleu marine, chemise gris clair ouverte au col, sans cravate.
 - Sofia : 28 ans, longs cheveux châtain foncé en queue de cheval basse, yeux marron, gilet beige en maille sur t-shirt taupe.
@@ -131,4 +131,5 @@ Pour Ren, dans toutes les images : rested face, no dark circles under the eyes, 
 [14_Vue_scouter_Gerard] Subjective point of view through a green scanner visor from a glass office toward a distant man working calmly in an open space, targeting brackets and abstract data shapes, green monochrome tint, sci-fi HUD look.
 [18_Ren_tourne_ordinateur] Meeting room, Ren Takeda standing upright and calmly turning his open laptop toward Gérard Bastion and three team leads, Ren rested and composed with no dark circles, the team leads looking at the screen, Gérard frozen.
 [20_Cafeteria_pique_Gerard] Crowded office cafeteria at lunch, Gérard Bastion standing behind Ren Takeda in the queue, speaking loudly with a mocking grin, Ren holding his tray, relaxed and unbothered with a rested face, people turning to watch.
+[50_Gerard_fond_vert] Medium shot of Gérard Bastion standing stiffly, a faint flickering steel grey aura, cold tense smile, full body, isolated on a flat pure green background (chroma key green #00FF00), no shadow on the background.
 ```
