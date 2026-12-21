@@ -186,7 +186,7 @@ Durée : 8:21 — 43 plans. Généré automatiquement depuis `shots.js`.
 
 - **NARRATEUR** (récitatif) : Lundi matin.  `E03-072`
 
-### Plan 38 — 7:20 (16.3 s) — illustration RYU — Yuki s’éloigne avec ses affaires (reprise ép. 2, en attendant les plans 32-33)
+### Plan 38 — 7:20 (16.3 s) — illustration RYU — Yuki à son bureau, une dernière fois (reprise ép. 1, en attendant les plans 32-33)
 
 - **REN** (voix off, il arrive en courant, trop tard) : Yuki ! Attends !  `E03-073`
 - **YUKI** (chuchotement, la voix qui tremble) : Il a dit que j’étais « trop proche du Scrum Master ».  `E03-074`
