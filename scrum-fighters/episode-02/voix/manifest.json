@@ -10,7 +10,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.6,
     "durationMs": 5600,
-    "sizeBytes": 268878
+    "sizeBytes": 268878,
+    "fidelity": 1.0,
+    "heard": "Trois mois. C'est long.  Il peut se passer beaucoup de choses."
   },
   {
     "id": "E02-004",
@@ -23,7 +25,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.76,
     "durationMs": 3760,
-    "sizeBytes": 180558
+    "sizeBytes": 180558,
+    "fidelity": 1.0,
+    "heard": "Hélène veut des résultats.  Très bien."
   },
   {
     "id": "E02-005",
@@ -36,7 +40,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 2.92,
     "durationMs": 2920,
-    "sizeBytes": 140238
+    "sizeBytes": 140238,
+    "fidelity": 1.0,
+    "heard": "On ne combat pas une idée de front. On l'entoure."
   },
   {
     "id": "E02-006",
