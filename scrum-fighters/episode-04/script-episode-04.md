@@ -137,7 +137,7 @@ Durée : 9:25 — 58 plans. Généré automatiquement depuis `shots.js`.
 
 - **YUKI** (chuchotement, souvenir) : Ne le laisse pas te provoquer.  `E04-041`
 
-### Plan 32 — 5:18 (9.9 s) — illustration 18 — Gérard chuchote à l’oreille de Ren (provisoire : plan 22 à venir)
+### Plan 32 — 5:18 (9.9 s) — illustration 22 — Gérard chuchote à l’oreille de Ren
 
 - **GÉRARD** (chuchotement, chuchoté, hors micro) : Personne ne vous croit, Ren. Même pas votre équipe.  `E04-042`
 - **GÉRARD** (chuchotement) : Regardez-les.  `E04-043`
