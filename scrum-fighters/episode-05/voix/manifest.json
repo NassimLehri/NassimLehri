@@ -1363,5 +1363,50 @@
     "sizeBytes": 67278,
     "fidelity": 1.0,
     "heard": "Je vais m'en servir."
+  },
+  {
+    "id": "E05-109",
+    "order": 92,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Pas pour me venger. Pour qu’ils puissent voir.",
+    "filename": "E05-109.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.6,
+    "durationMs": 2600,
+    "sizeBytes": 124878,
+    "fidelity": 1.0,
+    "heard": "Pas pour me venger.  Pour qu'ils puissent voir."
+  },
+  {
+    "id": "E05-110",
+    "order": 93,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Un dimanche matin ? Qui…",
+    "filename": "E05-110.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.28,
+    "durationMs": 2280,
+    "sizeBytes": 109518,
+    "fidelity": 1.0,
+    "heard": "un dimanche matin qui..."
+  },
+  {
+    "id": "E05-111",
+    "order": 94,
+    "character": "KEVIN",
+    "voice": "KEVIN.wav",
+    "intention": "derrière la porte, nerveux",
+    "text": "Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.",
+    "filename": "E05-111.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.44,
+    "durationMs": 4440,
+    "sizeBytes": 213198,
+    "fidelity": 0.92,
+    "heard": "Monsieur Tacda, il faut que je vous montre quelque chose le début."
   }
 ]

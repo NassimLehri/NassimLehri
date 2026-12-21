@@ -1,0 +1,95 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E05-001.wav,E05-001,1,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,5.160,5160,247758,,"Dans les légendes, le héros se relève toujours au dernier moment."
+E05-002.wav,E05-002,2,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,4.160,4160,199758,,Personne ne raconte ce qui se passe… quand il ne se relève pas.
+E05-004.wav,E05-004,3,REN,REN.wav,chatterbox-multilingual,3.440,3440,165198,,Je vais me lever. Dans cinq minutes.
+E05-005.wav,E05-005,4,REN,REN.wav,chatterbox-multilingual,2.760,2760,132558,,Juste un. Je lis juste un mail.
+E05-006.wav,E05-006,5,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,Respire. Respire… Pourquoi je n’arrive plus à respirer ?
+E05-007.wav,E05-007,6,REN,REN.wav,chatterbox-multilingual,2.920,2920,140238,"brisé, à peine audible",Je n’arrive même plus… à ouvrir un mail.
+E05-011.wav,E05-011,7,REN,REN.wav,chatterbox-multilingual,4.200,4200,201678,,"Tout le monde court. Moi, j’ai l’impression de marcher dans de l’eau."
+E05-012.wav,E05-012,8,DR MOREL,DR MOREL.wav,chatterbox-multilingual,3.040,3040,145998,"calme, attentive",Depuis quand dormez-vous mal ?
+E05-013.wav,E05-013,9,REN,REN.wav,chatterbox-multilingual,4.480,4480,215118,,Trois semaines. Peut-être plus. Je ne sais plus.
+E05-014.wav,E05-014,10,REN,REN.wav,chatterbox-multilingual,5.120,5120,245838,,Ce n’est rien. Juste une mauvaise période. Je dois y retourner lundi.
+E05-015.wav,E05-015,11,DR MOREL,DR MOREL.wav,chatterbox-multilingual,3.280,3280,157518,douce mais ferme,Monsieur Takeda. Posez une seconde votre « je dois ».
+E05-016.wav,E05-016,12,DR MOREL,DR MOREL.wav,chatterbox-multilingual,2.600,2600,124878,,Racontez-moi une journée. Une seule.
+E05-017.wav,E05-017,13,REN,REN.wav,chatterbox-multilingual,6.400,6400,307278,la voix qui se casse,Je me réveille à quatre heures. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées.
+E05-018.wav,E05-018,14,REN,REN.wav,chatterbox-multilingual,5.000,5000,240078,,Et hier… j’ai pleuré devant une machine à café. Sans raison.
+E05-019.wav,E05-019,15,DR MOREL,DR MOREL.wav,chatterbox-multilingual,4.480,4480,215118,,Ce n’est pas « sans raison ». Ça porte un nom : épuisement professionnel.
+E05-020.wav,E05-020,16,DR MOREL,DR MOREL.wav,chatterbox-multilingual,3.480,3480,167118,,Votre corps a tiré le frein à main. Il faut l’écouter.
+E05-021.wav,E05-021,17,REN,REN.wav,chatterbox-multilingual,7.520,7520,361038,paniqué,Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.
+E05-022.wav,E05-022,18,DR MOREL,DR MOREL.wav,chatterbox-multilingual,3.400,3400,163278,,"S’arrêter, ce n’est pas perdre."
+E05-023.wav,E05-023,19,DR MOREL,DR MOREL.wav,chatterbox-multilingual,3.120,3120,149838,lentement,C’est refuser de se faire détruire.
+E05-024.wav,E05-024,20,REN,REN.wav,chatterbox-multilingual,2.040,2040,97998,,Refuser de se faire détruire…
+E05-025.wav,E05-025,21,REN,REN.wav,chatterbox-multilingual,3.440,3440,165198,,Depuis combien de temps je n’ai pas regardé le ciel ?
+E05-027.wav,E05-027,22,REN,REN.wav,chatterbox-multilingual,2.400,2400,115278,,Si c’est quelqu’un du bureau… je n’ouvre pas.
+E05-028.wav,E05-028,23,YUKI,YUKI.wav,chatterbox-multilingual,5.460,5460,262158,"gênée, timide",Je… j’ai fait trop de riz. Beaucoup trop. Par accident.
+E05-029.wav,E05-029,24,REN,REN.wav,chatterbox-multilingual,1.000,1000,48078,,Yuki…
+E05-030.wav,E05-030,25,REN,REN.wav,chatterbox-multilingual,1.520,1520,73038,,Comment ça se passe… là-bas ?
+E05-031.wav,E05-031,26,YUKI,YUKI.wav,chatterbox-multilingual,5.660,5660,271758,,Gérard a démonté le tableau le lendemain. Il a mis Marco « RTE ».
+E05-032.wav,E05-032,27,YUKI,YUKI.wav,chatterbox-multilingual,4.980,4980,239118,,Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.
+E05-033.wav,E05-033,28,YUKI,YUKI.wav,chatterbox-multilingual,4.180,4180,200718,"sans colère, juste triste",Il m’a écartée parce que je suis restée de ton côté.
+E05-034.wav,E05-034,29,YUKI,YUKI.wav,chatterbox-multilingual,5.260,5260,252558,,Mais je ne regrette pas. Pas une seconde.
+E05-035.wav,E05-035,30,REN,REN.wav,chatterbox-multilingual,4.160,4160,199758,,Elle a payé pour moi. Et elle est quand même venue.
+E05-036.wav,E05-036,31,YUKI,YUKI.wav,chatterbox-multilingual,2.020,2020,97038,doucement,Tu n’as pas à revenir.
+E05-037.wav,E05-037,32,YUKI,YUKI.wav,chatterbox-multilingual,2.820,2820,135438,,Mais tu n’as pas à rester seul non plus.
+E05-038.wav,E05-038,33,REN,REN.wav,chatterbox-multilingual,2.680,2680,128718,"un premier sourire, mouillé",Merci… pour le riz.
+E05-040.wav,E05-040,34,JO,JO.wav,chatterbox-multilingual,3.180,3180,152718,"détendu, sans pression",Tu ne dors pas non plus. Ça tombe bien. On marche ?
+E05-041.wav,E05-041,35,JO,JO.wav,chatterbox-multilingual,4.140,4140,198798,,Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?
+E05-042.wav,E05-042,36,REN,REN.wav,chatterbox-multilingual,1.760,1760,84558,,Combien ?
+E05-043.wav,E05-043,37,JO,JO.wav,chatterbox-multilingual,0.820,820,39438,un temps,Sept.
+E05-044.wav,E05-044,38,JO,JO.wav,chatterbox-multilingual,5.740,5740,275598,,"Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près."
+E05-045.wav,E05-045,39,JO,JO.wav,chatterbox-multilingual,6.620,6620,317838,,Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.
+E05-046.wav,E05-046,40,JO,JO.wav,chatterbox-multilingual,2.220,2220,106638,calme,Tout ce que Gérard croit avoir effacé.
+E05-047.wav,E05-047,41,REN,REN.wav,chatterbox-multilingual,4.520,4520,217038,,"Avec ça, je le détruis. Demain matin."
+E05-048.wav,E05-048,42,REN,REN.wav,chatterbox-multilingual,3.560,3560,170958,,Et après ? Je deviens quoi ?
+E05-049.wav,E05-049,43,REN,REN.wav,chatterbox-multilingual,2.200,2200,105678,"calme, sûr de lui",Pas maintenant.
+E05-050.wav,E05-050,44,JO,JO.wav,chatterbox-multilingual,1.180,1180,56718,,Bonne réponse.
+E05-051.wav,E05-051,45,JO,JO.wav,chatterbox-multilingual,3.260,3260,156558,un vrai sourire,C’est la première fois que je t’entends dire non.
+E05-052.wav,E05-052,46,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,3.040,3040,145998,,"Pendant ce temps, à la Tour Monolithe…"
+E05-055.wav,E05-055,47,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.760,5760,276558,jovial,"Félicitations, Marco. Release Train Engineer. Vous le méritez."
+E05-056.wav,E05-056,48,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.440,6440,309198,,"Les dates sont fixées. Votre rôle, c’est de faire rouler le train."
+E05-057.wav,E05-057,49,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.600,2600,124878,,Pas de choisir la destination.
+E05-058.wav,E05-058,50,MARCO,MARCO.wav,chatterbox-multilingual,3.880,3880,186318,,Un titre ronflant. Un badge neuf.
+E05-059.wav,E05-059,51,MARCO,MARCO.wav,chatterbox-multilingual,3.840,3840,184398,,Et pas une seule question sur ce que je pense.
+E05-060.wav,E05-060,52,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.240,6240,299598,"sec, pressé","Ça, en haut. Ça, vous supprimez. Et ça, le client attendra."
+E05-061.wav,E05-061,53,SOFIA,SOFIA.wav,chatterbox-multilingual,3.380,3380,162318,,Mais le client pilote a demandé—
+E05-062.wav,E05-062,54,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.320,4320,207438,,"Le client demande. Moi, je décide."
+E05-063.wav,E05-063,55,SOFIA,SOFIA.wav,chatterbox-multilingual,3.220,3220,154638,,Ren ne m’a jamais dit quoi prioriser.
+E05-064.wav,E05-064,56,SOFIA,SOFIA.wav,chatterbox-multilingual,3.860,3860,185358,,"Il me demandait toujours… ce que, moi, j’en pensais."
+E05-066.wav,E05-066,57,SOFIA,SOFIA.wav,chatterbox-multilingual,4.380,4380,210318,,La vidéo du Codir. Celle où Ren explose. Regarde bien.
+E05-067.wav,E05-067,58,SOFIA,SOFIA.wav,chatterbox-multilingual,4.420,4420,212238,,Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.
+E05-068.wav,E05-068,59,MARCO,MARCO.wav,chatterbox-multilingual,2.600,2600,124878,,Il manque le début.
+E05-069.wav,E05-069,60,MARCO,MARCO.wav,chatterbox-multilingual,6.120,6120,293838,,Et ce planning… sans Ren dedans… il est daté de trois semaines avant.
+E05-070.wav,E05-070,61,MARCO,MARCO.wav,chatterbox-multilingual,1.560,1560,74958,glacé,Comme s’il savait.
+E05-071.wav,E05-071,62,SOFIA,SOFIA.wav,chatterbox-multilingual,3.300,3300,158478,à voix basse,Et si… c’était Ren qui avait raison ?
+E05-072.wav,E05-072,63,KEVIN,KEVIN.wav,chatterbox-multilingual,1.600,1600,76878,,Il manque le début…
+E05-073.wav,E05-073,64,KEVIN,KEVIN.wav,chatterbox-multilingual,3.560,3560,170958,,Évidemment qu’il manque le début. C’est moi qui l’ai coupé.
+E05-074.wav,E05-074,65,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.600,5600,268878,"souvenir, voix lointaine","« Tu coupes au moment où il se lève. Le reste, tu effaces. »"
+E05-075.wav,E05-075,66,KEVIN,KEVIN.wav,chatterbox-multilingual,1.520,1520,73038,,Supprime. Et oublie.
+E05-076.wav,E05-076,67,KEVIN,KEVIN.wav,chatterbox-multilingual,1.280,1280,61518,,…Je n’y arrive pas.
+E05-078.wav,E05-078,68,OKABE,OKABE.wav,chatterbox-multilingual,6.080,6080,291918,malicieux,Ren. Tu as une tête de chat tombé dans une rivière.
+E05-079.wav,E05-079,69,REN,REN.wav,chatterbox-multilingual,4.360,4360,209358,,Maître Okabe… J’ai perdu. Tout. Il a gagné.
+E05-080.wav,E05-080,70,OKABE,OKABE.wav,chatterbox-multilingual,7.080,7080,339918,,Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?
+E05-081.wav,E05-081,71,OKABE,OKABE.wav,chatterbox-multilingual,5.640,5640,270798,,Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.
+E05-082.wav,E05-082,72,REN,REN.wav,chatterbox-multilingual,3.640,3640,174798,"jeune, furieux, souvenir","Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !"
+E05-083.wav,E05-083,73,OKABE,OKABE.wav,chatterbox-multilingual,3.280,3280,157518,,"Ce jour-là, tu as gagné l’argument."
+E05-084.wav,E05-084,74,OKABE,OKABE.wav,chatterbox-multilingual,4.560,4560,218958,,Et tu as perdu l’homme en face de toi. Puis toute l’équipe.
+E05-085.wav,E05-085,75,OKABE,OKABE.wav,chatterbox-multilingual,2.040,2040,97998,"lent, apaisant",Regarde l’eau.
+E05-086.wav,E05-086,76,OKABE,OKABE.wav,chatterbox-multilingual,7.600,7600,364878,,Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.
+E05-087.wav,E05-087,77,OKABE,OKABE.wav,chatterbox-multilingual,6.920,6920,332238,,"Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé."
+E05-088.wav,E05-088,78,OKABE,OKABE.wav,chatterbox-multilingual,6.200,6200,297678,,Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.
+E05-089.wav,E05-089,79,OKABE,OKABE.wav,chatterbox-multilingual,5.080,5080,243918,,La colère te rend prévisible. Le calme te rend imprenable.
+E05-090.wav,E05-090,80,OKABE,OKABE.wav,chatterbox-multilingual,1.680,1680,80718,murmuré,"Sois l’eau, Ren."
+E05-091.wav,E05-091,81,REN,REN.wav,chatterbox-multilingual,1.560,1560,74958,,Être l’eau…
+E05-092.wav,E05-092,82,REN,REN.wav,chatterbox-multilingual,3.320,3320,159438,,Deux cents mètres. Pathétique.
+E05-093.wav,E05-093,83,REN,REN.wav,chatterbox-multilingual,2.360,2360,113358,,…Non. Deux cents mètres de plus qu’hier.
+E05-094.wav,E05-094,84,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,4.120,4120,197838,,"Le mardi, une psychologue. Le jeudi aussi."
+E05-095.wav,E05-095,85,REN,REN.wav,chatterbox-multilingual,6.280,6280,301518,"lentement, il découvre","Je croyais que ma valeur, c’était ce que je livrais. Que si j’arrêtais, je n’étais plus rien."
+E05-096.wav,E05-096,86,REN,REN.wav,chatterbox-multilingual,4.160,4160,199758,,"Après dix-neuf heures, le monde peut attendre."
+E05-099.wav,E05-099,87,REN,REN.wav,chatterbox-multilingual,3.040,3040,145998,,L’équipe d’abord. Mais moi aussi.
+E05-100.wav,E05-100,88,REN,REN.wav,chatterbox-multilingual,2.560,2560,122958,,"Avant, ce message m’aurait volé ma nuit."
+E05-103.wav,E05-103,89,REN,REN.wav,chatterbox-multilingual,4.560,4560,218958,,Ce n’est qu’un message. Je répondrai lundi. À 9h30.
+E05-107.wav,E05-107,90,REN,REN.wav,chatterbox-multilingual,2.800,2800,134478,,"Bonjour, le monde. Ça faisait longtemps."
+E05-108.wav,E05-108,91,REN,REN.wav,chatterbox-multilingual,1.400,1400,67278,,Je vais m’en servir.
+E05-109.wav,E05-109,92,REN,REN.wav,chatterbox-multilingual,2.600,2600,124878,,Pas pour me venger. Pour qu’ils puissent voir.
+E05-110.wav,E05-110,93,REN,REN.wav,chatterbox-multilingual,2.280,2280,109518,,Un dimanche matin ? Qui…
+E05-111.wav,E05-111,94,KEVIN,KEVIN.wav,chatterbox-multilingual,4.440,4440,213198,"derrière la porte, nerveux",Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.
