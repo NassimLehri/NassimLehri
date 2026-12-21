@@ -109,3 +109,26 @@ Style de chaque image : 1990s Japanese shonen anime style, clean confident bold 
 [49_Ren_fond_vert] Medium shot of Ren Takeda standing calm with a smooth still blue aura like a lake surface, full body, isolated on a flat pure green background (chroma key green #00FF00), no shadow on the background.
 [50_Gerard_fond_vert] Medium shot of Gérard Bastion standing stiffly, a faint flickering steel grey aura, cold tense smile, full body, isolated on a flat pure green background (chroma key green #00FF00), no shadow on the background.
 ```
+
+## Corrections : plans 04, 06, 07, 10, 18, 20 + plans manquants 11 à 14 (références : Ren normal, Sofia, Gérard)
+
+```
+Génère 10 images séparées, une par une, format 16:9, sans aucun texte ni lettre dans l'image.
+Personnages, à respecter exactement d'après les images jointes :
+- Ren Takeda : 30 ans, cheveux noir-bleu en pointes, yeux bleus, visage REPOSÉ, AUCUN cerne, posture droite et détendue, expression calme et sereine, veste de costume bleu marine, chemise gris clair ouverte au col, sans cravate.
+- Sofia : 28 ans, longs cheveux châtain foncé en queue de cheval basse, yeux marron, gilet beige en maille sur t-shirt taupe.
+- Gérard Bastion : 55 ans, cheveux gris plaqués en arrière, lunettes rectangulaires fines en métal, rasé de près (ni barbe ni moustache), costume anthracite, cravate bordeaux.
+Style de chaque image : 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers (two arms per person), no text, no letters, no watermark.
+Pour Ren, dans toutes les images : rested face, no dark circles under the eyes, calm, upright confident posture.
+
+[04_Sofia_choquee_salon] In a bright living room with beige curtains, close-up of Sofia sitting on a sofa in front of a laptop, pale and shocked, eyes wide, realization and anger rising, daylight.
+[06_Sofia_se_leve_determinee] Bright living room, Sofia standing up from the sofa with a determined face, fists clenched, Ren Takeda facing her calmly with a serene rested face, no dark circles, daylight.
+[07_Yeux_de_Ren] Extreme close-up of the eyes of Ren Takeda, relaxed eyebrows, no dark circles, a sharp calm blue reflection in his eyes, serene determination.
+[10_Open_space_serpents_fumee] Ren Takeda walking calmly and upright through a grey open space, rested face, slight confident smile, thin black smoke snakes floating between the desks pulling away from him as if pushed by an invisible wave, employees watching him with embarrassment.
+[11_Ancien_bureau_cartons] Ren Takeda standing in front of his old desk covered with archive boxes, a single sticky note stuck on top, he calmly takes a photo of it with his phone, rested face.
+[12_Ren_mail_fenetre] Ren Takeda sitting at the end of a free table by a window typing on his laptop, calm and focused, rested face, soft daylight.
+[13_Gerard_lit_le_mail] Close-up of Gérard Bastion reading his computer screen in his glass office, a reflection of the screen in his glasses, a slow tightening of his face.
+[14_Vue_scouter_Gerard] Subjective point of view through a green scanner visor from a glass office toward a distant man working calmly in an open space, targeting brackets and abstract data shapes, green monochrome tint, sci-fi HUD look.
+[18_Ren_tourne_ordinateur] Meeting room, Ren Takeda standing upright and calmly turning his open laptop toward Gérard Bastion and three team leads, Ren rested and composed with no dark circles, the team leads looking at the screen, Gérard frozen.
+[20_Cafeteria_pique_Gerard] Crowded office cafeteria at lunch, Gérard Bastion standing behind Ren Takeda in the queue, speaking loudly with a mocking grin, Ren holding his tray, relaxed and unbothered with a rested face, people turning to watch.
+```
