@@ -107,9 +107,9 @@ window.SHOTS = [
 
   // ---------------- ACTE 4 : LA CONFRONTATION ----------------
   { img: '26', desc: 'Couloir : Ren bloque le passage de Gérard', cam: 'push', mood: 'tension', lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Gérard. Il faut qu’on parle.' },
-    { k: 'say', who: 'GÉRARD', text: 'Toujours, Ren. Ma porte est toujours ouverte.' },
-    { k: 'say', who: 'REN', side: 'l', text: 'Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…' }] },
+    { k: 'say', who: 'REN', side: 'l', y: 560, text: 'Gérard. Il faut qu’on parle.' },
+    { k: 'say', who: 'GÉRARD', y: 560, text: 'Toujours, Ren. Ma porte est toujours ouverte.' },
+    { k: 'say', who: 'REN', side: 'l', y: 560, text: 'Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…' }] },
   { img: '27', desc: 'Gérard, faussement innocent, ombre de serpent', cam: 'push', mood: 'villain', fx: { glint: [{ t: .8, x: .43, y: .3 }] }, lines: [
     { k: 'say', who: 'GÉRARD', text: 'Des rumeurs ? Ici ? Voyons, Ren…', em: 'faussement surpris' },
     { k: 'say', who: 'GÉRARD', text: 'Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi.' }] },
