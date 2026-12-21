@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Chaque jour : remplace le plus possible de voix gratuites (Chatterbox) par des voix Gemini, dans la limite du quota.
 
-Priorité : Ren, puis Gérard, puis les autres ; épisode par épisode. S'arrête proprement quand tous les modèles
+Priorité : épisode par épisode (le 2 d'abord, puis le 3…) ; dans un épisode, Ren, puis Gérard, puis les autres. S'arrête proprement quand tous les modèles
 ont atteint leur quota du jour (remise à zéro vers 9 h, heure de Paris). Relancer le lendemain : il reprend où il en était.
 Clé : GEMINI_API_KEY dans l'environnement (jamais affichée).
 
@@ -47,7 +47,7 @@ def main():
                          'voice': VOICE.get(r['personnage'], 'Achird'),
                          'intention': ', '.join(x for x in (KIND.get(r['type'], ''), r.get('intention') or '') if x),
                          'text': r['réplique']})
-    todo.sort(key=lambda d: (PRIO.get(d['character'], 2), d['id']))
+    todo.sort(key=lambda d: (d['id'][:3], PRIO.get(d['character'], 2), d['id']))  # épisode par épisode (le 2 d'abord)
     print(f'{len(todo)} répliques encore en voix gratuite', flush=True)
 
     models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']
