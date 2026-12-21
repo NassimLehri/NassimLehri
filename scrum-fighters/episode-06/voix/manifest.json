@@ -733,5 +733,35 @@
     "sizeBytes": 217038,
     "fidelity": 0.9,
     "heard": "Tu sais combien de sauveurs j'ai vu passer, petit ?"
+  },
+  {
+    "id": "E06-063",
+    "order": 50,
+    "character": "MARCO",
+    "voice": "MARCO.wav",
+    "intention": "presque un sourire",
+    "text": "T’es le premier qui s’excuse.",
+    "filename": "E06-063.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 1.76,
+    "durationMs": 1760,
+    "sizeBytes": 84558,
+    "fidelity": 1.0,
+    "heard": "T'es le premier qui s'excuse."
+  },
+  {
+    "id": "E06-064",
+    "order": 51,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Je ne viens pas me justifier. Je viens vous demander une chose.",
+    "filename": "E06-064.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.4,
+    "durationMs": 3400,
+    "sizeBytes": 163278,
+    "fidelity": 0.92,
+    "heard": "Je ne viens pas nous justifier. Je viens vous demander une chose."
   }
 ]
