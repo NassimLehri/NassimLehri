@@ -1348,5 +1348,20 @@
     "sizeBytes": 134478,
     "fidelity": 1.0,
     "heard": "Bonjour, le monde, ça faisait longtemps."
+  },
+  {
+    "id": "E05-108",
+    "order": 91,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Je vais m’en servir.",
+    "filename": "E05-108.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 1.4,
+    "durationMs": 1400,
+    "sizeBytes": 67278,
+    "fidelity": 1.0,
+    "heard": "Je vais m'en servir."
   }
 ]
