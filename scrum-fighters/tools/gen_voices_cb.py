@@ -66,6 +66,7 @@ def main():
     ap.add_argument('episode')
     ap.add_argument('--redo', default='')
     ap.add_argument('--redo-ren', action='store_true')
+    ap.add_argument('--redo-chars', default='', help='refaire les répliques de ces personnages (séparés par des virgules)')
     args = ap.parse_args()
 
     ep = os.path.abspath(args.episode)
@@ -84,7 +85,11 @@ def main():
     redo = set(filter(None, args.redo.split(',')))
     if args.redo_ren:
         redo |= {r['id'] for r in rows if re.search(r'\bRen\b', r['text'])}
-    todo = [r for r in rows if r['id'] in redo or not os.path.exists(os.path.join(vdir, r['id'] + '.wav'))]
+    chars = set(filter(None, args.redo_chars.split(',')))
+    if chars:
+        redo |= {r['id'] for r in rows if r['character'] in chars and os.path.exists(os.path.join(vdir, r['id'] + '.wav'))
+                 and manifest.get(r['id'], {}).get('model') == MODEL}
+    todo = [r for in rows if r['id'] in redo or not os.path.exists(os.path.join(vdir, r['id'] + '.wav'))]
     print(f'{len(todo)} répliques à générer dans {ep}', flush=True)
     if not todo:
         return write_csv(vdir, manifest)
