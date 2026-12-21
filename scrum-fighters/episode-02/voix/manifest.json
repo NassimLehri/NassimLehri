@@ -53,9 +53,11 @@
     "text": "Sofia. Marco. Yuki.",
     "filename": "E02-006.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.32,
-    "durationMs": 3320,
-    "sizeBytes": 159438
+    "durationSeconds": 3.0,
+    "durationMs": 3000,
+    "sizeBytes": 144078,
+    "fidelity": 1.0,
+    "heard": "Sofia Marco  Yuki"
   },
   {
     "id": "E02-007",
@@ -68,7 +70,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.28,
     "durationMs": 5280,
-    "sizeBytes": 253518
+    "sizeBytes": 253518,
+    "fidelity": 0.91,
+    "heard": "dans une entreprise. Une rumeur voyage plus huit qu'un projet."
   },
   {
     "id": "E02-010",
@@ -81,7 +85,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.44,
     "durationMs": 5440,
-    "sizeBytes": 261198
+    "sizeBytes": 261198,
+    "fidelity": 0.9,
+    "heard": "Un seul objectif se sprint que nos clients retrouvent leurs dossiers en moins de 30 secondes."
   },
   {
     "id": "E02-011",
@@ -94,7 +100,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.22,
     "durationMs": 3220,
-    "sizeBytes": 154638
+    "sizeBytes": 154638,
+    "fidelity": 0.94,
+    "heard": "30 secondes, aujourd'hui il leur faut trois jours."
   },
   {
     "id": "E02-012",
@@ -105,9 +113,11 @@
     "text": "Trois jours et un fax.",
     "filename": "E02-012.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 1.24,
-    "durationMs": 1240,
-    "sizeBytes": 59598
+    "durationSeconds": 2.44,
+    "durationMs": 2440,
+    "sizeBytes": 117198,
+    "fidelity": 1.0,
+    "heard": "Trois jours et un fax."
   },
   {
     "id": "E02-013",
@@ -118,9 +128,11 @@
     "text": "Je… j’ai peut-être une idée. Un index de recherche. Je l’ai testé chez moi, le soir.",
     "filename": "E02-013.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 5.46,
-    "durationMs": 5460,
-    "sizeBytes": 262158
+    "durationSeconds": 6.26,
+    "durationMs": 6260,
+    "sizeBytes": 300558,
+    "fidelity": 1.0,
+    "heard": "Je… J'ai peut-être une idée.  Un index de recherche.  Je l'ai testé chez moi le soir."
   },
   {
     "id": "E02-014",
@@ -133,7 +145,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.68,
     "durationMs": 1680,
-    "sizeBytes": 80718
+    "sizeBytes": 80718,
+    "fidelity": 1.0,
+    "heard": "Montre-nous."
   },
   {
     "id": "E02-015",
@@ -146,7 +160,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 2.64,
     "durationMs": 2640,
-    "sizeBytes": 126798
+    "sizeBytes": 126798,
+    "fidelity": 1.0,
+    "heard": "Premier post-it, premier pas."
   },
   {
     "id": "E02-017",
@@ -157,9 +173,11 @@
     "text": "Bon. Ça compile. C’est déjà plus que l’an dernier.",
     "filename": "E02-017.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.2,
-    "durationMs": 3200,
-    "sizeBytes": 153678
+    "durationSeconds": 5.2,
+    "durationMs": 5200,
+    "sizeBytes": 249678,
+    "fidelity": 1.0,
+    "heard": "Bon, ça compile, c'est déjà plus que l'an dernier."
   },
   {
     "id": "E02-018",

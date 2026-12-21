@@ -1,0 +1,35 @@
+"""Couvertures verticales 1080x1920 pour les Shorts.
+Usage : python3 miniatures_shorts.py <images_dir> <out_dir> <fonts_dir/> <n°épisode>"""
+import sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+I, OUT, S, EP = sys.argv[1:5]
+F = lambda s: ImageFont.truetype(S + 'bangers.ttf', s)
+W, H = 1080, 1920
+SH = {  # fichier de sortie : (image, centre x dans l'image 1344, échelle, lignes de titre)
+ '01': ('18_Hall_marbre_badge_Ren.png', 600, 1.45, ['PREMIER JOUR', 'CHEZ LES', 'DINOSAURES']),
+ '02': ('07_Poignee_de_main.png', 640, 1.45, ['LA POIGNÉE', 'DE MAIN LA PLUS', 'TOXIQUE']),
+ '03': ('11_Gerard_poster_pyramide.png', 560, 1.3, ['SAFE', 'CONTRE', 'SCRUM']),
+ '04': ('14_Ascenseur_Ren_Gerard.png', 700, 1.1, ['IL NE TIENDRA', 'PAS', 'TROIS MOIS']),
+}
+def txt(im, xy, t, size, fill, stroke):
+    l = Image.new('RGBA', im.size); d = ImageDraw.Draw(l)
+    d.text((xy[0] + 8, xy[1] + 10), t, font=F(size), fill=(0, 0, 0, 220), anchor='mm', stroke_width=stroke, stroke_fill=(0, 0, 0, 220))
+    im.alpha_composite(l.filter(ImageFilter.GaussianBlur(7)))
+    ImageDraw.Draw(im).text(xy, t, font=F(size), fill=fill, anchor='mm', stroke_width=stroke, stroke_fill=(0, 0, 0))
+for n, (f, cx, sc, lines) in SH.items():
+    src = Image.open(I + '/' + f).convert('RGB')
+    bg = src.resize((int(H * 1344 / 756), H)).crop((0, 0, W, H)) if False else src.resize((int(H * 1344 / 756), H))
+    bg = bg.crop(((bg.width - W) // 2, 0, (bg.width - W) // 2 + W, H)).filter(ImageFilter.GaussianBlur(28))
+    bg = ImageEnhance.Brightness(bg).enhance(.45).convert('RGBA')
+    im = src.resize((int(1344 * sc), int(756 * sc)), Image.LANCZOS)
+    x0 = max(0, min(im.width - W, int(cx * sc - W / 2))); im = im.crop((x0, 0, x0 + W, im.height))
+    y0 = 240 + 125 * len(lines) + 30
+    bg.alpha_composite(im.convert('RGBA'), (0, y0))
+    d = ImageDraw.Draw(bg); d.line((0, y0, W, y0), fill=(255, 214, 0), width=8); d.line((0, y0 + im.height, W, y0 + im.height), fill=(255, 214, 0), width=8)
+    txt(bg, (W // 2, 120), 'SCRUM FIGHTERS', 70, (255, 255, 255), 6)
+    top = 240
+    for i, l in enumerate(lines): txt(bg, (W // 2, top + 62 + i * 125), l, 130, (255, 214, 0), 10)
+    yb = min(H - 80, y0 + im.height + 110)
+    d = ImageDraw.Draw(bg); d.rounded_rectangle((W // 2 - 190, yb - 50, W // 2 + 190, yb + 50), 18, fill=(255, 214, 0), outline=(0, 0, 0), width=6)
+    d.text((W // 2, yb), 'ÉPISODE ' + EP, font=F(66), fill=(0, 0, 0), anchor='mm')
+    bg.convert('RGB').save(f'{OUT}/miniature-short-{n}.jpg', quality=92)
