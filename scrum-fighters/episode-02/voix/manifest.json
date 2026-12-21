@@ -580,7 +580,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.08,
     "durationMs": 1080,
-    "sizeBytes": 51918
+    "sizeBytes": 51918,
+    "fidelity": 1.0,
+    "heard": "Je n'ai jamais."
   },
   {
     "id": "E02-051",
@@ -591,9 +593,11 @@
     "text": "Laisse tomber. Le Daily est fini.",
     "filename": "E02-051.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.32,
-    "durationMs": 2320,
-    "sizeBytes": 111438
+    "durationSeconds": 3.48,
+    "durationMs": 3480,
+    "sizeBytes": 167118,
+    "fidelity": 0.83,
+    "heard": "Laisse tomber. Le délit est fini."
   },
   {
     "id": "E02-052",
@@ -606,7 +610,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.0,
     "durationMs": 4000,
-    "sizeBytes": 192078
+    "sizeBytes": 192078,
+    "fidelity": 1.0,
+    "heard": "Une semaine. Il a suffi d'une semaine pour tout défaire."
   },
   {
     "id": "E02-053",
@@ -617,9 +623,11 @@
     "text": "Ren… ?",
     "filename": "E02-053.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 1.66,
-    "durationMs": 1660,
-    "sizeBytes": 79758
+    "durationSeconds": 2.94,
+    "durationMs": 2940,
+    "sizeBytes": 141198,
+    "fidelity": 0.0,
+    "heard": "Chen !"
   },
   {
     "id": "E02-054",
@@ -630,9 +638,11 @@
     "text": "Je ne crois pas à ce qu’on raconte sur toi.",
     "filename": "E02-054.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.74,
-    "durationMs": 2740,
-    "sizeBytes": 131598
+    "durationSeconds": 2.98,
+    "durationMs": 2980,
+    "sizeBytes": 143118,
+    "fidelity": 1.0,
+    "heard": "Je ne crois pas à ce qu'on raconte sur toi."
   },
   {
     "id": "E02-055",
@@ -643,9 +653,11 @@
     "text": "Mais fais attention… Gérard parle à tout le monde.",
     "filename": "E02-055.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.9,
-    "durationMs": 3900,
-    "sizeBytes": 187278
+    "durationSeconds": 4.38,
+    "durationMs": 4380,
+    "sizeBytes": 210318,
+    "fidelity": 1.0,
+    "heard": "Mais fais attention, Gérard parle à tout le monde."
   },
   {
     "id": "E02-056",
@@ -658,7 +670,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 2.34,
     "durationMs": 2340,
-    "sizeBytes": 112398
+    "sizeBytes": 112398,
+    "fidelity": 1.0,
+    "heard": "Sauf à toi."
   },
   {
     "id": "E02-057",
@@ -671,7 +685,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.4,
     "durationMs": 1400,
-    "sizeBytes": 67278
+    "sizeBytes": 67278,
+    "fidelity": 1.0,
+    "heard": "Merci Yuki."
   },
   {
     "id": "E02-058",
@@ -684,7 +700,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.4,
     "durationMs": 3400,
-    "sizeBytes": 163278
+    "sizeBytes": 163278,
+    "fidelity": 1.0,
+    "heard": "Gérard, il faut qu'on parle."
   },
   {
     "id": "E02-059",
@@ -697,7 +715,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.0,
     "durationMs": 4000,
-    "sizeBytes": 192078
+    "sizeBytes": 192078,
+    "fidelity": 0.86,
+    "heard": "Toujours, reine, ma porte est toujours ouverte."
   },
   {
     "id": "E02-060",
@@ -710,7 +730,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.52,
     "durationMs": 5520,
-    "sizeBytes": 265038
+    "sizeBytes": 265038,
+    "fidelity": 0.93,
+    "heard": "Des humeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction."
   },
   {
     "id": "E02-061",
@@ -723,7 +745,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.32,
     "durationMs": 3320,
-    "sizeBytes": 159438
+    "sizeBytes": 159438,
+    "fidelity": 0.8,
+    "heard": "Des rumeurs, ici voyons, reine."
   },
   {
     "id": "E02-062",
@@ -736,7 +760,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.4,
     "durationMs": 5400,
-    "sizeBytes": 259278
+    "sizeBytes": 259278,
+    "fidelity": 1.0,
+    "heard": "Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi."
   },
   {
     "id": "E02-063",
@@ -749,7 +775,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.32,
     "durationMs": 5320,
-    "sizeBytes": 255438
+    "sizeBytes": 255438,
+    "fidelity": 0.92,
+    "heard": "Un conseil d'amis. On ne gagne rien à jouer les victimes."
   },
   {
     "id": "E02-064",
@@ -762,7 +790,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.72,
     "durationMs": 3720,
-    "sizeBytes": 178638
+    "sizeBytes": 178638,
+    "fidelity": 1.0,
+    "heard": "Il sait. Il sait exactement ce qui se passe."
   },
   {
     "id": "E02-066",
@@ -775,7 +805,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 6.28,
     "durationMs": 6280,
-    "sizeBytes": 301518
+    "sizeBytes": 301518,
+    "fidelity": 0.92,
+    "heard": "Élène, je ne voudrais pas vous alarmer, mais l'équipe pilote est inquiète."
   },
   {
     "id": "E02-067",
@@ -788,7 +820,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.64,
     "durationMs": 5640,
-    "sizeBytes": 270798
+    "sizeBytes": 270798,
+    "fidelity": 0.82,
+    "heard": "ambiance tendue, déliécourtée. On parle même de surveillance."
   },
   {
     "id": "E02-068",
@@ -801,7 +835,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.4,
     "durationMs": 3400,
-    "sizeBytes": 163278
+    "sizeBytes": 163278,
+    "fidelity": 1.0,
+    "heard": "Des faits, gérard, pas des impressions."
   },
   {
     "id": "E02-069",
@@ -814,7 +850,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.28,
     "durationMs": 3280,
-    "sizeBytes": 157518
+    "sizeBytes": 157518,
+    "fidelity": 1.0,
+    "heard": "Bien sûr. Je vous en apporterai."
   },
   {
     "id": "E02-070",
@@ -825,9 +863,11 @@
     "text": "Trois mois… Ai-je misé sur le mauvais cheval ?",
     "filename": "E02-070.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.24,
-    "durationMs": 3240,
-    "sizeBytes": 155598
+    "durationSeconds": 3.92,
+    "durationMs": 3920,
+    "sizeBytes": 188238,
+    "fidelity": 0.82,
+    "heard": "Trois mois, hache mise sur le mauvais cheval."
   },
   {
     "id": "E02-072",
@@ -840,7 +880,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.26,
     "durationMs": 4260,
-    "sizeBytes": 204558
+    "sizeBytes": 204558,
+    "fidelity": 0.91,
+    "heard": "Tient un message anonyme sur le canal de l'équipe pilote."
   },
   {
     "id": "E02-073",
@@ -853,7 +895,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.94,
     "durationMs": 3940,
-    "sizeBytes": 189198
+    "sizeBytes": 189198,
+    "fidelity": 0.89,
+    "heard": "Postez depuis l'étage de la direction à 23h12."
   },
   {
     "id": "E02-074",
@@ -866,7 +910,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 2.1,
     "durationMs": 2100,
-    "sizeBytes": 100878
+    "sizeBytes": 100878,
+    "fidelity": 1.0,
+    "heard": "Anonyme, mon œil."
   },
   {
     "id": "E02-075",
@@ -879,7 +925,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.42,
     "durationMs": 1420,
-    "sizeBytes": 68238
+    "sizeBytes": 68238,
+    "fidelity": 1.0,
+    "heard": "Je garde ça au chaud."
   },
   {
     "id": "E02-076",
@@ -890,9 +938,11 @@
     "text": "Je pourrais me défendre. Expliquer. Démentir.",
     "filename": "E02-076.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.44,
-    "durationMs": 3440,
-    "sizeBytes": 165198
+    "durationSeconds": 4.48,
+    "durationMs": 4480,
+    "sizeBytes": 215118,
+    "fidelity": 0.83,
+    "heard": "Je pourrais me défendre, expliquer, démonter."
   },
   {
     "id": "E02-077",
@@ -905,7 +955,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.76,
     "durationMs": 3760,
-    "sizeBytes": 180558
+    "sizeBytes": 180558,
+    "fidelity": 1.0,
+    "heard": "mais une rumeur, plus on la combat, plus elle grossit."
   },
   {
     "id": "E02-079",
@@ -918,7 +970,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.32,
     "durationMs": 3320,
-    "sizeBytes": 159438
+    "sizeBytes": 159438,
+    "fidelity": 1.0,
+    "heard": "Les rumeurs, c'était l'échauffement."
   },
   {
     "id": "E02-080",
@@ -931,7 +985,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 6.72,
     "durationMs": 6720,
-    "sizeBytes": 322638
+    "sizeBytes": 322638,
+    "fidelity": 0.0,
+    "heard": "épuisées, isolées, déstabilisées, humiliées, provoquées."
   },
   {
     "id": "E02-081",
@@ -944,7 +1000,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.08,
     "durationMs": 3080,
-    "sizeBytes": 147918
+    "sizeBytes": 147918,
+    "fidelity": 0.89,
+    "heard": "On ne va pas un idéaliste en l'attaquant."
   },
   {
     "id": "E02-082",
@@ -957,7 +1015,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.88,
     "durationMs": 3880,
-    "sizeBytes": 186318
+    "sizeBytes": 186318,
+    "fidelity": 0.89,
+    "heard": "On le laisse suzer jusqu'à ce qu'il se brise tout seul."
   },
   {
     "id": "E02-083",
@@ -970,6 +1030,8 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.24,
     "durationMs": 3240,
-    "sizeBytes": 155598
+    "sizeBytes": 155598,
+    "fidelity": 1.0,
+    "heard": "TENIR ! Il faut juste tenir !"
   }
 ]
