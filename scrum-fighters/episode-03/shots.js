@@ -1,6 +1,5 @@
 // SCRUM FIGHTERS — Épisode 3 « L'usure » — découpage plan par plan
-// img : numéro de l'illustration (images/NN_xxx.png). R01, R04, R26 = épisode 1 ; RJO = Jo (ép. 1) ;
-// RYU = Yuki (ép. 1) ; RV1/RV2 = fonds verts de l'ép. 2. Ces reprises remplacent provisoirement les plans 30 à 36.
+// img : numéro de l'illustration (images/NN_xxx.png). R01, R04 = reprises de l'épisode 1.
 window.EP_TITLE = 'L’usure';
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE ----------------
@@ -143,34 +142,36 @@ window.SHOTS = [
     { k: 'think', who: 'REN', text: 'Je les ai laissés tomber. Tous.' }] },
   { img: '29', desc: 'Même plan, resserré : une voix derrière Ren', cam: { z0: 1.5, x0: .5, y0: .45, z1: 1.6, x1: .5, y1: .43 }, mood: 'night', min: 7, fx: { rain: true }, lines: [
     { k: 'off', who: 'JO', text: 'Il pleut, Scrum Master. Même les héros rentrent quand il pleut.', em: 'calme, amusé' },
-    { k: 'say', who: 'REN', text: 'Qui… qui êtes-vous ?' },
-    { k: 'off', who: 'JO', text: 'Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.' }] },
-  { img: 'RJO', desc: 'Jo dans sa salle des serveurs (reprise ép. 1, en attendant le plan 30)', cam: 'push', mood: 'night', min: 8, fx: {
-    darken: .2, labels: [{ t: 2.4, x: .06, y: .14, text: 'MSG 23:47 — G. BASTION → R. TAKEDA — SUPPRIMÉ 08:58' }], sfx: [{ t: 2.4, type: 'beep' }] }, lines: [
-    { k: 'off', who: 'JO', text: 'Ton message de 23h47 ? Effacé de ta boîte.' },
-    { k: 'off', who: 'JO', text: 'Pas de mes serveurs.' }] },
+    { k: 'say', who: 'REN', text: 'Qui… qui êtes-vous ?' }] },
+  { img: '30', desc: 'Jo apparaît sous un auvent, cigarette électronique à la main', cam: 'push', mood: 'night', min: 9, fx: {
+    rain: true, labels: [{ t: 4.6, x: .06, y: .14, text: 'MSG 23:47 — G. BASTION → R. TAKEDA — SUPPRIMÉ 08:58' }], sfx: [{ t: 4.6, type: 'beep' }] }, lines: [
+    { k: 'say', who: 'JO', side: 'r', text: 'Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.', em: 'calme' },
+    { k: 'say', who: 'JO', side: 'r', text: 'Ton message de 23h47 ? Effacé de ta boîte.' },
+    { k: 'say', who: 'JO', side: 'r', text: 'Pas de mes serveurs.' }] },
   { img: '29', desc: 'Retour au toit', cam: { z0: 1.2, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .5 }, mood: 'hope', min: 6.5, fx: { rain: true }, lines: [
     { k: 'say', who: 'REN', text: 'Alors je ne suis pas fou.', em: 'souffle coupé' },
-    { k: 'off', who: 'JO', text: 'Non. Tu es fatigué. Ce n’est pas pareil.' },
-    { k: 'off', who: 'JO', text: 'Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.' }] },
+    { k: 'off', who: 'JO', text: 'Non. Tu es fatigué. Ce n’est pas pareil.' }] },
+  { img: '31', desc: 'Gros plan sur Jo sous la pluie', cam: { z0: 1.0, x0: .45, y0: .45, z1: 1.15, x1: .45, y1: .42 }, mood: 'hope', min: 7, fx: { rain: true }, lines: [
+    { k: 'say', who: 'JO', side: 'r', text: 'Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.', at: .8 }] },
 
   // ---------------- CLIFFHANGER ----------------
   { img: 'R04', desc: 'Lundi : l’open space, une note de service', cam: 'panL', mood: 'tension', min: 7, fx: {
     darken: .3, labels: [{ t: 1.0, x: .06, y: .14, text: 'NOTE DE SERVICE — EFFET IMMÉDIAT' }, { t: 2.2, x: .06, y: .24, text: 'Yuki (équipe pilote) : réaffectée à la maintenance Paie (bât. B).' }, { t: 3.4, x: .06, y: .34, text: 'Signé : G. Bastion' }],
     sfx: [{ t: 1.0, type: 'fax', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Lundi matin.', at: .2 }] },
-  { img: 'RYU', desc: 'Yuki à son bureau, une dernière fois (reprise ép. 1, en attendant les plans 32-33)', cam: 'pull', mood: 'drama', min: 7, lines: [
-    { k: 'off', who: 'REN', text: 'Yuki ! Attends !', em: 'il arrive en courant, trop tard' },
-    { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Il a dit que j’étais « trop proche du Scrum Master ».', em: 'la voix qui tremble' },
-    { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.' }] },
-  { img: 'R26', desc: 'Gérard derrière ses stores (reprise ép. 1, en attendant le plan 34)', cam: 'push', mood: 'villain', min: 6.5, fx: {
+  { img: '32', desc: 'Yuki vide son bureau dans un carton, en larmes', cam: 'push', mood: 'drama', min: 7, lines: [
+    { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Il a dit que j’étais « trop proche du Scrum Master ».', em: 'la voix qui tremble', at: 1.2 }] },
+  { img: '33', desc: 'Ren arrive trop tard, Yuki s’éloigne dans le couloir', cam: 'pull', mood: 'drama', min: 7, lines: [
+    { k: 'say', who: 'REN', side: 'l', text: 'Yuki ! Attends !', em: 'trop tard' },
+    { k: 'say', who: 'YUKI', side: 'r', text: 'Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.' }] },
+  { img: '34', desc: 'Gérard observe la scène derrière ses stores', cam: 'push', mood: 'villain', min: 6.5, fx: {
     glint: [{ t: .8, x: .5, y: .35 }] }, lines: [
     { k: 'think', who: 'GÉRARD', text: 'Isoler, ce sera pour la semaine prochaine.', at: 1.2 },
     { k: 'think', who: 'GÉRARD', text: 'Mais on peut prendre un peu d’avance.' }] },
   { type: 'black', mood: 'villain', min: 6, fx: {
     impact: [{ t: 1.2, text: 'PHASE 1 : ÉPUISER ✔', x: .5, y: .42, size: 64, sfx: 'impact', shake: 8, grad: ['#ffffff', '#ff9090', '#c01010'] },
       { t: 3.2, text: 'PHASE 2 : ISOLER', x: .5, y: .6, size: 64, sfx: 'impact', shake: 8, grad: ['#ffffff', '#ff9090', '#c01010'] }] } },
-  { type: 'vs', left: 'RV1', right: 'RV2', labelL: 'REN TAKEDA', labelR: 'GÉRARD BASTION', top: 'ROUND 2', mood: 'epic', min: 7 },
+  { type: 'vs', left: '35', right: '36', labelL: 'REN TAKEDA', labelR: 'GÉRARD BASTION', top: 'ROUND 2', mood: 'epic', min: 7 },
   { img: '28', desc: 'Ren épuisé, la jauge descend à 50 % et clignote', cam: 'still', mood: 'drama', min: 8, fx: {
     darken: .5, gauge: { t: .6, from: .58, to: .5 } }, lines: [
     { k: 'think', who: 'REN', text: 'La moitié. Il m’en reste la moitié.', at: 3.6 }] },
