@@ -418,5 +418,35 @@
     "sizeBytes": 149838,
     "fidelity": 0.88,
     "heard": "L'usure ne fait pas de bruit.  L'air."
+  },
+  {
+    "id": "E03-036",
+    "order": 29,
+    "character": "COLLÈGUE",
+    "voice": "COLLÈGUE.wav",
+    "intention": "",
+    "text": "On va manger ? …Non, pas lui.",
+    "filename": "E03-036.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.6,
+    "durationMs": 3600,
+    "sizeBytes": 172878,
+    "fidelity": 1.0,
+    "heard": "On va manger.  Non, pas lui."
+  },
+  {
+    "id": "E03-039",
+    "order": 30,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Tiens bon. Encore un sprint. Après, ils verront les résultats.",
+    "filename": "E03-039.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 4.04,
+    "durationMs": 4040,
+    "sizeBytes": 193998,
+    "fidelity": 1.0,
+    "heard": "Tiens bon, encore un sprint.  Après, ils verront les résultats."
   }
 ]
