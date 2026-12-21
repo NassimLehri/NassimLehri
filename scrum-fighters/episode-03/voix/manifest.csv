@@ -1,0 +1,65 @@
+﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
+E03-001.wav,E03-001,1,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.400,2400,115278,"calme, presque tendre",On ne casse pas un homme en un jour.
+E03-002.wav,E03-002,2,GÉRARD,GÉRARD.wav,chatterbox-multilingual,3.360,3360,161358,,On lui retire ses nuits. Une par une.
+E03-004.wav,E03-004,3,REN,REN.wav,chatterbox-multilingual,6.640,6640,318798,,Deux minutes. Il a posé la réunion hier à 22h. Deux minutes.
+E03-005.wav,E03-005,4,REN,REN.wav,chatterbox-multilingual,3.320,3320,159438,,Il va venir. Il a forcément une raison.
+E03-006.wav,E03-006,5,REN,REN.wav,chatterbox-multilingual,2.600,2600,124878,,…Il a forcément une raison.
+E03-007.wav,E03-007,6,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.160,5160,247758,"jovial, pas pressé","Ah, Ren ! Toujours le premier. J’admire."
+E03-008.wav,E03-008,7,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.720,6720,322638,,"Petit imprévu, on décale à demain. Même heure. Ça ne vous dérange pas, j’espère ?"
+E03-009.wav,E03-009,8,REN,REN.wav,chatterbox-multilingual,1.760,1760,84558,,…Non. Bien sûr.
+E03-012.wav,E03-012,9,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.520,5520,265038,"fort, pour que tout l’étage entende","À partir d’aujourd’hui, Ren, vous m’envoyez votre emploi du temps. Heure par heure."
+E03-013.wav,E03-013,10,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.840,6840,328398,,"Pour la transparence. Vous aimez la transparence, non ? C’est agile, la transparence."
+E03-014.wav,E03-014,11,REN,REN.wav,chatterbox-multilingual,3.360,3360,161358,,Personne d’autre ne fait de reporting horaire.
+E03-015.wav,E03-015,12,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.640,4640,222798,,Personne d’autre n’a besoin d’être surveillé.
+E03-016.wav,E03-016,13,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,4.000,4000,192078,,Heure par heure… sérieux ?
+E03-017.wav,E03-017,14,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,4.120,4120,197838,,"S’il le surveille, c’est qu’il y a une raison."
+E03-018.wav,E03-018,15,REN,REN.wav,chatterbox-multilingual,3.400,3400,163278,,Ne réagis pas. C’est exactement ce qu’il veut.
+E03-020.wav,E03-020,16,GARDIEN,GARDIEN.wav,chatterbox-multilingual,5.340,5340,256398,indifférent,"Un souci informatique, monsieur. Votre badge a été désactivé. Ça arrive."
+E03-021.wav,E03-021,17,REN,REN.wav,chatterbox-multilingual,4.640,4640,222798,,Désactivé. Le jour du point d’avancement avec la direction. Comme par hasard.
+E03-022.wav,E03-022,18,REN,REN.wav,chatterbox-multilingual,4.680,4680,224718,,Toutes les équipes… Pour demain neuf heures.
+E03-023.wav,E03-023,19,REN,REN.wav,chatterbox-multilingual,2.480,2480,119118,,"Ça prend une semaine, ce travail."
+E03-025.wav,E03-025,20,REN,REN.wav,chatterbox-multilingual,4.920,4920,236238,,"Encore une slide. Juste une. Et après, je dors une heure."
+E03-027.wav,E03-027,21,REN,REN.wav,chatterbox-multilingual,6.080,6080,291918,"voix enrouée, il tient bon","Voici la roadmap revue, équipe par équipe, avec les dépendances, comme demandé cette nuit."
+E03-028.wav,E03-028,22,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.400,4400,211278,"surpris, désolé, parfait","Comme demandé ? Mais… je ne vous ai jamais demandé ça, Ren."
+E03-029.wav,E03-029,23,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.560,4560,218958,,"Vous avez l’air fatigué. Vous dormez bien, en ce moment ?"
+E03-030.wav,E03-030,24,DIRECTEUR,DIRECTEUR.wav,chatterbox-multilingual,2.920,2920,140238,,Il a inventé la demande ?
+E03-031.wav,E03-031,25,DIRECTEUR FINANCIER,DIRECTEUR FINANCIER.wav,chatterbox-multilingual,1.600,1600,76878,,Il n’a pas l’air bien…
+E03-032.wav,E03-032,26,REN,REN.wav,chatterbox-multilingual,5.760,5760,276558,,Il était là. 23h47. Je l’ai lu dix fois.
+E03-033.wav,E03-033,27,REN,REN.wav,chatterbox-multilingual,3.520,3520,169038,,…Est-ce que je suis en train de devenir fou ?
+E03-034.wav,E03-034,28,NARRATEUR,NARRATEUR.wav,chatterbox-multilingual,3.120,3120,149838,,L’usure ne fait pas de bruit.
+E03-036.wav,E03-036,29,COLLÈGUE,COLLÈGUE.wav,chatterbox-multilingual,3.600,3600,172878,,"On va manger ? …Non, pas lui."
+E03-039.wav,E03-039,30,REN,REN.wav,chatterbox-multilingual,4.040,4040,193998,,"Tiens bon. Encore un sprint. Après, ils verront les résultats."
+E03-041.wav,E03-041,31,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.000,6000,288078,"chaleureux, la main sur son épaule","Release Train Engineer, Marco. Un vrai titre. Une vraie prime."
+E03-042.wav,E03-042,32,GÉRARD,GÉRARD.wav,chatterbox-multilingual,7.360,7360,353358,,En échange… pas de zèle sur les tests du pilote. Rien d’illégal. Juste… pas de zèle.
+E03-043.wav,E03-043,33,MARCO,MARCO.wav,chatterbox-multilingual,5.680,5680,272718,,Des années que je teste des logiciels que personne ne regarde.
+E03-044.wav,E03-044,34,MARCO,MARCO.wav,chatterbox-multilingual,5.520,5520,265038,,"Pour une fois, quelqu’un me remarque. Pourquoi ça a ce goût-là ?"
+E03-045.wav,E03-045,35,MARCO,MARCO.wav,chatterbox-multilingual,4.440,4440,213198,,Juste celui-là. Et celui-là. Ça ne change rien.
+E03-047.wav,E03-047,36,SOFIA,SOFIA.wav,chatterbox-multilingual,4.260,4260,204558,amère,Une story sur sept. Les tests n’ont jamais été faits.
+E03-048.wav,E03-048,37,REN,REN.wav,chatterbox-multilingual,3.440,3440,165198,,"Marco, qu’est-ce qui s’est passé ?"
+E03-049.wav,E03-049,38,MARCO,MARCO.wav,chatterbox-multilingual,2.520,2520,121038,sans le regarder,Manque de temps.
+E03-051.wav,E03-051,39,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,3.240,3240,155598,,"Une story sur sept, Ren."
+E03-052.wav,E03-052,40,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,6.920,6920,332238,,Et on me rapporte certaines choses. Des réunions manquées. Des demandes inventées. Une équipe qui s’inquiète.
+E03-053.wav,E03-053,41,REN,REN.wav,chatterbox-multilingual,2.480,2480,119118,"mâchoire serrée, il se retient",Ces choses… elles viennent de qui ?
+E03-054.wav,E03-054,42,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,6.480,6480,311118,froide,Peu importe d’où elles viennent.
+E03-055.wav,E03-055,43,HÉLÈNE,HÉLÈNE.wav,chatterbox-multilingual,5.440,5440,261198,,Je vous ai donné trois mois. Il en reste deux. Les résultats parleront.
+E03-056.wav,E03-056,44,YUKI,YUKI.wav,chatterbox-multilingual,3.540,3540,169998,"inquiète, douce","Tiens. Tu as dormi combien d’heures, cette nuit ?"
+E03-057.wav,E03-057,45,REN,REN.wav,chatterbox-multilingual,1.560,1560,74958,,Assez.
+E03-058.wav,E03-058,46,YUKI,YUKI.wav,chatterbox-multilingual,3.140,3140,150798,,Ren. Combien ?
+E03-059.wav,E03-059,47,REN,REN.wav,chatterbox-multilingual,3.480,3480,167118,sourire forcé,"Ça va, Yuki. Vraiment. Je gère."
+E03-060.wav,E03-060,48,YUKI,YUKI.wav,chatterbox-multilingual,2.300,2300,110478,,"Tu mens tellement mal, Ren."
+E03-062.wav,E03-062,49,REN,REN.wav,chatterbox-multilingual,7.040,7040,337998,,Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »
+E03-063.wav,E03-063,50,REN,REN.wav,chatterbox-multilingual,1.840,1840,88398,,Je les ai laissés tomber. Tous.
+E03-064.wav,E03-064,51,JO,JO.wav,chatterbox-multilingual,5.380,5380,258318,"calme, amusé","Il pleut, Scrum Master. Même les héros rentrent quand il pleut."
+E03-065.wav,E03-065,52,REN,REN.wav,chatterbox-multilingual,2.160,2160,103758,,Qui… qui êtes-vous ?
+E03-066.wav,E03-066,53,JO,JO.wav,chatterbox-multilingual,4.140,4140,198798,calme,"Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout."
+E03-067.wav,E03-067,54,JO,JO.wav,chatterbox-multilingual,5.340,5340,256398,,Ton message de 23h47 ? Effacé de ta boîte.
+E03-068.wav,E03-068,55,JO,JO.wav,chatterbox-multilingual,1.460,1460,70158,,Pas de mes serveurs.
+E03-069.wav,E03-069,56,REN,REN.wav,chatterbox-multilingual,2.120,2120,101838,souffle coupé,Alors je ne suis pas fou.
+E03-070.wav,E03-070,57,JO,JO.wav,chatterbox-multilingual,3.740,3740,179598,,Non. Tu es fatigué. Ce n’est pas pareil.
+E03-071.wav,E03-071,58,JO,JO.wav,chatterbox-multilingual,4.980,4980,239118,,"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder."
+E03-073.wav,E03-073,59,YUKI,YUKI.wav,chatterbox-multilingual,3.820,3820,183438,la voix qui tremble,Il a dit que j’étais « trop proche du Scrum Master ».
+E03-074.wav,E03-074,60,REN,REN.wav,chatterbox-multilingual,2.360,2360,113358,trop tard,Yuki ! Attends !
+E03-075.wav,E03-075,61,YUKI,YUKI.wav,chatterbox-multilingual,4.260,4260,204558,,"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça."
+E03-076.wav,E03-076,62,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.240,4240,203598,,"Isoler, ce sera pour la semaine prochaine."
+E03-077.wav,E03-077,63,GÉRARD,GÉRARD.wav,chatterbox-multilingual,2.560,2560,122958,,Mais on peut prendre un peu d’avance.
+E03-078.wav,E03-078,64,REN,REN.wav,chatterbox-multilingual,4.880,4880,234318,,La moitié. Il m’en reste la moitié.

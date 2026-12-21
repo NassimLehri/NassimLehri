@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E04-002",
+    "order": 1,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "murmure",
+    "text": "Faits. Seulement des faits.",
+    "filename": "E04-002.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.48,
+    "durationMs": 3480,
+    "sizeBytes": 167118,
+    "fidelity": 0.75,
+    "heard": "fait, seulement des faits."
+  },
+  {
+    "id": "E04-003",
+    "order": 2,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Ne pas réagir. Ne pas réagir…",
+    "filename": "E04-003.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.36,
+    "durationMs": 3360,
+    "sizeBytes": 161358,
+    "fidelity": 1.0,
+    "heard": "Ne pas réagir.  Ne pas réagir."
+  },
+  {
+    "id": "E04-004",
+    "order": 3,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "C’est qui, ce type ?",
+    "filename": "E04-004.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.4,
+    "durationMs": 2400,
+    "sizeBytes": 115278,
+    "fidelity": 0.83,
+    "heard": "C'est qui ce type ?  Ce type ?"
+  },
+  {
+    "id": "E04-009",
+    "order": 4,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "satisfait, autoritaire",
+    "text": "Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.",
+    "filename": "E04-009.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 5.16,
+    "durationMs": 5160,
+    "sizeBytes": 247758,
+    "fidelity": 0.81,
+    "heard": "Les chaise en renseiller. Je veux voir toutes les équipes depuis l'Estrade."
+  }
+]
