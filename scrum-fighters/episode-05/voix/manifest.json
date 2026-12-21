@@ -1333,5 +1333,20 @@
     "sizeBytes": 218958,
     "fidelity": 0.9,
     "heard": "Ce n'est qu'un message.  Je répondrai lundi."
+  },
+  {
+    "id": "E05-107",
+    "order": 90,
+    "character": "REN",
+    "voice": "REN.wav",
+    "intention": "",
+    "text": "Bonjour, le monde. Ça faisait longtemps.",
+    "filename": "E05-107.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 2.8,
+    "durationMs": 2800,
+    "sizeBytes": 134478,
+    "fidelity": 1.0,
+    "heard": "Bonjour, le monde, ça faisait longtemps."
   }
 ]
