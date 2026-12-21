@@ -488,9 +488,11 @@
     "text": "J’en ai vu passer, des consultants. Mais des mouchards…",
     "filename": "E02-042.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.16,
-    "durationMs": 3160,
-    "sizeBytes": 151758
+    "durationSeconds": 4.84,
+    "durationMs": 4840,
+    "sizeBytes": 232398,
+    "fidelity": 1.0,
+    "heard": "J'en ai vu passer des consultants, mais des mouchards."
   },
   {
     "id": "E02-044",
@@ -503,7 +505,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.92,
     "durationMs": 4920,
-    "sizeBytes": 236238
+    "sizeBytes": 236238,
+    "fidelity": 1.0,
+    "heard": "Bonjour à tous. On fait le point. Qui veut commencer ?"
   },
   {
     "id": "E02-046",
@@ -514,9 +518,11 @@
     "text": "Rien à signaler.",
     "filename": "E02-046.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 1.64,
-    "durationMs": 1640,
-    "sizeBytes": 78798
+    "durationSeconds": 1.92,
+    "durationMs": 1920,
+    "sizeBytes": 92238,
+    "fidelity": 1.0,
+    "heard": "Rien à signaler."
   },
   {
     "id": "E02-047",
