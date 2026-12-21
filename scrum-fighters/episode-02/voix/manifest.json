@@ -353,9 +353,11 @@
     "text": "…Pourquoi tout le monde se tait quand j’arrive ?",
     "filename": "E02-031.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.64,
-    "durationMs": 2640,
-    "sizeBytes": 126798
+    "durationSeconds": 2.12,
+    "durationMs": 2120,
+    "sizeBytes": 101838,
+    "fidelity": 0.89,
+    "heard": "Pourquoi tout le monde se té quand j'arrive ?"
   },
   {
     "id": "E02-033",
@@ -368,7 +370,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 5.16,
     "durationMs": 5160,
-    "sizeBytes": 247758
+    "sizeBytes": 247758,
+    "fidelity": 0.92,
+    "heard": "Sophia, je vais être honnête avec toi, parce que je t'apprécie."
   },
   {
     "id": "E02-034",
@@ -381,7 +385,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 4.88,
     "durationMs": 4880,
-    "sizeBytes": 234318
+    "sizeBytes": 234318,
+    "fidelity": 0.81,
+    "heard": "Hren m'a dit qu'il te trouvait.  Trop junior pour être PO."
   },
   {
     "id": "E02-035",
@@ -394,7 +400,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.86,
     "durationMs": 1860,
-    "sizeBytes": 89358
+    "sizeBytes": 89358,
+    "fidelity": 1.0,
+    "heard": "Il a dit ça ?"
   },
   {
     "id": "E02-036",
@@ -407,7 +415,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 3.66,
     "durationMs": 3660,
-    "sizeBytes": 175758
+    "sizeBytes": 175758,
+    "fidelity": 1.0,
+    "heard": "Trop junior, je travaille ici depuis six ans."
   },
   {
     "id": "E02-037",
@@ -420,7 +430,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 9.16,
     "durationMs": 9160,
-    "sizeBytes": 439758
+    "sizeBytes": 439758,
+    "fidelity": 1.0,
+    "heard": "Moi, je crois en toi.  Dans mon train, tu serais product manager.  ...  Avec une vraie équipe."
   },
   {
     "id": "E02-038",
@@ -433,7 +445,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 1.0,
     "durationMs": 1000,
-    "sizeBytes": 48078
+    "sizeBytes": 48078,
+    "fidelity": 1.0,
+    "heard": "et d'une."
   },
   {
     "id": "E02-040",
@@ -446,7 +460,9 @@
     "model": "chatterbox-multilingual",
     "durationSeconds": 2.42,
     "durationMs": 2420,
-    "sizeBytes": 116238
+    "sizeBytes": 116238,
+    "fidelity": 1.0,
+    "heard": "Il nous espionne?"
   },
   {
     "id": "E02-041",
@@ -457,9 +473,11 @@
     "text": "Ce n’est pas vrai… si ?",
     "filename": "E02-041.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.66,
-    "durationMs": 2660,
-    "sizeBytes": 127758
+    "durationSeconds": 2.3,
+    "durationMs": 2300,
+    "sizeBytes": 110478,
+    "fidelity": 1.0,
+    "heard": "Ce n'est pas vrai, si ?"
   },
   {
     "id": "E02-042",
