@@ -856,5 +856,18 @@
     "durationSeconds": 6.72,
     "durationMs": 6720,
     "sizeBytes": 322638
+  },
+  {
+    "id": "E02-081",
+    "order": 67,
+    "character": "GÉRARD",
+    "voice": "GÉRARD.wav",
+    "intention": "",
+    "text": "On ne bat pas un idéaliste en l’attaquant.",
+    "filename": "E02-081.wav",
+    "model": "chatterbox-multilingual",
+    "durationSeconds": 3.08,
+    "durationMs": 3080,
+    "sizeBytes": 147918
   }
 ]
