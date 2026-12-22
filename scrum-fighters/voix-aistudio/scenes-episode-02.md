@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (13 scènes, 32 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (12 scènes, 31 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,32 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 3 — Single-speaker
-
-*Sa main écrit une liste de noms, trois sont entourés*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *voix off, narrée, posée, lentement, savourant chaque nom*  
-`Sofia. Marco. Yuki.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Sa main écrit une liste de noms, trois sont entourés. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) voix off, narrée, posée, lentement, savourant chaque nom. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Sofia. Marco. Yuki.
-```
-</details>
-
-Répliques : E02-006
-
-## Scène 2 — plans 10 — Multi-speaker
+## Scène 1 — plans 10 — Multi-speaker
 
 *L’équipe au travail, petite énergie bleue*
 
@@ -73,7 +48,7 @@ Sofia: Le client pilote veut voir une démo vendredi.
 
 Répliques : E02-017, E02-018 ✓
 
-## Scène 3 — plans 14 — Multi-speaker
+## Scène 2 — plans 14 — Multi-speaker
 
 *Machine à café : Gérard chuchote à trois employés*
 
@@ -107,7 +82,7 @@ Gerard: Une équipe entière a démissionné à cause de lui. Mais je n’ai rie
 
 Répliques : E02-025 ✓, E02-026, E02-027 ✓
 
-## Scène 4 — plans 14, 15 — Multi-speaker
+## Scène 3 — plans 14, 15 — Multi-speaker
 
 *Machine à café : Gérard chuchote à trois employés / La rumeur se propage de bureau en bureau*
 
@@ -145,7 +120,7 @@ Collegue: Moi, je l’ai trouvé bizarre dès le premier jour.
 
 Répliques : E02-027 ✓, E02-028, E02-029, E02-030
 
-## Scène 5 — plans 17 — Multi-speaker
+## Scène 4 — plans 17 — Multi-speaker
 
 *Bureau de Gérard : tête-à-tête avec Sofia*
 
@@ -179,7 +154,7 @@ Sofia: Il a dit ça ?
 
 Répliques : E02-033, E02-034, E02-035 ✓
 
-## Scène 6 — plans 19, 20 — Single-speaker
+## Scène 5 — plans 19, 20 — Single-speaker
 
 *Gérard tend la main, un train de lumière derrière lui / Gérard regarde Sofia partir, sourire froid dans le reflet*
 
@@ -208,7 +183,7 @@ Gerard: Et d’une.
 
 Répliques : E02-037, E02-038
 
-## Scène 7 — plans 23, 24, 25, 26 — Multi-speaker
+## Scène 6 — plans 23, 24, 25, 26 — Multi-speaker
 
 *Marco lit le message dans sa cuisine / Le Daily : tout le monde évite le regard de Ren / Les auras de Sofia et Marco virent au gris / Ren pose sa question, sincère*
 
@@ -246,7 +221,7 @@ Ren: Qu’est-ce qui vous bloque, en ce moment ?
 
 Répliques : E02-042, E02-044 ✓, E02-046, E02-047 ✓
 
-## Scène 8 — plans 29 — Multi-speaker
+## Scène 7 — plans 29 — Multi-speaker
 
 *Même plan, resserré sur l’équipe*
 
@@ -276,7 +251,7 @@ Marco: Laisse tomber. Le Daily est fini.
 
 Répliques : E02-050 ✓, E02-051
 
-## Scène 9 — plans 32 — Multi-speaker
+## Scène 8 — plans 32 — Multi-speaker
 
 *Yuki chuchote son avertissement*
 
@@ -310,7 +285,7 @@ Ren: Merci, Yuki.
 
 Répliques : E02-055, E02-056, E02-057 ✓
 
-## Scène 10 — plans 33, 34, 35 — Multi-speaker
+## Scène 9 — plans 33, 34, 35 — Multi-speaker
 
 *Couloir : Ren bloque le passage de Gérard / Gérard, faussement innocent, ombre de serpent / Gérard, la main sur l’épaule de Ren*
 
@@ -356,7 +331,7 @@ Gerard: Un conseil d’ami : on ne gagne rien à jouer les victimes.
 
 Répliques : E02-058 ✓, E02-059, E02-060 ✓, E02-061, E02-062, E02-063
 
-## Scène 11 — plans 36, 37 — Multi-speaker
+## Scène 10 — plans 36, 37 — Multi-speaker
 
 *Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe*
 
@@ -398,7 +373,7 @@ Helene: Trois mois… Ai-je misé sur le mauvais cheval ?
 
 Répliques : E02-066, E02-067, E02-068, E02-069, E02-070
 
-## Scène 12 — plans 38, 39 — Single-speaker
+## Scène 11 — plans 38, 39 — Single-speaker
 
 *Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
 
@@ -435,7 +410,7 @@ Jo: Je garde ça au chaud.
 
 Répliques : E02-072, E02-073, E02-074, E02-075
 
-## Scène 13 — plans 41, 42, 43 — Single-speaker
+## Scène 12 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 

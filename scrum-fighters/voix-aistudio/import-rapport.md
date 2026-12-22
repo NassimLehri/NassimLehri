@@ -1,7 +1,7 @@
 # Import AI Studio
 
-4 répliques importées sur 4 fichiers.
+2 répliques importées sur 1 fichiers.
 
+- À VÉRIFIER E02-006 (0.67) `E02-006_0.wav` : entendu « sophia marco yuki » / script « Sofia. Marco. Yuki. »
 
-
-Répliques non fournies (gardent la voix gratuite) : 503
+Répliques non fournies (gardent la voix gratuite) : 505

@@ -56,6 +56,11 @@ def main():
     byid = {l['id']: l for l in lines}
     scenes = [sc for f in glob.glob(os.path.join(ROOT, 'voix-aistudio', 'scenes-episode-*.json'))
               for sc in json.load(open(f, encoding='utf-8')) if len(sc['ids']) > 1]
+    # et toute suite de 2 à 8 répliques consécutives d'un même épisode (scène faite à la main, liste périmée…)
+    for ep in sorted({l['ep'] for l in lines}):
+        L = [l for l in lines if l['ep'] == ep]
+        scenes += [{'ids': [x['id'] for x in L[i:i + n]], 'texts': [x['réplique'] for x in L[i:i + n]]}
+                   for n in range(2, 9) for i in range(len(L) - n + 1)]
     cutdir = tempfile.mkdtemp()
 
     taken, report = {}, []
@@ -77,7 +82,7 @@ def main():
         # fichier de scène ? (plusieurs répliques à la suite)
         sc_best = max(((difflib.SequenceMatcher(None, [t for x in sc['texts'] for t in norm(x)], hw).ratio(), sc) for sc in scenes),
                       key=lambda x: x[0], default=(0, None))
-        if sc_best[1] and sc_best[0] > best + .05 and sc_best[0] > .6:
+        if sc_best[1] and sc_best[0] > best + .02 and sc_best[0] > .6:
             sc = sc_best[1]; spans = sv.split_times(words, sc['texts'])
             if spans is None:
                 report.append(f'- SCÈNE non découpée : `{os.path.basename(p)}` (≈ {", ".join(sc["ids"])}) — une réplique manque ou est dans le désordre')

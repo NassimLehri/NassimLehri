@@ -46,12 +46,12 @@
     "intention": "lentement, savourant chaque nom",
     "text": "Sofia. Marco. Yuki.",
     "filename": "E02-006.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.0,
-    "durationMs": 3000,
-    "sizeBytes": 144078,
-    "fidelity": 1.0,
-    "heard": "Sofia Marco  Yuki"
+    "model": "aistudio",
+    "durationSeconds": 3.36,
+    "durationMs": 3360,
+    "sizeBytes": 161358,
+    "fidelity": 0.67,
+    "heard": "sophia marco yuki"
   },
   {
     "id": "E02-010",
@@ -74,12 +74,12 @@
     "intention": "",
     "text": "Dans une entreprise, une rumeur voyage plus vite qu’un projet.",
     "filename": "E02-007.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.95,
-    "durationMs": 4950,
-    "sizeBytes": 237678,
-    "fidelity": 0.91,
-    "heard": "dans une entreprise. Une rumeur voyage plus huit qu'un projet."
+    "model": "aistudio",
+    "durationSeconds": 4.77,
+    "durationMs": 4770,
+    "sizeBytes": 229038,
+    "fidelity": 1.0,
+    "heard": "dans une entreprise une rumeur voyage plus vite qu un projet"
   },
   {
     "id": "E02-011",
