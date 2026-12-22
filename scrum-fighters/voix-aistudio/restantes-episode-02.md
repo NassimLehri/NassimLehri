@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (69 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (68 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -11,29 +11,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
-
-## SOFIA — voix : Zephyr (7 répliques)
-
-**E02-011**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Trente secondes ? Aujourd’hui, il leur faut trois jours."`
-
-**E02-018**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Le client pilote veut voir une démo vendredi."`
-
-**E02-035**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, blessée, incrédule: "Il a dit ça ?"`
-
-**E02-036**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Trop junior… Je travaille ici depuis six ans."`
-
-**E02-040**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "…Il nous espionne ?"`
-
-**E02-048**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, glaciale: "Toi, peut-être ?"`
-
-**E02-049**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait."`
 
 ## YUKI — voix : Leda (7 répliques)
 
@@ -57,6 +34,26 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
+
+## SOFIA — voix : Zephyr (6 répliques)
+
+**E02-018**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Le client pilote veut voir une démo vendredi."`
+
+**E02-035**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, blessée, incrédule: "Il a dit ça ?"`
+
+**E02-036**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Trop junior… Je travaille ici depuis six ans."`
+
+**E02-040**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "…Il nous espionne ?"`
+
+**E02-048**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, glaciale: "Toi, peut-être ?"`
+
+**E02-049**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait."`
 
 ## MARCO — voix : Rasalgethi (5 répliques)
 

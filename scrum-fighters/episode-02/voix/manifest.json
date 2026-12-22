@@ -97,12 +97,12 @@
     "intention": "",
     "text": "Trente secondes ? Aujourd’hui, il leur faut trois jours.",
     "filename": "E02-011.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.22,
-    "durationMs": 3220,
-    "sizeBytes": 154638,
-    "fidelity": 0.94,
-    "heard": "30 secondes, aujourd'hui il leur faut trois jours."
+    "model": "aistudio",
+    "durationSeconds": 2.16,
+    "durationMs": 2160,
+    "sizeBytes": 103758,
+    "fidelity": 0.88,
+    "heard": "30 secondes, aujourd'hui leur faut trois jours."
   },
   {
     "id": "E02-012",
