@@ -90,11 +90,11 @@
     "text": "Trente secondes ? Aujourd’hui, il leur faut trois jours.",
     "filename": "E02-011.wav",
     "model": "aistudio",
-    "durationSeconds": 2.16,
-    "durationMs": 2160,
-    "sizeBytes": 103758,
-    "fidelity": 0.88,
-    "heard": "30 secondes, aujourd'hui leur faut trois jours."
+    "durationSeconds": 2.57,
+    "durationMs": 2570,
+    "sizeBytes": 123438,
+    "fidelity": 0.94,
+    "heard": "30 secondes, aujourd'hui, il leur faut trois jours."
   },
   {
     "id": "E02-012",
@@ -175,12 +175,12 @@
     "intention": "",
     "text": "Le client pilote veut voir une démo vendredi.",
     "filename": "E02-018.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.22,
-    "durationMs": 3220,
-    "sizeBytes": 154638,
-    "fidelity": 0.88,
-    "heard": "Le crayon pilote veut voir une démo vendredi."
+    "model": "aistudio",
+    "durationSeconds": 2.35,
+    "durationMs": 2350,
+    "sizeBytes": 112878,
+    "fidelity": 1.0,
+    "heard": "Le client pilote veut voir une démo vendredi."
   },
   {
     "id": "E02-019",
@@ -373,10 +373,10 @@
     "intention": "blessée, incrédule",
     "text": "Il a dit ça ?",
     "filename": "E02-035.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.86,
-    "durationMs": 1860,
-    "sizeBytes": 89358,
+    "model": "aistudio",
+    "durationSeconds": 1.23,
+    "durationMs": 1230,
+    "sizeBytes": 59118,
     "fidelity": 1.0,
     "heard": "Il a dit ça ?"
   },
@@ -388,12 +388,12 @@
     "intention": "",
     "text": "Trop junior… Je travaille ici depuis six ans.",
     "filename": "E02-036.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.66,
-    "durationMs": 3660,
-    "sizeBytes": 175758,
-    "fidelity": 1.0,
-    "heard": "Trop junior, je travaille ici depuis six ans."
+    "model": "aistudio",
+    "durationSeconds": 3.37,
+    "durationMs": 3370,
+    "sizeBytes": 161838,
+    "fidelity": 0.78,
+    "heard": "Trop junior. Puis, j'ai travaillé ici depuis six ans."
   },
   {
     "id": "E02-037",
@@ -433,12 +433,12 @@
     "intention": "",
     "text": "…Il nous espionne ?",
     "filename": "E02-040.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.42,
-    "durationMs": 2420,
-    "sizeBytes": 116238,
-    "fidelity": 1.0,
-    "heard": "Il nous espionne?"
+    "model": "aistudio",
+    "durationSeconds": 1.43,
+    "durationMs": 1430,
+    "sizeBytes": 68718,
+    "fidelity": 0.57,
+    "heard": "Où il nous espiona ?"
   },
   {
     "id": "E02-041",
@@ -519,10 +519,10 @@
     "intention": "glaciale",
     "text": "Toi, peut-être ?",
     "filename": "E02-048.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.18,
-    "durationMs": 1180,
-    "sizeBytes": 56718,
+    "model": "aistudio",
+    "durationSeconds": 1.22,
+    "durationMs": 1220,
+    "sizeBytes": 58638,
     "fidelity": 1.0,
     "heard": "Toi peut-être ?"
   },
@@ -534,12 +534,12 @@
     "intention": "",
     "text": "Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait.",
     "filename": "E02-049.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.22,
-    "durationMs": 4220,
-    "sizeBytes": 202638,
+    "model": "aistudio",
+    "durationSeconds": 3.18,
+    "durationMs": 3180,
+    "sizeBytes": 152718,
     "fidelity": 1.0,
-    "heard": "Tu notes tout ce qu'on dit en rétro et tu l'envoies à la direction.  Tout le monde le sait."
+    "heard": "Tu notes tout ce qu'on dit en rétro et tu l'envoies à la direction. Tout le monde le sait."
   },
   {
     "id": "E02-050",

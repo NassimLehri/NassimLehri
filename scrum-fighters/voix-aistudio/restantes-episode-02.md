@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (45 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (39 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -34,26 +34,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
-
-## SOFIA — voix : Zephyr (6 répliques)
-
-**E02-018**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Le client pilote veut voir une démo vendredi."`
-
-**E02-035**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, blessée, incrédule: "Il a dit ça ?"`
-
-**E02-036**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Trop junior… Je travaille ici depuis six ans."`
-
-**E02-040**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "…Il nous espionne ?"`
-
-**E02-048**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, glaciale: "Toi, peut-être ?"`
-
-**E02-049**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Tu notes tout ce qu’on dit en rétro et tu l’envoies à la direction. Tout le monde le sait."`
 
 ## MARCO — voix : Rasalgethi (5 répliques)
 
@@ -105,15 +85,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-070**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
-## EMPLOYÉ — voix : Achird (1 répliques)
-
-**E02-026**  
-À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
-
 ## NARRATEUR — voix : Charon (1 répliques)
 
 **E02-007**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
+
+## EMPLOYÉ — voix : Achird (1 répliques)
+
+**E02-026**  
+À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
 
 ## GÉRARD — voix : Algenib (16 répliques)
 
