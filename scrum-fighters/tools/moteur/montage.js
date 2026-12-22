@@ -12,21 +12,22 @@ const P = (t, a, b) => clamp((t - a) / (b - a));
 const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- images ----------
-const IMG = {}, CUT = {};
+const IMG = {}, CUT = {}, LAY = {};  // LAY : calques motion design (personnages / décor) de tools/moteur/layers.py
 function loadImg(src) { return new Promise(r => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = src; }); }
 window.READY = Promise.all([
   ...Object.entries(window.IMAGES || {}).map(([id, f]) => loadImg('images/' + f).then(im => { if (im) IMG[id] = im; })),
   ...Object.entries(window.CUTS || {}).map(([id, f]) => loadImg('images/' + f).then(im => { if (im) CUT[id] = im; })),
+  ...Object.keys(window.LAYERS || {}).map(id => Promise.all([loadImg(`images/layers/${id}_bg.jpg`), loadImg(`images/layers/${id}_fg.png`)]).then(([bg, fg]) => { if (bg && fg) LAY[id] = { bg, fg }; })),
   document.fonts.ready.then(() => Promise.all([...document.fonts].map(f => f.load()))),
 ]);
 
 // ---------- planning (durées calculées à partir des répliques) ----------
-const NAMECOL = { 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555' };
+const NAMECOL = { 'DR MOREL': '#3a8a8a', 'OKABE': '#6b5a3a', 'KEVIN': '#4a7ab0', 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555' };
 // Voix : window.VOICES (voix/voices.js) = { 'E01-023': durée en secondes, … }.
 // Une réplique doublée dure exactement le temps de sa voix (+ un court souffle) ;
 // sans voix, on garde l'estimation d'après la longueur du texte.
 const VOICES = window.VOICES || {};
-const lineId = n => `E01-${String(n).padStart(3, '0')}`;
+const EPN = window.EP_NUM || '01', lineId = n => `E${EPN}-${String(n).padStart(3, '0')}`;
 const lineDur = l => VOICES[l.id] ? VOICES[l.id] + .2 : l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
 const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [], VOICE_CUES = [];
 let TT = 0, LN = 0;
@@ -123,10 +124,23 @@ function camAt(cam, p) {
   const a = typeof cam === 'object' ? [cam.z0, cam.x0, cam.y0, cam.z1, cam.x1, cam.y1] : (CAMS[cam] || CAMS.still), e = .3 * easeSine(p) + .7 * clamp(p);  // mouvement continu : pas d'arrêt à chaque coupe
   return [lerp(a[0], a[3], e), lerp(a[1], a[4], e), lerp(a[2], a[5], e)];
 }
-function drawImg(im, cam, p) { // renvoie la transformation image → écran
+function drawImg(im, cam, p, sh, T, lt) { // renvoie la transformation image → écran
   const [z, cx, cy] = camAt(cam, p), s = Math.max(W / im.width, H / im.height) * z, dw = im.width * s, dh = im.height * s;
   const x = clamp(W / 2 - cx * dw, W - dw, 0), y = clamp(H / 2 - cy * dh, H - dh, 0);
-  c.drawImage(im, x, y, dw, dh); return { x, y, dw, dh, map: (u, v) => [x + u * dw, y + v * dh] };
+  const L = sh && !sh.flat && LAY[sh.img];
+  if (!L) { c.drawImage(im, x, y, dw, dh); return { x, y, dw, dh, map: (u, v) => [x + u * dw, y + v * dh] }; }
+  // Motion design : décor et personnages sur deux calques.
+  c.drawImage(L.bg, x, y, dw, dh);
+  const [z0, cx0, cy0] = camAt(cam, 0);
+  // parallaxe : les personnages, plus proches, bougent davantage que le décor
+  const fs = 1.012 + (z - z0) * .6, fw = dw * fs, fh0 = dh * fs;
+  // respiration lente, et léger élan quand le personnage parle (réplique doublée en cours)
+  const talking = (sh.lines || []).some(l => VOICES[l.id] && l.k !== 'narr' && l.k !== 'center' && lt >= l.t0 && lt < l.t1 - .2);
+  const breath = .006 * Math.sin(2 * Math.PI * T / 3.4) + (talking ? .004 * Math.max(0, Math.sin(2 * Math.PI * 2.3 * T)) : 0);
+  const fh = fh0 * (1 + breath), rot = .0025 * Math.sin(2 * Math.PI * T / 5.3);
+  const fx = x + (dw - fw) / 2 - (cx - cx0) * dw * .5, fy = y + dh - fh - (cy - cy0) * dh * .5;
+  c.save(); c.translate(fx + fw / 2, fy + fh); c.rotate(rot); c.drawImage(L.fg, -fw / 2, -fh, fw, fh); c.restore();
+  return { x, y, dw, dh, map: (u, v) => [x + u * dw, y + v * dh] };
 }
 function placeholder(sh, lt) {
   const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#141826'); g.addColorStop(1, '#262b3d'); c.fillStyle = g; c.fillRect(0, 0, W, H);
@@ -156,10 +170,10 @@ function scouterHUD(T, lt, sc, tf) {
     for (let i = 0; i < 12; i++) { let x = tx, y = ty; const a = i / 12 * Math.PI * 2 + rnd(i) * .4; c.beginPath(); c.moveTo(x, y); for (let k = 0; k < 6 * p; k++) { x += Math.cos(a + (rnd(i * 9 + k) - .5) * .8) * 70; y += Math.sin(a + (rnd(i * 7 + k) - .5) * .8) * 70; c.lineTo(x, y); } c.stroke(); } }
   c.restore();
 }
-function gauge(x, y, fill, a) {
-  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.fillText('RÉSISTANCE DE REN', x, y - 40);
-  for (let i = 0; i < 10; i++) { const on = i < Math.round(fill * 10); c.fillStyle = on ? '#2ee86b' : '#222'; c.strokeStyle = '#000'; c.lineWidth = 3; c.fillRect(x + i * 52, y - 18, 46, 36); c.strokeRect(x + i * 52, y - 18, 46, 36); }
-  c.font = '48px Bangers'; c.fillStyle = '#2ee86b'; c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
+function gauge(x, y, fill, a, warn, col = '#2ee86b', label = 'RÉSISTANCE DE REN') {
+  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.fillText(label, x, y - 40);
+  for (let i = 0; i < 10; i++) { const on = i < Math.round(fill * 10); c.fillStyle = on ? (warn ? '#ffb02e' : col) : '#222'; c.strokeStyle = '#000'; c.lineWidth = 3; c.fillRect(x + i * 52, y - 18, 46, 36); c.strokeRect(x + i * 52, y - 18, 46, 36); }
+  c.font = '48px Bangers'; c.fillStyle = col; c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
 }
 
 // ---------- rendu d'un plan ----------
@@ -181,10 +195,10 @@ function drawShot(sh, T) {
     const R = CUT[sh.right]; if (R) { const s = H * 1.08 / R.height, dw = R.width * s; c.drawImage(R, lerp(W + 300, 310, q), H - R.height * s + 20, dw, R.height * s); } c.restore();
     c.save(); c.strokeStyle = '#eef3ff'; c.lineWidth = 5; c.shadowColor = '#9bf'; c.shadowBlur = 30; c.beginPath(); let x = W * .58, y = 0; c.moveTo(x, y); for (let i = 0; i < 12; i++) { x = lerp(W * .58, W * .42, (i + 1) / 12) + (rnd(i + Math.floor(T * 12)) - .5) * 40; y = (i + 1) / 12 * H; c.lineTo(x, y); } c.stroke(); c.restore();
     impactText(lt, { t: .2, text: 'VS', x: .5, y: .5, size: 200 });
-    if (lt > .9) { c.save(); c.globalAlpha = easeOut(P(lt, .9, 1.3)); c.font = '44px Bangers'; c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 8; c.lineJoin = 'round'; c.strokeText('PILOTE SCRUM', 60, 680); c.fillText('PILOTE SCRUM', 60, 680); c.textAlign = 'right'; c.strokeText('AGILE RELEASE TRAIN', W - 60, 680); c.fillText('AGILE RELEASE TRAIN', W - 60, 680); c.restore(); }
-    impactText(lt, { t: 1.7, text: '3 MOIS', x: .5, y: .13, size: 80, grad: ['#ffffff', '#ff9090', '#ff2020'] });
+    if (lt > .9) { c.save(); c.globalAlpha = easeOut(P(lt, .9, 1.3)); c.font = '44px Bangers'; c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 8; c.lineJoin = 'round'; const lL = sh.labelL ?? 'PILOTE SCRUM', lR = sh.labelR ?? 'AGILE RELEASE TRAIN'; c.strokeText(lL, 60, 680); c.fillText(lL, 60, 680); c.textAlign = 'right'; c.strokeText(lR, W - 60, 680); c.fillText(lR, W - 60, 680); c.restore(); }
+    impactText(lt, { t: 1.7, text: sh.top ?? '3 MOIS', x: .5, y: .13, size: 80, grad: ['#ffffff', '#ff9090', '#ff2020'] });
   }
-  else { const im = IMG[sh.img]; tf = im ? drawImg(im, sh.cam || 'still', p) : placeholder(sh, lt); }
+  else { const im = IMG[sh.img]; tf = im ? drawImg(im, sh.cam || 'still', p, sh, T, lt) : placeholder(sh, lt); }
 
   // effets
   if (fx.darken) black(fx.darken);
@@ -193,13 +207,14 @@ function drawShot(sh, T) {
   if (fx.scouter) scouterHUD(T, lt, fx.scouter, tf);
   (fx.labels || []).forEach(L => { if (lt < L.t) return; c.save(); c.globalAlpha = easeOut(P(lt, L.t, L.t + .2)); font(22); const w = c.measureText(L.text).width + 26, x = L.x * W, y = L.y * H; c.fillStyle = 'rgba(0,0,0,0.65)'; c.fillRect(x, y, w, 40); c.strokeStyle = 'rgba(90,255,160,0.95)'; c.lineWidth = 2; c.strokeRect(x, y, w, 40); c.fillStyle = 'rgba(120,255,170,1)'; c.textBaseline = 'middle'; c.fillText(L.text, x + 13, y + 21); c.restore(); });
   (fx.posterLabels || []).forEach(([t, u, v], i) => { const a = easeOut(P(lt, .6 + i * .5, .9 + i * .5)); if (a <= 0) return; const [x, y] = tf.map(u, v); c.save(); c.globalAlpha = a; font(24); c.textAlign = 'center'; c.textBaseline = 'middle'; const w = c.measureText(t).width + 24; c.fillStyle = 'rgba(20,20,30,0.85)'; rr(x - w / 2, y - 18, w, 36, 6); c.fill(); c.fillStyle = '#fff'; c.fillText(t, x, y); c.restore(); });
+  if (fx.board) { const b = fx.board, [x0, y0] = tf.map(b.u0, b.v0), [x1, y1] = tf.map(b.u1, b.v1); c.save(); c.fillStyle = '#f4f6f4'; c.fillRect(x0, y0, x1 - x0, y1 - y0); font(b.size || 30, 'RC', 700, 'italic'); c.fillStyle = '#1b2a6b'; c.textAlign = 'center'; c.textBaseline = 'middle'; const ls = wrap(b.text, x1 - x0 - 24); typed(ls, P(lt, b.t, b.t + b.text.length * .05)).forEach((l, i) => c.fillText(l, (x0 + x1) / 2, (y0 + y1) / 2 + (i - (ls.length - 1) / 2) * (b.size || 30) * 1.25)); c.restore(); }
   (fx.glint || []).forEach(g => { const q = P(lt, g.t, g.t + .6); if (q > 0 && q < 1) { const [x, y] = tf.map(g.x, g.y); sparkle(x, y, 50 * Math.sin(q * Math.PI)); } });
   (fx.impact || []).forEach(m => impactText(lt, m));
   if (fx.namecard) { const n = fx.namecard, q = easeOut(P(lt, n.t, n.t + .5)) * (1 - P(lt, (n.out || 99) - .4, n.out || 99)); if (q > 0) { c.save(); c.translate(lerp(W + 50, 0, q), 0); c.fillStyle = 'rgba(0,0,0,0.88)'; c.beginPath(); c.moveTo(760, 500); c.lineTo(W, 480); c.lineTo(W, 640); c.lineTo(720, 660); c.closePath(); c.fill(); c.font = '68px Bangers'; c.fillStyle = '#fff'; c.textBaseline = 'alphabetic'; c.fillText(n.title, 790, 570); font(24); c.fillStyle = n.col; c.fillText(n.sub, 796, 614); c.restore(); } }
   if (fx.logo !== undefined && lt > fx.logo) { const s = lerp(1.8, 1, easeOut(P(lt, fx.logo, fx.logo + .25))); speedLines(W / 2, H / 2 - 20, 90, 'rgba(255,255,255,0.18)', 260, T); logo(W / 2, H / 2 - 30, s * .95); }
   if (fx.subtitle && lt > fx.subtitle.t) { c.save(); c.globalAlpha = easeOut(P(lt, fx.subtitle.t, fx.subtitle.t + .5)); c.fillStyle = 'rgba(0,0,0,0.75)'; c.fillRect(0, 590, W, 64); font(38); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(fx.subtitle.text, W / 2, 622); c.restore(); }
   if (fx.nextEp && lt > fx.nextEp.t) { c.save(); c.globalAlpha = P(lt, fx.nextEp.t, fx.nextEp.t + .5); font(34); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('PROCHAIN ÉPISODE', W / 2, 150); c.restore(); impactText(lt, { t: fx.nextEp.t + .6, text: fx.nextEp.title, x: .5, y: .35, size: 96, grad: ['#f0e0ff', '#a070d0', '#4a2070'] }); }
-  if (fx.gauge && lt > fx.gauge) gauge(260, 470, P(lt, fx.gauge + .3, fx.gauge + 2), P(lt, fx.gauge, fx.gauge + .4));
+  if (fx.gauge !== undefined) { const g = typeof fx.gauge === 'number' ? { t: fx.gauge, from: 0, to: 1 } : fx.gauge; if (lt > g.t) gauge(g.x || 260, g.y || 470, lerp(g.from, g.to, easeIO(P(lt, g.t + .5, g.t + 2.2))), P(lt, g.t, g.t + .4), g.to < g.from && lt > g.t + 2.2 && Math.floor(lt * 3) % 2 === 0, g.col, g.label); }
   if (fx.logo2 && lt > fx.logo2) logo(W / 2, 640, .34, P(lt, fx.logo2, fx.logo2 + .5));
   if (fx.doors) { const d = easeIO(P(lt, sh.dur - 3.2, sh.dur - .9)) * W / 2; if (d > 0) for (const s of [-1, 1]) { const x0 = s < 0 ? 0 : W - d, g = c.createLinearGradient(x0, 0, x0 + d, 0); g.addColorStop(0, '#8a9099'); g.addColorStop(.5, '#c9ced6'); g.addColorStop(1, '#7b818a'); c.fillStyle = g; c.fillRect(x0, 0, d, H); c.strokeStyle = '#222'; c.lineWidth = 4; c.strokeRect(x0, 0, d, H); } if (lt > sh.dur - .9) black(1); }
   // textes centrés (narrateur sur fond noir)

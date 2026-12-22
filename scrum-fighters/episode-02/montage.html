@@ -16,7 +16,10 @@ canvas{width:100vw;height:56.25vw;max-height:100vh;max-width:177.78vh;display:bl
 <canvas id="c" width="1280" height="720"></canvas>
 <div id="play">▶ Lancer l'épisode 2</div>
 <audio id="snd" src="audio-long.m4a" preload="auto"></audio>
+<script>if (location.search.includes('hd')) { const cv = document.getElementById('c'); cv.width = 1920; cv.height = 1080; }</script>
 <script src="images/manifest.js"></script>
+<script src="voix/voices.js"></script>
+<script src="images/layers/manifest.js"></script>
 <script src="shots.js"></script>
 <script src="montage.js"></script>
 <script>

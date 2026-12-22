@@ -1,6 +1,7 @@
-"""Bande-son de la version longue : musique par ambiances (moods) + bruitages.
+"""Bande-son de la version longue : musique par ambiances (moods) + bruitages + voix (ducking, normalisation).
 Usage : python3 audio_long.py timeline.json sortie.wav
-timeline.json = {"duration": s, "moods": [[t0, t1, mood], ...], "events": [{t, type, amp}, ...]}
+timeline.json = {"duration": s, "moods": [[t0, t1, mood], ...], "events": [{t, type, amp}, ...],
+                 "voices": [{id, t, k}, ...], "voiceDir": "…/voix"}
 """
 import json, sys, wave
 import numpy as np
@@ -154,7 +155,9 @@ def s_murmur(a):
         s += smooth(n, 40) * 6 * (0.5 + 0.5 * np.sin(2 * np.pi * (3 + rng.random() * 3) * t + k)) * np.sin(2 * np.pi * f0 * t) * .3
     return s * env(len(t), .4, .8) * .5 * a
 
-SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint,
+def s_gong(a):
+    t = ta(3.0); return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * g for f, d, g in ((110, 1.1, 1), (164, 1.6, .6), (231, 2.2, .45), (297, 3, .3), (412, 4, .2))) * (1 - np.exp(-t * 300)) * .55 * a
+SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint, gong=s_gong,
            crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur)
 for e in data['events']:
     add(sfx, e['t'], SFX[e['type']](e.get('amp', 1)))
@@ -162,9 +165,72 @@ for e in data['events']:
 ir_t = ta(1.8); ir = rng.standard_normal(len(ir_t)) * np.exp(-ir_t * 3.2); ir[0] = 1
 L = 1 << int(np.ceil(np.log2(N + len(ir))))
 wet = np.fft.irfft(np.fft.rfft(music, L) * np.fft.rfft(ir / np.abs(ir).sum() * 8, L), L)[:N]
-mix = .75 * music + .35 * wet + .9 * sfx
+bed = .75 * music + .35 * wet + .9 * sfx
+bed = np.tanh(bed / (np.percentile(np.abs(bed), 99.9) + 1e-9) * .9) * .89
+
+# ---------- voix ----------
+# Chaque voix est normalisée sur le niveau RMS de ses passages parlés (les pensées
+# sortent ~8 dB plus bas du TTS, les chuchotements aussi), puis posée à son repère.
+MAKEUP_DB, LIMIT = 3.5, 10 ** (-2 / 20)
+VOICE_RMS = {'say': -19.0, 'off': -19.5, 'center': -19.0, 'think': -21.0, 'whisper': -22.0}
+VOICE_CREST = 15.0  # dB au-dessus du RMS visé : coupe les pics de souffle des prises très faibles (ex. E01-042)
+voice = np.zeros(N)
+def peak_limit(x, thr, blk=110, rel=.08):
+    nb = -(-len(x) // blk); pk = np.zeros(nb * blk); pk[:len(x)] = np.abs(x); pk = pk.reshape(nb, blk).max(1)
+    pk = np.maximum.reduce([pk, np.concatenate([pk[1:], [0]]), np.concatenate([[0], pk[:-1]])])
+    need = np.minimum(1, thr / (pk + 1e-9)); gl = np.empty(nb); y = 1.0; r = np.exp(-blk / (rel * SR))
+    for i, u in enumerate(need):
+        y = u if u < y else u + (y - u) * r; gl[i] = y
+    return x * np.interp(np.arange(len(x)), np.arange(nb) * blk + blk / 2, gl)
+SPEED = float(data.get('voiceSpeed', 1.0))  # voix légèrement accélérées, sans changer la hauteur
+def load_voice(f):
+    if SPEED != 1.0:
+        import subprocess
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', f'atempo={SPEED}', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'],
+                             capture_output=True, check=True).stdout
+        return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
+    with wave.open(f) as w:
+        sr, ch = w.getframerate(), w.getnchannels()
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
+    if ch > 1: x = x.reshape(-1, ch).mean(1)
+    if sr != SR: x = np.interp(np.arange(0, len(x), sr / SR), np.arange(len(x)), x)
+    return x
+for v in data.get('voices', []):
+    f = f"{data['voiceDir']}/{v['id']}.wav"
+    try: x = load_voice(f)
+    except FileNotFoundError: continue
+    fr = len(x) // 1024 * 1024
+    rms = np.sqrt((x[:fr].reshape(-1, 1024) ** 2).mean(1)) if fr else np.array([np.sqrt((x ** 2).mean())])
+    act = rms[rms > rms.max() * .1]
+    g = 10 ** (VOICE_RMS.get(v['k'], -19.0) / 20) / (np.sqrt((act ** 2).mean()) + 1e-9)
+    x = peak_limit(x * g, 10 ** ((VOICE_RMS.get(v['k'], -19.0) + VOICE_CREST) / 20)); n = len(x); e = np.ones(n); k = min(n // 4, int(.008 * SR)); e[:k] = np.linspace(0, 1, k); e[n - k:] = np.linspace(1, 0, k)
+    add(voice, v['t'], x * e)
+
+# Ducking : la musique et les bruitages baissent d'environ 10 dB sous les voix
+# (attaque 60 ms, relâche 400 ms), puis le tout passe par un limiteur doux.
+act = (np.abs(voice) > 10 ** (-45 / 20)).astype(float)
+hop = 441; a = act[:N // hop * hop].reshape(-1, hop).max(1)
+fa, fr_ = np.exp(-hop / (.06 * SR)), np.exp(-hop / (.4 * SR)); env_ = np.zeros(len(a)); y = 0.0
+for i, u in enumerate(a):
+    y = u + (y - u) * (fa if u > y else fr_); env_[i] = y
+duck = 1 - (1 - 10 ** (-10 / 20)) * np.interp(np.arange(N), np.arange(len(a)) * hop + hop / 2, env_)
+mix = bed * duck * .8 + voice
 mix[int((DUR - 2.5) * SR):] *= np.linspace(1, 0, N - int((DUR - 2.5) * SR))
-mix = np.tanh(mix / (np.percentile(np.abs(mix), 99.9) + 1e-9) * .9) * .89
+# Gain de rattrapage puis limiteur de crête (anticipation 5 ms, relâche 120 ms) : vise ≈ -16 LUFS, crêtes à -2 dBFS (marge pour les crêtes inter-échantillons).
+mix *= 10 ** (MAKEUP_DB / 20)
+blk = 220; nb = -(-N // blk); pk = np.zeros(nb * blk); pk[:N] = np.abs(mix)
+C = blk * 1000  # crêtes vraies : on mesure sur le signal suréchantillonné ×4 (les bips carrés débordent entre les échantillons)
+for i in range(0, N, C):
+    seg = mix[max(0, i - 64):i + C + 64]; up = np.abs(np.fft.irfft(np.fft.rfft(seg), 4 * len(seg)) * 4)
+    up = up.reshape(-1, 4).max(1)[i - max(0, i - 64):][:C]; pk[i:i + len(up)] = np.maximum(pk[i:i + len(up)], up)
+pk = pk.reshape(nb, blk).max(1)
+pk = np.maximum.reduce([pk, np.concatenate([pk[1:], [0]]), np.concatenate([[0], pk[:-1]])])
+need = np.minimum(1, LIMIT / (pk + 1e-9)); gl = np.empty(nb); y = 1.0; rel = np.exp(-blk / (.12 * SR))
+for i, u in enumerate(need):
+    y = u if u < y else u + (y - u) * rel; gl[i] = y
+mix = mix * np.interp(np.arange(N), np.arange(nb) * blk + blk / 2, gl)
+mix = np.clip(mix, -LIMIT, LIMIT)
+print('voix posées :', len(data.get('voices', [])), '— réduction max du limiteur', round(20 * np.log10(gl.min()), 1), 'dB à', round(gl.argmin() * blk / SR, 1), 's')
 pcm = (np.stack([mix, np.concatenate([np.zeros(200), mix[:-200]])], 1) * 32767).astype(np.int16)
 with wave.open(sys.argv[2], 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())

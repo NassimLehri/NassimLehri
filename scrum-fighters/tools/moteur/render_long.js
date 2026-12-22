@@ -23,21 +23,20 @@ function writeVoices(dir) {
   return Object.keys(v).length;
 }
 
-function writeScript(dir, sched, dur) {
-  const parts = [`# Scrum Fighters — Épisode 1 : « Deux visions » (version longue)\n`, `Durée : ${fmt(dur)} — ${sched.length} plans. Généré automatiquement depuis \`shots.js\`.\n`];
+function writeScript(dir, sched, dur, ep, title) {
+  const parts = [`# Scrum Fighters — Épisode ${+ep} : « ${title} »\n`, `Durée : ${fmt(dur)} — ${sched.length} plans. Généré automatiquement depuis \`shots.js\`.\n`];
   const csv = ['id;minutage;plan;personnage;type;réplique;intention'];
   for (const s of sched) {
-    const img = s.img ? `illustration ${s.img}${s.desc ? ' — ' + s.desc : ''}` : s.type === 'vs' ? 'écran VS (13a / 13b)' : s.type === 'parallax' ? `parallaxe (${s.cut} sur ${s.bg})` : 'fond noir';
+    const img = s.img ? `illustration ${s.img}${s.desc ? ' — ' + s.desc : ''}` : s.type === 'vs' ? `écran VS (${s.left} / ${s.right})` : s.type === 'parallax' ? `parallaxe (${s.cut} sur ${s.bg})` : 'fond noir';
     parts.push(`\n### Plan ${s.n} — ${fmt(s.t0)} (${s.dur.toFixed(1)} s) — ${img}\n`);
     for (const l of s.lines) {
-      const id = l.id;
       const kind = { say: 'dialogue', think: 'pensée', whisper: 'chuchotement', off: 'voix off', narr: 'récitatif', center: 'narrateur' }[l.k];
-      parts.push(`- **${l.who || 'NARRATEUR'}** (${kind}${l.em ? ', ' + l.em : ''}) : ${l.text}  \`${id}\``);
-      if (l.k !== 'narr') csv.push([id, fmt(s.t0 + l.t0), s.n, l.who || 'NARRATEUR', kind, `"${l.text.replace(/"/g, '""')}"`, l.em || ''].join(';'));
+      parts.push(`- **${l.who || 'NARRATEUR'}** (${kind}${l.em ? ', ' + l.em : ''}) : ${l.text}  \`${l.id}\``);
+      if (l.k !== 'narr') csv.push([l.id, fmt(s.t0 + l.t0), s.n, l.who || 'NARRATEUR', kind, `"${l.text.replace(/"/g, '""')}"`, l.em || ''].join(';'));
     }
   }
-  fs.writeFileSync(path.join(dir, 'script-episode-01.md'), parts.join('\n') + '\n');
-  fs.writeFileSync(path.join(dir, 'voix-episode-01.csv'), '\ufeff' + csv.join('\n') + '\n');
+  fs.writeFileSync(path.join(dir, `script-episode-${ep}.md`), parts.join('\n') + '\n');
+  fs.writeFileSync(path.join(dir, `voix-episode-${ep}.csv`), '\ufeff' + csv.join('\n') + '\n');
 }
 
 (async () => {
@@ -47,10 +46,13 @@ function writeScript(dir, sched, dur) {
   const HD = process.argv.includes('--hd'), [VW, VH] = HD ? [1920, 1080] : [1280, 720];
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: VW, height: VH } });
   p.on('pageerror', e => { console.error('ERR', e.message); process.exit(1); });
+  const EP = path.basename(dir).match(/\d+/)[0].padStart(2, '0');
+  await p.addInitScript(`window.EP_NUM = '${EP}';`);
   const srv = await serve(dir);
   await p.goto(`http://127.0.0.1:${srv.address().port}/montage.html?export${HD ? '&hd' : ''}`);
   await p.evaluate(() => window.READY);
-  const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, voices: VOICE_CUES, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, lines: s.lines })) }));
+  const info = await p.evaluate(() => ({ dur: DURATION, events: EVENTS, moods: MOODS, voices: VOICE_CUES, sched: SCHED.map(s => ({ n: s.n, t0: s.t0, dur: s.dur, img: s.img, desc: s.desc, type: s.type, cut: s.cut, bg: s.bg, left: s.left, right: s.right, lines: s.lines })) }));
+  if (process.env.SCHED) info.sched.forEach(s => console.log(s.n, s.t0.toFixed(1), s.img || s.type, s.desc || ''));
   console.log('durée :', fmt(info.dur), '—', info.sched.length, 'plans');
 
   if (process.argv[3] === '--snap') {
@@ -61,7 +63,7 @@ function writeScript(dir, sched, dur) {
     }
     await b.close(); srv.close(); return;
   }
-  writeScript(dir, info.sched, info.dur);
+  writeScript(dir, info.sched, info.dur, EP, await p.evaluate(() => window.EP_TITLE || ''));
   const tl = path.join(dir, 'tools', 'timeline.json'), wav = path.join(dir, 'audio-long.wav');
   fs.writeFileSync(tl, JSON.stringify({ duration: info.dur, moods: info.moods, events: info.events, voices: info.voices, voiceDir: path.join(dir, 'voix'), voiceSpeed: VOICE_SPEED }));
   execFileSync('python3', [path.join(dir, 'tools', 'audio_long.py'), tl, wav], { stdio: 'inherit' });
