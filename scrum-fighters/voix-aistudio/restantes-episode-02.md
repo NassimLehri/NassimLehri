@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (39 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (34 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -11,29 +11,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
-
-## YUKI — voix : Leda (7 répliques)
-
-**E02-013**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, timide, qui prend son courage: "Je… j’ai peut-être une idée. Un index de recherche. Je l’ai testé chez moi, le soir."`
-
-**E02-019**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro: "Pour la première fois… j’ai envie de venir au travail."`
-
-**E02-041**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro: "Ce n’est pas vrai… si ?"`
-
-**E02-053**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, à peine audible: "Renne… ?"`
-
-**E02-054**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant, chuchoté, inquiète: "Je ne crois pas à ce qu’on raconte sur toi."`
-
-**E02-055**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Mais fais attention… Gérard parle à tout le monde."`
-
-**E02-056**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
 
 ## MARCO — voix : Rasalgethi (5 répliques)
 
@@ -85,15 +62,23 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-070**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
-## NARRATEUR — voix : Charon (1 répliques)
+## YUKI — voix : Leda (2 répliques)
 
-**E02-007**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
+**E02-055**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Mais fais attention… Gérard parle à tout le monde."`
+
+**E02-056**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
 
 ## EMPLOYÉ — voix : Achird (1 répliques)
 
 **E02-026**  
 À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
+
+## NARRATEUR — voix : Charon (1 répliques)
+
+**E02-007**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
 
 ## GÉRARD — voix : Algenib (16 répliques)
 
