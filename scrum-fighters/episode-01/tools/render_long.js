@@ -11,13 +11,14 @@ function serve(dir) {
   return new Promise(r => { const srv = http.createServer((q, res) => { const f = path.join(dir, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res); }); srv.listen(0, '127.0.0.1', () => r(srv)); });
 }
 
+const VOICE_SPEED = 1.08;  // voix accélérées de 8 % (hauteur conservée)
 const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 
 // voix/voices.js : durée de chaque voix (lue par montage.js pour caler les répliques).
 function writeVoices(dir) {
   const mf = path.join(dir, 'voix', 'manifest.json');
   const man = fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8')) : [];
-  const v = {}; for (const d of man) if (fs.existsSync(path.join(dir, 'voix', d.filename))) v[d.id] = d.durationSeconds;
+  const v = {}; for (const d of man) if (fs.existsSync(path.join(dir, 'voix', d.filename))) v[d.id] = +(d.durationSeconds / VOICE_SPEED).toFixed(3);
   fs.writeFileSync(path.join(dir, 'voix', 'voices.js'), '// Généré par tools/render_long.js depuis voix/manifest.json\nwindow.VOICES = ' + JSON.stringify(v, null, 1) + ';\n');
   return Object.keys(v).length;
 }
@@ -62,18 +63,19 @@ function writeScript(dir, sched, dur) {
   }
   writeScript(dir, info.sched, info.dur);
   const tl = path.join(dir, 'tools', 'timeline.json'), wav = path.join(dir, 'audio-long.wav');
-  fs.writeFileSync(tl, JSON.stringify({ duration: info.dur, moods: info.moods, events: info.events, voices: info.voices, voiceDir: path.join(dir, 'voix') }));
+  fs.writeFileSync(tl, JSON.stringify({ duration: info.dur, moods: info.moods, events: info.events, voices: info.voices, voiceDir: path.join(dir, 'voix'), voiceSpeed: VOICE_SPEED }));
   execFileSync('python3', [path.join(dir, 'tools', 'audio_long.py'), tl, wav], { stdio: 'inherit' });
   // version compressée pour le lecteur de montage.html
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '160k', path.join(dir, 'audio-long.m4a')]);
   if (process.argv[3] === '--audio') { await b.close(); srv.close(); return; }
-  const outFile = path.resolve(process.argv[3]), fps = 24;
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', '-i', wav,
+  const outFile = path.resolve(process.argv[3]), fps = 30;  // 30 i/s : mouvements de caméra plus fluides
+  const CLIP = (process.env.CLIP || '').split(',').map(Number), c0 = CLIP.length === 2 ? CLIP[0] : 0;  // CLIP=début,fin : extrait seulement
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', ...(c0 ? ['-ss', String(c0)] : []), '-i', wav,
     ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '6100k', '-maxrate', '9M', '-bufsize', '14M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
       : ['-c:v', 'libx264', '-preset', 'slow', '-b:v', '1350k', '-maxrate', '2500k', '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k']),  // 720p : < 100 Mo pour GitHub
     '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
-  const total = Math.round(info.dur * fps);
-  for (let i = 0; i < total; i++) {
+  const total = Math.round((CLIP.length === 2 ? CLIP[1] : info.dur) * fps);
+  for (let i = Math.round(c0 * fps); i < total; i++) {
     const d = await p.evaluate(t => { render(t); return document.getElementById('c').toDataURL('image/jpeg', .92); }, i / fps);
     if (!ff.stdin.write(Buffer.from(d.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r));
     if (i % 1440 === 0) console.log(`image ${i}/${total}`);

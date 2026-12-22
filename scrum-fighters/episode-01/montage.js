@@ -27,14 +27,14 @@ const NAMECOL = { 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0',
 // sans voix, on garde l'estimation d'après la longueur du texte.
 const VOICES = window.VOICES || {};
 const lineId = n => `E01-${String(n).padStart(3, '0')}`;
-const lineDur = l => VOICES[l.id] ? VOICES[l.id] + .25 : l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
+const lineDur = l => VOICES[l.id] ? VOICES[l.id] + .2 : l.d || clamp(1.5 + l.text.length / 14, 2.2, 8.5);
 const SCHED = [], EVENTS = [], MOODS = [], SHAKES = [], FLASHES = [], VOICE_CUES = [];
 let TT = 0, LN = 0;
 for (const [i, s] of window.SHOTS.entries()) {
   let t = s.lead ?? .5; const lines = [];
   for (const l0 of (s.lines || [])) {
     const l = { ...l0, id: lineId(++LN) }, d = lineDur(l), st = l.at ?? t;
-    lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .35);
+    lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .3);
     if (VOICES[l.id]) VOICE_CUES.push({ id: l.id, t: TT + st, k: l.k, who: l.who || 'NARRATEUR' });
   }
   const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8));
@@ -120,7 +120,7 @@ function bubble(lt, l, sh) {
 // ---------- caméra ----------
 const CAMS = { push: [1.03, .5, .5, 1.15, .5, .5], pull: [1.15, .5, .5, 1.03, .5, .5], panR: [1.18, .42, .5, 1.18, .58, .5], panL: [1.18, .58, .5, 1.18, .42, .5], up: [1.25, .5, .68, 1.12, .5, .38], down: [1.2, .5, .38, 1.2, .5, .62], still: [1.04, .5, .5, 1.08, .5, .5] };
 function camAt(cam, p) {
-  const a = typeof cam === 'object' ? [cam.z0, cam.x0, cam.y0, cam.z1, cam.x1, cam.y1] : (CAMS[cam] || CAMS.still), e = easeSine(p);
+  const a = typeof cam === 'object' ? [cam.z0, cam.x0, cam.y0, cam.z1, cam.x1, cam.y1] : (CAMS[cam] || CAMS.still), e = .3 * easeSine(p) + .7 * clamp(p);  // mouvement continu : pas d'arrêt à chaque coupe
   return [lerp(a[0], a[3], e), lerp(a[1], a[4], e), lerp(a[2], a[5], e)];
 }
 function drawImg(im, cam, p) { // renvoie la transformation image → écran
@@ -207,16 +207,24 @@ function drawShot(sh, T) {
   for (const l of sh.lines) if (l.k === 'center') { if (lt >= l.t0) { font(36, 'RC', 400, 'italic'); c.fillStyle = '#e6ebff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(l.text.slice(0, Math.floor(l.text.length * P(lt, l.t0, l.t0 + l.text.length * .045))), W / 2, 290 + ci * 60); c.textAlign = 'left'; } ci++; }
   for (const l of sh.lines) bubble(lt, l, sh);
   // fondus
-  const fin = sh.fadeIn ?? (sh.type === 'black' || SCHED[sh.n - 2]?.type === 'black' ? .4 : .18);
+  const fin = sh.fadeIn ?? (sh.type === 'black' || SCHED[sh.n - 2]?.type === 'black' ? .4 : XFADING ? 0 : .18);
   black(1 - P(lt, 0, fin));
   if (fx.fadeOut) black(P(lt, sh.dur - fx.fadeOut, sh.dur));
 }
 
+const XF = .35, BUF = document.createElement('canvas'); BUF.width = cv.width; BUF.height = cv.height; let XFADING = false;
 function shakeAt(T) { let dx = 0, dy = 0; for (const [t, a, d] of SHAKES) if (T >= t && T < t + d) { const k = a * (1 - (T - t) / d); dx += (rnd(T * 91.7) - .5) * 2 * k; dy += (rnd(T * 53.3 + 7) - .5) * 2 * k; } return [dx, dy]; }
 function render(T) {
   c.setTransform(S, 0, 0, S, 0, 0); c.globalAlpha = 1; c.imageSmoothingQuality = 'high'; c.filter = 'none'; c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
   const sh = SCHED.find(s => T >= s.t0 && T < s.t0 + s.dur) || SCHED[SCHED.length - 1];
-  const [dx, dy] = shakeAt(T); c.save(); c.translate(dx, dy); c.scale(1.02, 1.02); c.translate(-W * .01, -H * .01); drawShot(sh, T); c.restore();
+  const [dx, dy] = shakeAt(T), lay = s => { c.save(); c.translate(dx, dy); c.scale(1.02, 1.02); c.translate(-W * .01, -H * .01); drawShot(s, T); c.restore(); };
+  const prev = SCHED[sh.n - 2], q = (T - sh.t0) / XF;
+  XFADING = !!(prev && q < 1 && sh.fadeIn == null && prev.type !== 'black' && sh.type !== 'black' && !(prev.fx || {}).fadeOut);
+  if (XFADING) {  // fondu enchaîné : plan précédent (qui continue de bouger) par-dessus, de plus en plus transparent
+    lay(prev); const bc = BUF.getContext('2d'); bc.setTransform(1, 0, 0, 1, 0, 0); bc.globalAlpha = 1; bc.drawImage(cv, 0, 0);
+    c.setTransform(S, 0, 0, S, 0, 0); c.fillStyle = '#000'; c.fillRect(0, 0, W, H); lay(sh);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1 - easeSine(q); c.drawImage(BUF, 0, 0); c.restore();
+  } else lay(sh);
   for (const [t, d, k] of FLASHES) if (T >= t && T < t + d) { c.fillStyle = `rgba(255,255,255,${k * (1 - (T - t) / d)})`; c.fillRect(0, 0, W, H); }
   const g = c.createRadialGradient(W / 2, H / 2, H * .4, W / 2, H / 2, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.4)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   const f = Math.floor(T * 24); for (let i = 0; i < 200; i++) { c.fillStyle = rnd(i + f * 3.1) > .5 ? 'rgba(255,255,255,0.04)' : 'rgba(0,0,0,0.06)'; c.fillRect(rnd(i * 2.3 + f) * W, rnd(i * 5.7 + f * .7) * H, 2, 2); }
