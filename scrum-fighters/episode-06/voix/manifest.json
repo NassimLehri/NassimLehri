@@ -38,11 +38,11 @@
     "text": "…Comme dans votre ancienne entreprise.",
     "filename": "E06-004.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.04,
-    "durationMs": 2040,
-    "sizeBytes": 97998,
+    "durationSeconds": 2.72,
+    "durationMs": 2720,
+    "sizeBytes": 130638,
     "fidelity": 0.8,
-    "heard": "comme dans votre ancienne emprison."
+    "heard": "comme dans votre ancienne entrepoise."
   },
   {
     "id": "E06-005",
@@ -128,11 +128,11 @@
     "text": "Il m’a dit que tu me trouvais trop junior pour être PO. Je l’ai cru.",
     "filename": "E06-010.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.74,
-    "durationMs": 3740,
-    "sizeBytes": 179598,
-    "fidelity": 0.83,
-    "heard": "Il m'a dit que tu me trouvais trop j'ignores pour être PO. Je l'ai cru."
+    "durationSeconds": 4.02,
+    "durationMs": 4019,
+    "sizeBytes": 193038,
+    "fidelity": 0.86,
+    "heard": "Il m'a dit que tu me trouvais trop jr pour être PO.  Je l'ai cru."
   },
   {
     "id": "E06-011",

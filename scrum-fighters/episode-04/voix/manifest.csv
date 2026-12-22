@@ -1,8 +1,8 @@
 ﻿fichier,identifiant,ordre,personnage,voix,modele,duree_sec,duree_ms,taille_octets,intention,texte
 E04-002.wav,E04-002,1,REN,REN.wav,chatterbox-multilingual,3.480,3480,167118,murmure,Faits. Seulement des faits.
 E04-003.wav,E04-003,2,REN,REN.wav,chatterbox-multilingual,3.360,3360,161358,,Ne pas réagir. Ne pas réagir…
-E04-004.wav,E04-004,3,REN,REN.wav,chatterbox-multilingual,2.400,2400,115278,,"C’est qui, ce type ?"
-E04-009.wav,E04-009,4,GÉRARD,GÉRARD.wav,chatterbox-multilingual,5.160,5160,247758,"satisfait, autoritaire",Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.
+E04-004.wav,E04-004,3,REN,REN.wav,chatterbox-multilingual,2.760,2760,132558,,"C’est qui, ce type ?"
+E04-009.wav,E04-009,4,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.320,6320,303438,"satisfait, autoritaire",Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.
 E04-010.wav,E04-010,5,GÉRARD,GÉRARD.wav,chatterbox-multilingual,4.040,4040,193998,,Et le pupitre bien au centre. Bien en lumière.
 E04-011.wav,E04-011,6,GÉRARD,GÉRARD.wav,chatterbox-multilingual,6.480,6480,311118,,"Kevin, je veux la caméra ici. Cadrée sur le pupitre. Pas sur moi : sur le pupitre."
 E04-012.wav,E04-012,7,KEVIN,KEVIN.wav,chatterbox-multilingual,2.880,2880,138318,hésitant,Euh… d’accord. C’est pour la vidéo de com ?

@@ -623,11 +623,11 @@
     "text": "Ren… ?",
     "filename": "E02-053.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.94,
-    "durationMs": 2940,
-    "sizeBytes": 141198,
+    "durationSeconds": 3.74,
+    "durationMs": 3740,
+    "sizeBytes": 179598,
     "fidelity": 0.0,
-    "heard": "Chen !"
+    "heard": "...Hen...  ...Hon..."
   },
   {
     "id": "E02-054",
@@ -863,11 +863,11 @@
     "text": "Trois mois… Ai-je misé sur le mauvais cheval ?",
     "filename": "E02-070.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.92,
-    "durationMs": 3920,
-    "sizeBytes": 188238,
-    "fidelity": 0.82,
-    "heard": "Trois mois, hache mise sur le mauvais cheval."
+    "durationSeconds": 3.28,
+    "durationMs": 3280,
+    "sizeBytes": 157518,
+    "fidelity": 0.89,
+    "heard": "Trois mois, est-je misé sur le mauvais cheval ?"
   },
   {
     "id": "E02-072",

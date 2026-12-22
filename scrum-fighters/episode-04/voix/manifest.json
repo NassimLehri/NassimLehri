@@ -38,11 +38,11 @@
     "text": "C’est qui, ce type ?",
     "filename": "E04-004.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.4,
-    "durationMs": 2400,
-    "sizeBytes": 115278,
-    "fidelity": 0.83,
-    "heard": "C'est qui ce type ?  Ce type ?"
+    "durationSeconds": 2.76,
+    "durationMs": 2760,
+    "sizeBytes": 132558,
+    "fidelity": 1.0,
+    "heard": "C'est qui ce type ?"
   },
   {
     "id": "E04-009",
@@ -53,11 +53,11 @@
     "text": "Les chaises en rangs serrés. Je veux voir toutes les équipes depuis l’estrade.",
     "filename": "E04-009.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 5.16,
-    "durationMs": 5160,
-    "sizeBytes": 247758,
-    "fidelity": 0.81,
-    "heard": "Les chaise en renseiller. Je veux voir toutes les équipes depuis l'Estrade."
+    "durationSeconds": 6.32,
+    "durationMs": 6320,
+    "sizeBytes": 303438,
+    "fidelity": 0.64,
+    "heard": "Les chaise en rense serrées.  Je veux voir toutes les équipes depuis les strades."
   },
   {
     "id": "E04-010",

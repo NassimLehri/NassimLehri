@@ -683,11 +683,11 @@
     "text": "Ren. Combien ?",
     "filename": "E03-058.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 3.14,
-    "durationMs": 3140,
-    "sizeBytes": 150798,
+    "durationSeconds": 2.14,
+    "durationMs": 2140,
+    "sizeBytes": 102798,
     "fidelity": 0.5,
-    "heard": "Ron, combien ?"
+    "heard": "Combien ?  Combien ?"
   },
   {
     "id": "E03-059",

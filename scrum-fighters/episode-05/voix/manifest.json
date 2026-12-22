@@ -188,11 +188,11 @@
     "text": "Je me réveille à quatre heures. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées.",
     "filename": "E05-017.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 6.4,
-    "durationMs": 6400,
-    "sizeBytes": 307278,
-    "fidelity": 0.8,
-    "heard": "Je me réveille à 4h, je relime ma mail, je prépare des réponses à des attaques qui ne sont pas encore arrivées."
+    "durationSeconds": 5.68,
+    "durationMs": 5680,
+    "sizeBytes": 272718,
+    "fidelity": 0.89,
+    "heard": "Je me veveille à 4h. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées."
   },
   {
     "id": "E05-018",
@@ -293,11 +293,11 @@
     "text": "Refuser de se faire détruire…",
     "filename": "E05-024.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.04,
-    "durationMs": 2040,
-    "sizeBytes": 97998,
+    "durationSeconds": 2.36,
+    "durationMs": 2360,
+    "sizeBytes": 113358,
     "fidelity": 0.8,
-    "heard": "reçusé de se faire détruire."
+    "heard": "refusés de se faire détruire."
   },
   {
     "id": "E05-025",
@@ -638,11 +638,11 @@
     "text": "Pas maintenant.",
     "filename": "E05-049.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 2.2,
-    "durationMs": 2200,
-    "sizeBytes": 105678,
-    "fidelity": 0.67,
-    "heard": "pas maintenant.  BAMPE NON"
+    "durationSeconds": 1.64,
+    "durationMs": 1640,
+    "sizeBytes": 78798,
+    "fidelity": 1.0,
+    "heard": "pas maintenant"
   },
   {
     "id": "E05-050",
@@ -1013,11 +1013,11 @@
     "text": "Ren. Tu as une tête de chat tombé dans une rivière.",
     "filename": "E05-078.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 6.08,
-    "durationMs": 6080,
-    "sizeBytes": 291918,
+    "durationSeconds": 8.12,
+    "durationMs": 8119,
+    "sizeBytes": 389838,
     "fidelity": 0.91,
-    "heard": "Grène, tu as une tête de chat tombé dans une rivière."
+    "heard": "Plein, tu as une tête de chat tombé dans une rivière."
   },
   {
     "id": "E05-079",
@@ -1058,11 +1058,11 @@
     "text": "Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.",
     "filename": "E05-081.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 5.64,
-    "durationMs": 5640,
-    "sizeBytes": 270798,
-    "fidelity": 0.46,
-    "heard": "La première partie, j'avais 26 ans et tu es allé raison surtout."
+    "durationSeconds": 7.92,
+    "durationMs": 7920,
+    "sizeBytes": 380238,
+    "fidelity": 0.64,
+    "heard": "Tu avais 26 ans et tu avais raison surtout."
   },
   {
     "id": "E05-082",
@@ -1133,11 +1133,11 @@
     "text": "Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.",
     "filename": "E05-086.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 7.6,
-    "durationMs": 7600,
-    "sizeBytes": 364878,
-    "fidelity": 0.86,
-    "heard": "Elle ne peut pas contre la dace.  Elle prend sa forme et elle reste de l'eau."
+    "durationSeconds": 8.76,
+    "durationMs": 8760,
+    "sizeBytes": 420558,
+    "fidelity": 1.0,
+    "heard": "Elle ne se bat pas contre la tasse.  Elle prend sa forme et elle reste de l'eau."
   },
   {
     "id": "E05-087",
@@ -1148,11 +1148,11 @@
     "text": "Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé.",
     "filename": "E05-087.wav",
     "model": "chatterbox-multilingual",
-    "durationSeconds": 6.92,
-    "durationMs": 6920,
-    "sizeBytes": 332238,
-    "fidelity": 0.85,
-    "heard": "On ne frate pas qu'à le rocher.  Mais au bout de mille ans, c'est le rocher qui a cédé."
+    "durationSeconds": 9.24,
+    "durationMs": 9240,
+    "sizeBytes": 443598,
+    "fidelity": 0.92,
+    "heard": "On ne frappe pas le rocher mais au bout de 1000 ans c'est le rocher qui a cédé."
   },
   {
     "id": "E05-088",
