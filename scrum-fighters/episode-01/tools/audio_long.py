@@ -180,13 +180,7 @@ def peak_limit(x, thr, blk=110, rel=.08):
     for i, u in enumerate(need):
         y = u if u < y else u + (y - u) * r; gl[i] = y
     return x * np.interp(np.arange(len(x)), np.arange(nb) * blk + blk / 2, gl)
-SPEED = float(data.get('voiceSpeed', 1.0))  # voix légèrement accélérées, sans changer la hauteur
 def load_voice(f):
-    if SPEED != 1.0:
-        import subprocess
-        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', f'atempo={SPEED}', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'],
-                             capture_output=True, check=True).stdout
-        return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
     with wave.open(f) as w:
         sr, ch = w.getframerate(), w.getnchannels()
         x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
