@@ -347,12 +347,12 @@
     "intention": "paternel, désolé",
     "text": "Sofia, je vais être honnête avec toi, parce que je t’apprécie.",
     "filename": "E02-033.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.16,
-    "durationMs": 5160,
-    "sizeBytes": 247758,
-    "fidelity": 0.92,
-    "heard": "Sophia, je vais être honnête avec toi, parce que je t'apprécie."
+    "model": "aistudio",
+    "durationSeconds": 4.28,
+    "durationMs": 4280,
+    "sizeBytes": 205518,
+    "fidelity": 0.83,
+    "heard": "sofia je vais etonner t avec toi parce que je t apprecie"
   },
   {
     "id": "E02-034",
@@ -362,12 +362,12 @@
     "intention": "",
     "text": "Ren m’a dit qu’il te trouvait… trop junior pour être PO.",
     "filename": "E02-034.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.88,
-    "durationMs": 4880,
-    "sizeBytes": 234318,
-    "fidelity": 0.81,
-    "heard": "Hren m'a dit qu'il te trouvait.  Trop junior pour être PO."
+    "model": "aistudio",
+    "durationSeconds": 5.03,
+    "durationMs": 5030,
+    "sizeBytes": 241518,
+    "fidelity": 0.85,
+    "heard": "rennes m a dit qu il te trouvait trou junior pour etre po"
   },
   {
     "id": "E02-035",
@@ -378,11 +378,11 @@
     "text": "Il a dit ça ?",
     "filename": "E02-035.wav",
     "model": "aistudio",
-    "durationSeconds": 1.23,
-    "durationMs": 1230,
-    "sizeBytes": 59118,
+    "durationSeconds": 1.11,
+    "durationMs": 1110,
+    "sizeBytes": 53358,
     "fidelity": 1.0,
-    "heard": "Il a dit ça ?"
+    "heard": "il a dit ca"
   },
   {
     "id": "E02-036",
@@ -407,12 +407,12 @@
     "intention": "séducteur, généreux",
     "text": "Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.",
     "filename": "E02-037.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 9.16,
-    "durationMs": 9160,
-    "sizeBytes": 439758,
+    "model": "aistudio",
+    "durationSeconds": 6.27,
+    "durationMs": 6270,
+    "sizeBytes": 301038,
     "fidelity": 1.0,
-    "heard": "Moi, je crois en toi.  Dans mon train, tu serais product manager.  ...  Avec une vraie équipe."
+    "heard": "moi je crois en toi dans mon train tu serais product manager avec une vraie equipe"
   },
   {
     "id": "E02-038",
@@ -422,12 +422,12 @@
     "intention": "",
     "text": "Et d’une.",
     "filename": "E02-038.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.0,
-    "durationMs": 1000,
-    "sizeBytes": 48078,
+    "model": "aistudio",
+    "durationSeconds": 0.88,
+    "durationMs": 880,
+    "sizeBytes": 42318,
     "fidelity": 1.0,
-    "heard": "et d'une."
+    "heard": "et d une"
   },
   {
     "id": "E02-040",

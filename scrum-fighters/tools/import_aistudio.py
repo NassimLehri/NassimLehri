@@ -59,8 +59,13 @@ def main():
     # et toute suite de 2 à 8 répliques consécutives d'un même épisode (scène faite à la main, liste périmée…)
     for ep in sorted({l['ep'] for l in lines}):
         L = [l for l in lines if l['ep'] == ep]
-        scenes += [{'ids': [x['id'] for x in L[i:i + n]], 'texts': [x['réplique'] for x in L[i:i + n]]}
-                   for n in range(2, 9) for i in range(len(L) - n + 1)]
+        for n in range(2, 9):
+            for i in range(len(L) - n + 1):
+                W = L[i:i + n]
+                scenes.append({'ids': [x['id'] for x in W], 'texts': [x['réplique'] for x in W]})
+                for k in range(1, n - 1):            # même suite sans une réplique (ex. une pensée jouée à part)
+                    V = W[:k] + W[k + 1:]
+                    scenes.append({'ids': [x['id'] for x in V], 'texts': [x['réplique'] for x in V]})
     cutdir = tempfile.mkdtemp()
 
     taken, report = {}, []
@@ -80,12 +85,18 @@ def main():
         best, l = scored[0]
         second = scored[1][0] if len(scored) > 1 else 0
         # fichier de scène ? (plusieurs répliques à la suite)
-        sc_best = max(((difflib.SequenceMatcher(None, [t for x in sc['texts'] for t in norm(x)], hw).ratio(), sc) for sc in scenes),
-                      key=lambda x: x[0], default=(0, None))
-        if sc_best[1] and sc_best[0] > best + .02 and sc_best[0] > .6:
-            sc = sc_best[1]; spans = sv.split_times(words, sc['texts'])
+        cands = sorted(((difflib.SequenceMatcher(None, [t for x in sc['texts'] for t in norm(x)], hw).ratio(), k) for k, sc in enumerate(scenes)),
+                       reverse=True)[:40]
+        if cands and cands[0][0] > best + .02 and cands[0][0] > .6:
+            sc, spans = None, None
+            for r, k in cands:                       # la meilleure suite qui se découpe proprement
+                if r < best:
+                    break
+                spans = sv.split_times(words, scenes[k]['texts'])
+                if spans:
+                    sc = scenes[k]; break
             if spans is None:
-                report.append(f'- SCÈNE non découpée : `{os.path.basename(p)}` (≈ {", ".join(sc["ids"])}) — une réplique manque ou est dans le désordre')
+                report.append(f'- SCÈNE non découpée : `{os.path.basename(p)}` (≈ {", ".join(scenes[cands[0][1]]["ids"])}) — une réplique manque ou est dans le désordre')
                 continue
             for iid, (t0, t1) in zip(sc['ids'], spans):
                 seg = os.path.join(cutdir, f'{iid}_{len(taken)}.wav'); sv.cut(p, t0, t1, seg)

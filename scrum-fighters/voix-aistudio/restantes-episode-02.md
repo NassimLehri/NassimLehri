@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (27 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (23 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -11,20 +11,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
-
-## MARCO — voix : Rasalgethi (4 répliques)
-
-**E02-017**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Bon. Ça compile. C’est déjà plus que l’an dernier."`
-
-**E02-042**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, à voix basse, amer: "J’en ai vu passer, des consultants. Mais des mouchards…"`
-
-**E02-046**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, sec, sans le regarder: "Rien à signaler."`
-
-**E02-051**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Laisse tomber. Le Daily est fini."`
 
 ## JO — voix : Umbriel (4 répliques)
 
@@ -40,13 +26,19 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-075**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
-## HÉLÈNE — voix : Kore (2 répliques)
+## MARCO — voix : Rasalgethi (4 répliques)
 
-**E02-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
+**E02-017**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Bon. Ça compile. C’est déjà plus que l’an dernier."`
 
-**E02-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
+**E02-042**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, à voix basse, amer: "J’en ai vu passer, des consultants. Mais des mouchards…"`
+
+**E02-046**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, sec, sans le regarder: "Rien à signaler."`
+
+**E02-051**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Laisse tomber. Le Daily est fini."`
 
 ## YUKI — voix : Leda (2 répliques)
 
@@ -56,19 +48,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
 
-## GÉRARD — voix : Algenib (15 répliques)
+## HÉLÈNE — voix : Kore (2 répliques)
 
-**E02-033**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, paternel, désolé: "Sofia, je vais être honnête avec toi, parce que je t’apprécie."`
+**E02-068**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
 
-**E02-034**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Renne m’a dit qu’il te trouvait… trop junior pour être PO."`
+**E02-070**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
-**E02-037**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, séducteur, généreux: "Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe."`
-
-**E02-038**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, pensée intérieure, voix intime, proche du micro: "Et d’une."`
+## GÉRARD — voix : Algenib (11 répliques)
 
 **E02-059**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Toujours, Renne. Ma porte est toujours ouverte."`

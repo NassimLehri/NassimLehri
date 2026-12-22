@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (10 scènes, 27 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (8 scènes, 23 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -48,70 +48,7 @@ Sofia: Le client pilote veut voir une démo vendredi.
 
 Répliques : E02-017, E02-018 ✓
 
-## Scène 2 — plans 17 — Multi-speaker
-
-*Bureau de Gérard : tête-à-tête avec Sofia*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Sofia | Zephyr |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *paternel, désolé*  
-`Sofia, je vais être honnête avec toi, parce que je t’apprécie.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *naturel*  
-`Renne m’a dit qu’il te trouvait… trop junior pour être PO.`
-
-**Bloc 3 — Sofia** (Zephyr) ✓ — Style : *blessée, incrédule*  
-`Il a dit ça ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Bureau de Gérard : tête-à-tête avec Sofia. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Gerard) paternel, désolé ; réplique 3 (Sofia) blessée, incrédule. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Sofia, je vais être honnête avec toi, parce que je t’apprécie.
-Gerard: Renne m’a dit qu’il te trouvait… trop junior pour être PO.
-Sofia: Il a dit ça ?
-```
-</details>
-
-Répliques : E02-033, E02-034, E02-035 ✓
-
-## Scène 3 — plans 19, 20 — Single-speaker
-
-*Gérard tend la main, un train de lumière derrière lui / Gérard regarde Sofia partir, sourire froid dans le reflet*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *séducteur, généreux*  
-`Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Et d’une.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard tend la main, un train de lumière derrière lui / Gérard regarde Sofia partir, sourire froid dans le reflet. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) séducteur, généreux ; réplique 2 (Gerard) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.
-Gerard: Et d’une.
-```
-</details>
-
-Répliques : E02-037, E02-038
-
-## Scène 4 — plans 23, 24, 25, 26 — Multi-speaker
+## Scène 2 — plans 23, 24, 25, 26 — Multi-speaker
 
 *Marco lit le message dans sa cuisine / Le Daily : tout le monde évite le regard de Ren / Les auras de Sofia et Marco virent au gris / Ren pose sa question, sincère*
 
@@ -149,7 +86,7 @@ Ren: Qu’est-ce qui vous bloque, en ce moment ?
 
 Répliques : E02-042, E02-044 ✓, E02-046, E02-047 ✓
 
-## Scène 5 — plans 29 — Multi-speaker
+## Scène 3 — plans 29 — Multi-speaker
 
 *Même plan, resserré sur l’équipe*
 
@@ -179,7 +116,7 @@ Marco: Laisse tomber. Le Daily est fini.
 
 Répliques : E02-050 ✓, E02-051
 
-## Scène 6 — plans 32 — Multi-speaker
+## Scène 4 — plans 32 — Multi-speaker
 
 *Yuki chuchote son avertissement*
 
@@ -213,7 +150,7 @@ Ren: Merci, Yuki.
 
 Répliques : E02-055, E02-056, E02-057 ✓
 
-## Scène 7 — plans 33, 34, 35 — Multi-speaker
+## Scène 5 — plans 33, 34, 35 — Multi-speaker
 
 *Couloir : Ren bloque le passage de Gérard / Gérard, faussement innocent, ombre de serpent / Gérard, la main sur l’épaule de Ren*
 
@@ -259,7 +196,7 @@ Gerard: Un conseil d’ami : on ne gagne rien à jouer les victimes.
 
 Répliques : E02-058 ✓, E02-059, E02-060 ✓, E02-061, E02-062, E02-063
 
-## Scène 8 — plans 36, 37 — Multi-speaker
+## Scène 6 — plans 36, 37 — Multi-speaker
 
 *Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe*
 
@@ -301,7 +238,7 @@ Helene: Trois mois… Ai-je misé sur le mauvais cheval ?
 
 Répliques : E02-066, E02-067, E02-068, E02-069, E02-070
 
-## Scène 9 — plans 38, 39 — Single-speaker
+## Scène 7 — plans 38, 39 — Single-speaker
 
 *Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
 
@@ -338,7 +275,7 @@ Jo: Je garde ça au chaud.
 
 Répliques : E02-072, E02-073, E02-074, E02-075
 
-## Scène 10 — plans 41, 42, 43 — Single-speaker
+## Scène 8 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 
