@@ -210,13 +210,16 @@ def write_md(e):
     n_todo = sum(l['todo'] for s in S for l in s['lines'])
     out = [f'# Épisode {int(e)} : scènes à deux voix pour AI Studio ({len(S)} scènes, {n_todo} répliques à faire)', '',
            'Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).', '',
-           '## Mode d\'emploi', '',
-           '1. aistudio.google.com → **Generate speech** → **Multi-speaker audio** (ou **Single-speaker** si la scène n\'a qu\'un personnage).',
-           '2. Modèle **Gemini 2.5 Pro TTS** si possible (meilleur jeu), sinon Flash TTS.',
-           '3. Pour chaque personnage, mets le **nom** et la **voix** indiqués (Speaker 1 / Speaker 2).',
-           '4. Colle « Consignes » dans **Style instructions**, et le « Texte » dans la zone de texte.',
-           '5. Génère, écoute, régénère si besoin, puis télécharge. **Un fichier par scène**, sans le renommer.',
-           '6. Envoie-moi les fichiers : je découpe chaque scène en répliques et je les range.', '',
+           '## Mode d\'emploi (AI Studio, Gemini 3.8 Flash TTS)', '',
+           '1. Modèle **Gemini 3.8 Flash TTS** → **Create new dialog**.',
+           '2. À droite, **Speaker settings** : règle Speaker 1 (et Speaker 2) avec la **voix** indiquée dans le tableau de la scène',
+           '   (Algenib pour Gérard, Orus pour Ren…). Garde toujours la même voix pour un même personnage.',
+           '3. Un **bloc par réplique** : choisis le speaker, mets le **Style** indiqué (texte libre, en français ou en anglais),',
+           '   colle le texte. **+ Add speech block** pour la réplique suivante.',
+           '4. Lance la lecture de toute la scène, écoute, puis télécharge **un fichier par scène**, sans le renommer.',
+           '5. Envoie-moi les fichiers : je découpe chaque scène en répliques et je les range.', '',
+           'Astuce : tu peux ajouter des balises d\'expression dans le texte (tape « < »), par exemple <sigh> avant une réplique lasse,',
+           'ou <whisper> pour un chuchotement. Pas de balise au milieu d\'un mot.', '',
            'Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,',
            'et la nouvelle prise remplace l\'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.', '']
     for k, s in enumerate(S, 1):
@@ -225,7 +228,12 @@ def write_md(e):
         if s['context']:
             out += [f'*{s["context"]}*', '']
         out += ['| Nom | Voix |', '|---|---|'] + [f'| {speaker(c)} | {d.VOICE.get(c, "Achird")} |' for c in s['who']] + ['']
-        out += ['Consignes :', '```', instructions(s, d.g.DESC), '```', 'Texte :', '```', transcript(s), '```', '']
+        for i, l in enumerate(s['lines'], 1):
+            style = ', '.join(x for x in (DIRECTION.get(l['type'], ''), l['em']) if x) or 'naturel'
+            out += [f'**Bloc {i} — {speaker(l["who"])}** ({d.VOICE.get(l["who"], "Achird")}){"" if l["todo"] else " ✓"} — Style : *{style}*  ',
+                    f'`{spoken(l["text"])}`', '']
+        out += ['<details><summary>Ancienne interface (tout en un)</summary>', '', 'Consignes :', '```', instructions(s, d.g.DESC), '```',
+                'Texte :', '```', transcript(s), '```', '</details>', '']
         out += ['Répliques : ' + ', '.join(f'{l["id"]}{"" if l["todo"] else " ✓"}' for l in s['lines']), '']
     json.dump([{'ids': [l['id'] for l in sc['lines']], 'texts': [l['text'] for l in sc['lines']]} for sc in S],
               open(os.path.join(ROOT, 'voix-aistudio', f'scenes-episode-{e}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
