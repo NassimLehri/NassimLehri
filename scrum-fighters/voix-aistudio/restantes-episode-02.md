@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (68 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (45 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -105,44 +105,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-070**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
-## NARRATEUR — voix : Charon (1 répliques)
-
-**E02-007**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
-
 ## EMPLOYÉ — voix : Achird (1 répliques)
 
 **E02-026**  
 À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
 
-## GÉRARD — voix : Algenib (24 répliques)
+## NARRATEUR — voix : Charon (1 répliques)
 
-**E02-002**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, sans le regarder: "Trois mois, c’est long. Il peut se passer… beaucoup de choses."`
+**E02-007**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
 
-**E02-004**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, pensée intérieure, voix intime, proche du micro: "Hélène veut des résultats. Très bien."`
-
-**E02-005**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, voix off, narrée: "On ne combat pas une idée de front. On l’entoure."`
+## GÉRARD — voix : Algenib (16 répliques)
 
 **E02-006**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, voix off, narrée, lentement, savourant chaque nom: "Sofia. Marco. Yuki."`
-
-**E02-021**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, chaleureux, trop chaleureux: "Bonjour Martine ! Comment va votre fils ?"`
-
-**E02-022**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Toujours le meilleur café de l’étage, Patrick !"`
-
-**E02-023**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, pensée intérieure, voix intime, proche du micro: "Un sourire, une main sur l’épaule… et ils vous donnent leur confiance."`
-
-**E02-025**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, en chuchotant, chuchoté, complice: "Entre nous… vous saviez que Renne s’est fait virer de sa dernière boîte ?"`
-
-**E02-027**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, en chuchotant: "Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein."`
 
 **E02-033**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, paternel, désolé: "Sofia, je vais être honnête avec toi, parce que je t’apprécie."`
@@ -188,50 +164,3 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E02-082**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, murmuré, satisfait: "On le laisse s’user… jusqu’à ce qu’il se brise tout seul."`
-
-## REN — voix : Orus (15 répliques)
-
-**E02-010**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Un seul objectif ce sprint : que nos clients retrouvent leurs dossiers en moins de trente secondes."`
-
-**E02-014**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Montre-nous."`
-
-**E02-015**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Premier post-it. Premier pas."`
-
-**E02-031**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "…Pourquoi tout le monde se tait quand j’arrive ?"`
-
-**E02-044**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Bonjour à tous. On fait le point ? Qui veut commencer ?"`
-
-**E02-047**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Qu’est-ce qui vous bloque, en ce moment ?"`
-
-**E02-050**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Je n’ai jamais—"`
-
-**E02-052**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Une semaine. Il a suffi d’une semaine pour tout défaire."`
-
-**E02-057**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, touché, doux: "Merci, Yuki."`
-
-**E02-058**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Gérard. Il faut qu’on parle."`
-
-**E02-060**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…"`
-
-**E02-064**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Il sait. Il sait exactement ce qui se passe."`
-
-**E02-076**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Je pourrais me défendre. Expliquer. Démentir."`
-
-**E02-077**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Mais une rumeur… plus on la combat, plus elle grossit."`
-
-**E02-083**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Tenir. Il faut juste tenir."`
