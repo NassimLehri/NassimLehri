@@ -2,6 +2,7 @@
 // img : numéro de l'illustration (images/NN_xxx.png ; R01… = images reprises de l'épisode 1).
 // Même moteur et mêmes conventions que l'épisode 1 (voir episode-01/shots.js).
 window.EP_TITLE = 'Le poison des rumeurs';
+window.HOLD = { calme: 3, dialogue: 1 };  // allonge les plans d'ambiance (cible : plus de 8 min)
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE ----------------
   { img: 'R14', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .52, y1: .46 }, mood: 'silence', fx: { heartbeat: [1.2, 5.5] }, lines: [

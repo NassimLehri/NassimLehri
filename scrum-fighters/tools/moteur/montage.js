@@ -38,7 +38,9 @@ for (const [i, s] of window.SHOTS.entries()) {
     lines.push({ ...l, t0: st, t1: st + d }); t = Math.max(t, st + d + .3);
     if (VOICES[l.id]) VOICE_CUES.push({ id: l.id, t: TT + st, k: l.k, who: l.who || 'NARRATEUR' });
   }
-  const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8));
+  // HOLD : respiration en plus à la fin des plans (window.HOLD = { calme: s, dialogue: s }) — plus long sur les plans d'ambiance
+  const talky = lines.some(l => l.k !== 'narr'), H0 = window.HOLD || {};
+  const dur = Math.max(s.min || 4.5, t + (s.tail ?? .8)) + (s.hold ?? (talky ? H0.dialogue || 0 : H0.calme || 0));
   const sh = { ...s, n: i + 1, t0: TT, dur, lines }; SCHED.push(sh);
   const fx = s.fx || {}, at = x => TT + x;
   (fx.lightning || []).forEach(x => { EVENTS.push({ t: at(x), type: 'thunder', amp: .8 }); FLASHES.push([at(x), .4, .55]); });
