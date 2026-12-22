@@ -241,13 +241,15 @@
     "order": 18,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "en chuchotant, chuchoté, complice",
+    "intention": "chuchoté, complice",
     "text": "Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?",
     "filename": "E02-025.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 5.6,
-    "durationMs": 5600,
-    "sizeBytes": 268844
+    "model": "aistudio",
+    "durationSeconds": 4.06,
+    "durationMs": 4059,
+    "sizeBytes": 194958,
+    "fidelity": 0.74,
+    "heard": "entre nous vous saviez que reine s avait vire de sa derniere boite"
   },
   {
     "id": "E02-026",
@@ -257,25 +259,27 @@
     "intention": "",
     "text": "Sérieux ?",
     "filename": "E02-026.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.68,
-    "durationMs": 1680,
-    "sizeBytes": 80718,
+    "model": "aistudio",
+    "durationSeconds": 0.83,
+    "durationMs": 830,
+    "sizeBytes": 39918,
     "fidelity": 1.0,
-    "heard": "Serieux ?"
+    "heard": "serieux"
   },
   {
     "id": "E02-027",
     "order": 20,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "en chuchotant",
+    "intention": "",
     "text": "Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein.",
     "filename": "E02-027.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 7.16,
-    "durationMs": 7160,
-    "sizeBytes": 343724
+    "model": "aistudio",
+    "durationSeconds": 4.42,
+    "durationMs": 4420,
+    "sizeBytes": 212238,
+    "fidelity": 1.0,
+    "heard": "une equipe entiere a demissionne a cause de lui mais je n ai rien dit hein"
   },
   {
     "id": "E02-028",

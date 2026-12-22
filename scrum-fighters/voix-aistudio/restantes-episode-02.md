@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (31 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (30 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -11,20 +11,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
-
-## JO — voix : Umbriel (4 répliques)
-
-**E02-072**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, amusé, curieux: "Tiens… un message anonyme sur le canal de l’équipe pilote."`
-
-**E02-073**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Posté depuis l’étage de la direction. À 23h12."`
-
-**E02-074**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Anonyme, mon œil."`
-
-**E02-075**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
 ## MARCO — voix : Rasalgethi (4 répliques)
 
@@ -40,6 +26,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-051**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Laisse tomber. Le Daily est fini."`
 
+## JO — voix : Umbriel (4 répliques)
+
+**E02-072**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, amusé, curieux: "Tiens… un message anonyme sur le canal de l’équipe pilote."`
+
+**E02-073**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Posté depuis l’étage de la direction. À 23h12."`
+
+**E02-074**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Anonyme, mon œil."`
+
+**E02-075**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
+
 ## COLLÈGUE — voix : Enceladus (3 répliques)
 
 **E02-028**  
@@ -51,14 +51,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-030**  
 À coller : `Say in French from France, acting as: collègue qui chuchote dans un couloir, voix soufflée, médisante, en chuchotant: "Moi, je l’ai trouvé bizarre dès le premier jour."`
 
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**E02-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
-
-**E02-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
-
 ## YUKI — voix : Leda (2 répliques)
 
 **E02-055**  
@@ -67,10 +59,13 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
 
-## EMPLOYÉ — voix : Achird (1 répliques)
+## HÉLÈNE — voix : Kore (2 répliques)
 
-**E02-026**  
-À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
+**E02-068**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
+
+**E02-070**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
 ## GÉRARD — voix : Algenib (15 répliques)
 
