@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (30 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (27 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -40,16 +40,13 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-075**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
-## COLLÈGUE — voix : Enceladus (3 répliques)
+## HÉLÈNE — voix : Kore (2 répliques)
 
-**E02-028**  
-À coller : `Say in French from France, acting as: collègue qui chuchote dans un couloir, voix soufflée, médisante, en chuchotant: "Il paraît qu’il s’est fait virer…"`
+**E02-068**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
 
-**E02-029**  
-À coller : `Say in French from France, acting as: collègue qui chuchote dans un couloir, voix soufflée, médisante, en chuchotant: "Une équipe entière a démissionné !"`
-
-**E02-030**  
-À coller : `Say in French from France, acting as: collègue qui chuchote dans un couloir, voix soufflée, médisante, en chuchotant: "Moi, je l’ai trouvé bizarre dès le premier jour."`
+**E02-070**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
 ## YUKI — voix : Leda (2 répliques)
 
@@ -58,14 +55,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
-
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**E02-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
-
-**E02-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
 
 ## GÉRARD — voix : Algenib (15 répliques)
 

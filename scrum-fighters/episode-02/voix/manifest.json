@@ -289,12 +289,12 @@
     "intention": "",
     "text": "Il paraît qu’il s’est fait virer…",
     "filename": "E02-028.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.16,
-    "durationMs": 2160,
-    "sizeBytes": 103758,
+    "model": "aistudio",
+    "durationSeconds": 1.74,
+    "durationMs": 1740,
+    "sizeBytes": 83598,
     "fidelity": 1.0,
-    "heard": "Il parait qu'il s'est fait virer."
+    "heard": "il parait qu il s est fait virer"
   },
   {
     "id": "E02-029",
@@ -304,12 +304,12 @@
     "intention": "",
     "text": "Une équipe entière a démissionné !",
     "filename": "E02-029.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.48,
-    "durationMs": 3480,
-    "sizeBytes": 167118,
+    "model": "aistudio",
+    "durationSeconds": 2.75,
+    "durationMs": 2750,
+    "sizeBytes": 132078,
     "fidelity": 0.8,
-    "heard": "une équipe entière à démissionner."
+    "heard": "une equipe entiere a demissionner"
   },
   {
     "id": "E02-030",
@@ -319,12 +319,12 @@
     "intention": "",
     "text": "Moi, je l’ai trouvé bizarre dès le premier jour.",
     "filename": "E02-030.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.92,
-    "durationMs": 3920,
-    "sizeBytes": 188238,
+    "model": "aistudio",
+    "durationSeconds": 2.81,
+    "durationMs": 2810,
+    "sizeBytes": 134958,
     "fidelity": 1.0,
-    "heard": "Moi, je l'ai trouvé bizarre dès le premier jour."
+    "heard": "moi je l ai trouve bizarre des le premier jour"
   },
   {
     "id": "E02-031",
