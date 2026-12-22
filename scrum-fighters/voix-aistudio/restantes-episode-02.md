@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (34 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (32 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,10 +12,7 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## MARCO — voix : Rasalgethi (5 répliques)
-
-**E02-012**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pince-sans-rire: "Trois jours et un fax."`
+## MARCO — voix : Rasalgethi (4 répliques)
 
 **E02-017**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Bon. Ça compile. C’est déjà plus que l’an dernier."`
@@ -54,14 +51,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-030**  
 À coller : `Say in French from France, acting as: collègue qui chuchote dans un couloir, voix soufflée, médisante, en chuchotant: "Moi, je l’ai trouvé bizarre dès le premier jour."`
 
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**E02-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
-
-**E02-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
-
 ## YUKI — voix : Leda (2 répliques)
 
 **E02-055**  
@@ -70,15 +59,18 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-056**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Sauf à toi."`
 
+## HÉLÈNE — voix : Kore (2 répliques)
+
+**E02-068**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
+
+**E02-070**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
+
 ## EMPLOYÉ — voix : Achird (1 répliques)
 
 **E02-026**  
 À coller : `Say in French from France, acting as: employé résigné, voix lasse: "Sérieux ?"`
-
-## NARRATEUR — voix : Charon (1 répliques)
-
-**E02-007**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Dans une entreprise, une rumeur voyage plus vite qu’un projet."`
 
 ## GÉRARD — voix : Algenib (16 répliques)
 

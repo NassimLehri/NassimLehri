@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Voix en scènes : regroupe les répliques en échanges à deux voix (au plus), pour que les personnages
+se répondent avec le bon ton, puis redécoupe l'audio d'une scène en une réplique par fichier.
+
+Utilisé par liste_aistudio.py (scènes à coller dans AI Studio), import_aistudio.py (découpage des
+fichiers de scène téléchargés) et gen_voices_gemini_daily.py (une requête par scène au lieu d'une
+par réplique).
+
+Usage direct : python3 tools/scenes_voix.py --episodes 02   → écrit voix-aistudio/scenes-episode-02.md
+"""
+import argparse, csv, difflib, glob, json, os, re, subprocess, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIALOGUE = {'dialogue', 'chuchotement'}     # les pensées et voix off restent seules (voix intime, pas de partenaire)
+SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel'}
+DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
+             'voix off': 'voix off, narrée, posée'}
+
+
+def speaker(c):
+    return SPEAKER.get(c, c.capitalize())
+
+
+def spoken(t):
+    return re.sub(r'\bRen\b', 'Renne', t).replace('«', '').replace('»', '').strip()
+
+
+def norm(s):
+    s = re.sub(r'\bRenne\b', 'Ren', s, flags=re.I)
+    s = unicodedata.normalize('NFD', s.lower())
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z ]', ' ', s).split()
+
+
+def plan_desc(ep_dir):
+    out = {}
+    for f in glob.glob(os.path.join(ep_dir, 'script-episode-*.md')):
+        for m in re.finditer(r'^### Plan (\d+) — .*? — illustration \S+ — (.*)$', open(f, encoding='utf-8').read(), re.M):
+            out[int(m.group(1))] = (m.group(2) or '').strip()
+    return out
+
+
+def done_ids(ep_dir):
+    manp = os.path.join(ep_dir, 'voix', 'manifest.json')
+    man = {x['id']: x for x in json.load(open(manp, encoding='utf-8'))} if os.path.exists(manp) else {}
+    return {i for i, x in man.items() if x.get('model', '').startswith(('gemini', 'aistudio'))}
+
+
+def rows(ep_dir):
+    f = glob.glob(os.path.join(ep_dir, 'voix-episode-*.csv'))
+    if not f:
+        return []
+    done = done_ids(ep_dir)
+    out = []
+    for r in csv.DictReader(open(f[0], encoding='utf-8-sig'), delimiter=';'):
+        if r['personnage'] == 'personnage' or not r['réplique'].strip():
+            continue
+        out.append({'id': r['id'], 'plan': int(r['plan']), 'who': r['personnage'], 'type': r['type'],
+                    'text': r['réplique'], 'em': (r.get('intention') or '').strip(), 'todo': r['id'] not in done})
+    return out
+
+
+def scenes(ep_dir, desc_of=None, max_lines=8):
+    """Scènes contenant au moins une réplique à faire. Une scène = répliques de dialogue qui se suivent
+    (plans voisins), deux personnages au plus, avec la réplique d'avant (et d'après) pour donner le ton.
+    Les pensées / voix off, jouées sans partenaire, sont groupées par personnage et par plans voisins."""
+    R = rows(ep_dir); desc_of = desc_of or plan_desc(ep_dir)
+    out = []
+    for dlg in (True, False):
+        seq = [r for r in R if (r['type'] in DIALOGUE) == dlg]
+        used = set(); i = 0
+        while i < len(seq):
+            if not seq[i]['todo'] or seq[i]['id'] in used:
+                i += 1; continue
+            plan_who = lambda p: {x['who'] for x in seq if x['plan'] == p}
+            def ok(L, r):
+                W = {x['who'] for x in L}
+                if r['plan'] - L[-1]['plan'] > 1 or len(W | {r['who']}) > (2 if dlg else 1):
+                    return False
+                # nouveau plan : on n'y entre que si tout le monde qui y parle tient dans la scène (sinon, autre scène)
+                return r['plan'] == L[-1]['plan'] or len(W | plan_who(r['plan'])) <= (2 if dlg else 1)
+            L = [seq[i]]
+            if dlg and i > 0 and seq[i - 1]['who'] != seq[i]['who'] and seq[i]['plan'] - seq[i - 1]['plan'] <= 1:
+                L.insert(0, seq[i - 1])                  # la réplique d'avant donne le ton de la réponse
+            j = i + 1
+            while j < len(seq) and len(L) < max_lines and ok(L, seq[j]) and seq[j]['id'] not in used:
+                L.append(seq[j]); j += 1
+            while len(L) > 1 and not L[-1]['todo'] and not L[-2]['todo']:
+                L.pop()                                  # garde au plus une réplique de réponse après la dernière à faire
+            if dlg and len(L) > 2 and not L[-1]['todo'] and L[-1]['who'] == L[-2]['who']:
+                L.pop()
+            used |= {l['id'] for l in L if l['todo']}
+            whos = list(dict.fromkeys(l['who'] for l in L)); plans = sorted({l['plan'] for l in L})
+            ctx = ' / '.join(d for d in dict.fromkeys(desc_of.get(p, '') for p in plans) if d)
+            out.append({'lines': L, 'who': whos, 'plans': plans, 'context': ctx, 'multi': len(whos) == 2})
+            i = j
+    out.sort(key=lambda s: s['lines'][0]['id'])
+    # une pensée / voix off qui suit une scène où son personnage parle déjà rejoint cette scène (même prise, ton continu)
+    merged = []
+    for sc in out:
+        prev = merged[-1] if merged else None
+        if prev and sc['lines'][0]['plan'] - prev['lines'][-1]['plan'] <= 1 and len(prev['lines']) + len(sc['lines']) <= max_lines + 2 \
+                and set(sc['who']) <= set(prev['who']) | (set() if len(prev['who']) == 2 else set(sc['who'])) and len(set(prev['who']) | set(sc['who'])) <= 2 \
+                and (sc['lines'][0]['type'] not in DIALOGUE or prev['lines'][-1]['type'] not in DIALOGUE):
+            ids = {l['id'] for l in prev['lines']}
+            prev['lines'] = sorted(prev['lines'] + [l for l in sc['lines'] if l['id'] not in ids], key=lambda l: l['id'])
+            prev['who'] = list(dict.fromkeys(l['who'] for l in prev['lines'])); prev['multi'] = len(prev['who']) == 2
+            prev['plans'] = sorted(set(prev['plans']) | set(sc['plans']))
+            prev['context'] = ' / '.join(d for d in dict.fromkeys(desc_of.get(p, '') for p in prev['plans']) if d)
+        else:
+            merged.append(sc)
+    return merged
+
+
+def instructions(sc, desc):
+    """Consignes de jeu en français (à mettre dans « Style instructions » d'AI Studio, ou en tête de requête API)."""
+    who = sc['who']
+    head = (f'Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : {sc["context"]}.'
+            if sc['context'] else 'Scène de dessin animé, jouée en français de France, comme un vrai doublage.')
+    chars = ' '.join(f'{speaker(c)} : {desc.get(c, "")}.' for c in who)
+    notes = []
+    for i, l in enumerate(sc['lines'], 1):
+        n = ', '.join(x for x in (DIRECTION.get(l['type'], ''), l['em']) if x)
+        if n:
+            notes.append(f'réplique {i} ({speaker(l["who"])}) {n}')
+    tail = ('Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique.'
+            if sc['multi'] else 'Marque un court silence entre chaque réplique.')
+    return ' '.join(x for x in (head, chars, ('Jeu : ' + ' ; '.join(notes) + '.') if notes else '', tail,
+                                'Ne lis pas ces consignes, joue seulement le texte.') if x)
+
+
+def transcript(sc):
+    return '\n'.join(f'{speaker(l["who"])}: {spoken(l["text"])}' for l in sc['lines'])
+
+
+# ---------- découpage d'un fichier de scène ----------
+_ASR = None
+
+
+def asr():
+    global _ASR
+    if _ASR is None:
+        from faster_whisper import WhisperModel
+        _ASR = WhisperModel('small', device='cpu', compute_type='int8')
+    return _ASR
+
+
+def load16k(path):
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32)
+
+
+def heard_words(path):
+    segs, _ = asr().transcribe(load16k(path), language='fr', beam_size=5, word_timestamps=True)
+    W = []
+    for s in segs:
+        for w in s.words or []:
+            for t in norm(w.word):
+                W.append((t, w.start, w.end))
+    return W
+
+
+def split_times(words, texts):
+    """Aligne les mots entendus sur les répliques ; renvoie [(début, fin)] par réplique, ou None si l'une manque.
+    La frontière entre deux répliques est le plus long silence entre leurs mots reconnus (un mot mal entendu
+    en début ou fin de réplique reste ainsi du bon côté)."""
+    script = [(t, i) for i, x in enumerate(texts) for t in norm(x)]
+    sm = difflib.SequenceMatcher(None, [t for t, _ in script], [w[0] for w in words], autojunk=False)
+    hit = {}
+    for a, b, n in sm.get_matching_blocks():
+        for k in range(n):
+            hit[a + k] = b + k
+    rng = []
+    for i, x in enumerate(texts):
+        idx = [hit[j] for j, (t, li) in enumerate(script) if li == i and j in hit]
+        if not idx or len(idx) < max(1, len(norm(x)) * .5):
+            return None
+        rng.append((min(idx), max(idx)))
+    cuts = [0]                                       # indice du premier mot entendu de chaque réplique
+    for i in range(len(rng) - 1):
+        lo, hi = rng[i][1], rng[i + 1][0]
+        if hi <= lo:
+            return None
+        k = max(range(lo, hi), key=lambda k: words[k + 1][1] - words[k][2])   # plus long silence
+        cuts.append(k + 1)
+    cuts.append(len(words))
+    spans = []
+    for i in range(len(texts)):
+        w0, w1 = words[cuts[i]], words[cuts[i + 1] - 1]
+        nxt = words[cuts[i + 1]][1] if cuts[i + 1] < len(words) else w1[2] + .6
+        prv = words[cuts[i] - 1][2] if cuts[i] > 0 else 0
+        spans.append([max(prv, w0[1] - .15), min(nxt, w1[2] + .3)])
+    return spans
+
+
+def cut(src, t0, t1, out):
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-ss', f'{t0:.3f}', '-to', f'{t1:.3f}',
+                    '-af', 'afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse',
+                    '-ac', '1', '-ar', '24000', '-sample_fmt', 's16', out], check=True)
+
+
+def write_md(e):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('d', os.path.join(ROOT, 'tools', 'gen_voices_gemini_daily.py'))
+    d = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
+    ep = os.path.join(ROOT, f'episode-{e}')
+    S = scenes(ep)
+    n_todo = sum(l['todo'] for s in S for l in s['lines'])
+    out = [f'# Épisode {int(e)} : scènes à deux voix pour AI Studio ({len(S)} scènes, {n_todo} répliques à faire)', '',
+           'Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).', '',
+           '## Mode d\'emploi', '',
+           '1. aistudio.google.com → **Generate speech** → **Multi-speaker audio** (ou **Single-speaker** si la scène n\'a qu\'un personnage).',
+           '2. Modèle **Gemini 2.5 Pro TTS** si possible (meilleur jeu), sinon Flash TTS.',
+           '3. Pour chaque personnage, mets le **nom** et la **voix** indiqués (Speaker 1 / Speaker 2).',
+           '4. Colle « Consignes » dans **Style instructions**, et le « Texte » dans la zone de texte.',
+           '5. Génère, écoute, régénère si besoin, puis télécharge. **Un fichier par scène**, sans le renommer.',
+           '6. Envoie-moi les fichiers : je découpe chaque scène en répliques et je les range.', '',
+           'Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,',
+           'et la nouvelle prise remplace l\'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.', '']
+    for k, s in enumerate(S, 1):
+        mode = 'Multi-speaker' if s['multi'] else 'Single-speaker'
+        out += [f'## Scène {k} — plans {", ".join(map(str, s["plans"]))} — {mode}', '']
+        if s['context']:
+            out += [f'*{s["context"]}*', '']
+        out += ['| Nom | Voix |', '|---|---|'] + [f'| {speaker(c)} | {d.VOICE.get(c, "Achird")} |' for c in s['who']] + ['']
+        out += ['Consignes :', '```', instructions(s, d.g.DESC), '```', 'Texte :', '```', transcript(s), '```', '']
+        out += ['Répliques : ' + ', '.join(f'{l["id"]}{"" if l["todo"] else " ✓"}' for l in s['lines']), '']
+    json.dump([{'ids': [l['id'] for l in sc['lines']], 'texts': [l['text'] for l in sc['lines']]} for sc in S],
+              open(os.path.join(ROOT, 'voix-aistudio', f'scenes-episode-{e}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    path = os.path.join(ROOT, 'voix-aistudio', f'scenes-episode-{e}.md')
+    open(path, 'w', encoding='utf-8').write('\n'.join(out))
+    print(f'Épisode {e} : {len(S)} scènes, {n_todo} répliques à faire → {os.path.relpath(path, ROOT)}')
+    return path
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('--episodes', default='02')
+    for e in ap.parse_args().episodes.split(','):
+        write_md(e)

@@ -5,13 +5,20 @@ Priorité : épisode par épisode (le 2 d'abord, puis le 3…) ; dans un épisod
 ont atteint leur quota du jour (remise à zéro vers 9 h, heure de Paris). Relancer le lendemain : il reprend où il en était.
 Clé : GEMINI_API_KEY dans l'environnement (jamais affichée).
 
-Usage : python3 tools/gen_voices_gemini_daily.py [--episodes 02,03,04,05,06]
+Mode par défaut : en scènes (tools/scenes_voix.py). Une requête = un échange à deux voix (ou un monologue) :
+les personnages se répondent avec le bon ton, et le quota du jour couvre bien plus de répliques.
+L'audio de la scène est redécoupé en répliques ; seules les répliques encore en voix gratuite sont remplacées
+(les autres servent seulement à donner la réplique).
+
+Usage : python3 tools/gen_voices_gemini_daily.py [--episodes 02,03,04,05,06] [--une-par-une]
 """
 import argparse, csv, glob, importlib.util, json, os, re, sys, time, wave
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location('g', os.path.join(ROOT, 'episode-01', 'tools', 'gen_voices.py'))
 g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import scenes_voix as sv  # noqa: E402
 
 VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ': 'Achird', 'COLLÈGUE': 'Enceladus',
          'SOFIA': 'Zephyr', 'YUKI': 'Leda', 'MARCO': 'Rasalgethi', 'GÉRARD': 'Algenib', 'HÉLÈNE': 'Kore',
@@ -25,10 +32,86 @@ KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix i
 PRIO = {'REN': 0, 'GÉRARD': 1}
 
 
+def tts_scene(model, sc, prompt):
+    if sc['multi']:
+        sp = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": sv.speaker(c), "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE.get(c, 'Achird')}}} for c in sc['who']]}}
+    else:
+        sp = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE.get(sc['who'][0], 'Achird')}}}
+    r = g.call("POST", f"/models/{model}:generateContent", {"contents": [{"parts": [{"text": prompt}]}],
+               "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": sp}})
+    try:
+        return g.base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    except (KeyError, IndexError):
+        print("  réponse sans audio : " + json.dumps(r)[:160], flush=True)
+        return None
+
+
+def save_line(ep, iid, src, order, character, intention, text, model):
+    vdir = os.path.join(ep, 'voix'); out = os.path.join(vdir, iid + '.wav')
+    os.replace(src, out)
+    with wave.open(out) as w:
+        dur = w.getnframes() / w.getframerate()
+    manp = os.path.join(vdir, 'manifest.json')
+    man = {x['id']: x for x in json.load(open(manp, encoding='utf-8'))} if os.path.exists(manp) else {}
+    man[iid] = {**man.get(iid, {}), 'id': iid, 'order': order, 'character': character, 'voice': VOICE.get(character, 'Achird'),
+                'intention': intention, 'text': text, 'filename': iid + '.wav', 'model': model,
+                'durationSeconds': round(dur, 3), 'durationMs': int(dur * 1000), 'sizeBytes': os.path.getsize(out)}
+    json.dump(sorted(man.values(), key=lambda x: (x.get('order', 0), x['id'])), open(manp, 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=2)
+
+
+def main_scenes(episodes):
+    import tempfile
+    jobs = [(os.path.join(ROOT, f'episode-{e}'), sc) for e in episodes for sc in sv.scenes(os.path.join(ROOT, f'episode-{e}'))]
+    total = sum(l['todo'] for _, sc in jobs for l in sc['lines'])
+    print(f'{total} répliques encore en voix gratuite, en {len(jobs)} scènes', flush=True)
+    models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']
+    done, tmp = 0, tempfile.mkdtemp()
+    for ep, sc in jobs:
+        prompt = sv.instructions(sc, g.DESC) + '\n\n' + sv.transcript(sc)
+        spans = None
+        for essai in range(3):
+            if not models:
+                break
+            try:
+                pcm = tts_scene(models[0], sc, prompt)
+            except g.QuotaDuJour:
+                print(f'  quota du jour atteint pour {models[0]}', flush=True)
+                models.pop(0); continue
+            if not pcm:
+                time.sleep(2); continue
+            raw = os.path.join(tmp, 'scene.wav')
+            with wave.open(raw, 'wb') as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+            spans = sv.split_times(sv.heard_words(raw), [l['text'] for l in sc['lines']])
+            if spans and all(t1 - t0 <= g.max_dur({'text': l['text']}) for (t0, t1), l in zip(spans, sc['lines'])):
+                break
+            print(f'  scène {sc["lines"][0]["id"]}… : découpage impossible, nouvelle prise', flush=True)
+            spans = None; time.sleep(2)
+        if not models:
+            break
+        if spans is None:
+            print(f'  scène {sc["lines"][0]["id"]}… ignorée après 3 prises ratées', flush=True); continue
+        for k, (l, (t0, t1)) in enumerate(zip(sc['lines'], spans)):
+            if not l['todo']:
+                continue
+            seg = os.path.join(tmp, f'{l["id"]}.wav'); sv.cut(raw, t0, t1, seg)
+            save_line(ep, l['id'], seg, int(l['id'][4:]), l['who'],
+                      ', '.join(x for x in (KIND.get(l['type'], ''), l['em']) if x), l['text'], models[0])
+            done += 1
+            print(f'{l["id"]} {l["who"]} ({models[0]}, scène) : {l["text"][:60]}', flush=True)
+        time.sleep(1.5)
+    print(f'{done} voix Gemini générées aujourd’hui ; reste {total - done} en voix gratuite.')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--episodes', default='02,03,04,05,06')
+    ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
+    if not args.une_par_une:
+        return main_scenes(args.episodes.split(','))
 
     todo = []
     for e in args.episodes.split(','):

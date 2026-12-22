@@ -54,21 +54,6 @@
     "heard": "Sofia Marco  Yuki"
   },
   {
-    "id": "E02-007",
-    "order": 5,
-    "character": "NARRATEUR",
-    "voice": "NARRATEUR.wav",
-    "intention": "",
-    "text": "Dans une entreprise, une rumeur voyage plus vite qu’un projet.",
-    "filename": "E02-007.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.28,
-    "durationMs": 5280,
-    "sizeBytes": 253518,
-    "fidelity": 0.91,
-    "heard": "dans une entreprise. Une rumeur voyage plus huit qu'un projet."
-  },
-  {
     "id": "E02-010",
     "order": 6,
     "character": "REN",
@@ -80,6 +65,21 @@
     "durationSeconds": 6.651,
     "durationMs": 6650,
     "sizeBytes": 319290
+  },
+  {
+    "id": "E02-007",
+    "order": 7,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "",
+    "text": "Dans une entreprise, une rumeur voyage plus vite qu’un projet.",
+    "filename": "E02-007.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.95,
+    "durationMs": 4950,
+    "sizeBytes": 237678,
+    "fidelity": 0.91,
+    "heard": "dans une entreprise. Une rumeur voyage plus huit qu'un projet."
   },
   {
     "id": "E02-011",
@@ -95,21 +95,6 @@
     "sizeBytes": 123438,
     "fidelity": 0.94,
     "heard": "30 secondes, aujourd'hui, il leur faut trois jours."
-  },
-  {
-    "id": "E02-012",
-    "order": 8,
-    "character": "MARCO",
-    "voice": "MARCO.wav",
-    "intention": "pince-sans-rire",
-    "text": "Trois jours et un fax.",
-    "filename": "E02-012.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.44,
-    "durationMs": 2440,
-    "sizeBytes": 117198,
-    "fidelity": 1.0,
-    "heard": "Trois jours et un fax."
   },
   {
     "id": "E02-013",
@@ -151,6 +136,21 @@
     "durationSeconds": 3.491,
     "durationMs": 3490,
     "sizeBytes": 167610
+  },
+  {
+    "id": "E02-012",
+    "order": 12,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "pince-sans-rire",
+    "text": "Trois jours et un fax.",
+    "filename": "E02-012.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.21,
+    "durationMs": 3210,
+    "sizeBytes": 154158,
+    "fidelity": 1.0,
+    "heard": "Trois jours et un fax."
   },
   {
     "id": "E02-017",

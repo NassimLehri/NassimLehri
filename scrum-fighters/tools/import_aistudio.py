@@ -5,10 +5,15 @@ Chaque fichier est retranscrit (faster-whisper), puis rapproché de la réplique
 des fichiers episode-NN/voix-episode-NN.csv. Il remplace alors episode-NN/voix/<ID>.wav.
 
 Usage : python import_aistudio.py <dossier_ou_zip> [--dry-run]
+Un fichier de scène (plusieurs répliques à la suite, voir voix-aistudio/scenes-episode-NN.md) est reconnu
+et redécoupé : une réplique par fichier.
 Un rapport est écrit dans voix-aistudio/import-rapport.md (correspondances douteuses à vérifier).
 """
 import argparse, csv, difflib, glob, json, os, re, subprocess, sys, tempfile, unicodedata, zipfile
 import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import scenes_voix as sv
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO = ('.wav', '.mp3', '.m4a', '.ogg', '.flac', '.aac', '.webm')
@@ -48,25 +53,42 @@ def main():
             if r['personnage'] != 'personnage' and r['réplique'].strip():
                 lines.append({**r, 'ep': os.path.dirname(f), 'words': norm(r['réplique'])})
 
-    from faster_whisper import WhisperModel
-    asr = WhisperModel('small', device='cpu', compute_type='int8')
+    byid = {l['id']: l for l in lines}
+    scenes = [sc for f in glob.glob(os.path.join(ROOT, 'voix-aistudio', 'scenes-episode-*.json'))
+              for sc in json.load(open(f, encoding='utf-8')) if len(sc['ids']) > 1]
+    cutdir = tempfile.mkdtemp()
 
     taken, report = {}, []
+    def take(iid, score, p, heard, doubt):
+        l = byid[iid]; prev = taken.get(iid)
+        if prev and prev[0] >= score:
+            report.append(f'- DOUBLON ignoré : `{os.path.basename(p)}` ≈ {iid} (déjà pris par une meilleure prise)')
+            return
+        taken[iid] = (score, p, l, heard, doubt)
+        print(f'{os.path.basename(p)[:40]:40} → {iid} {score:.2f}{"  ⚠" if doubt else ""}', flush=True)
+
     for p in files:
-        segs, _ = asr.transcribe(load16k(p), language='fr', beam_size=5)
-        heard = ' '.join(s.text for s in segs).strip()
-        hw = norm(heard)
+        words = sv.heard_words(p)
+        hw = [w[0] for w in words]; heard = ' '.join(hw)
         scored = sorted(((difflib.SequenceMatcher(None, l['words'], hw).ratio(), l) for l in lines),
                         key=lambda x: -x[0])
         best, l = scored[0]
         second = scored[1][0] if len(scored) > 1 else 0
-        doubt = best < 0.75 or best - second < 0.05
-        prev = taken.get(l['id'])
-        if prev and prev[0] >= best:
-            report.append(f'- DOUBLON ignoré : `{os.path.basename(p)}` ≈ {l["id"]} (déjà pris par une meilleure prise)')
+        # fichier de scène ? (plusieurs répliques à la suite)
+        sc_best = max(((difflib.SequenceMatcher(None, [t for x in sc['texts'] for t in norm(x)], hw).ratio(), sc) for sc in scenes),
+                      key=lambda x: x[0], default=(0, None))
+        if sc_best[1] and sc_best[0] > best + .05 and sc_best[0] > .6:
+            sc = sc_best[1]; spans = sv.split_times(words, sc['texts'])
+            if spans is None:
+                report.append(f'- SCÈNE non découpée : `{os.path.basename(p)}` (≈ {", ".join(sc["ids"])}) — une réplique manque ou est dans le désordre')
+                continue
+            for iid, (t0, t1) in zip(sc['ids'], spans):
+                seg = os.path.join(cutdir, f'{iid}_{len(taken)}.wav'); sv.cut(p, t0, t1, seg)
+                part = [w[0] for w in words if w[1] >= t0 - .05 and w[2] <= t1 + .05]
+                r = difflib.SequenceMatcher(None, byid[iid]['words'], part).ratio()
+                take(iid, r, seg, ' '.join(part), r < .75)
             continue
-        taken[l['id']] = (best, p, l, heard, doubt)
-        print(f'{os.path.basename(p)[:40]:40} → {l["id"]} {best:.2f}{"  ⚠" if doubt else ""}', flush=True)
+        take(l['id'], best, p, heard, best < 0.75 or best - second < 0.05)
 
     for iid, (score, p, l, heard, doubt) in sorted(taken.items()):
         if doubt:
