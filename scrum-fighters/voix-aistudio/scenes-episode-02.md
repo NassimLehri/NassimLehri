@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (3 scènes, 13 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (2 scènes, 8 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,49 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 36, 37 — Multi-speaker
-
-*Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Helene | Kore |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *faussement préoccupé*  
-`Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *naturel*  
-`Ambiance tendue, Daily écourté. On parle même de… surveillance.`
-
-**Bloc 3 — Helene** (Kore) — Style : *naturel*  
-`Des faits, Gérard. Pas des impressions.`
-
-**Bloc 4 — Gerard** (Algenib) — Style : *naturel*  
-`Bien sûr. Je vous en apporterai.`
-
-**Bloc 5 — Helene** (Kore) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Trois mois… Ai-je misé sur le mauvais cheval ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Jeu : réplique 1 (Gerard) faussement préoccupé ; réplique 5 (Helene) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète.
-Gerard: Ambiance tendue, Daily écourté. On parle même de… surveillance.
-Helene: Des faits, Gérard. Pas des impressions.
-Gerard: Bien sûr. Je vous en apporterai.
-Helene: Trois mois… Ai-je misé sur le mauvais cheval ?
-```
-</details>
-
-Répliques : E02-066, E02-067, E02-068, E02-069, E02-070
-
-## Scène 2 — plans 38, 39 — Single-speaker
+## Scène 1 — plans 38, 39 — Single-speaker
 
 *Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
 
@@ -97,7 +55,7 @@ Jo: Je garde ça au chaud.
 
 Répliques : E02-072, E02-073, E02-074, E02-075
 
-## Scène 3 — plans 41, 42, 43 — Single-speaker
+## Scène 2 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 

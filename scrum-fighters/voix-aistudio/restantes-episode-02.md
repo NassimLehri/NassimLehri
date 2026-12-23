@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (13 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (8 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -26,24 +26,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-075**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**E02-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Des faits, Gérard. Pas des impressions."`
-
-**E02-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
-
-## GÉRARD — voix : Algenib (7 répliques)
-
-**E02-066**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, faussement préoccupé: "Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète."`
-
-**E02-067**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Ambiance tendue, Daily écourté. On parle même de… surveillance."`
-
-**E02-069**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Bien sûr. Je vous en apporterai."`
+## GÉRARD — voix : Algenib (4 répliques)
 
 **E02-079**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Les rumeurs, c’était l’échauffement."`

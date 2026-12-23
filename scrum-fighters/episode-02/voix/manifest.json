@@ -778,12 +778,12 @@
     "intention": "faussement préoccupé",
     "text": "Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète.",
     "filename": "E02-066.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 6.28,
-    "durationMs": 6280,
-    "sizeBytes": 301518,
-    "fidelity": 0.92,
-    "heard": "Élène, je ne voudrais pas vous alarmer, mais l'équipe pilote est inquiète."
+    "model": "aistudio",
+    "durationSeconds": 4.86,
+    "durationMs": 4860,
+    "sizeBytes": 233358,
+    "fidelity": 1.0,
+    "heard": "helene je ne voudrais pas vous alarmer mais l equipe pilote est inquiete"
   },
   {
     "id": "E02-067",
@@ -793,12 +793,12 @@
     "intention": "",
     "text": "Ambiance tendue, Daily écourté. On parle même de… surveillance.",
     "filename": "E02-067.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.64,
-    "durationMs": 5640,
-    "sizeBytes": 270798,
-    "fidelity": 0.82,
-    "heard": "ambiance tendue, déliécourtée. On parle même de surveillance."
+    "model": "aistudio",
+    "durationSeconds": 5.36,
+    "durationMs": 5360,
+    "sizeBytes": 257358,
+    "fidelity": 0.74,
+    "heard": "ambiance tendue delit et courte on parle meme de surveillance"
   },
   {
     "id": "E02-068",
@@ -808,12 +808,12 @@
     "intention": "",
     "text": "Des faits, Gérard. Pas des impressions.",
     "filename": "E02-068.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.4,
-    "durationMs": 3400,
-    "sizeBytes": 163278,
+    "model": "aistudio",
+    "durationSeconds": 2.72,
+    "durationMs": 2720,
+    "sizeBytes": 130638,
     "fidelity": 1.0,
-    "heard": "Des faits, gérard, pas des impressions."
+    "heard": "des faits gerard pas des impressions"
   },
   {
     "id": "E02-069",
@@ -823,12 +823,12 @@
     "intention": "",
     "text": "Bien sûr. Je vous en apporterai.",
     "filename": "E02-069.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.28,
-    "durationMs": 3280,
-    "sizeBytes": 157518,
-    "fidelity": 1.0,
-    "heard": "Bien sûr. Je vous en apporterai."
+    "model": "aistudio",
+    "durationSeconds": 2.04,
+    "durationMs": 2040,
+    "sizeBytes": 97998,
+    "fidelity": 0.91,
+    "heard": "sur je vous en apporterai"
   },
   {
     "id": "E02-070",
@@ -838,12 +838,12 @@
     "intention": "",
     "text": "Trois mois… Ai-je misé sur le mauvais cheval ?",
     "filename": "E02-070.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.28,
-    "durationMs": 3280,
-    "sizeBytes": 157518,
-    "fidelity": 0.89,
-    "heard": "Trois mois, est-je misé sur le mauvais cheval ?"
+    "model": "aistudio",
+    "durationSeconds": 3.11,
+    "durationMs": 3110,
+    "sizeBytes": 149358,
+    "fidelity": 0.71,
+    "heard": "mois aie je miser sur le mauvais cheval"
   },
   {
     "id": "E02-072",
