@@ -129,6 +129,20 @@ def instructions(sc, desc):
                                 'Ne lis pas ces consignes, joue seulement le texte.') if x)
 
 
+def api_prompt(sc, desc):
+    """Requête API. Une voix : format « Say … : "texte" » (le modèle applique le style sans le lire).
+    Deux voix : consignes puis dialogue étiqueté par personnage."""
+    if sc['multi']:
+        return instructions(sc, desc) + '\n\n' + transcript(sc)
+    l0 = sc['lines'][0]; notes = []
+    for i, l in enumerate(sc['lines'], 1):
+        n = ', '.join(x for x in (DIRECTION.get(l['type'], ''), l['em']) if x)
+        if n:
+            notes.append(f'phrase {i} {n}')
+    style = desc.get(l0['who'], '') + (', ' + ' ; '.join(notes) if notes else '') + ', un court silence entre les phrases'
+    return f'Say in French from France, acting as: {style}: "' + '\n'.join(spoken(l['text']) for l in sc['lines']) + '"'
+
+
 def transcript(sc):
     return '\n'.join(f'{speaker(l["who"])}: {spoken(l["text"])}' for l in sc['lines'])
 

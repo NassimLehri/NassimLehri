@@ -66,10 +66,10 @@ def main_scenes(episodes):
     jobs = [(os.path.join(ROOT, f'episode-{e}'), sc) for e in episodes for sc in sv.scenes(os.path.join(ROOT, f'episode-{e}'))]
     total = sum(l['todo'] for _, sc in jobs for l in sc['lines'])
     print(f'{total} répliques encore en voix gratuite, en {len(jobs)} scènes', flush=True)
-    models = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'] + [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']
+    models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']  # pas les 3.8 : ils lisent les consignes à voix haute
     done, tmp = 0, tempfile.mkdtemp()
     for ep, sc in jobs:
-        prompt = sv.instructions(sc, g.DESC) + '\n\n' + sv.transcript(sc)
+        prompt = sv.api_prompt(sc, g.DESC)
         spans = None
         for essai in range(3):
             if not models:
@@ -133,7 +133,7 @@ def main():
     todo.sort(key=lambda d: (d['id'][:3], PRIO.get(d['character'], 2), d['id']))  # épisode par épisode (le 2 d'abord)
     print(f'{len(todo)} répliques encore en voix gratuite', flush=True)
 
-    models = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'] + [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']
+    models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']  # pas les 3.8 : ils lisent les consignes à voix haute
     done = 0
     for d in todo:
         spoken = dict(d, text=re.sub(r'\bRen\b', 'Renne', d['text']).replace('«', '').replace('»', ''))
