@@ -9,7 +9,7 @@ def part(f, x0, x1):
     im = Image.open(I + '/' + f).convert('RGB'); sx = im.width / 1344
     c = im.crop((int(x0 * sx), 0, int(x1 * sx), im.height)); return c.resize((int(c.width * H / c.height), H), Image.LANCZOS)
 L = part('27_Gerard_faussement_surpris_Des_rumeurs.png', 330, 1160)   # Gérard + ombre de serpent
-R = part('22_Impact_Ren_touche_en_plein.png', 220, 1050)              # Ren touché
+R = part('22_Impact_Ren_touche_en_plein.png', 60, 890)              # Ren touché
 L = ImageEnhance.Color(L).enhance(.9)
 # teinte verdâtre « poison » sur Gérard
 a = np.asarray(L).astype(float); a = a * .78 + np.array([40, 110, 50.]) * .22; L = Image.fromarray(a.clip(0, 255).astype(np.uint8))
