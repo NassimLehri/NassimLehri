@@ -1,4 +1,4 @@
-# Toutes les retouches d'images restantes (14 images)
+# Retouches d'images — TERMINÉES (14/14 remplacées le 23/12)
 Pour chaque image : mettre en référence les fiches des personnages (épisode 1, 00_REF_*) et l'image d'origine pour garder le cadrage, puis coller le prompt.
 
 ## Épisode 3
