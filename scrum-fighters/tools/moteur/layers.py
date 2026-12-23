@@ -29,15 +29,20 @@ for f in sorted(glob.glob(os.path.join(idir, '*.png')) + glob.glob(os.path.join(
     cover = (a > .5).mean()
     if cover < .02 or cover > .75:  # rien de détouré, ou presque toute l'image : pas de calques
         print(f'{pid} : pas de calques (couverture {cover:.0%})'); continue
-    # décor : la zone des personnages (élargie) est comblée par diffusion, du plus grossier au plus fin
-    mk = np.asarray(Image.fromarray((a > .1).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(31))) > 0
-    bg = np.asarray(im).astype(float); fill = bg.copy(); known = (~mk).astype(float)
-    for r in (64, 32, 16, 8, 4):
-        w = np.asarray(Image.fromarray((known * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(r))).astype(float) / 255
-        for ch in range(3):
-            v = np.asarray(Image.fromarray((bg[..., ch] * known).clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(r))).astype(float)
-            fill[..., ch] = np.where(mk & ((w > .15) | (r == 64)), v / np.maximum(w, 1e-3), fill[..., ch])
-    Image.fromarray(fill.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1)).save(bg_p, quality=90)
+    # personnages : détourage net (pas de zones semi-transparentes où l'on verrait le décor flou au travers)
+    # décor : la zone des personnages (élargie) est reconstruite par inpainting (OpenCV), calculé en réduit puis lissé
+    import cv2
+    mk = np.asarray(Image.fromarray((a > .08).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(31))) > 0
+    src = np.asarray(im); h, w = mk.shape; k = 4
+    small = cv2.resize(src, (w // k, h // k), interpolation=cv2.INTER_AREA)
+    msmall = cv2.resize(mk.astype(np.uint8) * 255, (w // k, h // k), interpolation=cv2.INTER_NEAREST)
+    msmall = cv2.dilate(msmall, np.ones((3, 3), np.uint8))
+    fill = cv2.inpaint(cv2.cvtColor(small, cv2.COLOR_RGB2BGR), msmall, 12, cv2.INPAINT_TELEA)
+    fill = cv2.cvtColor(cv2.resize(fill, (w, h), interpolation=cv2.INTER_CUBIC), cv2.COLOR_BGR2RGB)
+    fill = cv2.GaussianBlur(fill, (0, 0), 3)
+    soft = cv2.GaussianBlur(mk.astype(np.float32), (0, 0), 4)[..., None]
+    bg = (src * (1 - soft) + fill * soft).clip(0, 255).astype(np.uint8)
+    Image.fromarray(bg).save(bg_p, quality=90)
     cut.save(fg_p)
     done[pid] = True
     print(f'{pid} : calques ({cover:.0%} de personnages)', flush=True)

@@ -132,15 +132,15 @@ function drawImg(im, cam, p, sh, T, lt) { // renvoie la transformation image →
   const L = sh && !sh.flat && LAY[sh.img];
   if (!L) { c.drawImage(im, x, y, dw, dh); return { x, y, dw, dh, map: (u, v) => [x + u * dw, y + v * dh] }; }
   // Motion design : décor et personnages sur deux calques.
-  c.drawImage(L.bg, x, y, dw, dh);
+  c.drawImage(im, x, y, dw, dh);  // dessous : l'image d'origine (un trou du détourage montre le même dessin, pas un décor flou)
   const [z0, cx0, cy0] = camAt(cam, 0);
   // parallaxe : les personnages, plus proches, bougent davantage que le décor
-  const fs = 1.012 + (z - z0) * .6, fw = dw * fs, fh0 = dh * fs;
+  const fs = 1.006 + (z - z0) * .3, fw = dw * fs, fh0 = dh * fs;
   // respiration lente, et léger élan quand le personnage parle (réplique doublée en cours)
   const talking = (sh.lines || []).some(l => VOICES[l.id] && l.k !== 'narr' && l.k !== 'center' && lt >= l.t0 && lt < l.t1 - .2);
-  const breath = .006 * Math.sin(2 * Math.PI * T / 3.4) + (talking ? .004 * Math.max(0, Math.sin(2 * Math.PI * 2.3 * T)) : 0);
-  const fh = fh0 * (1 + breath), rot = .0025 * Math.sin(2 * Math.PI * T / 5.3);
-  const fx = x + (dw - fw) / 2 - (cx - cx0) * dw * .5, fy = y + dh - fh - (cy - cy0) * dh * .5;
+  const breath = .004 * Math.sin(2 * Math.PI * T / 3.4) + (talking ? .003 * Math.max(0, Math.sin(2 * Math.PI * 2.3 * T)) : 0);
+  const fh = fh0 * (1 + breath), rot = .0012 * Math.sin(2 * Math.PI * T / 5.3);
+  const fx = x + (dw - fw) / 2 - (cx - cx0) * dw * .25, fy = y + dh - fh - (cy - cy0) * dh * .25;
   c.save(); c.translate(fx + fw / 2, fy + fh); c.rotate(rot); c.drawImage(L.fg, -fw / 2, -fh, fw, fh); c.restore();
   return { x, y, dw, dh, map: (u, v) => [x + u * dw, y + v * dh] };
 }
