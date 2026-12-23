@@ -1,4 +1,4 @@
-# 3 images à refaire une deuxième fois
+# 2 images à refaire une deuxième fois (la 04 de l épisode 3 est faite)
 
 Les 11 autres sont en place. Ces trois-là ont un nouveau souci.
 
