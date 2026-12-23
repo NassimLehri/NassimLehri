@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (1 scènes, 4 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (0 scènes, 0 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -17,40 +17,3 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
-
-## Scène 1 — plans 41, 42, 43 — Single-speaker
-
-*Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *naturel*  
-`Les rumeurs, c’était l’échauffement.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *voix off, narrée, posée, calme, comme une liste de courses*  
-`Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *naturel*  
-`On ne bat pas un idéaliste en l’attaquant.`
-
-**Bloc 4 — Gerard** (Algenib) — Style : *murmuré, satisfait*  
-`On le laisse s’user… jusqu’à ce qu’il se brise tout seul.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 2 (Gerard) voix off, narrée, posée, calme, comme une liste de courses ; réplique 4 (Gerard) murmuré, satisfait. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Les rumeurs, c’était l’échauffement.
-Gerard: Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.
-Gerard: On ne bat pas un idéaliste en l’attaquant.
-Gerard: On le laisse s’user… jusqu’à ce qu’il se brise tout seul.
-```
-</details>
-
-Répliques : E02-079, E02-080, E02-081, E02-082

@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (4 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (0 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,16 +12,4 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## GÉRARD — voix : Algenib (4 répliques)
-
-**E02-079**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Les rumeurs, c’était l’échauffement."`
-
-**E02-080**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, voix off, narrée, calme, comme une liste de courses: "Épuiser. Isoler. Déstabiliser. Humilier. Provoquer."`
-
-**E02-081**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "On ne bat pas un idéaliste en l’attaquant."`
-
-**E02-082**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, murmuré, satisfait: "On le laisse s’user… jusqu’à ce qu’il se brise tout seul."`
+Toutes les répliques de cet épisode sont déjà en voix Gemini.
