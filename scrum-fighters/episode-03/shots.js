@@ -1,6 +1,7 @@
 // SCRUM FIGHTERS — Épisode 3 « L'usure » — découpage plan par plan
 // img : numéro de l'illustration (images/NN_xxx.png). R01, R04 = reprises de l'épisode 1.
 window.EP_TITLE = 'L’usure';
+window.HOLD = { calme: 3.6, dialogue: 1.4 };  // allonge les plans d'ambiance (cible : plus de 8 min)
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE ----------------
   { img: '01', desc: 'Gérard coche « Phase 1 : Épuiser » au feutre rouge', cam: { z0: 1.0, x0: .55, y0: .45, z1: 1.18, x1: .6, y1: .42 }, mood: 'villain', min: 7, fx: {
