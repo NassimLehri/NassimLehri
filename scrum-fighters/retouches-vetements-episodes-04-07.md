@@ -42,22 +42,14 @@ Ren, Gérard et le vidéaste sont cohérents dans tout l'épisode.
 
 [26] Empty office cafeteria in the evening, Sofia exactly as in her reference sheet: brown hair in a low ponytail, BEIGE knitted cardigan over a WHITE collared blouse, dark trousers, NOT a t-shirt, NOT a blazer, and Marco exactly as in his reference sheet: man in his fifties, short dark grey hair, short grey stubble beard, GREY knitted sweater vest over a light blue button-up shirt, dark grey trousers, sitting at a table, Sofia showing him a paused video on her smartphone, serious faces, cold neon light, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
-## Épisodes 6 et 7 — une décision à prendre
+## Épisodes 6 et 7 — tenues gardées (décision du 23/12)
 
-Dans ces deux épisodes, **Marco porte un gilet NOIR** (au lieu du pull gris) et a les **cheveux presque blancs**, et **Sofia porte un t-shirt taupe** sous son gilet (au lieu du chemisier blanc). C'est cohérent d'un bout à l'autre des épisodes 6 et 7, mais ça ne correspond plus aux épisodes 1 à 5.
-
-Cela concerne environ 25 images (épisode 6 : 25, 26, 28 à 31, 33, 35, 37 ; épisode 7 : 03, 07, 10, 11, 18, 23, 27, 28, 32, 33, 39, 42, 48, 50, 62, 64, 70, 71, et Sofia dans une quinzaine de plans).
-
-Deux possibilités :
-1. **Garder tel quel** : on peut l'assumer comme une évolution (la reconquête, nouvelle tenue) ; aucune retouche.
-2. **Tout refaire** pour coller aux épisodes 1 à 5 : beaucoup de travail.
+Marco en gilet noir et cheveux grisonnants, Sofia en t-shirt taupe sous son gilet : on garde, c'est leur tenue de la fin de série. Pas de retouche.
 
 Une seule image est fausse même à l'intérieur de l'épisode 7 :
 - **07/29** (Marco et Yuki devant l'écran à l'aube) : Marco en chemise beige, sans gilet.
 
 [29] Marco (see reference: grey hair, short beard, BLACK sweater vest over a light blue shirt, exactly as in images 10 and 28 of this episode) and Yuki (see reference, green hoodie, headphones around her neck) leaning over a screen together at dawn, concentrated, two red marks among many green ones as abstract shapes, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
-
-(Si vous choisissez l'option 2, remplacez « BLACK sweater vest » par « GREY knitted sweater vest » et « grey hair » par « short dark grey hair ».)
 
 ## Rien à signaler
 
