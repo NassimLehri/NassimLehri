@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (8 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (4 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -11,20 +11,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
-
-## JO — voix : Umbriel (4 répliques)
-
-**E02-072**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, amusé, curieux: "Tiens… un message anonyme sur le canal de l’équipe pilote."`
-
-**E02-073**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Posté depuis l’étage de la direction. À 23h12."`
-
-**E02-074**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Anonyme, mon œil."`
-
-**E02-075**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
 ## GÉRARD — voix : Algenib (4 répliques)
 

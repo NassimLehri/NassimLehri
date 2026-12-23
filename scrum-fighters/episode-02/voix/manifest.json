@@ -853,12 +853,12 @@
     "intention": "amusé, curieux",
     "text": "Tiens… un message anonyme sur le canal de l’équipe pilote.",
     "filename": "E02-072.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.26,
-    "durationMs": 4260,
-    "sizeBytes": 204558,
-    "fidelity": 0.91,
-    "heard": "Tient un message anonyme sur le canal de l'équipe pilote."
+    "model": "aistudio",
+    "durationSeconds": 4.76,
+    "durationMs": 4760,
+    "sizeBytes": 228558,
+    "fidelity": 1.0,
+    "heard": "tiens un message anonyme sur le canal de l equipe pilote"
   },
   {
     "id": "E02-073",
@@ -868,12 +868,12 @@
     "intention": "",
     "text": "Posté depuis l’étage de la direction. À 23h12.",
     "filename": "E02-073.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.94,
-    "durationMs": 3940,
-    "sizeBytes": 189198,
-    "fidelity": 0.89,
-    "heard": "Postez depuis l'étage de la direction à 23h12."
+    "model": "aistudio",
+    "durationSeconds": 3.52,
+    "durationMs": 3520,
+    "sizeBytes": 169038,
+    "fidelity": 0.94,
+    "heard": "depuis l etage de la direction a h"
   },
   {
     "id": "E02-074",
@@ -883,12 +883,12 @@
     "intention": "",
     "text": "Anonyme, mon œil.",
     "filename": "E02-074.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.1,
-    "durationMs": 2100,
-    "sizeBytes": 100878,
+    "model": "aistudio",
+    "durationSeconds": 1.9,
+    "durationMs": 1900,
+    "sizeBytes": 91278,
     "fidelity": 1.0,
-    "heard": "Anonyme, mon œil."
+    "heard": "anonyme mon il"
   },
   {
     "id": "E02-075",
@@ -898,12 +898,12 @@
     "intention": "",
     "text": "Je garde ça au chaud.",
     "filename": "E02-075.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.42,
-    "durationMs": 1420,
-    "sizeBytes": 68238,
+    "model": "aistudio",
+    "durationSeconds": 1.32,
+    "durationMs": 1320,
+    "sizeBytes": 63438,
     "fidelity": 1.0,
-    "heard": "Je garde ça au chaud."
+    "heard": "je garde ca au chaud"
   },
   {
     "id": "E02-076",

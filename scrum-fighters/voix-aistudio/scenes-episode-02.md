@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (2 scènes, 8 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (1 scènes, 4 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,44 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 38, 39 — Single-speaker
-
-*Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
-
-| Nom | Voix |
-|---|---|
-| Jo | Umbriel |
-
-**Bloc 1 — Jo** (Umbriel) — Style : *amusé, curieux*  
-`Tiens… un message anonyme sur le canal de l’équipe pilote.`
-
-**Bloc 2 — Jo** (Umbriel) — Style : *naturel*  
-`Posté depuis l’étage de la direction. À 23h12.`
-
-**Bloc 3 — Jo** (Umbriel) — Style : *naturel*  
-`Anonyme, mon œil.`
-
-**Bloc 4 — Jo** (Umbriel) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Je garde ça au chaud.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Jo) amusé, curieux ; réplique 4 (Jo) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Jo: Tiens… un message anonyme sur le canal de l’équipe pilote.
-Jo: Posté depuis l’étage de la direction. À 23h12.
-Jo: Anonyme, mon œil.
-Jo: Je garde ça au chaud.
-```
-</details>
-
-Répliques : E02-072, E02-073, E02-074, E02-075
-
-## Scène 2 — plans 41, 42, 43 — Single-speaker
+## Scène 1 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 
