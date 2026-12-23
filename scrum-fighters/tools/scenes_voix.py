@@ -162,7 +162,22 @@ def heard_words(path):
     return W
 
 
-def split_times(words, texts):
+def silences(path, thr=-45, min_len=.15):
+    """Silences de l'audio (énergie par tranches de 20 ms) : [(début, fin)]."""
+    import numpy as np
+    x = load16k(path); n = 320; k = len(x) // n
+    db = 20 * np.log10(np.sqrt((x[:k * n].reshape(k, n) ** 2).mean(1)) + 1e-9)
+    thr = max(thr, db.max() - 45)
+    out, st = [], None
+    for i, v in enumerate(list(db) + [0]):
+        if v < thr and st is None: st = i
+        elif v >= thr and st is not None:
+            if (i - st) * .02 >= min_len: out.append((st * .02, i * .02))
+            st = None
+    return out
+
+
+def split_times(words, texts, audio=None):
     """Aligne les mots entendus sur les répliques ; renvoie [(début, fin)] par réplique, ou None si l'une manque.
     La frontière entre deux répliques est le plus long silence entre leurs mots reconnus (un mot mal entendu
     en début ou fin de réplique reste ainsi du bon côté)."""
@@ -178,6 +193,22 @@ def split_times(words, texts):
         if not idx or len(idx) < max(1, len(norm(x)) * .5):
             return None
         rng.append((min(idx), max(idx)))
+    if audio:                                        # coupes calées sur les vrais silences (les temps de la transcription
+        gaps = silences(audio)                       # peuvent être décalés de plus d'une demi-seconde sur les mots courts)
+        b, prev = [], 0.0
+        for i in range(len(rng) - 1):
+            lo, hi = words[rng[i][1]][1], words[rng[i + 1][0]][2]
+            c = [g for g in gaps if lo < (g[0] + g[1]) / 2 < hi and g[0] >= prev]
+            if not c:
+                b = None; break
+            g = max(c, key=lambda g: g[1] - g[0]); b.append(g); prev = g[1]
+        if b is not None:
+            end = len(load16k(audio)) / 16000
+            starts = [0.0] + [g[1] for g in b]; ends = [g[0] for g in b] + [end]
+            lead = [g for g in gaps if g[0] <= .02]; trail = [g for g in gaps if g[1] >= end - .05]
+            if lead: starts[0] = lead[0][1]
+            if trail: ends[-1] = trail[-1][0]
+            return [[max(0, a - .1), z + .2] for a, z in zip(starts, ends)]
     cuts = [0]                                       # indice du premier mot entendu de chaque réplique
     for i in range(len(rng) - 1):
         lo, hi = rng[i][1], rng[i + 1][0]

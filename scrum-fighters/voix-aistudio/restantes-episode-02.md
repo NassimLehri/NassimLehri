@@ -1,4 +1,4 @@
-# Épisode 2 : répliques restantes pour AI Studio (23 sur 69)
+# Épisode 2 : répliques restantes pour AI Studio (20 sur 69)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -26,20 +26,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E02-075**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pensée intérieure, voix intime, proche du micro: "Je garde ça au chaud."`
 
-## MARCO — voix : Rasalgethi (4 répliques)
-
-**E02-017**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Bon. Ça compile. C’est déjà plus que l’an dernier."`
-
-**E02-042**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, à voix basse, amer: "J’en ai vu passer, des consultants. Mais des mouchards…"`
-
-**E02-046**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, sec, sans le regarder: "Rien à signaler."`
-
-**E02-051**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Laisse tomber. Le Daily est fini."`
-
 ## YUKI — voix : Leda (2 répliques)
 
 **E02-055**  
@@ -55,6 +41,11 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E02-070**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "Trois mois… Ai-je misé sur le mauvais cheval ?"`
+
+## MARCO — voix : Rasalgethi (1 répliques)
+
+**E02-017**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Bon. Ça compile. C’est déjà plus que l’an dernier."`
 
 ## GÉRARD — voix : Algenib (11 répliques)
 

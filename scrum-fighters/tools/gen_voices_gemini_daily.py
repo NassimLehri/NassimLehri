@@ -84,7 +84,7 @@ def main_scenes(episodes):
             raw = os.path.join(tmp, 'scene.wav')
             with wave.open(raw, 'wb') as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-            spans = sv.split_times(sv.heard_words(raw), [l['text'] for l in sc['lines']])
+            spans = sv.split_times(sv.heard_words(raw), [l['text'] for l in sc['lines']], raw)
             if spans and all(t1 - t0 <= g.max_dur({'text': l['text']}) for (t0, t1), l in zip(spans, sc['lines'])):
                 break
             print(f'  scène {sc["lines"][0]["id"]}… : découpage impossible, nouvelle prise', flush=True)

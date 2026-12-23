@@ -92,7 +92,7 @@ def main():
             for r, k in cands:                       # la meilleure suite qui se découpe proprement
                 if r < best:
                     break
-                spans = sv.split_times(words, scenes[k]['texts'])
+                spans = sv.split_times(words, scenes[k]['texts'], p)
                 if spans:
                     sc = scenes[k]; break
             if spans is None:

@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (8 scènes, 23 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (6 scènes, 20 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -48,75 +48,7 @@ Sofia: Le client pilote veut voir une démo vendredi.
 
 Répliques : E02-017, E02-018 ✓
 
-## Scène 2 — plans 23, 24, 25, 26 — Multi-speaker
-
-*Marco lit le message dans sa cuisine / Le Daily : tout le monde évite le regard de Ren / Les auras de Sofia et Marco virent au gris / Ren pose sa question, sincère*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Ren | Orus |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *à voix basse, amer*  
-`J’en ai vu passer, des consultants. Mais des mouchards…`
-
-**Bloc 2 — Ren** (Orus) ✓ — Style : *naturel*  
-`Bonjour à tous. On fait le point ? Qui veut commencer ?`
-
-**Bloc 3 — Marco** (Rasalgethi) — Style : *sec, sans le regarder*  
-`Rien à signaler.`
-
-**Bloc 4 — Ren** (Orus) ✓ — Style : *naturel*  
-`Qu’est-ce qui vous bloque, en ce moment ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco lit le message dans sa cuisine / Le Daily : tout le monde évite le regard de Ren / Les auras de Sofia et Marco virent au gris / Ren pose sa question, sincère. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Marco) à voix basse, amer ; réplique 3 (Marco) sec, sans le regarder. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: J’en ai vu passer, des consultants. Mais des mouchards…
-Ren: Bonjour à tous. On fait le point ? Qui veut commencer ?
-Marco: Rien à signaler.
-Ren: Qu’est-ce qui vous bloque, en ce moment ?
-```
-</details>
-
-Répliques : E02-042, E02-044 ✓, E02-046, E02-047 ✓
-
-## Scène 3 — plans 29 — Multi-speaker
-
-*Même plan, resserré sur l’équipe*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Ren** (Orus) ✓ — Style : *naturel*  
-`Je n’ai jamais—`
-
-**Bloc 2 — Marco** (Rasalgethi) — Style : *naturel*  
-`Laisse tomber. Le Daily est fini.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Même plan, resserré sur l’équipe. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Je n’ai jamais—
-Marco: Laisse tomber. Le Daily est fini.
-```
-</details>
-
-Répliques : E02-050 ✓, E02-051
-
-## Scène 4 — plans 32 — Multi-speaker
+## Scène 2 — plans 32 — Multi-speaker
 
 *Yuki chuchote son avertissement*
 
@@ -150,7 +82,7 @@ Ren: Merci, Yuki.
 
 Répliques : E02-055, E02-056, E02-057 ✓
 
-## Scène 5 — plans 33, 34, 35 — Multi-speaker
+## Scène 3 — plans 33, 34, 35 — Multi-speaker
 
 *Couloir : Ren bloque le passage de Gérard / Gérard, faussement innocent, ombre de serpent / Gérard, la main sur l’épaule de Ren*
 
@@ -196,7 +128,7 @@ Gerard: Un conseil d’ami : on ne gagne rien à jouer les victimes.
 
 Répliques : E02-058 ✓, E02-059, E02-060 ✓, E02-061, E02-062, E02-063
 
-## Scène 6 — plans 36, 37 — Multi-speaker
+## Scène 4 — plans 36, 37 — Multi-speaker
 
 *Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe*
 
@@ -238,7 +170,7 @@ Helene: Trois mois… Ai-je misé sur le mauvais cheval ?
 
 Répliques : E02-066, E02-067, E02-068, E02-069, E02-070
 
-## Scène 7 — plans 38, 39 — Single-speaker
+## Scène 5 — plans 38, 39 — Single-speaker
 
 *Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
 
@@ -275,7 +207,7 @@ Jo: Je garde ça au chaud.
 
 Répliques : E02-072, E02-073, E02-074, E02-075
 
-## Scène 8 — plans 41, 42, 43 — Single-speaker
+## Scène 6 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 
