@@ -675,10 +675,12 @@
     "intention": "",
     "text": "Gérard. Il faut qu’on parle.",
     "filename": "E02-058.wav",
-    "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 3.051,
-    "durationMs": 3050,
-    "sizeBytes": 146490
+    "model": "aistudio",
+    "durationSeconds": 2.44,
+    "durationMs": 2440,
+    "sizeBytes": 117198,
+    "fidelity": 0.71,
+    "heard": "j ai rares il faut qu on parle"
   },
   {
     "id": "E02-059",
@@ -688,12 +690,12 @@
     "intention": "",
     "text": "Toujours, Ren. Ma porte est toujours ouverte.",
     "filename": "E02-059.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.0,
-    "durationMs": 4000,
-    "sizeBytes": 192078,
+    "model": "aistudio",
+    "durationSeconds": 2.78,
+    "durationMs": 2780,
+    "sizeBytes": 133518,
     "fidelity": 0.86,
-    "heard": "Toujours, reine, ma porte est toujours ouverte."
+    "heard": "toujours reine ma porte est toujours ouverte"
   },
   {
     "id": "E02-060",
@@ -703,10 +705,12 @@
     "intention": "",
     "text": "Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…",
     "filename": "E02-060.wav",
-    "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 7.131,
-    "durationMs": 7130,
-    "sizeBytes": 342330
+    "model": "aistudio",
+    "durationSeconds": 4.48,
+    "durationMs": 4480,
+    "sizeBytes": 215118,
+    "fidelity": 1.0,
+    "heard": "des rumeurs circulent sur moi mon ancienne entreprise des notes envoyees a la direction"
   },
   {
     "id": "E02-061",
@@ -716,12 +720,12 @@
     "intention": "faussement surpris",
     "text": "Des rumeurs ? Ici ? Voyons, Ren…",
     "filename": "E02-061.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.32,
-    "durationMs": 3320,
-    "sizeBytes": 159438,
+    "model": "aistudio",
+    "durationSeconds": 3.44,
+    "durationMs": 3440,
+    "sizeBytes": 165198,
     "fidelity": 0.8,
-    "heard": "Des rumeurs, ici voyons, reine."
+    "heard": "des rumeurs ici voyons reine"
   },
   {
     "id": "E02-062",
@@ -731,12 +735,12 @@
     "intention": "",
     "text": "Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi.",
     "filename": "E02-062.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.4,
-    "durationMs": 5400,
-    "sizeBytes": 259278,
+    "model": "aistudio",
+    "durationSeconds": 5.18,
+    "durationMs": 5180,
+    "sizeBytes": 248718,
     "fidelity": 1.0,
-    "heard": "Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi."
+    "heard": "vous savez quand une equipe ne vous fait pas confiance il faut parfois se demander pourquoi"
   },
   {
     "id": "E02-063",
@@ -746,12 +750,12 @@
     "intention": "chuchoté, menaçant",
     "text": "Un conseil d’ami : on ne gagne rien à jouer les victimes.",
     "filename": "E02-063.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.32,
-    "durationMs": 5320,
-    "sizeBytes": 255438,
-    "fidelity": 0.92,
-    "heard": "Un conseil d'amis. On ne gagne rien à jouer les victimes."
+    "model": "aistudio",
+    "durationSeconds": 3.39,
+    "durationMs": 3390,
+    "sizeBytes": 162798,
+    "fidelity": 0.96,
+    "heard": "conseil d ami on ne gagne rien a jouer les victimes"
   },
   {
     "id": "E02-064",
