@@ -7,12 +7,16 @@ Tenues de référence = les fiches de l'épisode 1 (episode-01/images/00_REF_*.p
 - **Marco** : **pull sans manches gris**, chemise bleu clair, cheveux **gris foncé**, barbe courte.
 - **Yuki** : sweat vert, casque argenté. **Jo** : sweat noir. **Hélène** : tailleur bleu marine.
 
-## Épisode 4 — 4 images à refaire
+## Épisode 4 — 5 images à refaire
 
 - **16** (plan 22, l'auditorium figé) : le « Marco » du premier rang a les cheveux blancs et un gilet kaki : on ne le reconnaît pas.
 - **23** (plan 33, vue depuis la scène) : Marco en pull beige, Sofia en tailleur sombre.
 - **29** (plan 42, Sofia la main sur la bouche) : Sofia en t-shirt gris.
 - **35** (plan 48, Sofia regarde la vidéo) : Sofia en blazer bleu marine.
+
+- **12** (plan 16, Ren seul au dernier rang) : les sièges de la rangée de Ren sont tournés vers nous, alors que toutes les autres rangées regardent la scène, dans l'autre sens. Il faut une vue de côté où toutes les rangées vont dans le même sens.
+
+[12] Three-quarter side view from the side aisle at the back of a packed auditorium, ALL rows of seats facing the same direction toward the stage on the left of the image, Ren Takeda exhausted version (see reference, unbuttoned navy blue blazer over a light grey open-collar shirt, dark circles) sitting alone in the last row, seen in three-quarter profile facing the stage like everyone else, empty chairs on both sides of him, Sofia (see reference, beige cardigan, white blouse) and Marco (see reference, grey sweater vest, light blue shirt) visible from behind three rows ahead, not turning around, isolation, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
 Ren, Gérard et le vidéaste sont cohérents dans tout l'épisode.
 
