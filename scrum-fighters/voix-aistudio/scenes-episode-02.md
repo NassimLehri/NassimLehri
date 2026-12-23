@@ -1,4 +1,4 @@
-# Épisode 2 : scènes à deux voix pour AI Studio (6 scènes, 20 répliques à faire)
+# Épisode 2 : scènes à deux voix pour AI Studio (4 scènes, 17 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,71 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 10 — Multi-speaker
-
-*L’équipe au travail, petite énergie bleue*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Sofia | Zephyr |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *naturel*  
-`Bon. Ça compile. C’est déjà plus que l’an dernier.`
-
-**Bloc 2 — Sofia** (Zephyr) ✓ — Style : *naturel*  
-`Le client pilote veut voir une démo vendredi.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’équipe au travail, petite énergie bleue. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Bon. Ça compile. C’est déjà plus que l’an dernier.
-Sofia: Le client pilote veut voir une démo vendredi.
-```
-</details>
-
-Répliques : E02-017, E02-018 ✓
-
-## Scène 2 — plans 32 — Multi-speaker
-
-*Yuki chuchote son avertissement*
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Ren | Orus |
-
-**Bloc 1 — Yuki** (Leda) — Style : *en chuchotant*  
-`Mais fais attention… Gérard parle à tout le monde.`
-
-**Bloc 2 — Yuki** (Leda) — Style : *en chuchotant*  
-`Sauf à toi.`
-
-**Bloc 3 — Ren** (Orus) ✓ — Style : *touché, doux*  
-`Merci, Yuki.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki chuchote son avertissement. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Yuki) en chuchotant ; réplique 2 (Yuki) en chuchotant ; réplique 3 (Ren) touché, doux. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Mais fais attention… Gérard parle à tout le monde.
-Yuki: Sauf à toi.
-Ren: Merci, Yuki.
-```
-</details>
-
-Répliques : E02-055, E02-056, E02-057 ✓
-
-## Scène 3 — plans 33, 34, 35 — Multi-speaker
+## Scène 1 — plans 33, 34, 35 — Multi-speaker
 
 *Couloir : Ren bloque le passage de Gérard / Gérard, faussement innocent, ombre de serpent / Gérard, la main sur l’épaule de Ren*
 
@@ -128,7 +64,7 @@ Gerard: Un conseil d’ami : on ne gagne rien à jouer les victimes.
 
 Répliques : E02-058 ✓, E02-059, E02-060 ✓, E02-061, E02-062, E02-063
 
-## Scène 4 — plans 36, 37 — Multi-speaker
+## Scène 2 — plans 36, 37 — Multi-speaker
 
 *Gérard chez Hélène, l’air préoccupé / Hélène à la fenêtre, le doute s’installe*
 
@@ -170,7 +106,7 @@ Helene: Trois mois… Ai-je misé sur le mauvais cheval ?
 
 Répliques : E02-066, E02-067, E02-068, E02-069, E02-070
 
-## Scène 5 — plans 38, 39 — Single-speaker
+## Scène 3 — plans 38, 39 — Single-speaker
 
 *Salle des serveurs, Jo voit défiler les logs / Même plan, resserré sur les écrans de Jo*
 
@@ -207,7 +143,7 @@ Jo: Je garde ça au chaud.
 
 Répliques : E02-072, E02-073, E02-074, E02-075
 
-## Scène 6 — plans 41, 42, 43 — Single-speaker
+## Scène 4 — plans 41, 42, 43 — Single-speaker
 
 *Gérard devant un tableau blanc à cinq colonnes / Gérard rebouche son feutre, lunettes opaques*
 

@@ -160,12 +160,12 @@
     "intention": "",
     "text": "Bon. Ça compile. C’est déjà plus que l’an dernier.",
     "filename": "E02-017.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.2,
-    "durationMs": 5200,
-    "sizeBytes": 249678,
+    "model": "aistudio",
+    "durationSeconds": 3.9,
+    "durationMs": 3900,
+    "sizeBytes": 187278,
     "fidelity": 1.0,
-    "heard": "Bon, ça compile, c'est déjà plus que l'an dernier."
+    "heard": "bon ca compile c est deja plus que l an dernier"
   },
   {
     "id": "E02-018",
@@ -180,7 +180,7 @@
     "durationMs": 2350,
     "sizeBytes": 112878,
     "fidelity": 1.0,
-    "heard": "Le client pilote veut voir une démo vendredi."
+    "heard": "le client pilote veut voir une demo vendredi"
   },
   {
     "id": "E02-019",
@@ -601,9 +601,9 @@
     "text": "Ren… ?",
     "filename": "E02-053.wav",
     "model": "aistudio",
-    "durationSeconds": 1.1,
-    "durationMs": 1100,
-    "sizeBytes": 52878,
+    "durationSeconds": 0.68,
+    "durationMs": 680,
+    "sizeBytes": 32718,
     "fidelity": 0.5,
     "heard": "Reine (Renne)"
   },
@@ -616,11 +616,11 @@
     "text": "Je ne crois pas à ce qu’on raconte sur toi.",
     "filename": "E02-054.wav",
     "model": "aistudio",
-    "durationSeconds": 2.85,
-    "durationMs": 2850,
-    "sizeBytes": 136878,
-    "fidelity": 1.0,
-    "heard": "Je ne crois pas à ce qu'on raconte sur toi."
+    "durationSeconds": 1.8,
+    "durationMs": 1800,
+    "sizeBytes": 86478,
+    "fidelity": 0.91,
+    "heard": "hain je ne crois pas ce qu on raconte sur toi"
   },
   {
     "id": "E02-055",
@@ -630,12 +630,12 @@
     "intention": "",
     "text": "Mais fais attention… Gérard parle à tout le monde.",
     "filename": "E02-055.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.38,
-    "durationMs": 4380,
-    "sizeBytes": 210318,
-    "fidelity": 1.0,
-    "heard": "Mais fais attention, Gérard parle à tout le monde."
+    "model": "aistudio",
+    "durationSeconds": 4.16,
+    "durationMs": 4160,
+    "sizeBytes": 199758,
+    "fidelity": 0.94,
+    "heard": "fais attention gerard parle a tout le monde"
   },
   {
     "id": "E02-056",
@@ -645,12 +645,12 @@
     "intention": "",
     "text": "Sauf à toi.",
     "filename": "E02-056.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.34,
-    "durationMs": 2340,
-    "sizeBytes": 112398,
-    "fidelity": 1.0,
-    "heard": "Sauf à toi."
+    "model": "aistudio",
+    "durationSeconds": 0.88,
+    "durationMs": 880,
+    "sizeBytes": 42318,
+    "fidelity": 0.8,
+    "heard": "a toi"
   },
   {
     "id": "E02-057",
@@ -660,10 +660,12 @@
     "intention": "touché, doux",
     "text": "Merci, Yuki.",
     "filename": "E02-057.wav",
-    "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 2.051,
-    "durationMs": 2050,
-    "sizeBytes": 98490
+    "model": "aistudio",
+    "durationSeconds": 0.84,
+    "durationMs": 840,
+    "sizeBytes": 40398,
+    "fidelity": 0.67,
+    "heard": "yuki"
   },
   {
     "id": "E02-058",
