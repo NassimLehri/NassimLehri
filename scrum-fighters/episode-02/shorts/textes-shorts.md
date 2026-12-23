@@ -19,3 +19,30 @@ Description : « Qu'est-ce qui vous bloque ? » — « Toi, peut-être ? » Épi
 ## short-04-point-de-rupture.mp4
 Titre : Épuiser. Isoler. Déstabiliser. Le plan du manager toxique #anime #travail
 Description : « On ne bat pas un idéaliste en l'attaquant. On le laisse s'user. » Épisode 2 complet sur la chaîne. #ScrumFighters #anime #managementtoxique #SAFe
+
+## Instagram (Reels) : mêmes vidéos, légendes à copier
+
+Publie le même fichier en Reel, le même jour que sur YouTube. Couverture : la même `miniature-short-0N.jpg` (« Modifier la couverture » → « Ajouter depuis la pellicule »). Le lien vers l'épisode complet est dans la bio, pas dans la légende (les liens n'y sont pas cliquables).
+
+**Reel 1 (short-01-rumeur)**
+Un sourire, une main sur l'épaule, trois mots à la machine à café… et tout l'étage y croit. 😶‍🌫️
+Ça vous est déjà arrivé ?
+▶️ Épisode 2 complet : lien en bio
+#ScrumFighters #anime #rumeurs #travail #managementtoxique #openspace #agile
+
+**Reel 2 (short-02-trop-junior)**
+« Il te trouve trop junior pour être PO. » Diviser pour mieux régner. 🎯
+▶️ Épisode 2 complet : lien en bio
+#ScrumFighters #anime #productowner #scrum #manipulation #travail
+
+**Reel 3 (short-03-daily-glacial)**
+« Qu'est-ce qui vous bloque ? » — « Toi, peut-être ? » 🥶
+Le Daily le plus glacial de l'histoire du Scrum.
+▶️ Épisode 2 complet : lien en bio
+#ScrumFighters #anime #dailyscrum #scrummaster #agile #équipe
+
+**Reel 4 (short-04-point-de-rupture)**
+« On ne bat pas un idéaliste en l'attaquant. On le laisse s'user. » 🖊️
+Épuiser. Isoler. Déstabiliser.
+▶️ Épisode 2 complet : lien en bio
+#ScrumFighters #anime #managementtoxique #SAFe #burnout #travail
