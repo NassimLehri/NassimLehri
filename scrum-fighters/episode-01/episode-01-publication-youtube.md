@@ -3,7 +3,7 @@
 Fichiers :
 - Vidéo : `scrum-fighters-episode-01-long-1080p.mp4`
 - Miniature : `miniature-episode-01.jpg` (1280x720, < 2 Mo)
-- Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `textes-shorts.md`)
+- Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-01-textes-shorts.md`)
 
 ## Titre (à copier)
 

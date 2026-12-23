@@ -6,7 +6,7 @@ et le titre en jaune. Fondu au début et à la fin.
 
 Usage : python3 tools/shorts.py <video_1080p.mp4> <dossier_sortie> <fonts_dir/> "<n>|<début s>|<fin s>|<nom>|<ligne1>/<ligne2>" ...
 """
-import os, subprocess, sys, tempfile
+import re, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 src, out, fonts = sys.argv[1:4]
@@ -37,7 +37,8 @@ for spec in sys.argv[4:]:
            f'[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2[v];[v][1:v]overlay=0:0,'
            f'fade=t=in:d=0.4,fade=t=out:st={fo:.2f}:d=0.6[vo];'
            f'[0:a]afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.6[ao]')
-    dst = os.path.join(out, f'short-{n}-{name}.mp4')
+    m = re.search(r'episode-(\d\d)', os.path.basename(src)); pre = f'episode-{m.group(1)}-' if m else ''
+    dst = os.path.join(out, f'{pre}short-{n}-{name}.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t0:.2f}', '-t', f'{d:.2f}', '-i', src, '-i', png,
                     '-filter_complex', flt, '-map', '[vo]', '-map', '[ao]', '-r', '30',
                     '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p',

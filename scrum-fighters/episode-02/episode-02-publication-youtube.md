@@ -3,7 +3,7 @@
 Fichiers :
 - Vidéo : `scrum-fighters-episode-02-1080p.mp4` (8 min 13, voix Gemini, motion design)
 - Miniature : `miniature-episode-02.jpg` (1280x720)
-- Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `textes-shorts.md`)
+- Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-02-textes-shorts.md`)
 
 ## Titre (à copier)
 

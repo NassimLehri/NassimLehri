@@ -114,5 +114,5 @@ Les épisodes longs (8 min et plus) permettent les publicités au milieu de la v
 - [ ] « Pas conçue pour les enfants »
 - [ ] Valeurs par défaut de l'importation
 - [ ] Playlist « Saison 1 »
-- [ ] Épisode 1 mis en ligne (voir `episode-01/publication-youtube.md`)
+- [ ] Épisode 1 mis en ligne (voir `episode-01/episode-01-publication-youtube.md`)
 - [ ] Bande-annonce de chaîne choisie

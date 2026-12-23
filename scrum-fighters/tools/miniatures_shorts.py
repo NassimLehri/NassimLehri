@@ -39,4 +39,4 @@ for n, (f, cx, sc, lines) in SH.items():
     yb = min(H - 80, y0 + im.height + 110)
     d = ImageDraw.Draw(bg); d.rounded_rectangle((W // 2 - 190, yb - 50, W // 2 + 190, yb + 50), 18, fill=(255, 214, 0), outline=(0, 0, 0), width=6)
     d.text((W // 2, yb), 'ÉPISODE ' + EP, font=F(66), fill=(0, 0, 0), anchor='mm')
-    bg.convert('RGB').save(f'{OUT}/miniature-short-{n}.jpg', quality=92)
+    bg.convert('RGB').save(f'{OUT}/episode-{EP}-miniature-short-{n}.jpg', quality=92)
