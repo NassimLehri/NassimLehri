@@ -70,10 +70,11 @@ function writeScript(dir, sched, dur, ep, title) {
   // version compressée pour le lecteur de montage.html
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '160k', path.join(dir, 'audio-long.m4a')]);
   if (process.argv[3] === '--audio') { await b.close(); srv.close(); return; }
+  const HDK = Math.min(6100, Math.floor((380 * 8 * 1048576 / info.dur - 384000) / 1000));  // 1080p : < 380 Mio quelle que soit la durée
   const outFile = path.resolve(process.argv[3]), fps = 30;  // 30 i/s : mouvements de caméra plus fluides
   const CLIP = (process.env.CLIP || '').split(',').map(Number), c0 = CLIP.length === 2 ? CLIP[0] : 0;  // CLIP=début,fin : extrait seulement
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', ...(c0 ? ['-ss', String(c0)] : []), '-i', wav,
-    ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', '6100k', '-maxrate', '9M', '-bufsize', '14M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
+    ...(HD ? ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-b:v', HDK + 'k', '-maxrate', '9M', '-bufsize', '14M', '-g', '12', '-bf', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000']
       : ['-c:v', 'libx264', '-preset', 'slow', '-b:v', '1350k', '-maxrate', '2500k', '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k']),  // 720p : < 100 Mo pour GitHub
     '-shortest', '-movflags', '+faststart', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
   const total = Math.round((CLIP.length === 2 ? CLIP[1] : info.dur) * fps);
