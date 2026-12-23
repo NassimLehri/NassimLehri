@@ -1,8 +1,9 @@
 # Épisode 1 : publication YouTube
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-01-long.mp4` (ou la version 1080p si tu l'as)
+- Vidéo : `scrum-fighters-episode-01-long-1080p.mp4`
 - Miniature : `miniature-episode-01.jpg` (1280x720, < 2 Mo)
+- Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `textes-shorts.md`)
 
 ## Titre (à copier)
 
