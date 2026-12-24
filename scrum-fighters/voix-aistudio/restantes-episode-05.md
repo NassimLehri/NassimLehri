@@ -1,4 +1,4 @@
-# Épisode 5 : répliques restantes pour AI Studio (79 sur 94)
+# Épisode 5 : répliques restantes pour AI Studio (72 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -150,17 +150,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E05-070**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, glacé: "Comme s’il savait."`
 
-## DR MOREL — voix : Sulafat (3 répliques)
-
-**E05-020**  
-À coller : `Say in French from France, acting as: médecin de 50 ans, voix calme, attentive et bienveillante: "Votre corps a tiré le frein à main. Il faut l’écouter."`
-
-**E05-022**  
-À coller : `Say in French from France, acting as: médecin de 50 ans, voix calme, attentive et bienveillante: "S’arrêter, ce n’est pas perdre."`
-
-**E05-023**  
-À coller : `Say in French from France, acting as: médecin de 50 ans, voix calme, attentive et bienveillante, lentement: "C’est refuser de se faire détruire."`
-
 ## NARRATEUR — voix : Charon (2 répliques)
 
 **E05-052**  
@@ -189,19 +178,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E05-074**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, en chuchotant, souvenir, voix lointaine: " Tu coupes au moment où il se lève. Le reste, tu effaces. "`
 
-## REN — voix : Orus (26 répliques)
-
-**E05-021**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, paniqué: "Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui."`
-
-**E05-024**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Refuser de se faire détruire…"`
-
-**E05-025**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Depuis combien de temps je n’ai pas regardé le ciel ?"`
-
-**E05-027**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Si c’est quelqu’un du bureau… je n’ouvre pas."`
+## REN — voix : Orus (22 répliques)
 
 **E05-029**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Yuki…"`
