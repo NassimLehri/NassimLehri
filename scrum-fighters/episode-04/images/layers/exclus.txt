@@ -1,0 +1,10 @@
+# détourages ratés ou découpés (tête flottante, foules, main seule, éclats) : pas de calques
+10
+14
+16
+21
+25
+26
+27
+32
+37

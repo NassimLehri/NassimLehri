@@ -22,6 +22,12 @@ SH_EP = {'02': {
  '02': ('06_Open_space_Gerard_exige_le.png', 760, 1.25, ['HUMILIÉ', 'DEVANT', "TOUT L'ÉTAGE"]),
  '03': ('19_Gerard_propose_a_Marco_le.png', 672, 1.3, ['UNE PROMOTION', 'POUR', 'TRAHIR']),
  '04': ('30_Jo_apparait_sous_un_auvent.png', 560, 1.35, ['LE FANTÔME', 'DU', 'SOUS-SOL']),
+},
+ '04': {
+ '01': ('07_Gerard_place_Kevin_camera.png', 520, 1.3, ['LA CAMÉRA', 'EST', 'PRÊTE']),
+ '02': ('22_Gerard_chuchote_Ren.png', 640, 1.35, ['PERSONNE', 'NE VOUS', 'CROIT']),
+ '03': ('26_Ren_frappe_pupitre.png', 720, 1.3, ['IL', 'CRAQUE', 'EN PUBLIC']),
+ '04': ('32_Gerard_Kevin_montage.png', 640, 1.3, ['COUPEZ ICI.', 'ET', 'ICI.']),
 }}
 if EP in SH_EP: SH = SH_EP[EP]
 def txt(im, xy, t, size, fill, stroke):

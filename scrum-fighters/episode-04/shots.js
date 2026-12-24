@@ -3,6 +3,7 @@
 // Jauge de résistance de Ren : 42 % → 38 % → 31 % → 24 % → 15 % → 0 % (elle explose).
 window.EP_TITLE = 'Le craquage';
 const G = { x: 380, y: 640 };
+window.HOLD = { calme: 3.6, dialogue: 1.4 };  // allonge les plans d'ambiance (cible : plus de 8 min)
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE : TROIS NUITS ----------------
   { img: '01', desc: 'Appartement de Ren, nuit, écran bleu et post-its froissés', cam: 'push', mood: 'night', min: 7, fx: {

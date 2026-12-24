@@ -1,0 +1,63 @@
+# Épisode 4 : publication YouTube (mardi 12 janvier, 17 h)
+
+Fichiers :
+- Vidéo : `scrum-fighters-episode-04-1080p.mp4` (10 min 31, voix Gemini, motion design)
+- Miniature : `miniature-episode-04.jpg` (1280x720)
+- Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-04-textes-shorts.md`)
+
+## Titre (à copier)
+
+SCRUM FIGHTERS – Épisode 4 : Le craquage | Anime sur l'agilité en entreprise
+
+## Description (à copier en entier)
+
+Trois nuits sans dormir. Un PI Planning devant 120 personnes. Une caméra placée « pour la vidéo de com ». Et un manager qui chuchote exactement ce qu'il faut pour faire exploser Ren… au bon moment.
+
+Ce que tout le monde a vu : un Scrum Master qui hurle. Ce que personne n'a entendu : ce qui l'a provoqué.
+
+SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des années 90, sur le monde du travail, l'agilité et les jeux de pouvoir en entreprise.
+
+▶️ Épisode 1 « Deux visions » : [colle ici le lien de l'épisode 1]
+▶️ Épisode 2 « Le poison des rumeurs » : [colle ici le lien de l'épisode 2]
+▶️ Épisode 3 « L'usure » : [colle ici le lien de l'épisode 3]
+
+⏱️ Chapitres
+0:00 Trois nuits blanches
+1:26 Jour J
+1:50 La caméra de Kevin
+2:12 L'ascenseur
+2:48 Le PI Planning
+3:35 La question de Ren
+4:41 Sur l'estrade
+5:40 « Regardez-les »
+6:24 Le craquage
+7:43 Le montage
+8:10 La vidéo tourne
+8:34 Chez Hélène
+8:56 Le carton
+9:07 Seul
+9:48 Un message de Jo
+10:15 Prochain épisode
+
+🔔 Abonne-toi pour ne pas rater l'épisode 5 : « Au fond du trou ».
+💬 Tu as déjà vu quelqu'un se faire pousser à bout en réunion, puis passer pour « le problème » ? Raconte en commentaire (sans donner de noms 😉).
+
+Histoire, personnages et entreprise fictifs. Toute ressemblance avec ton open space serait purement fortuite.
+Images générées avec l'aide de l'IA, voix de synthèse.
+Si tu te reconnais dans l'épuisement de Ren, parles-en à quelqu'un : médecin du travail, médecin traitant, ou un proche.
+
+#ScrumFighters #Scrum #Agile #SAFe #ScrumMaster #anime #burnout
+
+## Tags (champ « Tags », séparés par des virgules)
+
+scrum fighters, scrum, agile, agilité, scrum master, safe, pi planning, burnout, épuisement professionnel, harcèlement moral, manager toxique, manipulation, provocation, vidéo virale, anime, anime français, série animée, monde du travail, entreprise
+
+## Réglages dans YouTube Studio
+
+- Miniature : « Importer une miniature » → `miniature-episode-04.jpg`
+- Playlist : « Scrum Fighters – Saison 1 »
+- Public : « Non, cette vidéo n'est pas conçue pour les enfants »
+- Contenu modifié ou synthétique : « Oui »
+- Catégorie : Divertissement (ou Film et animation)
+- Langue de la vidéo : Français
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 3 » (ou la playlist)

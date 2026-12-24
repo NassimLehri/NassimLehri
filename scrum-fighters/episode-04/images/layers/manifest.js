@@ -1,0 +1,1 @@
+window.LAYERS = {"02": true, "03": true, "04": true, "06": true, "07": true, "09": true, "15": true, "18": true, "19": true, "20": true, "22": true, "24": true, "28": true, "30": true, "33": true, "35": true, "36": true, "40": true, "41": true};
