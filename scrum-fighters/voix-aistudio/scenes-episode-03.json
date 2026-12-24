@@ -1,120 +1,12 @@
 [
  {
   "ids": [
-   "E03-047",
-   "E03-048"
-  ],
-  "texts": [
-   "Une story sur sept. Les tests n’ont jamais été faits.",
-   "Marco, qu’est-ce qui s’est passé ?"
-  ]
- },
- {
-  "ids": [
-   "E03-048",
-   "E03-049"
-  ],
-  "texts": [
-   "Marco, qu’est-ce qui s’est passé ?",
-   "Manque de temps."
-  ]
- },
- {
-  "ids": [
-   "E03-051",
-   "E03-052",
-   "E03-053",
-   "E03-054",
-   "E03-055"
-  ],
-  "texts": [
-   "Une story sur sept, Ren.",
-   "Et on me rapporte certaines choses. Des réunions manquées. Des demandes inventées. Une équipe qui s’inquiète.",
-   "Ces choses… elles viennent de qui ?",
-   "Peu importe d’où elles viennent.",
-   "Je vous ai donné trois mois. Il en reste deux. Les résultats parleront."
-  ]
- },
- {
-  "ids": [
-   "E03-055",
-   "E03-056"
-  ],
-  "texts": [
-   "Je vous ai donné trois mois. Il en reste deux. Les résultats parleront.",
-   "Tiens. Tu as dormi combien d’heures, cette nuit ?"
-  ]
- },
- {
-  "ids": [
-   "E03-056",
-   "E03-057",
-   "E03-058",
-   "E03-059",
-   "E03-060",
-   "E03-062",
-   "E03-063"
-  ],
-  "texts": [
-   "Tiens. Tu as dormi combien d’heures, cette nuit ?",
-   "Assez.",
-   "Ren. Combien ?",
-   "Ça va, Yuki. Vraiment. Je gère.",
-   "Tu mens tellement mal, Ren.",
-   "Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »",
-   "Je les ai laissés tomber. Tous."
-  ]
- },
- {
-  "ids": [
-   "E03-064",
-   "E03-065",
-   "E03-066",
-   "E03-067",
-   "E03-068",
-   "E03-069",
-   "E03-070",
-   "E03-071"
-  ],
-  "texts": [
-   "Il pleut, Scrum Master. Même les héros rentrent quand il pleut.",
-   "Qui… qui êtes-vous ?",
-   "Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.",
-   "Ton message de 23h47 ? Effacé de ta boîte.",
-   "Pas de mes serveurs.",
-   "Alors je ne suis pas fou.",
-   "Non. Tu es fatigué. Ce n’est pas pareil.",
-   "Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder."
-  ]
- },
- {
-  "ids": [
-   "E03-073",
-   "E03-074",
-   "E03-075"
-  ],
-  "texts": [
-   "Il a dit que j’étais « trop proche du Scrum Master ».",
-   "Yuki ! Attends !",
-   "Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça."
-  ]
- },
- {
-  "ids": [
    "E03-076",
    "E03-077"
   ],
   "texts": [
    "Isoler, ce sera pour la semaine prochaine.",
    "Mais on peut prendre un peu d’avance."
-  ]
- },
- {
-  "ids": [
-   "E03-078"
-  ],
-  "texts": [
-   "La moitié. Il m’en reste la moitié."
   ]
  }
 ]
