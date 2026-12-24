@@ -1,0 +1,268 @@
+[
+ {
+  "ids": [
+   "E05-020",
+   "E05-021",
+   "E05-022",
+   "E05-023",
+   "E05-024",
+   "E05-025",
+   "E05-027"
+  ],
+  "texts": [
+   "Votre corps a tiré le frein à main. Il faut l’écouter.",
+   "Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.",
+   "S’arrêter, ce n’est pas perdre.",
+   "C’est refuser de se faire détruire.",
+   "Refuser de se faire détruire…",
+   "Depuis combien de temps je n’ai pas regardé le ciel ?",
+   "Si c’est quelqu’un du bureau… je n’ouvre pas."
+  ]
+ },
+ {
+  "ids": [
+   "E05-028",
+   "E05-029",
+   "E05-030",
+   "E05-031",
+   "E05-032",
+   "E05-033",
+   "E05-034",
+   "E05-035"
+  ],
+  "texts": [
+   "Je… j’ai fait trop de riz. Beaucoup trop. Par accident.",
+   "Yuki…",
+   "Comment ça se passe… là-bas ?",
+   "Gérard a démonté le tableau le lendemain. Il a mis Marco « RTE ».",
+   "Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.",
+   "Il m’a écartée parce que je suis restée de ton côté.",
+   "Mais je ne regrette pas. Pas une seconde.",
+   "Elle a payé pour moi. Et elle est quand même venue."
+  ]
+ },
+ {
+  "ids": [
+   "E05-036",
+   "E05-037",
+   "E05-038"
+  ],
+  "texts": [
+   "Tu n’as pas à revenir.",
+   "Mais tu n’as pas à rester seul non plus.",
+   "Merci… pour le riz."
+  ]
+ },
+ {
+  "ids": [
+   "E05-038",
+   "E05-040",
+   "E05-041",
+   "E05-042",
+   "E05-043",
+   "E05-044",
+   "E05-045",
+   "E05-046"
+  ],
+  "texts": [
+   "Merci… pour le riz.",
+   "Tu ne dors pas non plus. Ça tombe bien. On marche ?",
+   "Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?",
+   "Combien ?",
+   "Sept.",
+   "Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.",
+   "Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.",
+   "Tout ce que Gérard croit avoir effacé."
+  ]
+ },
+ {
+  "ids": [
+   "E05-046",
+   "E05-047",
+   "E05-048",
+   "E05-049",
+   "E05-050",
+   "E05-051"
+  ],
+  "texts": [
+   "Tout ce que Gérard croit avoir effacé.",
+   "Avec ça, je le détruis. Demain matin.",
+   "Et après ? Je deviens quoi ?",
+   "Pas maintenant.",
+   "Bonne réponse.",
+   "C’est la première fois que je t’entends dire non."
+  ]
+ },
+ {
+  "ids": [
+   "E05-052"
+  ],
+  "texts": [
+   "Pendant ce temps, à la Tour Monolithe…"
+  ]
+ },
+ {
+  "ids": [
+   "E05-055",
+   "E05-056",
+   "E05-057",
+   "E05-058",
+   "E05-059"
+  ],
+  "texts": [
+   "Félicitations, Marco. Release Train Engineer. Vous le méritez.",
+   "Les dates sont fixées. Votre rôle, c’est de faire rouler le train.",
+   "Pas de choisir la destination.",
+   "Un titre ronflant. Un badge neuf.",
+   "Et pas une seule question sur ce que je pense."
+  ]
+ },
+ {
+  "ids": [
+   "E05-060",
+   "E05-061",
+   "E05-062",
+   "E05-063",
+   "E05-064"
+  ],
+  "texts": [
+   "Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.",
+   "Mais le client pilote a demandé—",
+   "Le client demande. Moi, je décide.",
+   "Ren ne m’a jamais dit quoi prioriser.",
+   "Il me demandait toujours… ce que, moi, j’en pensais."
+  ]
+ },
+ {
+  "ids": [
+   "E05-066",
+   "E05-067",
+   "E05-068",
+   "E05-069",
+   "E05-070",
+   "E05-071"
+  ],
+  "texts": [
+   "La vidéo du Codir. Celle où Ren explose. Regarde bien.",
+   "Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.",
+   "Il manque le début.",
+   "Et ce planning… sans Ren dedans… il est daté de trois semaines avant.",
+   "Comme s’il savait.",
+   "Et si… c’était Ren qui avait raison ?"
+  ]
+ },
+ {
+  "ids": [
+   "E05-072",
+   "E05-073",
+   "E05-075",
+   "E05-076"
+  ],
+  "texts": [
+   "Il manque le début…",
+   "Évidemment qu’il manque le début. C’est moi qui l’ai coupé.",
+   "Supprime. Et oublie.",
+   "…Je n’y arrive pas."
+  ]
+ },
+ {
+  "ids": [
+   "E05-074",
+   "E05-078"
+  ],
+  "texts": [
+   "« Tu coupes au moment où il se lève. Le reste, tu effaces. »",
+   "Ren. Tu as une tête de chat tombé dans une rivière."
+  ]
+ },
+ {
+  "ids": [
+   "E05-078",
+   "E05-079",
+   "E05-080",
+   "E05-081",
+   "E05-082",
+   "E05-083",
+   "E05-084",
+   "E05-085",
+   "E05-086",
+   "E05-087"
+  ],
+  "texts": [
+   "Ren. Tu as une tête de chat tombé dans une rivière.",
+   "Maître Okabe… J’ai perdu. Tout. Il a gagné.",
+   "Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?",
+   "Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.",
+   "Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !",
+   "Ce jour-là, tu as gagné l’argument.",
+   "Et tu as perdu l’homme en face de toi. Puis toute l’équipe.",
+   "Regarde l’eau.",
+   "Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.",
+   "Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé."
+  ]
+ },
+ {
+  "ids": [
+   "E05-088",
+   "E05-089",
+   "E05-090",
+   "E05-091",
+   "E05-092",
+   "E05-093"
+  ],
+  "texts": [
+   "Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.",
+   "La colère te rend prévisible. Le calme te rend imprenable.",
+   "Sois l’eau, Ren.",
+   "Être l’eau…",
+   "Deux cents mètres. Pathétique.",
+   "…Non. Deux cents mètres de plus qu’hier."
+  ]
+ },
+ {
+  "ids": [
+   "E05-094",
+   "E05-095",
+   "E05-096"
+  ],
+  "texts": [
+   "Le mardi, une psychologue. Le jeudi aussi.",
+   "Je croyais que ma valeur, c’était ce que je livrais. Que si j’arrêtais, je n’étais plus rien.",
+   "Après dix-neuf heures, le monde peut attendre."
+  ]
+ },
+ {
+  "ids": [
+   "E05-099",
+   "E05-100",
+   "E05-103"
+  ],
+  "texts": [
+   "L’équipe d’abord. Mais moi aussi.",
+   "Avant, ce message m’aurait volé ma nuit.",
+   "Ce n’est qu’un message. Je répondrai lundi. À 9h30."
+  ]
+ },
+ {
+  "ids": [
+   "E05-107",
+   "E05-108",
+   "E05-109"
+  ],
+  "texts": [
+   "Bonjour, le monde. Ça faisait longtemps.",
+   "Je vais m’en servir.",
+   "Pas pour me venger. Pour qu’ils puissent voir."
+  ]
+ },
+ {
+  "ids": [
+   "E05-110",
+   "E05-111"
+  ],
+  "texts": [
+   "Un dimanche matin ? Qui…",
+   "Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début."
+  ]
+ }
+]
