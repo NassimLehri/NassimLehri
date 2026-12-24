@@ -1,7 +1,7 @@
 # Import AI Studio
 
-5 répliques importées sur 1 fichiers.
+2 répliques importées sur 1 fichiers.
 
 
 
-Répliques non fournies (gardent la voix gratuite) : 502
+Répliques non fournies (gardent la voix gratuite) : 505

@@ -742,12 +742,12 @@
     "intention": "",
     "text": "Isoler, ce sera pour la semaine prochaine.",
     "filename": "E03-076.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.24,
-    "durationMs": 4240,
-    "sizeBytes": 203598,
-    "fidelity": 0.86,
-    "heard": "Isolée.  Ce sera pour la semaine prochaine."
+    "model": "aistudio",
+    "durationSeconds": 3.0,
+    "durationMs": 3000,
+    "sizeBytes": 144078,
+    "fidelity": 1.0,
+    "heard": "isoler ce sera pour la semaine prochaine"
   },
   {
     "id": "E03-063",
@@ -772,12 +772,12 @@
     "intention": "",
     "text": "Mais on peut prendre un peu d’avance.",
     "filename": "E03-077.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.56,
-    "durationMs": 2560,
-    "sizeBytes": 122958,
-    "fidelity": 1.0,
-    "heard": "mais on peut prendre un peu d'avance."
+    "model": "aistudio",
+    "durationSeconds": 1.76,
+    "durationMs": 1760,
+    "sizeBytes": 84558,
+    "fidelity": 0.93,
+    "heard": "on peut prendre un peu d avance"
   },
   {
     "id": "E03-064",
