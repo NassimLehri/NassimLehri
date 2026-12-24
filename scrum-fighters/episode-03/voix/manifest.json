@@ -465,6 +465,19 @@
     "heard": "Relise train anginé Marco.  Un vrai titre.  Une vraie prime."
   },
   {
+    "id": "E03-053",
+    "order": 41,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "mâchoire serrée, il se retient",
+    "text": "Ces choses… elles viennent de qui ?",
+    "filename": "E03-053.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.851,
+    "durationMs": 2850,
+    "sizeBytes": 136890
+  },
+  {
     "id": "E03-042",
     "order": 42,
     "character": "GÉRARD",
@@ -598,21 +611,6 @@
     "sizeBytes": 320718,
     "fidelity": 1.0,
     "heard": "et on me rapporte certaines choses.  Des réunions manquées, des demandes inventées, une équipe qui s'inquiète."
-  },
-  {
-    "id": "E03-053",
-    "order": 41,
-    "character": "REN",
-    "voice": "REN.wav",
-    "intention": "mâchoire serrée, il se retient",
-    "text": "Ces choses… elles viennent de qui ?",
-    "filename": "E03-053.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.48,
-    "durationMs": 2480,
-    "sizeBytes": 119118,
-    "fidelity": 1.0,
-    "heard": "ces choses. Elles viennent de qui ?"
   },
   {
     "id": "E03-054",
