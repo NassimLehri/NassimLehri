@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (16 scènes, 75 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (15 scènes, 62 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,61 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 17, 18, 19, 20 — Multi-speaker
-
-*Yuki sur le seuil avec un bento / Ils mangent assis par terre, Yuki raconte / Même plan, resserré sur Yuki / Ren pleure en silence*
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Ren | Orus |
-
-**Bloc 1 — Yuki** (Leda) — Style : *gênée, timide*  
-`Je… j’ai fait trop de riz. Beaucoup trop. Par accident.`
-
-**Bloc 2 — Ren** (Orus) — Style : *naturel*  
-`Yuki…`
-
-**Bloc 3 — Ren** (Orus) — Style : *naturel*  
-`Comment ça se passe… là-bas ?`
-
-**Bloc 4 — Yuki** (Leda) — Style : *naturel*  
-`Gérard a démonté le tableau le lendemain. Il a mis Marco  RTE .`
-
-**Bloc 5 — Yuki** (Leda) — Style : *naturel*  
-`Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.`
-
-**Bloc 6 — Yuki** (Leda) — Style : *sans colère, juste triste*  
-`Il m’a écartée parce que je suis restée de ton côté.`
-
-**Bloc 7 — Yuki** (Leda) — Style : *naturel*  
-`Mais je ne regrette pas. Pas une seconde.`
-
-**Bloc 8 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Elle a payé pour moi. Et elle est quand même venue.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki sur le seuil avec un bento / Ils mangent assis par terre, Yuki raconte / Même plan, resserré sur Yuki / Ren pleure en silence. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Yuki) gênée, timide ; réplique 6 (Yuki) sans colère, juste triste ; réplique 8 (Ren) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Je… j’ai fait trop de riz. Beaucoup trop. Par accident.
-Ren: Yuki…
-Ren: Comment ça se passe… là-bas ?
-Yuki: Gérard a démonté le tableau le lendemain. Il a mis Marco  RTE .
-Yuki: Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.
-Yuki: Il m’a écartée parce que je suis restée de ton côté.
-Yuki: Mais je ne regrette pas. Pas une seconde.
-Ren: Elle a payé pour moi. Et elle est quand même venue.
-```
-</details>
-
-Répliques : E05-028, E05-029, E05-030, E05-031, E05-032, E05-033, E05-034, E05-035
-
-## Scène 2 — plans 21 — Multi-speaker
+## Scène 1 — plans 21 — Multi-speaker
 
 *Yuki lui tend un mouchoir, assise à côté*
 
@@ -87,7 +33,7 @@ Répliques : E05-028, E05-029, E05-030, E05-031, E05-032, E05-033, E05-034, E05-
 **Bloc 2 — Yuki** (Leda) — Style : *naturel*  
 `Mais tu n’as pas à rester seul non plus.`
 
-**Bloc 3 — Ren** (Orus) — Style : *un premier sourire, mouillé*  
+**Bloc 3 — Ren** (Orus) ✓ — Style : *un premier sourire, mouillé*  
 `Merci… pour le riz.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -104,9 +50,9 @@ Ren: Merci… pour le riz.
 ```
 </details>
 
-Répliques : E05-036, E05-037, E05-038
+Répliques : E05-036, E05-037, E05-038 ✓
 
-## Scène 3 — plans 21, 22, 23, 24 — Multi-speaker
+## Scène 2 — plans 21, 22, 23, 24 — Multi-speaker
 
 *Yuki lui tend un mouchoir, assise à côté / Nuit : Jo adossé à un réverbère devant l’immeuble / Ren et Jo marchent dans la rue déserte / La clé USB dans la paume de Jo*
 
@@ -115,7 +61,7 @@ Répliques : E05-036, E05-037, E05-038
 | Ren | Orus |
 | Jo | Umbriel |
 
-**Bloc 1 — Ren** (Orus) — Style : *un premier sourire, mouillé*  
+**Bloc 1 — Ren** (Orus) ✓ — Style : *un premier sourire, mouillé*  
 `Merci… pour le riz.`
 
 **Bloc 2 — Jo** (Umbriel) — Style : *détendu, sans pression*  
@@ -124,7 +70,7 @@ Répliques : E05-036, E05-037, E05-038
 **Bloc 3 — Jo** (Umbriel) — Style : *naturel*  
 `Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?`
 
-**Bloc 4 — Ren** (Orus) — Style : *naturel*  
+**Bloc 4 — Ren** (Orus) ✓ — Style : *naturel*  
 `Combien ?`
 
 **Bloc 5 — Jo** (Umbriel) — Style : *un temps*  
@@ -158,9 +104,9 @@ Jo: Tout ce que Gérard croit avoir effacé.
 ```
 </details>
 
-Répliques : E05-038, E05-040, E05-041, E05-042, E05-043, E05-044, E05-045, E05-046
+Répliques : E05-038 ✓, E05-040, E05-041, E05-042 ✓, E05-043, E05-044, E05-045, E05-046
 
-## Scène 4 — plans 24, 25, 26 — Multi-speaker
+## Scène 3 — plans 24, 25, 26 — Multi-speaker
 
 *La clé USB dans la paume de Jo / Ren tend la main… et s’arrête / Jo sourit vraiment*
 
@@ -172,41 +118,33 @@ Répliques : E05-038, E05-040, E05-041, E05-042, E05-043, E05-044, E05-045, E05-
 **Bloc 1 — Jo** (Umbriel) — Style : *calme*  
 `Tout ce que Gérard croit avoir effacé.`
 
-**Bloc 2 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Avec ça, je le détruis. Demain matin.`
-
-**Bloc 3 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Et après ? Je deviens quoi ?`
-
-**Bloc 4 — Ren** (Orus) — Style : *calme, sûr de lui*  
+**Bloc 2 — Ren** (Orus) — Style : *calme, sûr de lui*  
 `Pas maintenant.`
 
-**Bloc 5 — Jo** (Umbriel) — Style : *naturel*  
+**Bloc 3 — Jo** (Umbriel) — Style : *naturel*  
 `Bonne réponse.`
 
-**Bloc 6 — Jo** (Umbriel) — Style : *un vrai sourire*  
+**Bloc 4 — Jo** (Umbriel) — Style : *un vrai sourire*  
 `C’est la première fois que je t’entends dire non.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La clé USB dans la paume de Jo / Ren tend la main… et s’arrête / Jo sourit vraiment. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) calme ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 3 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 4 (Ren) calme, sûr de lui ; réplique 6 (Jo) un vrai sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La clé USB dans la paume de Jo / Ren tend la main… et s’arrête / Jo sourit vraiment. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) calme ; réplique 2 (Ren) calme, sûr de lui ; réplique 4 (Jo) un vrai sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Jo: Tout ce que Gérard croit avoir effacé.
-Ren: Avec ça, je le détruis. Demain matin.
-Ren: Et après ? Je deviens quoi ?
 Ren: Pas maintenant.
 Jo: Bonne réponse.
 Jo: C’est la première fois que je t’entends dire non.
 ```
 </details>
 
-Répliques : E05-046, E05-047, E05-048, E05-049, E05-050, E05-051
+Répliques : E05-046, E05-049, E05-050, E05-051
 
-## Scène 5 — plans 27 — Single-speaker
+## Scène 4 — plans 27 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -229,7 +167,7 @@ Narrateur: Pendant ce temps, à la Tour Monolithe…
 
 Répliques : E05-052
 
-## Scène 6 — plans 29, 30 — Multi-speaker
+## Scène 5 — plans 29, 30 — Multi-speaker
 
 *Gérard tend une feuille de dates à Marco, badge neuf / Marco serre son badge, mal à l’aise*
 
@@ -271,7 +209,7 @@ Marco: Et pas une seule question sur ce que je pense.
 
 Répliques : E05-055, E05-056, E05-057, E05-058, E05-059
 
-## Scène 7 — plans 31, 32 — Multi-speaker
+## Scène 6 — plans 31, 32 — Multi-speaker
 
 *Gérard dicte ses priorités à Sofia par-dessus son épaule / Même plan, resserré sur Sofia*
 
@@ -313,7 +251,7 @@ Sofia: Il me demandait toujours… ce que, moi, j’en pensais.
 
 Répliques : E05-060, E05-061, E05-062, E05-063, E05-064
 
-## Scène 8 — plans 33, 34, 35 — Multi-speaker
+## Scène 7 — plans 33, 34, 35 — Multi-speaker
 
 *Cafétéria le soir : Sofia montre la vidéo à Marco / Même plan, resserré sur la feuille de dates / Gros plan Marco : « Comme s’il savait »*
 
@@ -359,7 +297,7 @@ Sofia: Et si… c’était Renne qui avait raison ?
 
 Répliques : E05-066, E05-067, E05-068, E05-069, E05-070, E05-071
 
-## Scène 9 — plans 36, 37 — Single-speaker
+## Scène 8 — plans 36, 37 — Single-speaker
 
 *Kevin derrière la vitre, il a tout entendu / Kevin dans l’ascenseur, pouce au-dessus de « Supprimer »*
 
@@ -396,7 +334,7 @@ Kevin: …Je n’y arrive pas.
 
 Répliques : E05-072, E05-073, E05-075, E05-076
 
-## Scène 10 — plans 37, 38 — Multi-speaker
+## Scène 9 — plans 37, 38 — Multi-speaker
 
 *Kevin dans l’ascenseur, pouce au-dessus de « Supprimer » / Appartement, rideaux à moitié ouverts, appel vidéo*
 
@@ -426,7 +364,7 @@ Okabe: Renne. Tu as une tête de chat tombé dans une rivière.
 
 Répliques : E05-074, E05-078
 
-## Scène 11 — plans 38, 39, 40, 41, 42 — Multi-speaker
+## Scène 10 — plans 38, 39, 40, 41, 42 — Multi-speaker
 
 *Appartement, rideaux à moitié ouverts, appel vidéo / Okabe à l’écran, dans son jardin, tasse de thé / Flashback N&B : jeune Ren frappe la table / Flashback N&B : Okabe ramasse les post-its / Flashback N&B : Okabe verse de l’eau dans une tasse*
 
@@ -488,7 +426,7 @@ Okabe: Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le roche
 
 Répliques : E05-078, E05-079, E05-080, E05-081, E05-082, E05-083, E05-084, E05-085, E05-086, E05-087
 
-## Scène 12 — plans 43, 44, 45 — Multi-speaker
+## Scène 11 — plans 43, 44, 45 — Multi-speaker
 
 *Retour au présent : Okabe sourit / Très gros plan : reflet bleu dans l’œil de Ren / Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé*
 
@@ -534,7 +472,7 @@ Ren: …Non. Deux cents mètres de plus qu’hier.
 
 Répliques : E05-088, E05-089, E05-090, E05-091, E05-092, E05-093
 
-## Scène 13 — plans 46, 47 — Multi-speaker
+## Scène 12 — plans 46, 47 — Multi-speaker
 
 *Psychologue : les mains de Ren se détendent / Téléphone posé écran contre la table, 19h*
 
@@ -568,7 +506,7 @@ Ren: Après dix-neuf heures, le monde peut attendre.
 
 Répliques : E05-094, E05-095, E05-096
 
-## Scène 14 — plans 49, 50, 51 — Single-speaker
+## Scène 13 — plans 49, 50, 51 — Single-speaker
 
 *Le carnet : Ren écrit ses limites / Dimanche 22h14 : le téléphone vibre, Ren respire / Même plan, resserré : Ren inspire, expire*
 
@@ -601,7 +539,7 @@ Ren: Ce n’est qu’un message. Je répondrai lundi. À 9h30.
 
 Répliques : E05-099, E05-100, E05-103
 
-## Scène 15 — plans 53, 54 — Single-speaker
+## Scène 14 — plans 53, 54 — Single-speaker
 
 *Ren ouvre grand les rideaux, la lumière inonde la pièce / La clé USB sur le rebord de la fenêtre, dans la lumière*
 
@@ -634,7 +572,7 @@ Ren: Pas pour me venger. Pour qu’ils puissent voir.
 
 Répliques : E05-107, E05-108, E05-109
 
-## Scène 16 — plans 56, 57 — Multi-speaker
+## Scène 15 — plans 56, 57 — Multi-speaker
 
 *Ren se retourne vers la porte, surpris (sonnette)*
 

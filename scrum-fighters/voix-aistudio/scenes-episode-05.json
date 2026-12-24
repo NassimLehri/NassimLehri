@@ -1,28 +1,6 @@
 [
  {
   "ids": [
-   "E05-028",
-   "E05-029",
-   "E05-030",
-   "E05-031",
-   "E05-032",
-   "E05-033",
-   "E05-034",
-   "E05-035"
-  ],
-  "texts": [
-   "Je… j’ai fait trop de riz. Beaucoup trop. Par accident.",
-   "Yuki…",
-   "Comment ça se passe… là-bas ?",
-   "Gérard a démonté le tableau le lendemain. Il a mis Marco « RTE ».",
-   "Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.",
-   "Il m’a écartée parce que je suis restée de ton côté.",
-   "Mais je ne regrette pas. Pas une seconde.",
-   "Elle a payé pour moi. Et elle est quand même venue."
-  ]
- },
- {
-  "ids": [
    "E05-036",
    "E05-037",
    "E05-038"
@@ -58,16 +36,12 @@
  {
   "ids": [
    "E05-046",
-   "E05-047",
-   "E05-048",
    "E05-049",
    "E05-050",
    "E05-051"
   ],
   "texts": [
    "Tout ce que Gérard croit avoir effacé.",
-   "Avec ça, je le détruis. Demain matin.",
-   "Et après ? Je deviens quoi ?",
    "Pas maintenant.",
    "Bonne réponse.",
    "C’est la première fois que je t’entends dire non."
