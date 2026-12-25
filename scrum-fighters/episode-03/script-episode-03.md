@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 3 : « L’usure »
 
-Durée : 8:22 — 45 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:24 — 45 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (13.6 s) — illustration 01 — Gérard coche « Phase 1 : Épuiser » au feutre rouge
@@ -108,110 +108,110 @@ Durée : 8:22 — 45 plans. Généré automatiquement depuis `shots.js`.
 - **NARRATEUR** (récitatif) : Et un matin, un inconnu dans le miroir.  `E03-038`
 - **REN** (pensée) : Tiens bon. Encore un sprint. Après, ils verront les résultats.  `E03-039`
 
-### Plan 23 — 4:08 (21.6 s) — illustration 19 — Gérard propose à Marco le poste de RTE
+### Plan 23 — 4:08 (22.8 s) — illustration 19 — Gérard propose à Marco le poste de RTE
 
 - **NARRATEUR** (récitatif) : Pendant ce temps, dans un couloir.  `E03-040`
 - **GÉRARD** (dialogue, chaleureux, la main sur son épaule) : Release Train Engineer, Marco. Un vrai titre. Une vraie prime.  `E03-041`
 - **GÉRARD** (dialogue) : En échange… pas de zèle sur les tests du pilote. Rien d’illégal. Juste… pas de zèle.  `E03-042`
 
-### Plan 24 — 4:30 (14.0 s) — illustration 20 — Marco seul, l’enveloppe à la main, conflit intérieur
+### Plan 24 — 4:31 (14.0 s) — illustration 20 — Marco seul, l’enveloppe à la main, conflit intérieur
 
 - **MARCO** (pensée) : Des années que je teste des logiciels que personne ne regarde.  `E03-043`
 - **MARCO** (pensée) : Pour une fois, quelqu’un me remarque. Pourquoi ça a ce goût-là ?  `E03-044`
 
-### Plan 25 — 4:44 (10.0 s) — illustration 21 — Marco repousse discrètement les tests du pilote
+### Plan 25 — 4:45 (10.0 s) — illustration 21 — Marco repousse discrètement les tests du pilote
 
 - **MARCO** (pensée) : Juste celui-là. Et celui-là. Ça ne change rien.  `E03-045`
 
-### Plan 26 — 4:54 (12.7 s) — illustration 22 — Sprint Review : une seule story livrée, l’équipe abattue
+### Plan 26 — 4:55 (12.7 s) — illustration 22 — Sprint Review : une seule story livrée, l’équipe abattue
 
 - **NARRATEUR** (récitatif) : Sprint Review.  `E03-046`
 - **SOFIA** (dialogue, amère) : Une story sur sept. Les tests n’ont jamais été faits.  `E03-047`
 - **REN** (dialogue) : Marco, qu’est-ce qui s’est passé ?  `E03-048`
 - **MARCO** (dialogue, sans le regarder) : Manque de temps.  `E03-049`
 
-### Plan 27 — 5:07 (9.1 s) — illustration 23 — Courbe de burndown à l’écran
+### Plan 27 — 5:08 (9.1 s) — illustration 23 — Courbe de burndown à l’écran
 
 
-### Plan 28 — 5:16 (15.3 s) — illustration 24 — Hélène convoque Ren dans son bureau
+### Plan 28 — 5:17 (15.3 s) — illustration 24 — Hélène convoque Ren dans son bureau
 
 - **NARRATEUR** (récitatif) : Bureau de la Présidente. 18h.  `E03-050`
 - **HÉLÈNE** (dialogue) : Une story sur sept, Ren.  `E03-051`
 - **HÉLÈNE** (dialogue) : Et on me rapporte certaines choses. Des réunions manquées. Des demandes inventées. Une équipe qui s’inquiète.  `E03-052`
 
-### Plan 29 — 5:31 (5.9 s) — illustration 26 — Gros plan Ren : « Ces choses viennent de qui ? »
+### Plan 29 — 5:32 (5.9 s) — illustration 26 — Gros plan Ren : « Ces choses viennent de qui ? »
 
 - **REN** (dialogue, mâchoire serrée, il se retient) : Ces choses… elles viennent de qui ?  `E03-053`
 
-### Plan 30 — 5:37 (8.9 s) — illustration 25 — Gros plan Hélène : « Les résultats parleront »
+### Plan 30 — 5:38 (9.9 s) — illustration 25 — Gros plan Hélène : « Les résultats parleront »
 
 - **HÉLÈNE** (dialogue, froide) : Peu importe d’où elles viennent.  `E03-054`
 - **HÉLÈNE** (dialogue) : Je vous ai donné trois mois. Il en reste deux. Les résultats parleront.  `E03-055`
 
-### Plan 31 — 5:46 (8.8 s) — illustration 27 — Yuki : « Tu as dormi combien d’heures ? »
+### Plan 31 — 5:48 (8.8 s) — illustration 27 — Yuki : « Tu as dormi combien d’heures ? »
 
 - **YUKI** (dialogue, inquiète, douce) : Tiens. Tu as dormi combien d’heures, cette nuit ?  `E03-056`
 - **REN** (dialogue) : Assez.  `E03-057`
 - **YUKI** (dialogue) : Ren. Combien ?  `E03-058`
 
-### Plan 32 — 5:55 (8.3 s) — illustration 28 — Ren, sourire forcé, regard vide
+### Plan 32 — 5:57 (8.3 s) — illustration 28 — Ren, sourire forcé, regard vide
 
 - **REN** (dialogue, sourire forcé) : Ça va, Yuki. Vraiment. Je gère.  `E03-059`
 - **YUKI** (pensée) : Tu mens tellement mal, Ren.  `E03-060`
 
-### Plan 33 — 6:03 (16.0 s) — illustration 29 — Toit, nuit, pluie : Ren à genoux, post-its trempés
+### Plan 33 — 6:05 (16.0 s) — illustration 29 — Toit, nuit, pluie : Ren à genoux, post-its trempés
 
 - **NARRATEUR** (récitatif) : Vendredi soir. Le toit de la Tour Monolithe.  `E03-061`
 - **REN** (pensée) : Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »  `E03-062`
 - **REN** (pensée) : Je les ai laissés tomber. Tous.  `E03-063`
 
-### Plan 34 — 6:19 (9.7 s) — illustration 29 — Même plan, resserré : une voix derrière Ren
+### Plan 34 — 6:21 (9.7 s) — illustration 29 — Même plan, resserré : une voix derrière Ren
 
 - **JO** (voix off, calme, amusé) : Il pleut, Scrum Master. Même les héros rentrent quand il pleut.  `E03-064`
 - **REN** (dialogue) : Qui… qui êtes-vous ?  `E03-065`
 
-### Plan 35 — 6:29 (14.8 s) — illustration 30 — Jo apparaît sous un auvent, cigarette électronique à la main
+### Plan 35 — 6:31 (14.8 s) — illustration 30 — Jo apparaît sous un auvent, cigarette électronique à la main
 
 - **JO** (dialogue, calme) : Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.  `E03-066`
 - **JO** (dialogue) : Ton message de 23h47 ? Effacé de ta boîte.  `E03-067`
 - **JO** (dialogue) : Pas de mes serveurs.  `E03-068`
 
-### Plan 36 — 6:43 (8.0 s) — illustration 29 — Retour au toit
+### Plan 36 — 6:46 (8.0 s) — illustration 29 — Retour au toit
 
 - **REN** (dialogue, souffle coupé) : Alors je ne suis pas fou.  `E03-069`
 - **JO** (voix off) : Non. Tu es fatigué. Ce n’est pas pareil.  `E03-070`
 
-### Plan 37 — 6:51 (8.4 s) — illustration 31 — Gros plan sur Jo sous la pluie
+### Plan 37 — 6:54 (8.4 s) — illustration 31 — Gros plan sur Jo sous la pluie
 
 - **JO** (dialogue) : Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.  `E03-071`
 
-### Plan 38 — 7:00 (10.6 s) — illustration R04 — Lundi : l’open space, une note de service
+### Plan 38 — 7:02 (10.6 s) — illustration R04 — Lundi : l’open space, une note de service
 
 - **NARRATEUR** (récitatif) : Lundi matin.  `E03-072`
 
-### Plan 39 — 7:10 (8.4 s) — illustration 32 — Yuki vide son bureau dans un carton, en larmes
+### Plan 39 — 7:13 (8.4 s) — illustration 32 — Yuki vide son bureau dans un carton, en larmes
 
 - **YUKI** (chuchotement, la voix qui tremble) : Il a dit que j’étais « trop proche du Scrum Master ».  `E03-073`
 
-### Plan 40 — 7:19 (8.7 s) — illustration 33 — Ren arrive trop tard, Yuki s’éloigne dans le couloir
+### Plan 40 — 7:21 (8.7 s) — illustration 33 — Ren arrive trop tard, Yuki s’éloigne dans le couloir
 
 - **REN** (dialogue, trop tard) : Yuki ! Attends !  `E03-074`
 - **YUKI** (dialogue) : Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.  `E03-075`
 
-### Plan 41 — 7:28 (8.8 s) — illustration 34 — Gérard observe la scène derrière ses stores
+### Plan 41 — 7:30 (8.8 s) — illustration 34 — Gérard observe la scène derrière ses stores
 
 - **GÉRARD** (pensée) : Isoler, ce sera pour la semaine prochaine.  `E03-076`
 - **GÉRARD** (pensée) : Mais on peut prendre un peu d’avance.  `E03-077`
 
-### Plan 42 — 7:36 (9.6 s) — fond noir
+### Plan 42 — 7:39 (9.6 s) — fond noir
 
 
-### Plan 43 — 7:46 (10.6 s) — écran VS (35 / 36)
+### Plan 43 — 7:48 (10.6 s) — écran VS (35 / 36)
 
 
-### Plan 44 — 7:57 (9.6 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
+### Plan 44 — 7:59 (9.6 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
 
 - **REN** (pensée) : La moitié. Il m’en reste la moitié.  `E03-078`
 
-### Plan 45 — 8:06 (15.6 s) — illustration R01
+### Plan 45 — 8:08 (15.6 s) — illustration R01
 
