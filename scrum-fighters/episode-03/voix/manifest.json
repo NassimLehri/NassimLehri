@@ -390,6 +390,19 @@
     "heard": "Il était là.  23h47.  Je l'ai lu dix fois."
   },
   {
+    "id": "E03-042",
+    "order": 32,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "",
+    "text": "En échange… pas de zèle sur les tests du pilote. Rien d’illégal. Juste… pas de zèle.",
+    "filename": "E03-042.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 10.36,
+    "durationMs": 10360,
+    "sizeBytes": 497324
+  },
+  {
     "id": "E03-033",
     "order": 33,
     "character": "REN",
@@ -478,19 +491,17 @@
     "sizeBytes": 136890
   },
   {
-    "id": "E03-042",
+    "id": "E03-054",
     "order": 42,
-    "character": "GÉRARD",
-    "voice": "Algenib",
-    "intention": "",
-    "text": "En échange… pas de zèle sur les tests du pilote. Rien d’illégal. Juste… pas de zèle.",
-    "filename": "E03-042.wav",
-    "model": "a-refaire",
-    "durationSeconds": 9.04,
-    "durationMs": 9040,
-    "sizeBytes": 433998,
-    "fidelity": 1.0,
-    "heard": "En échange, pas de zèle sur les tests du pilote.  Rien d'illégal.  Juste pas de zèle."
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "intention": "froide",
+    "text": "Peu importe d’où elles viennent.",
+    "filename": "E03-054.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 2.64,
+    "durationMs": 2640,
+    "sizeBytes": 126764
   },
   {
     "id": "E03-043",
@@ -611,21 +622,6 @@
     "sizeBytes": 320718,
     "fidelity": 1.0,
     "heard": "et on me rapporte certaines choses.  Des réunions manquées, des demandes inventées, une équipe qui s'inquiète."
-  },
-  {
-    "id": "E03-054",
-    "order": 54,
-    "character": "HÉLÈNE",
-    "voice": "Kore",
-    "intention": "froide",
-    "text": "Peu importe d’où elles viennent.",
-    "filename": "E03-054.wav",
-    "model": "a-refaire",
-    "durationSeconds": 1.32,
-    "durationMs": 1320,
-    "sizeBytes": 63438,
-    "fidelity": 0.67,
-    "heard": "peu importe d'où elle vient."
   },
   {
     "id": "E03-055",
