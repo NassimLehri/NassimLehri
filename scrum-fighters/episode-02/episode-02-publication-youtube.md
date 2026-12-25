@@ -1,7 +1,7 @@
 # Épisode 2 : publication YouTube (mardi 29 décembre, 17 h)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-02-1080p.mp4` (8 min 13, voix Gemini, motion design)
+- Vidéo : `scrum-fighters-episode-02-1080p.mp4` (8 min 14, voix Gemini, motion design)
 - Miniature : `miniature-episode-02.jpg` (1280x720)
 - Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-02-textes-shorts.md`)
 
@@ -26,16 +26,16 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 1:09 Sprint 1
 2:08 Le serreur de mains
 2:35 La machine à café
-3:06 Le piège de Sofia
-3:44 Le message anonyme
-4:09 Le Daily glacial
-5:07 L'avertissement de Yuki
-5:25 La confrontation
+3:07 Le piège de Sofia
+3:45 Le message anonyme
+4:10 Le Daily glacial
+5:08 L'avertissement de Yuki
+5:26 La confrontation
 6:01 Gérard chez Hélène
 6:29 Salle des serveurs
-6:53 Seul le soir
-7:07 Opération Point de rupture
-7:58 Prochain épisode
+6:54 Seul le soir
+7:08 Opération Point de rupture
+7:59 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 3 : « L'usure ».
 💬 Une rumeur a déjà circulé sur toi au bureau ? Raconte en commentaire (sans donner de noms 😉).
