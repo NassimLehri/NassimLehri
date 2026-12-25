@@ -271,15 +271,13 @@
     "order": 20,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "",
+    "intention": "en chuchotant",
     "text": "Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein.",
     "filename": "E02-027.wav",
-    "model": "aistudio",
-    "durationSeconds": 4.13,
-    "durationMs": 4130,
-    "sizeBytes": 198318,
-    "fidelity": 0.97,
-    "heard": "equipe entiere a demissionne a cause de lui mais je n ai rien dit hein"
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.971,
+    "durationMs": 4970,
+    "sizeBytes": 238650
   },
   {
     "id": "E02-028",
