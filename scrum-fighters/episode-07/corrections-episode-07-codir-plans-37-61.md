@@ -1,4 +1,4 @@
-# Épisode 7 : corrections du Codir (plans 37 à 61)
+# Épisode 7 : corrections du Codir (plans 37 à 61) et du plan 21
 
 ## Le problème
 
@@ -18,6 +18,17 @@ On refait les autres plans du Codir dans cette même salle.
 | `episode-07/images/60_Helene_debout_froide_prononce_la.png` | **La salle** (murs en bois), Hélène et **Gérard** en entier |
 | `episode-05/images/29_Kevin_dans_l_ascenseur_pouce.png` | **Kevin** (plans 39, 42 et 49) |
 | `episode-01/images/00_REF_Helene_Vasseur.png` | Le visage d'Hélène (plan 45) |
+| `episode-07/images/10_Marco_ordinateur.png` | **Marco** : gilet noir, chemise bleu clair, courte barbe grise |
+| `episode-07/images/09_Jo_terminal.png` | **Jo** : sweat noir, badge, barbe de trois jours |
+| `episode-07/images/34_Ren_sourit.png` | **Ren** : veste bleu marine, chemise gris clair ouverte |
+
+## Tenues et barbes : identiques dans TOUTES les images de l'épisode
+
+| Personnage | Toujours | Erreurs vues dans les nouvelles images |
+|---|---|---|
+| **Marco** | Gilet sans manches **NOIR** sur chemise **bleu clair** aux manches retroussées, montre, **courte barbe grise bien taillée** (comme sur l'image 10) | Gilet **gris**, barbe plus longue ou plus fournie |
+| **Jo** | Sweat à capuche **noir** zippé, t-shirt gris foncé, badge au cou, **barbe de trois jours courte**, toujours la même (comme sur l'image 09) | Barbe tantôt absente, tantôt plus épaisse ; un « Jo » sans barbe ou avec un autre visage |
+| **Ren** | Veste de costume **bleu marine**, chemise **gris clair** ouverte au col, sans cravate, même en gros plan (comme sur l'image 34) | T-shirt blanc sous un blouson (nouvelle image où Yuki montre l'écran) ; cou nu sans chemise sur l'image 21 actuelle |
 
 ## Phrase à mettre au début de chaque conversation
 
@@ -33,11 +44,11 @@ Lieu, identique dans toutes les images : la salle du Codir des images jointes, a
 Personnages, à respecter exactement d'après les images jointes :
 - Hélène Vasseur : la PDG, une FEMME de 48 ans, carré auburn foncé, yeux verts perçants, blazer bleu marine sur chemisier bleu clair. Elle préside, en bout de table. Aucun homme à sa place.
 - Gérard Bastion : 55 ans, cheveux gris plaqués en arrière, lunettes rectangulaires fines en métal, rasé de près (ni barbe ni moustache), costume anthracite, cravate bordeaux.
-- Ren Takeda : 30 ans, cheveux noir-bleu en pointes, yeux bleus, visage reposé, veste de costume bleu marine, chemise gris clair ouverte au col, sans cravate.
+- Ren Takeda : 30 ans, cheveux noir-bleu en pointes, yeux bleus, visage reposé, TOUJOURS veste de costume bleu marine et chemise gris clair ouverte au col, sans cravate (jamais de t-shirt).
 - Sofia : 28 ans, longs cheveux châtain foncé en queue de cheval basse, yeux marron, gilet beige en maille sur chemisier crème.
-- Marco : 52 ans, trapu, cheveux et courte barbe gris, gilet sans manches NOIR sur chemise bleu clair aux manches retroussées.
+- Marco : 52 ans, trapu, cheveux gris courts, courte barbe grise bien taillée (la même dans toutes les images), gilet sans manches NOIR (jamais gris) sur chemise bleu clair aux manches retroussées, montre au poignet.
 - Yuki : 24 ans, carré noir court avec frange, sweat à capuche vert foncé, casque audio autour du cou.
-- Jo : 35 ans, cheveux noirs ébouriffés, barbe de trois jours, sweat à capuche noir zippé sur t-shirt gris foncé, badge au cou.
+- Jo : 35 ans, cheveux noirs ébouriffés, barbe de trois jours courte (la même dans toutes les images, ni rasé ni barbe épaisse), sweat à capuche noir zippé sur t-shirt gris foncé, badge au cou.
 - Kevin : 22 ans, cheveux châtain clair en désordre, lunettes rondes, chemise bleu clair aux manches retroussées, badge de stagiaire au cou.
 - Les directeurs du Codir : hommes et femmes en costume sombre, assis autour de la table.
 Style : 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, daylight, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, exactly two arms per person, no text, no letters, no watermark.
@@ -85,6 +96,15 @@ Même début de bloc que le lot 1, puis :
 ```
 
 ---
+
+## Plan 21 (Ren, yeux fermés) : sa tenue a disparu
+
+Joindre `episode-07/images/34_Ren_sourit.png` et `episode-07/images/21_Gros_plan_Ren_yeux_fermes.png`.
+
+```
+Génère 1 image, format 16:9, sans aucun texte ni lettre. Même cadrage et même décor que l'image jointe n° 21 (gros plan, surface d'eau calme la nuit avec des ondes), mais Ren Takeda porte sa tenue de l'image n° 34 : veste de costume bleu marine et chemise gris clair ouverte au col, bien visibles sur les épaules et le cou.
+Extreme close-up of Ren Takeda with his eyes closed, calm and serene, navy suit jacket and light grey open-collar shirt visible, a dark night sky and a still water surface with a single ripple behind him. 1990s Japanese shonen anime style, clean bold ink lines, flat cel shading, no text, no letters, no watermark.
+```
 
 ## Plans à NE PAS refaire
 
