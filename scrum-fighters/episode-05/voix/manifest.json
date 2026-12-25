@@ -390,21 +390,6 @@
     "heard": "Chirard a démonté le tableau le lendemain.  Il a mis Marco Hurt."
   },
   {
-    "id": "E05-036",
-    "order": 31,
-    "character": "YUKI",
-    "voice": "YUKI.wav",
-    "intention": "doucement",
-    "text": "Tu n’as pas à revenir.",
-    "filename": "E05-036.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.02,
-    "durationMs": 2020,
-    "sizeBytes": 97038,
-    "fidelity": 1.0,
-    "heard": "Tu n'as pas à revenir."
-  },
-  {
     "id": "E05-032",
     "order": 32,
     "character": "YUKI",
@@ -418,21 +403,6 @@
     "sizeBytes": 186318,
     "fidelity": 0.86,
     "heard": "et moi, il m'a mis sur la maintenance du vieux logiciel de paix."
-  },
-  {
-    "id": "E05-037",
-    "order": 32,
-    "character": "YUKI",
-    "voice": "YUKI.wav",
-    "intention": "",
-    "text": "Mais tu n’as pas à rester seul non plus.",
-    "filename": "E05-037.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.82,
-    "durationMs": 2820,
-    "sizeBytes": 135438,
-    "fidelity": 0.84,
-    "heard": "Mais tu n'as pas resté seul non plus."
   },
   {
     "id": "E05-033",
@@ -523,6 +493,21 @@
     "heard": "Tu sais combien de Scrum Masters j'ai vu passer dans cette tour ?"
   },
   {
+    "id": "E05-036",
+    "order": 36,
+    "character": "YUKI",
+    "voice": "Leda",
+    "intention": "doucement",
+    "text": "Tu n’as pas à revenir.",
+    "filename": "E05-036.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.28,
+    "durationMs": 1280,
+    "sizeBytes": 61518,
+    "fidelity": 1.0,
+    "heard": "Tu n'as pas à revenir."
+  },
+  {
     "id": "E05-042",
     "order": 36,
     "character": "REN",
@@ -534,6 +519,21 @@
     "durationSeconds": 2.4,
     "durationMs": 2400,
     "sizeBytes": 115244
+  },
+  {
+    "id": "E05-037",
+    "order": 37,
+    "character": "YUKI",
+    "voice": "Leda",
+    "intention": "",
+    "text": "Mais tu n’as pas à rester seul non plus.",
+    "filename": "E05-037.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.08,
+    "durationMs": 2080,
+    "sizeBytes": 99918,
+    "fidelity": 0.84,
+    "heard": "Mais tu n'as pas resté seul non plus."
   },
   {
     "id": "E05-043",
@@ -581,21 +581,6 @@
     "heard": "Les logs du serveur, le message anonyme, les mails supprimés, les horaires."
   },
   {
-    "id": "E05-046",
-    "order": 40,
-    "character": "JO",
-    "voice": "JO.wav",
-    "intention": "calme",
-    "text": "Tout ce que Gérard croit avoir effacé.",
-    "filename": "E05-046.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.22,
-    "durationMs": 2220,
-    "sizeBytes": 106638,
-    "fidelity": 1.0,
-    "heard": "tout ce que Gérard croit avoir effacé."
-  },
-  {
     "id": "E05-047",
     "order": 41,
     "character": "REN",
@@ -622,64 +607,19 @@
     "sizeBytes": 136364
   },
   {
-    "id": "E05-049",
-    "order": 43,
-    "character": "REN",
-    "voice": "REN.wav",
-    "intention": "calme, sûr de lui",
-    "text": "Pas maintenant.",
-    "filename": "E05-049.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.64,
-    "durationMs": 1640,
-    "sizeBytes": 78798,
-    "fidelity": 1.0,
-    "heard": "pas maintenant"
-  },
-  {
-    "id": "E05-050",
-    "order": 44,
-    "character": "JO",
-    "voice": "JO.wav",
-    "intention": "",
-    "text": "Bonne réponse.",
-    "filename": "E05-050.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.18,
-    "durationMs": 1180,
-    "sizeBytes": 56718,
-    "fidelity": 1.0,
-    "heard": "Bonne réponse !"
-  },
-  {
-    "id": "E05-051",
-    "order": 45,
-    "character": "JO",
-    "voice": "JO.wav",
-    "intention": "un vrai sourire",
-    "text": "C’est la première fois que je t’entends dire non.",
-    "filename": "E05-051.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.26,
-    "durationMs": 3260,
-    "sizeBytes": 156558,
-    "fidelity": 1.0,
-    "heard": "C'est la première fois que je t'entends dire non."
-  },
-  {
-    "id": "E05-052",
+    "id": "E05-046",
     "order": 46,
-    "character": "NARRATEUR",
-    "voice": "NARRATEUR.wav",
-    "intention": "",
-    "text": "Pendant ce temps, à la Tour Monolithe…",
-    "filename": "E05-052.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 3.04,
-    "durationMs": 3040,
-    "sizeBytes": 145998,
-    "fidelity": 0.86,
-    "heard": "pendant ce temps à la tour monolide."
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "calme",
+    "text": "Tout ce que Gérard croit avoir effacé.",
+    "filename": "E05-046.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.8,
+    "durationMs": 2800,
+    "sizeBytes": 134478,
+    "fidelity": 1.0,
+    "heard": "tout ce que Gérard croit avoir effacé."
   },
   {
     "id": "E05-055",
@@ -712,6 +652,21 @@
     "heard": "Les dates sont fixées.  Votre rôle, c'est de faire rouler le train."
   },
   {
+    "id": "E05-049",
+    "order": 49,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "calme, sûr de lui",
+    "text": "Pas maintenant.",
+    "filename": "E05-049.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 0.78,
+    "durationMs": 780,
+    "sizeBytes": 37518,
+    "fidelity": 1.0,
+    "heard": "pas maintenant"
+  },
+  {
     "id": "E05-057",
     "order": 49,
     "character": "GÉRARD",
@@ -725,6 +680,21 @@
     "sizeBytes": 124878,
     "fidelity": 1.0,
     "heard": "pas de choisir la destination."
+  },
+  {
+    "id": "E05-050",
+    "order": 50,
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "",
+    "text": "Bonne réponse.",
+    "filename": "E05-050.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.56,
+    "durationMs": 1560,
+    "sizeBytes": 74958,
+    "fidelity": 1.0,
+    "heard": "Bonne réponse !"
   },
   {
     "id": "E05-058",
@@ -742,6 +712,21 @@
     "heard": "Un titre ronflant.  Un badge neuf."
   },
   {
+    "id": "E05-051",
+    "order": 51,
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "un vrai sourire",
+    "text": "C’est la première fois que je t’entends dire non.",
+    "filename": "E05-051.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.191,
+    "durationMs": 2190,
+    "sizeBytes": 105244,
+    "fidelity": 1.0,
+    "heard": "C'est la première fois que je t'entends dire non."
+  },
+  {
     "id": "E05-059",
     "order": 51,
     "character": "MARCO",
@@ -755,6 +740,21 @@
     "sizeBytes": 184398,
     "fidelity": 1.0,
     "heard": "et pas une seule question sur ce que je pense."
+  },
+  {
+    "id": "E05-052",
+    "order": 52,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "",
+    "text": "Pendant ce temps, à la Tour Monolithe…",
+    "filename": "E05-052.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.64,
+    "durationMs": 3640,
+    "sizeBytes": 174798,
+    "fidelity": 0.86,
+    "heard": "pendant ce temps à la tour monolide."
   },
   {
     "id": "E05-060",
