@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 2 : « Le poison des rumeurs »
 
-Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:14 — 46 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (15.7 s) — illustration R14
@@ -65,7 +65,7 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 
 - **GÉRARD** (pensée) : Un sourire, une main sur l’épaule… et ils vous donnent leur confiance.  `E02-023`
 
-### Plan 14 — 2:35 (14.9 s) — illustration 08 — Machine à café : Gérard chuchote à trois employés
+### Plan 14 — 2:35 (15.7 s) — illustration 08 — Machine à café : Gérard chuchote à trois employés
 
 - **NARRATEUR** (récitatif) : Rumeur n°1.  `E02-024`
 - **GÉRARD** (chuchotement, chuchoté, complice) : Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?  `E02-025`
@@ -78,30 +78,30 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 - **COLLÈGUE** (chuchotement) : Une équipe entière a démissionné !  `E02-029`
 - **COLLÈGUE** (chuchotement) : Moi, je l’ai trouvé bizarre dès le premier jour.  `E02-030`
 
-### Plan 16 — 3:00 (6.2 s) — illustration 10 — Ren passe, les conversations s’arrêtent
+### Plan 16 — 3:01 (6.2 s) — illustration 10 — Ren passe, les conversations s’arrêtent
 
 - **REN** (pensée) : …Pourquoi tout le monde se tait quand j’arrive ?  `E02-031`
 
-### Plan 17 — 3:06 (16.8 s) — illustration 11 — Bureau de Gérard : tête-à-tête avec Sofia
+### Plan 17 — 3:07 (16.8 s) — illustration 11 — Bureau de Gérard : tête-à-tête avec Sofia
 
 - **NARRATEUR** (récitatif) : Rumeur n°2.  `E02-032`
 - **GÉRARD** (dialogue, paternel, désolé) : Sofia, je vais être honnête avec toi, parce que je t’apprécie.  `E02-033`
 - **GÉRARD** (dialogue) : Ren m’a dit qu’il te trouvait… trop junior pour être PO.  `E02-034`
 - **SOFIA** (dialogue, blessée, incrédule) : Il a dit ça ?  `E02-035`
 
-### Plan 18 — 3:23 (6.3 s) — illustration 12 — Gros plan Sofia, blessée et en colère
+### Plan 18 — 3:24 (6.3 s) — illustration 12 — Gros plan Sofia, blessée et en colère
 
 - **SOFIA** (pensée) : Trop junior… Je travaille ici depuis six ans.  `E02-036`
 
-### Plan 19 — 3:29 (8.9 s) — illustration 13 — Gérard tend la main, un train de lumière derrière lui
+### Plan 19 — 3:30 (8.9 s) — illustration 13 — Gérard tend la main, un train de lumière derrière lui
 
 - **GÉRARD** (dialogue, séducteur, généreux) : Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.  `E02-037`
 
-### Plan 20 — 3:38 (5.9 s) — illustration 14 — Gérard regarde Sofia partir, sourire froid dans le reflet
+### Plan 20 — 3:39 (5.9 s) — illustration 14 — Gérard regarde Sofia partir, sourire froid dans le reflet
 
 - **GÉRARD** (pensée) : Et d’une.  `E02-038`
 
-### Plan 21 — 3:44 (10.6 s) — illustration 15 — Nuit : un téléphone s’allume sur un bureau
+### Plan 21 — 3:45 (10.6 s) — illustration 15 — Nuit : un téléphone s’allume sur un bureau
 
 - **NARRATEUR** (récitatif) : Rumeur n°3. 23h12. Canal de l’équipe pilote.  `E02-039`
 
@@ -110,21 +110,21 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 - **SOFIA** (pensée) : …Il nous espionne ?  `E02-040`
 - **YUKI** (pensée) : Ce n’est pas vrai… si ?  `E02-041`
 
-### Plan 23 — 4:02 (6.7 s) — illustration 17 — Marco lit le message dans sa cuisine
+### Plan 23 — 4:03 (6.7 s) — illustration 17 — Marco lit le message dans sa cuisine
 
 - **MARCO** (dialogue, à voix basse, amer) : J’en ai vu passer, des consultants. Mais des mouchards…  `E02-042`
 
-### Plan 24 — 4:09 (10.2 s) — illustration 18 — Le Daily : tout le monde évite le regard de Ren
+### Plan 24 — 4:10 (10.2 s) — illustration 18 — Le Daily : tout le monde évite le regard de Ren
 
 - **NARRATEUR** (récitatif) : Le lendemain. Daily, 9h30.  `E02-043`
 - **REN** (dialogue) : Bonjour à tous. On fait le point ? Qui veut commencer ?  `E02-044`
 
-### Plan 25 — 4:19 (6.6 s) — illustration 19 — Les auras de Sofia et Marco virent au gris
+### Plan 25 — 4:20 (6.6 s) — illustration 19 — Les auras de Sofia et Marco virent au gris
 
 - **NARRATEUR** (récitatif) : Silence.  `E02-045`
 - **MARCO** (dialogue, sec, sans le regarder) : Rien à signaler.  `E02-046`
 
-### Plan 26 — 4:26 (5.9 s) — illustration 20 — Ren pose sa question, sincère
+### Plan 26 — 4:27 (5.9 s) — illustration 20 — Ren pose sa question, sincère
 
 - **REN** (dialogue) : Qu’est-ce qui vous bloque, en ce moment ?  `E02-047`
 
@@ -141,38 +141,38 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (dialogue) : Je n’ai jamais—  `E02-050`
 - **MARCO** (dialogue) : Laisse tomber. Le Daily est fini.  `E02-051`
 
-### Plan 30 — 4:59 (7.9 s) — illustration 23 — Ren seul devant le tableau, un post-it tombe
+### Plan 30 — 5:00 (7.9 s) — illustration 23 — Ren seul devant le tableau, un post-it tombe
 
 - **REN** (pensée) : Une semaine. Il a suffi d’une semaine pour tout défaire.  `E02-052`
 
-### Plan 31 — 5:07 (5.9 s) — illustration 24 — Yuki revient en douce
+### Plan 31 — 5:08 (5.9 s) — illustration 24 — Yuki revient en douce
 
 - **YUKI** (dialogue, à peine audible) : Ren… ?  `E02-053`
 
-### Plan 32 — 5:13 (11.8 s) — illustration 25 — Yuki chuchote son avertissement
+### Plan 32 — 5:14 (11.8 s) — illustration 25 — Yuki chuchote son avertissement
 
 - **YUKI** (chuchotement, chuchoté, inquiète) : Je ne crois pas à ce qu’on raconte sur toi.  `E02-054`
 - **YUKI** (chuchotement) : Mais fais attention… Gérard parle à tout le monde.  `E02-055`
 - **YUKI** (chuchotement) : Sauf à toi.  `E02-056`
 - **REN** (dialogue, touché, doux) : Merci, Yuki.  `E02-057`
 
-### Plan 33 — 5:25 (13.2 s) — illustration 26 — Couloir : Ren bloque le passage de Gérard
+### Plan 33 — 5:26 (13.2 s) — illustration 26 — Couloir : Ren bloque le passage de Gérard
 
 - **REN** (dialogue) : Gérard. Il faut qu’on parle.  `E02-058`
 - **GÉRARD** (dialogue) : Toujours, Ren. Ma porte est toujours ouverte.  `E02-059`
 - **REN** (dialogue) : Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…  `E02-060`
 
-### Plan 34 — 5:38 (11.7 s) — illustration 27 — Gérard, faussement innocent, ombre de serpent
+### Plan 34 — 5:39 (11.7 s) — illustration 27 — Gérard, faussement innocent, ombre de serpent
 
 - **GÉRARD** (dialogue, faussement surpris) : Des rumeurs ? Ici ? Voyons, Ren…  `E02-061`
 - **GÉRARD** (dialogue) : Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi.  `E02-062`
 
-### Plan 35 — 5:50 (10.6 s) — illustration 28 — Gérard, la main sur l’épaule de Ren
+### Plan 35 — 5:51 (10.6 s) — illustration 28 — Gérard, la main sur l’épaule de Ren
 
 - **GÉRARD** (chuchotement, chuchoté, menaçant) : Un conseil d’ami : on ne gagne rien à jouer les victimes.  `E02-063`
 - **REN** (pensée) : Il sait. Il sait exactement ce qui se passe.  `E02-064`
 
-### Plan 36 — 6:00 (22.1 s) — illustration 29 — Gérard chez Hélène, l’air préoccupé
+### Plan 36 — 6:01 (22.1 s) — illustration 29 — Gérard chez Hélène, l’air préoccupé
 
 - **NARRATEUR** (récitatif) : Bureau de la Présidente.  `E02-065`
 - **GÉRARD** (dialogue, faussement préoccupé) : Hélène, je ne voudrais pas vous alarmer… mais l’équipe pilote est inquiète.  `E02-066`
@@ -191,16 +191,16 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 - **JO** (dialogue) : Posté depuis l’étage de la direction. À 23h12.  `E02-073`
 - **JO** (dialogue) : Anonyme, mon œil.  `E02-074`
 
-### Plan 39 — 6:45 (8.1 s) — illustration 31 — Même plan, resserré sur les écrans de Jo
+### Plan 39 — 6:46 (8.1 s) — illustration 31 — Même plan, resserré sur les écrans de Jo
 
 - **JO** (pensée) : Je garde ça au chaud.  `E02-075`
 
-### Plan 40 — 6:53 (14.2 s) — illustration 32 — Ren, seul le soir dans l’open space vide
+### Plan 40 — 6:54 (14.2 s) — illustration 32 — Ren, seul le soir dans l’open space vide
 
 - **REN** (pensée) : Je pourrais me défendre. Expliquer. Démentir.  `E02-076`
 - **REN** (pensée) : Mais une rumeur… plus on la combat, plus elle grossit.  `E02-077`
 
-### Plan 41 — 7:07 (9.3 s) — illustration 33 — Gérard devant un tableau blanc à cinq colonnes
+### Plan 41 — 7:08 (9.3 s) — illustration 33 — Gérard devant un tableau blanc à cinq colonnes
 
 - **NARRATEUR** (récitatif) : Bureau de Gérard. 23h58.  `E02-078`
 - **GÉRARD** (dialogue) : Les rumeurs, c’était l’échauffement.  `E02-079`
@@ -209,17 +209,17 @@ Durée : 8:13 — 46 plans. Généré automatiquement depuis `shots.js`.
 
 - **GÉRARD** (voix off, calme, comme une liste de courses) : Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.  `E02-080`
 
-### Plan 43 — 7:27 (10.7 s) — illustration 34 — Gérard rebouche son feutre, lunettes opaques
+### Plan 43 — 7:28 (10.7 s) — illustration 34 — Gérard rebouche son feutre, lunettes opaques
 
 - **GÉRARD** (dialogue) : On ne bat pas un idéaliste en l’attaquant.  `E02-081`
 - **GÉRARD** (dialogue, murmuré, satisfait) : On le laisse s’user… jusqu’à ce qu’il se brise tout seul.  `E02-082`
 
-### Plan 44 — 7:38 (10.6 s) — écran VS (35 / 36)
+### Plan 44 — 7:39 (10.6 s) — écran VS (35 / 36)
 
 
-### Plan 45 — 7:48 (9.5 s) — illustration 32 — Ren dans l’open space vide, la jauge baisse
+### Plan 45 — 7:49 (9.5 s) — illustration 32 — Ren dans l’open space vide, la jauge baisse
 
 - **REN** (pensée) : Tenir. Il faut juste tenir.  `E02-083`
 
-### Plan 46 — 7:58 (15.6 s) — illustration R15
+### Plan 46 — 7:59 (15.6 s) — illustration R15
 
