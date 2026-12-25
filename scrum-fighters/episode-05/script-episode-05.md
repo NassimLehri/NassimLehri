@@ -64,7 +64,7 @@ Durée : 11:29 — 58 plans. Généré automatiquement depuis `shots.js`.
 
 ### Plan 14 — 2:21 (16.7 s) — illustration 10 — Ordonnance et arrêt de travail sur le bureau
 
-- **REN** (dialogue, paniqué) : Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.  `E05-021`
+- **REN** (dialogue, inquiet, voix posée) : Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.  `E05-021`
 - **DR MOREL** (dialogue) : S’arrêter, ce n’est pas perdre.  `E05-022`
 - **DR MOREL** (dialogue, lentement) : C’est refuser de se faire détruire.  `E05-023`
 

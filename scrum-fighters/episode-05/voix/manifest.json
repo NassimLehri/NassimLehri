@@ -199,13 +199,13 @@
     "order": 17,
     "character": "REN",
     "voice": "Orus",
-    "intention": "paniqué",
+    "intention": "inquiet, voix posée",
     "text": "Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.",
     "filename": "E05-021.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 6.76,
-    "durationMs": 6760,
-    "sizeBytes": 324524
+    "durationSeconds": 7.12,
+    "durationMs": 7120,
+    "sizeBytes": 341804
   },
   {
     "id": "E05-018",

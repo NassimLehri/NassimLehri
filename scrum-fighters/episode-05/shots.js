@@ -48,7 +48,7 @@ window.SHOTS = [
     { k: 'say', who: 'DR MOREL', text: 'Votre corps a tiré le frein à main. Il faut l’écouter.' }] },
   { img: '10', desc: 'Ordonnance et arrêt de travail sur le bureau', cam: 'push', mood: 'calm', min: 7, fx: {
     labels: [{ t: 1.0, x: .08, y: .16, text: 'ARRÊT DE TRAVAIL — 4 SEMAINES' }] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.', em: 'paniqué' },
+    { k: 'say', who: 'REN', side: 'l', text: 'Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.', em: 'inquiet, voix posée' },
     { k: 'say', who: 'DR MOREL', side: 'r', text: 'S’arrêter, ce n’est pas perdre.' },
     { k: 'say', who: 'DR MOREL', side: 'r', text: 'C’est refuser de se faire détruire.', em: 'lentement' }] },
   { img: '11', desc: 'Ren dans la rue lève les yeux vers le ciel', cam: 'up', mood: 'hope', min: 7, lines: [
