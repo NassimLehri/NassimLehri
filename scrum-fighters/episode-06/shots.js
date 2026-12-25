@@ -177,8 +177,11 @@ window.SHOTS = [
   { img: '36', desc: 'Les mains se posent les unes sur les autres', cam: 'push', mood: 'hope', min: 6, fx: {
     sfx: [{ t: .8, type: 'clunk', amp: .25 }, { t: 1.6, type: 'clunk', amp: .25 }, { t: 2.4, type: 'clunk', amp: .25 }, { t: 3.2, type: 'clunk', amp: .25 }] } },
   { img: '37', desc: 'Fusion des auras autour du bleu de Ren', cam: { z0: 1.0, x0: .5, y0: .55, z1: 1.2, x1: .5, y1: .4 }, mood: 'hero', min: 10, fx: {
-    sfx: [{ t: .3, type: 'riser', amp: .7 }, { t: 2.6, type: 'impact', amp: .6 }], glint: [{ t: 2.6, x: .5, y: .3 }],
-    gauge: { t: 4.0, from: .7, to: .9, ...G, ...REN } } },
+    sfx: [{ t: .3, type: 'riser', amp: .7 }, { t: 6.6, type: 'impact', amp: .6 }], glint: [{ t: 6.6, x: .48, y: .3 }],
+    auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .48, v: .55, col: '#4ab8ff' }, src: [
+      { u: .16, v: .8, w: .12, h: .26, col: '#ff8a2a' }, { u: .32, v: .66, w: .09, h: .2, col: '#3ddc6a' },
+      { u: .68, v: .68, w: .09, h: .2, col: '#ff6ad5' }, { u: .84, v: .72, w: .1, h: .22, col: '#a35cff' }] },
+    gauge: { t: 7.4, from: .7, to: .9, ...G, ...REN } } },
 
   // ---------------- ACTE 4 : LE COUP D'AVANCE ----------------
   { img: '38', desc: 'Bureau d’Hélène : Ren calme face à elle', cam: 'push', mood: 'calm', min: 11, fx: {
