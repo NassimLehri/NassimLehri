@@ -1,26 +1,13 @@
 [
  {
   "ids": [
-   "E05-036",
-   "E05-037",
-   "E05-038"
-  ],
-  "texts": [
-   "Tu n’as pas à revenir.",
-   "Mais tu n’as pas à rester seul non plus.",
-   "Merci… pour le riz."
-  ]
- },
- {
-  "ids": [
    "E05-038",
    "E05-040",
    "E05-041",
    "E05-042",
    "E05-043",
    "E05-044",
-   "E05-045",
-   "E05-046"
+   "E05-045"
   ],
   "texts": [
    "Merci… pour le riz.",
@@ -29,80 +16,7 @@
    "Combien ?",
    "Sept.",
    "Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.",
-   "Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.",
-   "Tout ce que Gérard croit avoir effacé."
-  ]
- },
- {
-  "ids": [
-   "E05-046",
-   "E05-049",
-   "E05-050",
-   "E05-051"
-  ],
-  "texts": [
-   "Tout ce que Gérard croit avoir effacé.",
-   "Pas maintenant.",
-   "Bonne réponse.",
-   "C’est la première fois que je t’entends dire non."
-  ]
- },
- {
-  "ids": [
-   "E05-052"
-  ],
-  "texts": [
-   "Pendant ce temps, à la Tour Monolithe…"
-  ]
- },
- {
-  "ids": [
-   "E05-055",
-   "E05-056",
-   "E05-057",
-   "E05-058",
-   "E05-059"
-  ],
-  "texts": [
-   "Félicitations, Marco. Release Train Engineer. Vous le méritez.",
-   "Les dates sont fixées. Votre rôle, c’est de faire rouler le train.",
-   "Pas de choisir la destination.",
-   "Un titre ronflant. Un badge neuf.",
-   "Et pas une seule question sur ce que je pense."
-  ]
- },
- {
-  "ids": [
-   "E05-060",
-   "E05-061",
-   "E05-062",
-   "E05-063",
-   "E05-064"
-  ],
-  "texts": [
-   "Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.",
-   "Mais le client pilote a demandé—",
-   "Le client demande. Moi, je décide.",
-   "Ren ne m’a jamais dit quoi prioriser.",
-   "Il me demandait toujours… ce que, moi, j’en pensais."
-  ]
- },
- {
-  "ids": [
-   "E05-066",
-   "E05-067",
-   "E05-068",
-   "E05-069",
-   "E05-070",
-   "E05-071"
-  ],
-  "texts": [
-   "La vidéo du Codir. Celle où Ren explose. Regarde bien.",
-   "Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.",
-   "Il manque le début.",
-   "Et ce planning… sans Ren dedans… il est daté de trois semaines avant.",
-   "Comme s’il savait.",
-   "Et si… c’était Ren qui avait raison ?"
+   "Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires."
   ]
  },
  {
@@ -117,16 +31,6 @@
    "Évidemment qu’il manque le début. C’est moi qui l’ai coupé.",
    "Supprime. Et oublie.",
    "…Je n’y arrive pas."
-  ]
- },
- {
-  "ids": [
-   "E05-074",
-   "E05-078"
-  ],
-  "texts": [
-   "« Tu coupes au moment où il se lève. Le reste, tu effaces. »",
-   "Ren. Tu as une tête de chat tombé dans une rivière."
   ]
  },
  {

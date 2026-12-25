@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (15 scènes, 62 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (8 scènes, 35 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,41 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 21 — Multi-speaker
-
-*Yuki lui tend un mouchoir, assise à côté*
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Ren | Orus |
-
-**Bloc 1 — Yuki** (Leda) — Style : *doucement*  
-`Tu n’as pas à revenir.`
-
-**Bloc 2 — Yuki** (Leda) — Style : *naturel*  
-`Mais tu n’as pas à rester seul non plus.`
-
-**Bloc 3 — Ren** (Orus) ✓ — Style : *un premier sourire, mouillé*  
-`Merci… pour le riz.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki lui tend un mouchoir, assise à côté. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Yuki) doucement ; réplique 3 (Ren) un premier sourire, mouillé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Tu n’as pas à revenir.
-Yuki: Mais tu n’as pas à rester seul non plus.
-Ren: Merci… pour le riz.
-```
-</details>
-
-Répliques : E05-036, E05-037, E05-038 ✓
-
-## Scène 2 — plans 21, 22, 23, 24 — Multi-speaker
+## Scène 1 — plans 21, 22, 23, 24 — Multi-speaker
 
 *Yuki lui tend un mouchoir, assise à côté / Nuit : Jo adossé à un réverbère devant l’immeuble / Ren et Jo marchent dans la rue déserte / La clé USB dans la paume de Jo*
 
@@ -82,14 +48,11 @@ Répliques : E05-036, E05-037, E05-038 ✓
 **Bloc 7 — Jo** (Umbriel) — Style : *naturel*  
 `Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.`
 
-**Bloc 8 — Jo** (Umbriel) — Style : *calme*  
-`Tout ce que Gérard croit avoir effacé.`
-
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki lui tend un mouchoir, assise à côté / Nuit : Jo adossé à un réverbère devant l’immeuble / Ren et Jo marchent dans la rue déserte / La clé USB dans la paume de Jo. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Ren) un premier sourire, mouillé ; réplique 2 (Jo) détendu, sans pression ; réplique 5 (Jo) un temps ; réplique 8 (Jo) calme. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki lui tend un mouchoir, assise à côté / Nuit : Jo adossé à un réverbère devant l’immeuble / Ren et Jo marchent dans la rue déserte / La clé USB dans la paume de Jo. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Ren) un premier sourire, mouillé ; réplique 2 (Jo) détendu, sans pression ; réplique 5 (Jo) un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -100,204 +63,12 @@ Ren: Combien ?
 Jo: Sept.
 Jo: Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.
 Jo: Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.
-Jo: Tout ce que Gérard croit avoir effacé.
 ```
 </details>
 
-Répliques : E05-038 ✓, E05-040, E05-041, E05-042 ✓, E05-043, E05-044, E05-045, E05-046
+Répliques : E05-038 ✓, E05-040, E05-041, E05-042 ✓, E05-043, E05-044, E05-045
 
-## Scène 3 — plans 24, 25, 26 — Multi-speaker
-
-*La clé USB dans la paume de Jo / Ren tend la main… et s’arrête / Jo sourit vraiment*
-
-| Nom | Voix |
-|---|---|
-| Jo | Umbriel |
-| Ren | Orus |
-
-**Bloc 1 — Jo** (Umbriel) — Style : *calme*  
-`Tout ce que Gérard croit avoir effacé.`
-
-**Bloc 2 — Ren** (Orus) — Style : *calme, sûr de lui*  
-`Pas maintenant.`
-
-**Bloc 3 — Jo** (Umbriel) — Style : *naturel*  
-`Bonne réponse.`
-
-**Bloc 4 — Jo** (Umbriel) — Style : *un vrai sourire*  
-`C’est la première fois que je t’entends dire non.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La clé USB dans la paume de Jo / Ren tend la main… et s’arrête / Jo sourit vraiment. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) calme ; réplique 2 (Ren) calme, sûr de lui ; réplique 4 (Jo) un vrai sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Jo: Tout ce que Gérard croit avoir effacé.
-Ren: Pas maintenant.
-Jo: Bonne réponse.
-Jo: C’est la première fois que je t’entends dire non.
-```
-</details>
-
-Répliques : E05-046, E05-049, E05-050, E05-051
-
-## Scène 4 — plans 27 — Single-speaker
-
-| Nom | Voix |
-|---|---|
-| Narrateur | Charon |
-
-**Bloc 1 — Narrateur** (Charon) — Style : *naturel*  
-`Pendant ce temps, à la Tour Monolithe…`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Narrateur: Pendant ce temps, à la Tour Monolithe…
-```
-</details>
-
-Répliques : E05-052
-
-## Scène 5 — plans 29, 30 — Multi-speaker
-
-*Gérard tend une feuille de dates à Marco, badge neuf / Marco serre son badge, mal à l’aise*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *jovial*  
-`Félicitations, Marco. Release Train Engineer. Vous le méritez.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *naturel*  
-`Les dates sont fixées. Votre rôle, c’est de faire rouler le train.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *naturel*  
-`Pas de choisir la destination.`
-
-**Bloc 4 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Un titre ronflant. Un badge neuf.`
-
-**Bloc 5 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Et pas une seule question sur ce que je pense.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard tend une feuille de dates à Marco, badge neuf / Marco serre son badge, mal à l’aise. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Gerard) jovial ; réplique 4 (Marco) pensée intérieure, voix intime, proche du micro ; réplique 5 (Marco) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Félicitations, Marco. Release Train Engineer. Vous le méritez.
-Gerard: Les dates sont fixées. Votre rôle, c’est de faire rouler le train.
-Gerard: Pas de choisir la destination.
-Marco: Un titre ronflant. Un badge neuf.
-Marco: Et pas une seule question sur ce que je pense.
-```
-</details>
-
-Répliques : E05-055, E05-056, E05-057, E05-058, E05-059
-
-## Scène 6 — plans 31, 32 — Multi-speaker
-
-*Gérard dicte ses priorités à Sofia par-dessus son épaule / Même plan, resserré sur Sofia*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Sofia | Zephyr |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *sec, pressé*  
-`Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.`
-
-**Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
-`Mais le client pilote a demandé—`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *naturel*  
-`Le client demande. Moi, je décide.`
-
-**Bloc 4 — Sofia** (Zephyr) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Renne ne m’a jamais dit quoi prioriser.`
-
-**Bloc 5 — Sofia** (Zephyr) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Il me demandait toujours… ce que, moi, j’en pensais.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard dicte ses priorités à Sofia par-dessus son épaule / Même plan, resserré sur Sofia. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Gerard) sec, pressé ; réplique 4 (Sofia) pensée intérieure, voix intime, proche du micro ; réplique 5 (Sofia) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.
-Sofia: Mais le client pilote a demandé—
-Gerard: Le client demande. Moi, je décide.
-Sofia: Renne ne m’a jamais dit quoi prioriser.
-Sofia: Il me demandait toujours… ce que, moi, j’en pensais.
-```
-</details>
-
-Répliques : E05-060, E05-061, E05-062, E05-063, E05-064
-
-## Scène 7 — plans 33, 34, 35 — Multi-speaker
-
-*Cafétéria le soir : Sofia montre la vidéo à Marco / Même plan, resserré sur la feuille de dates / Gros plan Marco : « Comme s’il savait »*
-
-| Nom | Voix |
-|---|---|
-| Sofia | Zephyr |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Sofia** (Zephyr) — Style : *naturel*  
-`La vidéo du Codir. Celle où Renne explose. Regarde bien.`
-
-**Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
-`Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.`
-
-**Bloc 3 — Marco** (Rasalgethi) — Style : *naturel*  
-`Il manque le début.`
-
-**Bloc 4 — Marco** (Rasalgethi) — Style : *naturel*  
-`Et ce planning… sans Renne dedans… il est daté de trois semaines avant.`
-
-**Bloc 5 — Marco** (Rasalgethi) — Style : *glacé*  
-`Comme s’il savait.`
-
-**Bloc 6 — Sofia** (Zephyr) — Style : *à voix basse*  
-`Et si… c’était Renne qui avait raison ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Cafétéria le soir : Sofia montre la vidéo à Marco / Même plan, resserré sur la feuille de dates / Gros plan Marco : « Comme s’il savait ». Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 5 (Marco) glacé ; réplique 6 (Sofia) à voix basse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Sofia: La vidéo du Codir. Celle où Renne explose. Regarde bien.
-Sofia: Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.
-Marco: Il manque le début.
-Marco: Et ce planning… sans Renne dedans… il est daté de trois semaines avant.
-Marco: Comme s’il savait.
-Sofia: Et si… c’était Renne qui avait raison ?
-```
-</details>
-
-Répliques : E05-066, E05-067, E05-068, E05-069, E05-070, E05-071
-
-## Scène 8 — plans 36, 37 — Single-speaker
+## Scène 2 — plans 36, 37 — Single-speaker
 
 *Kevin derrière la vitre, il a tout entendu / Kevin dans l’ascenseur, pouce au-dessus de « Supprimer »*
 
@@ -334,37 +105,7 @@ Kevin: …Je n’y arrive pas.
 
 Répliques : E05-072, E05-073, E05-075, E05-076
 
-## Scène 9 — plans 37, 38 — Multi-speaker
-
-*Kevin dans l’ascenseur, pouce au-dessus de « Supprimer » / Appartement, rideaux à moitié ouverts, appel vidéo*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Okabe | Gacrux |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *en chuchotant, souvenir, voix lointaine*  
-`Tu coupes au moment où il se lève. Le reste, tu effaces.`
-
-**Bloc 2 — Okabe** (Gacrux) — Style : *malicieux*  
-`Renne. Tu as une tête de chat tombé dans une rivière.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin dans l’ascenseur, pouce au-dessus de « Supprimer » / Appartement, rideaux à moitié ouverts, appel vidéo. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Okabe : vieux maître japonais, ancien coach, voix lente, douce et profonde. Jeu : réplique 1 (Gerard) en chuchotant, souvenir, voix lointaine ; réplique 2 (Okabe) malicieux. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Tu coupes au moment où il se lève. Le reste, tu effaces.
-Okabe: Renne. Tu as une tête de chat tombé dans une rivière.
-```
-</details>
-
-Répliques : E05-074, E05-078
-
-## Scène 10 — plans 38, 39, 40, 41, 42 — Multi-speaker
+## Scène 3 — plans 38, 39, 40, 41, 42 — Multi-speaker
 
 *Appartement, rideaux à moitié ouverts, appel vidéo / Okabe à l’écran, dans son jardin, tasse de thé / Flashback N&B : jeune Ren frappe la table / Flashback N&B : Okabe ramasse les post-its / Flashback N&B : Okabe verse de l’eau dans une tasse*
 
@@ -373,7 +114,7 @@ Répliques : E05-074, E05-078
 | Okabe | Gacrux |
 | Ren | Orus |
 
-**Bloc 1 — Okabe** (Gacrux) — Style : *malicieux*  
+**Bloc 1 — Okabe** (Gacrux) ✓ — Style : *malicieux*  
 `Renne. Tu as une tête de chat tombé dans une rivière.`
 
 **Bloc 2 — Ren** (Orus) — Style : *naturel*  
@@ -424,9 +165,9 @@ Okabe: Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le roche
 ```
 </details>
 
-Répliques : E05-078, E05-079, E05-080, E05-081, E05-082, E05-083, E05-084, E05-085, E05-086, E05-087
+Répliques : E05-078 ✓, E05-079, E05-080, E05-081, E05-082, E05-083, E05-084, E05-085, E05-086, E05-087
 
-## Scène 11 — plans 43, 44, 45 — Multi-speaker
+## Scène 4 — plans 43, 44, 45 — Multi-speaker
 
 *Retour au présent : Okabe sourit / Très gros plan : reflet bleu dans l’œil de Ren / Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé*
 
@@ -472,7 +213,7 @@ Ren: …Non. Deux cents mètres de plus qu’hier.
 
 Répliques : E05-088, E05-089, E05-090, E05-091, E05-092, E05-093
 
-## Scène 12 — plans 46, 47 — Multi-speaker
+## Scène 5 — plans 46, 47 — Multi-speaker
 
 *Psychologue : les mains de Ren se détendent / Téléphone posé écran contre la table, 19h*
 
@@ -506,7 +247,7 @@ Ren: Après dix-neuf heures, le monde peut attendre.
 
 Répliques : E05-094, E05-095, E05-096
 
-## Scène 13 — plans 49, 50, 51 — Single-speaker
+## Scène 6 — plans 49, 50, 51 — Single-speaker
 
 *Le carnet : Ren écrit ses limites / Dimanche 22h14 : le téléphone vibre, Ren respire / Même plan, resserré : Ren inspire, expire*
 
@@ -539,7 +280,7 @@ Ren: Ce n’est qu’un message. Je répondrai lundi. À 9h30.
 
 Répliques : E05-099, E05-100, E05-103
 
-## Scène 14 — plans 53, 54 — Single-speaker
+## Scène 7 — plans 53, 54 — Single-speaker
 
 *Ren ouvre grand les rideaux, la lumière inonde la pièce / La clé USB sur le rebord de la fenêtre, dans la lumière*
 
@@ -572,7 +313,7 @@ Ren: Pas pour me venger. Pour qu’ils puissent voir.
 
 Répliques : E05-107, E05-108, E05-109
 
-## Scène 15 — plans 56, 57 — Multi-speaker
+## Scène 8 — plans 56, 57 — Multi-speaker
 
 *Ren se retourne vers la porte, surpris (sonnette)*
 

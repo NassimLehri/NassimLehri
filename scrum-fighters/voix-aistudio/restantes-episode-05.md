@@ -1,4 +1,4 @@
-# Épisode 5 : répliques restantes pour AI Studio (72 sur 94)
+# Épisode 5 : répliques restantes pour AI Studio (35 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,10 +12,7 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## OKABE — voix : Gacrux (11 répliques)
-
-**E05-078**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, malicieux: "Renne. Tu as une tête de chat tombé dans une rivière."`
+## OKABE — voix : Gacrux (10 répliques)
 
 **E05-080**  
 À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde: "Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?"`
@@ -47,7 +44,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E05-090**  
 À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, murmuré: "Sois l’eau, Renne."`
 
-## JO — voix : Umbriel (8 répliques)
+## JO — voix : Umbriel (5 répliques)
 
 **E05-040**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, détendu, sans pression: "Tu ne dors pas non plus. Ça tombe bien. On marche ?"`
@@ -63,58 +60,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E05-045**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires."`
-
-**E05-046**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, calme: "Tout ce que Gérard croit avoir effacé."`
-
-**E05-050**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Bonne réponse."`
-
-**E05-051**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, un vrai sourire: "C’est la première fois que je t’entends dire non."`
-
-## YUKI — voix : Leda (7 répliques)
-
-**E05-028**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, gênée, timide: "Je… j’ai fait trop de riz. Beaucoup trop. Par accident."`
-
-**E05-031**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Gérard a démonté le tableau le lendemain. Il a mis Marco  RTE ."`
-
-**E05-032**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Et moi… il m’a mise sur la maintenance du vieux logiciel de paie."`
-
-**E05-033**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, sans colère, juste triste: "Il m’a écartée parce que je suis restée de ton côté."`
-
-**E05-034**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Mais je ne regrette pas. Pas une seconde."`
-
-**E05-036**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, doucement: "Tu n’as pas à revenir."`
-
-**E05-037**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Mais tu n’as pas à rester seul non plus."`
-
-## SOFIA — voix : Zephyr (6 répliques)
-
-**E05-061**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Mais le client pilote a demandé—"`
-
-**E05-063**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Renne ne m’a jamais dit quoi prioriser."`
-
-**E05-064**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Il me demandait toujours… ce que, moi, j’en pensais."`
-
-**E05-066**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "La vidéo du Codir. Celle où Renne explose. Regarde bien."`
-
-**E05-067**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant."`
-
-**E05-071**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, à voix basse: "Et si… c’était Renne qui avait raison ?"`
 
 ## KEVIN — voix : Puck (5 répliques)
 
@@ -133,76 +78,12 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E05-111**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, voix off, narrée, derrière la porte, nerveux: "Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début."`
 
-## MARCO — voix : Rasalgethi (5 répliques)
-
-**E05-058**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Un titre ronflant. Un badge neuf."`
-
-**E05-059**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Et pas une seule question sur ce que je pense."`
-
-**E05-068**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Il manque le début."`
-
-**E05-069**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Et ce planning… sans Renne dedans… il est daté de trois semaines avant."`
-
-**E05-070**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, glacé: "Comme s’il savait."`
-
-## NARRATEUR — voix : Charon (2 répliques)
-
-**E05-052**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Pendant ce temps, à la Tour Monolithe…"`
+## NARRATEUR — voix : Charon (1 répliques)
 
 **E05-094**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Le mardi, une psychologue. Le jeudi aussi."`
 
-## GÉRARD — voix : Algenib (6 répliques)
-
-**E05-055**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, jovial: "Félicitations, Marco. Release Train Engineer. Vous le méritez."`
-
-**E05-056**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Les dates sont fixées. Votre rôle, c’est de faire rouler le train."`
-
-**E05-057**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Pas de choisir la destination."`
-
-**E05-060**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, sec, pressé: "Ça, en haut. Ça, vous supprimez. Et ça, le client attendra."`
-
-**E05-062**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Le client demande. Moi, je décide."`
-
-**E05-074**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, en chuchotant, souvenir, voix lointaine: " Tu coupes au moment où il se lève. Le reste, tu effaces. "`
-
-## REN — voix : Orus (22 répliques)
-
-**E05-029**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Yuki…"`
-
-**E05-030**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Comment ça se passe… là-bas ?"`
-
-**E05-035**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Elle a payé pour moi. Et elle est quand même venue."`
-
-**E05-038**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, un premier sourire, mouillé: "Merci… pour le riz."`
-
-**E05-042**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Combien ?"`
-
-**E05-047**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Avec ça, je le détruis. Demain matin."`
-
-**E05-048**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro: "Et après ? Je deviens quoi ?"`
-
-**E05-049**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, calme, sûr de lui: "Pas maintenant."`
+## REN — voix : Orus (14 répliques)
 
 **E05-079**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "Maître Okabe… J’ai perdu. Tout. Il a gagné."`
