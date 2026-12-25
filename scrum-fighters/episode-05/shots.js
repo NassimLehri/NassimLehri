@@ -111,7 +111,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Pas de choisir la destination.' }] },
   { img: '24', desc: 'Marco serre son badge, mal à l’aise', cam: 'push', mood: 'doubt', lines: [
     { k: 'think', who: 'MARCO', text: 'Un titre ronflant. Un badge neuf.' },
-    { k: 'think', who: 'MARCO', text: 'Et pas une seule question sur ce que je pense.' }] },
+    { k: 'think', who: 'MARCO', text: 'Et pas une seule question sur ce que je pense.', em: 'amer, voix grave et posée' }] },
   { img: '25', desc: 'Gérard dicte ses priorités à Sofia par-dessus son épaule', cam: 'push', mood: 'villain', min: 7, lines: [
     { k: 'say', who: 'GÉRARD', text: 'Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.', em: 'sec, pressé' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Mais le client pilote a demandé—' },
