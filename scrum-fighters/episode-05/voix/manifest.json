@@ -1245,16 +1245,14 @@
     "id": "E05-103",
     "order": 89,
     "character": "REN",
-    "voice": "REN.wav",
-    "intention": "",
+    "voice": "Orus",
+    "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Ce n’est qu’un message. Je répondrai lundi. À 9h30.",
     "filename": "E05-103.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 4.56,
-    "durationMs": 4560,
-    "sizeBytes": 218958,
-    "fidelity": 0.9,
-    "heard": "Ce n'est qu'un message.  Je répondrai lundi."
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.491,
+    "durationMs": 5490,
+    "sizeBytes": 263610
   },
   {
     "id": "E05-090",

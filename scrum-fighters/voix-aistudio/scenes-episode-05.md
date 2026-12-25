@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (6 scènes, 13 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (5 scènes, 12 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -118,32 +118,7 @@ Narrateur: Le mardi, une psychologue. Le jeudi aussi.
 
 Répliques : E05-094
 
-## Scène 4 — plans 51 — Single-speaker
-
-*Même plan, resserré : Ren inspire, expire*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-
-**Bloc 1 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Ce n’est qu’un message. Je répondrai lundi. À 9h30.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Même plan, resserré : Ren inspire, expire. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Ce n’est qu’un message. Je répondrai lundi. À 9h30.
-```
-</details>
-
-Répliques : E05-103
-
-## Scène 5 — plans 53, 54 — Single-speaker
+## Scène 4 — plans 53, 54 — Single-speaker
 
 *Ren ouvre grand les rideaux, la lumière inonde la pièce / La clé USB sur le rebord de la fenêtre, dans la lumière*
 
@@ -176,7 +151,7 @@ Ren: Pas pour me venger. Pour qu’ils puissent voir.
 
 Répliques : E05-107, E05-108, E05-109
 
-## Scène 6 — plans 56, 57 — Multi-speaker
+## Scène 5 — plans 56, 57 — Multi-speaker
 
 *Ren se retourne vers la porte, surpris (sonnette)*
 
