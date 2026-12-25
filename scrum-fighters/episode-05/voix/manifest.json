@@ -195,6 +195,19 @@
     "heard": "Je me veveille à 4h. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées."
   },
   {
+    "id": "E05-021",
+    "order": 17,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "paniqué",
+    "text": "Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.",
+    "filename": "E05-021.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 6.76,
+    "durationMs": 6760,
+    "sizeBytes": 324524
+  },
+  {
     "id": "E05-018",
     "order": 18,
     "character": "REN",
@@ -238,21 +251,6 @@
     "sizeBytes": 177678,
     "fidelity": 0.87,
     "heard": "Votre corps attivez le frein à main. Il faut l'écouter."
-  },
-  {
-    "id": "E05-021",
-    "order": 21,
-    "character": "REN",
-    "voice": "Orus",
-    "intention": "paniqué",
-    "text": "Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.",
-    "filename": "E05-021.wav",
-    "model": "a-refaire",
-    "durationSeconds": 5.66,
-    "durationMs": 5660,
-    "sizeBytes": 271758,
-    "fidelity": 0.96,
-    "heard": "4 semaines, mais l'équipe, le pilote, Gérard va dire que j'ai fui."
   },
   {
     "id": "E05-022",
@@ -1219,16 +1217,14 @@
     "id": "E05-100",
     "order": 88,
     "character": "REN",
-    "voice": "REN.wav",
-    "intention": "",
+    "voice": "Orus",
+    "intention": "pensée intérieure, voix intime, proche du micro",
     "text": "Avant, ce message m’aurait volé ma nuit.",
     "filename": "E05-100.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 2.56,
-    "durationMs": 2560,
-    "sizeBytes": 122958,
-    "fidelity": 0.8,
-    "heard": "Avant, ce message m'aurait volé manu."
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.28,
+    "durationMs": 3280,
+    "sizeBytes": 157484
   },
   {
     "id": "E05-089",

@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (5 scènes, 13 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (6 scènes, 13 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -68,7 +68,32 @@ Jo: Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.
 
 Répliques : E05-038 ✓, E05-040, E05-041, E05-042 ✓, E05-043, E05-044, E05-045
 
-## Scène 2 — plans 46 — Single-speaker
+## Scène 2 — plans 30 — Single-speaker
+
+*Marco serre son badge, mal à l’aise*
+
+| Nom | Voix |
+|---|---|
+| Marco | Rasalgethi |
+
+**Bloc 1 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
+`Et pas une seule question sur ce que je pense.`
+
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco serre son badge, mal à l’aise. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Marco) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Marco: Et pas une seule question sur ce que je pense.
+```
+</details>
+
+Répliques : E05-059
+
+## Scène 3 — plans 46 — Single-speaker
 
 *Psychologue : les mains de Ren se détendent*
 
@@ -93,36 +118,32 @@ Narrateur: Le mardi, une psychologue. Le jeudi aussi.
 
 Répliques : E05-094
 
-## Scène 3 — plans 50, 51 — Single-speaker
+## Scène 4 — plans 51 — Single-speaker
 
-*Dimanche 22h14 : le téléphone vibre, Ren respire / Même plan, resserré : Ren inspire, expire*
+*Même plan, resserré : Ren inspire, expire*
 
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
 
 **Bloc 1 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Avant, ce message m’aurait volé ma nuit.`
-
-**Bloc 2 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
 `Ce n’est qu’un message. Je répondrai lundi. À 9h30.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Dimanche 22h14 : le téléphone vibre, Ren respire / Même plan, resserré : Ren inspire, expire. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Même plan, resserré : Ren inspire, expire. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Ren: Avant, ce message m’aurait volé ma nuit.
 Ren: Ce n’est qu’un message. Je répondrai lundi. À 9h30.
 ```
 </details>
 
-Répliques : E05-100, E05-103
+Répliques : E05-103
 
-## Scène 4 — plans 53, 54 — Single-speaker
+## Scène 5 — plans 53, 54 — Single-speaker
 
 *Ren ouvre grand les rideaux, la lumière inonde la pièce / La clé USB sur le rebord de la fenêtre, dans la lumière*
 
@@ -155,7 +176,7 @@ Ren: Pas pour me venger. Pour qu’ils puissent voir.
 
 Répliques : E05-107, E05-108, E05-109
 
-## Scène 5 — plans 56, 57 — Multi-speaker
+## Scène 6 — plans 56, 57 — Multi-speaker
 
 *Ren se retourne vers la porte, surpris (sonnette)*
 
