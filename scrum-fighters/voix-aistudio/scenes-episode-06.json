@@ -1,0 +1,78 @@
+[
+ {
+  "ids": [
+   "E06-019"
+  ],
+  "texts": [
+   "Toujours valide."
+  ]
+ },
+ {
+  "ids": [
+   "E06-033",
+   "E06-035"
+  ],
+  "texts": [
+   "Si tu as quelque chose à me dire sur ma santé, on peut en parler en tête-à-tête. Ou avec les RH, si tu préfères.",
+   "Je… plaisantais."
+  ]
+ },
+ {
+  "ids": [
+   "E06-059",
+   "E06-060",
+   "E06-061",
+   "E06-062",
+   "E06-063"
+  ],
+  "texts": [
+   "Je ne veux pas qu’on se venge. Si on fait ça par vengeance, on devient comme lui.",
+   "Je veux qu’on finisse ce qu’on a commencé : livrer quelque chose de vrai, ensemble.",
+   "Et dire la vérité au bon moment, aux bonnes personnes.",
+   "Tu sais combien de sauveurs j’ai vus passer, petit ?",
+   "T’es le premier qui s’excuse."
+  ]
+ },
+ {
+  "ids": [
+   "E06-064",
+   "E06-065",
+   "E06-066",
+   "E06-067",
+   "E06-068",
+   "E06-069"
+  ],
+  "texts": [
+   "Je ne viens pas me justifier. Je viens vous demander une chose.",
+   "Laissez l’équipe pilote présenter au Codir final. Vingt minutes.",
+   "Elle a des choses à vous montrer. Et pas seulement un produit.",
+   "Vous n’êtes plus le même homme qu’au PI Planning.",
+   "Non. J’ai appris à ne plus me battre seul.",
+   "Vingt minutes. Vendredi, 10h. Après la présentation de Gérard."
+  ]
+ },
+ {
+  "ids": [
+   "E06-070",
+   "E06-073"
+  ],
+  "texts": [
+   "…l’équipe pilote présentera vendredi…",
+   "Vingt minutes… pour présenter un produit qui n’existe plus."
+  ]
+ },
+ {
+  "ids": [
+   "E06-074",
+   "E06-076",
+   "E06-077",
+   "E06-078"
+  ],
+  "texts": [
+   "…Oh, le salaud.",
+   "Ren. Il a effacé la prod. Tout. Les clients sont déconnectés.",
+   "Le Codir est dans onze heures.",
+   "Appelle les autres. J’arrive."
+  ]
+ }
+]
