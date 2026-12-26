@@ -1,95 +1,95 @@
 ﻿id;minutage;plan;personnage;type;réplique;intention
 E05-001;0:00;1;NARRATEUR;narrateur;"Dans les légendes, le héros se relève toujours au dernier moment.";
-E05-002;0:08;2;NARRATEUR;narrateur;"Personne ne raconte ce qui se passe… quand il ne se relève pas.";
-E05-004;0:25;4;REN;pensée;"Je vais me lever. Dans cinq minutes.";
-E05-005;0:33;5;REN;pensée;"Juste un. Je lis juste un mail.";
-E05-006;0:40;6;REN;pensée;"Respire. Respire… Pourquoi je n’arrive plus à respirer ?";
-E05-007;0:48;7;REN;dialogue;"Je n’arrive même plus… à ouvrir un mail.";brisé, à peine audible
-E05-011;1:14;9;REN;pensée;"Tout le monde court. Moi, j’ai l’impression de marcher dans de l’eau.";
-E05-012;1:22;10;DR MOREL;dialogue;"Depuis quand dormez-vous mal ?";calme, attentive
-E05-013;1:26;10;REN;dialogue;"Trois semaines. Peut-être plus. Je ne sais plus.";
-E05-014;1:32;10;REN;dialogue;"Ce n’est rien. Juste une mauvaise période. Je dois y retourner lundi.";
-E05-015;1:40;11;DR MOREL;dialogue;"Monsieur Takeda. Posez une seconde votre « je dois ».";douce mais ferme
-E05-016;1:45;11;DR MOREL;dialogue;"Racontez-moi une journée. Une seule.";
-E05-017;1:51;12;REN;dialogue;"Je me réveille à quatre heures. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées.";la voix qui se casse
-E05-018;2:00;12;REN;dialogue;"Et hier… j’ai pleuré devant une machine à café. Sans raison.";
-E05-019;2:07;13;DR MOREL;dialogue;"Ce n’est pas « sans raison ». Ça porte un nom : épuisement professionnel.";
-E05-020;2:15;13;DR MOREL;dialogue;"Votre corps a tiré le frein à main. Il faut l’écouter.";
-E05-021;2:22;14;REN;dialogue;"Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.";inquiet, voix posée
-E05-022;2:29;14;DR MOREL;dialogue;"S’arrêter, ce n’est pas perdre.";
-E05-023;2:33;14;DR MOREL;dialogue;"C’est refuser de se faire détruire.";lentement
-E05-024;2:39;15;REN;pensée;"Refuser de se faire détruire…";
-E05-025;2:43;15;REN;pensée;"Depuis combien de temps je n’ai pas regardé le ciel ?";
-E05-027;2:55;16;REN;pensée;"Si c’est quelqu’un du bureau… je n’ouvre pas.";
-E05-028;3:01;17;YUKI;dialogue;"Je… j’ai fait trop de riz. Beaucoup trop. Par accident.";gênée, timide
-E05-029;3:07;17;REN;dialogue;"Yuki…";
-E05-030;3:11;18;REN;dialogue;"Comment ça se passe… là-bas ?";
-E05-031;3:14;18;YUKI;dialogue;"Gérard a démonté le tableau le lendemain. Il a mis Marco « RTE ».";
-E05-032;3:21;18;YUKI;dialogue;"Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.";
-E05-033;3:29;19;YUKI;dialogue;"Il m’a écartée parce que je suis restée de ton côté.";sans colère, juste triste
-E05-034;3:34;19;YUKI;dialogue;"Mais je ne regrette pas. Pas une seconde.";
-E05-035;3:42;20;REN;pensée;"Elle a payé pour moi. Et elle est quand même venue.";
-E05-036;3:49;21;YUKI;dialogue;"Tu n’as pas à revenir.";doucement
-E05-037;3:52;21;YUKI;dialogue;"Mais tu n’as pas à rester seul non plus.";
-E05-038;3:57;21;REN;dialogue;"Merci… pour le riz.";un premier sourire, mouillé
-E05-040;4:04;22;JO;dialogue;"Tu ne dors pas non plus. Ça tombe bien. On marche ?";détendu, sans pression
-E05-041;4:11;23;JO;dialogue;"Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?";
-E05-042;4:18;23;REN;dialogue;"Combien ?";
-E05-043;4:20;23;JO;dialogue;"Sept.";un temps
-E05-044;4:23;23;JO;dialogue;"Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.";
-E05-045;4:34;24;JO;dialogue;"Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.";
-E05-046;4:41;24;JO;dialogue;"Tout ce que Gérard croit avoir effacé.";calme
-E05-047;4:47;25;REN;pensée;"Avec ça, je le détruis. Demain matin.";
-E05-048;4:52;25;REN;pensée;"Et après ? Je deviens quoi ?";
-E05-049;4:55;25;REN;dialogue;"Pas maintenant.";calme, sûr de lui
-E05-050;5:00;26;JO;dialogue;"Bonne réponse.";
-E05-051;5:02;26;JO;dialogue;"C’est la première fois que je t’entends dire non.";un vrai sourire
-E05-052;5:09;27;NARRATEUR;narrateur;"Pendant ce temps, à la Tour Monolithe…";
-E05-055;5:26;29;GÉRARD;dialogue;"Félicitations, Marco. Release Train Engineer. Vous le méritez.";jovial
-E05-056;5:33;29;GÉRARD;dialogue;"Les dates sont fixées. Votre rôle, c’est de faire rouler le train.";
-E05-057;5:39;29;GÉRARD;dialogue;"Pas de choisir la destination.";
-E05-058;5:45;30;MARCO;pensée;"Un titre ronflant. Un badge neuf.";
-E05-059;5:49;30;MARCO;pensée;"Et pas une seule question sur ce que je pense.";amer, voix grave et posée
-E05-060;5:55;31;GÉRARD;dialogue;"Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.";sec, pressé
-E05-061;6:01;31;SOFIA;dialogue;"Mais le client pilote a demandé—";
-E05-062;6:05;31;GÉRARD;dialogue;"Le client demande. Moi, je décide.";
-E05-063;6:11;32;SOFIA;pensée;"Ren ne m’a jamais dit quoi prioriser.";
-E05-064;6:15;32;SOFIA;pensée;"Il me demandait toujours… ce que, moi, j’en pensais.";
-E05-066;6:25;33;SOFIA;dialogue;"La vidéo du Codir. Celle où Ren explose. Regarde bien.";
-E05-067;6:31;33;SOFIA;dialogue;"Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.";
-E05-068;6:39;33;MARCO;dialogue;"Il manque le début.";
-E05-069;6:46;34;MARCO;dialogue;"Et ce planning… sans Ren dedans… il est daté de trois semaines avant.";
-E05-070;6:54;35;MARCO;dialogue;"Comme s’il savait.";glacé
-E05-071;6:57;35;SOFIA;dialogue;"Et si… c’était Ren qui avait raison ?";à voix basse
-E05-072;7:03;36;KEVIN;pensée;"Il manque le début…";
-E05-073;7:06;36;KEVIN;pensée;"Évidemment qu’il manque le début. C’est moi qui l’ai coupé.";
-E05-074;7:15;37;GÉRARD;chuchotement;"« Tu coupes au moment où il se lève. Le reste, tu effaces. »";souvenir, voix lointaine
-E05-075;7:22;37;KEVIN;pensée;"Supprime. Et oublie.";
-E05-076;7:25;37;KEVIN;pensée;"…Je n’y arrive pas.";
-E05-078;7:35;38;OKABE;dialogue;"Ren. Tu as une tête de chat tombé dans une rivière.";malicieux
-E05-079;7:42;39;REN;dialogue;"Maître Okabe… J’ai perdu. Tout. Il a gagné.";
-E05-080;7:46;39;OKABE;dialogue;"Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?";
-E05-081;7:52;39;OKABE;dialogue;"Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.";
-E05-082;8:01;40;REN;dialogue;"Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !";jeune, furieux, souvenir
-E05-083;8:09;41;OKABE;voix off;"Ce jour-là, tu as gagné l’argument.";
-E05-084;8:13;41;OKABE;voix off;"Et tu as perdu l’homme en face de toi. Puis toute l’équipe.";
-E05-085;8:20;42;OKABE;voix off;"Regarde l’eau.";lent, apaisant
-E05-086;8:23;42;OKABE;voix off;"Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.";
-E05-087;8:31;42;OKABE;voix off;"Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé.";
-E05-088;8:40;43;OKABE;dialogue;"Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.";
-E05-089;8:46;43;OKABE;dialogue;"La colère te rend prévisible. Le calme te rend imprenable.";
-E05-090;8:54;44;OKABE;voix off;"Sois l’eau, Ren.";murmuré
-E05-091;8:56;44;REN;pensée;"Être l’eau…";
-E05-092;9:01;45;REN;pensée;"Deux cents mètres. Pathétique.";
-E05-093;9:05;45;REN;pensée;"…Non. Deux cents mètres de plus qu’hier.";
-E05-094;9:11;46;NARRATEUR;voix off;"Le mardi, une psychologue. Le jeudi aussi.";
-E05-095;9:16;46;REN;dialogue;"Je croyais que ma valeur, c’était ce que je livrais. Que si j’arrêtais, je n’étais plus rien.";lentement, il découvre
-E05-096;9:28;47;REN;pensée;"Après dix-neuf heures, le monde peut attendre.";
-E05-099;9:54;49;REN;voix off;"L’équipe d’abord. Mais moi aussi.";
-E05-100;10:02;50;REN;pensée;"Avant, ce message m’aurait volé ma nuit.";
-E05-103;10:15;51;REN;pensée;"Ce n’est qu’un message. Je répondrai lundi. À 9h30.";
-E05-107;10:40;53;REN;pensée;"Bonjour, le monde. Ça faisait longtemps.";
-E05-108;10:47;54;REN;pensée;"Je vais m’en servir.";
-E05-109;10:50;54;REN;pensée;"Pas pour me venger. Pour qu’ils puissent voir.";
-E05-110;11:04;56;REN;pensée;"Un dimanche matin ? Qui…";
-E05-111;11:10;57;KEVIN;voix off;"Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.";derrière la porte, nerveux
+E05-002;0:06;2;NARRATEUR;narrateur;"Personne ne raconte ce qui se passe… quand il ne se relève pas.";
+E05-004;0:22;4;REN;pensée;"Je vais me lever. Dans cinq minutes.";
+E05-005;0:30;5;REN;pensée;"Juste un. Je lis juste un mail.";
+E05-006;0:36;6;REN;pensée;"Respire. Respire… Pourquoi je n’arrive plus à respirer ?";
+E05-007;0:44;7;REN;dialogue;"Je n’arrive même plus… à ouvrir un mail.";brisé, à peine audible
+E05-011;1:09;9;REN;pensée;"Tout le monde court. Moi, j’ai l’impression de marcher dans de l’eau.";
+E05-012;1:15;10;DR MOREL;dialogue;"Depuis quand dormez-vous mal ?";calme, attentive
+E05-013;1:17;10;REN;dialogue;"Trois semaines. Peut-être plus. Je ne sais plus.";
+E05-014;1:21;10;REN;dialogue;"Ce n’est rien. Juste une mauvaise période. Je dois y retourner lundi.";
+E05-015;1:27;11;DR MOREL;dialogue;"Monsieur Takeda. Posez une seconde votre « je dois ».";douce mais ferme
+E05-016;1:31;11;DR MOREL;dialogue;"Racontez-moi une journée. Une seule.";
+E05-017;1:36;12;REN;dialogue;"Je me réveille à quatre heures. Je relis mes mails. Je prépare des réponses à des attaques qui ne sont pas encore arrivées.";la voix qui se casse
+E05-018;1:43;12;REN;dialogue;"Et hier… j’ai pleuré devant une machine à café. Sans raison.";
+E05-019;1:49;13;DR MOREL;dialogue;"Ce n’est pas « sans raison ». Ça porte un nom : épuisement professionnel.";
+E05-020;1:55;13;DR MOREL;dialogue;"Votre corps a tiré le frein à main. Il faut l’écouter.";
+E05-021;2:00;14;REN;dialogue;"Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.";inquiet, voix posée
+E05-022;2:07;14;DR MOREL;dialogue;"S’arrêter, ce n’est pas perdre.";
+E05-023;2:10;14;DR MOREL;dialogue;"C’est refuser de se faire détruire.";lentement
+E05-024;2:15;15;REN;pensée;"Refuser de se faire détruire…";
+E05-025;2:17;15;REN;pensée;"Depuis combien de temps je n’ai pas regardé le ciel ?";
+E05-027;2:26;16;REN;pensée;"Si c’est quelqu’un du bureau… je n’ouvre pas.";
+E05-028;2:30;17;YUKI;dialogue;"Je… j’ai fait trop de riz. Beaucoup trop. Par accident.";gênée, timide
+E05-029;2:35;17;REN;dialogue;"Yuki…";
+E05-030;2:37;18;REN;dialogue;"Comment ça se passe… là-bas ?";
+E05-031;2:40;18;YUKI;dialogue;"Gérard a démonté le tableau le lendemain. Il a mis Marco « RTE ».";
+E05-032;2:44;18;YUKI;dialogue;"Et moi… il m’a mise sur la maintenance du vieux logiciel de paie.";
+E05-033;2:52;19;YUKI;dialogue;"Il m’a écartée parce que je suis restée de ton côté.";sans colère, juste triste
+E05-034;2:55;19;YUKI;dialogue;"Mais je ne regrette pas. Pas une seconde.";
+E05-035;3:01;20;REN;pensée;"Elle a payé pour moi. Et elle est quand même venue.";
+E05-036;3:07;21;YUKI;dialogue;"Tu n’as pas à revenir.";doucement
+E05-037;3:08;21;YUKI;dialogue;"Mais tu n’as pas à rester seul non plus.";
+E05-038;3:11;21;REN;dialogue;"Merci… pour le riz.";un premier sourire, mouillé
+E05-040;3:19;22;JO;dialogue;"Tu ne dors pas non plus. Ça tombe bien. On marche ?";détendu, sans pression
+E05-041;3:24;23;JO;dialogue;"Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?";
+E05-042;3:27;23;REN;dialogue;"Combien ?";
+E05-043;3:30;23;JO;dialogue;"Sept.";un temps
+E05-044;3:31;23;JO;dialogue;"Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.";
+E05-045;3:39;24;JO;dialogue;"Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires.";
+E05-046;3:44;24;JO;dialogue;"Tout ce que Gérard croit avoir effacé.";calme
+E05-047;3:49;25;REN;pensée;"Avec ça, je le détruis. Demain matin.";
+E05-048;3:54;25;REN;pensée;"Et après ? Je deviens quoi ?";
+E05-049;3:57;25;REN;dialogue;"Pas maintenant.";calme, sûr de lui
+E05-050;4:00;26;JO;dialogue;"Bonne réponse.";
+E05-051;4:02;26;JO;dialogue;"C’est la première fois que je t’entends dire non.";un vrai sourire
+E05-052;4:08;27;NARRATEUR;narrateur;"Pendant ce temps, à la Tour Monolithe…";
+E05-055;4:24;29;GÉRARD;dialogue;"Félicitations, Marco. Release Train Engineer. Vous le méritez.";jovial
+E05-056;4:30;29;GÉRARD;dialogue;"Les dates sont fixées. Votre rôle, c’est de faire rouler le train.";
+E05-057;4:35;29;GÉRARD;dialogue;"Pas de choisir la destination.";
+E05-058;4:38;30;MARCO;pensée;"Un titre ronflant. Un badge neuf.";
+E05-059;4:42;30;MARCO;pensée;"Et pas une seule question sur ce que je pense.";amer, voix grave et posée
+E05-060;4:47;31;GÉRARD;dialogue;"Ça, en haut. Ça, vous supprimez. Et ça, le client attendra.";sec, pressé
+E05-061;4:53;31;SOFIA;dialogue;"Mais le client pilote a demandé—";
+E05-062;4:55;31;GÉRARD;dialogue;"Le client demande. Moi, je décide.";
+E05-063;5:00;32;SOFIA;pensée;"Ren ne m’a jamais dit quoi prioriser.";
+E05-064;5:02;32;SOFIA;pensée;"Il me demandait toujours… ce que, moi, j’en pensais.";
+E05-066;5:09;33;SOFIA;dialogue;"La vidéo du Codir. Celle où Ren explose. Regarde bien.";
+E05-067;5:13;33;SOFIA;dialogue;"Elle commence pile quand il se lève. On ne voit pas ce que Gérard lui a dit avant.";
+E05-068;5:18;33;MARCO;dialogue;"Il manque le début.";
+E05-069;5:24;34;MARCO;dialogue;"Et ce planning… sans Ren dedans… il est daté de trois semaines avant.";
+E05-070;5:31;35;MARCO;dialogue;"Comme s’il savait.";glacé
+E05-071;5:33;35;SOFIA;dialogue;"Et si… c’était Ren qui avait raison ?";à voix basse
+E05-072;5:37;36;KEVIN;pensée;"Il manque le début…";
+E05-073;5:39;36;KEVIN;pensée;"Évidemment qu’il manque le début. C’est moi qui l’ai coupé.";
+E05-074;5:45;37;GÉRARD;chuchotement;"« Tu coupes au moment où il se lève. Le reste, tu effaces. »";souvenir, voix lointaine
+E05-075;5:51;37;KEVIN;pensée;"Supprime. Et oublie.";
+E05-076;5:53;37;KEVIN;pensée;"…Je n’y arrive pas.";
+E05-078;6:01;38;OKABE;dialogue;"Ren. Tu as une tête de chat tombé dans une rivière.";malicieux
+E05-079;6:07;39;REN;dialogue;"Maître Okabe… J’ai perdu. Tout. Il a gagné.";
+E05-080;6:14;39;OKABE;dialogue;"Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?";
+E05-081;6:19;39;OKABE;dialogue;"Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.";
+E05-082;6:27;40;REN;dialogue;"Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !";jeune, furieux, souvenir
+E05-083;6:33;41;OKABE;voix off;"Ce jour-là, tu as gagné l’argument.";
+E05-084;6:37;41;OKABE;voix off;"Et tu as perdu l’homme en face de toi. Puis toute l’équipe.";
+E05-085;6:44;42;OKABE;voix off;"Regarde l’eau.";lent, apaisant
+E05-086;6:46;42;OKABE;voix off;"Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.";
+E05-087;6:52;42;OKABE;voix off;"Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé.";
+E05-088;7:01;43;OKABE;dialogue;"Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.";
+E05-089;7:07;43;OKABE;dialogue;"La colère te rend prévisible. Le calme te rend imprenable.";
+E05-090;7:15;44;OKABE;voix off;"Sois l’eau, Ren.";murmuré
+E05-091;7:18;44;REN;pensée;"Être l’eau…";
+E05-092;7:23;45;REN;pensée;"Deux cents mètres. Pathétique.";
+E05-093;7:26;45;REN;pensée;"…Non. Deux cents mètres de plus qu’hier.";
+E05-094;7:31;46;NARRATEUR;voix off;"Le mardi, une psychologue. Le jeudi aussi.";
+E05-095;7:35;46;REN;dialogue;"Je croyais que ma valeur, c’était ce que je livrais. Que si j’arrêtais, je n’étais plus rien.";lentement, il découvre
+E05-096;7:46;47;REN;pensée;"Après dix-neuf heures, le monde peut attendre.";
+E05-099;8:11;49;REN;voix off;"L’équipe d’abord. Mais moi aussi.";
+E05-100;8:18;50;REN;pensée;"Avant, ce message m’aurait volé ma nuit.";
+E05-103;8:30;51;REN;pensée;"Ce n’est qu’un message. Je répondrai lundi. À 9h30.";
+E05-107;8:55;53;REN;pensée;"Bonjour, le monde. Ça faisait longtemps.";
+E05-108;9:01;54;REN;pensée;"Je vais m’en servir.";
+E05-109;9:03;54;REN;pensée;"Pas pour me venger. Pour qu’ils puissent voir.";
+E05-110;9:16;56;REN;pensée;"Un dimanche matin ? Qui…";
+E05-111;9:21;57;KEVIN;voix off;"Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.";derrière la porte, nerveux

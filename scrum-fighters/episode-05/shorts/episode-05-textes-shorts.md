@@ -1,6 +1,6 @@
 # Shorts de l'épisode 5 : titres et descriptions à copier
 
-Chaque Short : format vertical 1080x1920, de 25 à 40 secondes. Dans YouTube Studio, mets dans « Vidéo associée » l'épisode 5 complet (une fois publié ; avant, l'épisode 4).
+Chaque Short : format vertical 1080x1920, de 20 à 40 secondes. Dans YouTube Studio, mets dans « Vidéo associée » l'épisode 5 complet (une fois publié ; avant, l'épisode 4).
 Couverture : `episode-05-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie (mer. 20, ven. 22, dim. 24, mar. 26 janvier).
 
