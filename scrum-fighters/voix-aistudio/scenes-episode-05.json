@@ -1,60 +1,34 @@
 [
  {
   "ids": [
-   "E05-038",
-   "E05-040",
-   "E05-041",
    "E05-042",
-   "E05-043",
-   "E05-044",
-   "E05-045"
+   "E05-043"
   ],
   "texts": [
-   "Merci… pour le riz.",
-   "Tu ne dors pas non plus. Ça tombe bien. On marche ?",
-   "Tu sais combien de Scrum Masters j’ai vus passer dans cette tour ?",
    "Combien ?",
-   "Sept.",
-   "Aucun n’a tenu plus de quatre mois. Toi, tu en es à trois. Et tu es encore debout. À peu près.",
-   "Les logs du serveur. Le message anonyme. Les mails supprimés. Les horaires."
+   "Sept."
   ]
  },
  {
   "ids": [
-   "E05-059"
+   "E05-078",
+   "E05-079",
+   "E05-080"
   ],
   "texts": [
-   "Et pas une seule question sur ce que je pense."
+   "Ren. Tu as une tête de chat tombé dans une rivière.",
+   "Maître Okabe… J’ai perdu. Tout. Il a gagné.",
+   "Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?"
   ]
  },
  {
   "ids": [
-   "E05-094"
+   "E05-091",
+   "E05-092"
   ],
   "texts": [
-   "Le mardi, une psychologue. Le jeudi aussi."
-  ]
- },
- {
-  "ids": [
-   "E05-107",
-   "E05-108",
-   "E05-109"
-  ],
-  "texts": [
-   "Bonjour, le monde. Ça faisait longtemps.",
-   "Je vais m’en servir.",
-   "Pas pour me venger. Pour qu’ils puissent voir."
-  ]
- },
- {
-  "ids": [
-   "E05-110",
-   "E05-111"
-  ],
-  "texts": [
-   "Un dimanche matin ? Qui…",
-   "Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début."
+   "Être l’eau…",
+   "Deux cents mètres. Pathétique."
   ]
  }
 ]

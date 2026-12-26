@@ -12,17 +12,6 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## JO — voix : Umbriel (3 répliques)
-
-**E06-074**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, le visage fermé: "…Oh, le salaud."`
-
-**E06-076**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, voix off, narrée, au téléphone: "Renne. Il a effacé la prod. Tout. Les clients sont déconnectés."`
-
-**E06-077**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, voix off, narrée: "Le Codir est dans onze heures."`
-
 ## HÉLÈNE — voix : Kore (3 répliques)
 
 **E06-067**  
@@ -33,6 +22,17 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **E06-070**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, voix off, narrée, étouffé, à travers la vitre: "…l’équipe pilote présentera vendredi…"`
+
+## JO — voix : Umbriel (3 répliques)
+
+**E06-074**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, le visage fermé: "…Oh, le salaud."`
+
+**E06-076**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, voix off, narrée, au téléphone: "Renne. Il a effacé la prod. Tout. Les clients sont déconnectés."`
+
+**E06-077**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, voix off, narrée: "Le Codir est dans onze heures."`
 
 ## MARCO — voix : Rasalgethi (2 répliques)
 
