@@ -1017,12 +1017,12 @@
     "intention": "",
     "text": "Maître Okabe… J’ai perdu. Tout. Il a gagné.",
     "filename": "E05-079.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 5.24,
-    "durationMs": 5240,
-    "sizeBytes": 251598,
-    "fidelity": 0.82,
-    "heard": "METROCAB. J'ai perdu.  Tout. Il a gagné."
+    "model": "aistudio",
+    "durationSeconds": 6.9,
+    "durationMs": 6900,
+    "sizeBytes": 331278,
+    "fidelity": 0.74,
+    "heard": "mettre au kb j ai perdu tout il a gagne"
   },
   {
     "id": "E05-080",
