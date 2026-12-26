@@ -19,6 +19,7 @@ function writeVoices(dir) {
   const mf = path.join(dir, 'voix', 'manifest.json');
   const man = fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8')) : [];
   const v = {}; for (const d of man) if (fs.existsSync(path.join(dir, 'voix', d.filename))) v[d.id] = +(d.durationSeconds / VOICE_SPEED).toFixed(3);
+  fs.mkdirSync(path.join(dir, 'voix'), { recursive: true });
   fs.writeFileSync(path.join(dir, 'voix', 'voices.js'), '// Généré par tools/render_long.js depuis voix/manifest.json\nwindow.VOICES = ' + JSON.stringify(v, null, 1) + ';\n');
   return Object.keys(v).length;
 }

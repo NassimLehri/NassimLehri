@@ -9,7 +9,7 @@ const GER = { col: '#a8b2be', label: 'JAUGE DE GÉRARD' };
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE : 23H40 ----------------
   { img: '01', desc: 'La Tour de nuit sous la pluie, un étage s’allume', cam: 'up', mood: 'night', min: 9, fx: {
-    rain: .35, lightning: [5.2], labels: [{ t: .6, x: .06, y: .1, text: 'JEUDI — 23H40' }] }, lines: [
+    rain: .45, lightning: [5.2], labels: [{ t: .6, x: .06, y: .1, text: 'JEUDI — 23H40' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Le Codir est dans dix heures. Le produit n’existe plus.', at: 1.6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Au quarantième étage, une lumière s’allume.' }] },
   { img: '02', desc: 'Yuki saute d’un taxi, pyjama sous le manteau', cam: 'push', mood: 'tension', min: 6, fx: { rain: .3, sfx: [{ t: .4, type: 'clunk', amp: .5 }] }, lines: [
@@ -34,7 +34,7 @@ window.SHOTS = [
     impact: [{ t: 2.6, text: 'SHHHRAK !', x: .62, y: .3, size: 80, sfx: 'whoosh', shake: 6 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Huit fonctionnalités. On n’en remet que deux en ligne : la connexion et le paiement.', at: .6 },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Le reste attendra. Les clients veulent juste que ça marche.' }] },
-  { img: '09', desc: 'Jo devant son terminal, sourire de vieux briscard', cam: 'push', mood: 'hero', min: 8, fx: {
+  { img: '09', desc: 'Jo devant son terminal, sourire de vieux briscard', cam: 'push', mood: 'hero', min: 8, fx: { glow: { u: .3, v: .2, r: .4, col: '120,255,170', flick: .3, a: .4 },
     labels: [{ t: .6, x: .05, y: .08, text: 'restore --from=backup_jeudi_22h00' }, { t: 2.0, x: .05, y: .17, text: 'Sauvegarde trouvée : 98,7 %' }], sfx: [{ t: 2.0, type: 'beep' }] }, lines: [
     { k: 'say', who: 'JO', side: 'r', text: 'Il a effacé la prod. Pas mes sauvegardes de 22 heures.', at: 2.6, em: 'sourire de vieux briscard' },
     { k: 'say', who: 'JO', side: 'r', text: 'Douze ans de nuits. Je ne fais confiance à personne.' }] },
@@ -48,7 +48,7 @@ window.SHOTS = [
   { img: '12', desc: 'Ren apporte des cafés, éloigne les distractions', cam: 'pull', mood: 'calm', min: 8, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Et un Scrum Master qui ne code pas une seule ligne.', at: .6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Il remplit les tasses. Il coupe le bruit. Il garde la porte.' }] },
-  { img: '13', desc: 'Yuki s’effondre sur son clavier, yeux qui brillent', cam: 'push', mood: 'drama', min: 8, fx: {
+  { img: '13', desc: 'Yuki s’effondre sur son clavier, yeux qui brillent', cam: 'push', mood: 'drama', min: 8, fx: { tunnel: { t: .5, end: 5, max: .45 },
     labels: [{ t: .4, x: .55, y: .1, text: 'ÉCHEC : 2 TESTS ROUGES' }], sfx: [{ t: .4, type: 'alarm', amp: .6 }] }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Ça ne marchera pas. Ça fait trois heures que je tourne en rond.', at: 1.4, em: 'la voix qui tremble' },
     { k: 'say', who: 'YUKI', side: 'l', text: 'C’est moi qui vais tout faire rater.' }] },
@@ -62,7 +62,7 @@ window.SHOTS = [
     { k: 'say', who: 'YUKI', side: 'r', text: 'C’est « Yuki ». Et c’est mon clavier.', em: 'avec un sourire' }] },
 
   // ---------------- ACTE 2 : LA TRANSFORMATION ----------------
-  { img: '16', desc: 'Les téléphones vibrent les uns après les autres', cam: 'push', mood: 'sting', min: 6, fx: {
+  { img: '16', desc: 'Les téléphones vibrent les uns après les autres', cam: 'push', mood: 'sting', min: 6, fx: { glow: [{ u: .66, v: .45, r: .12, col: '210,235,255', pulse: 1.3, a: .5 }, { u: .9, v: .7, r: .12, col: '210,235,255', pulse: 1.1, a: .5 }, { u: .82, v: .35, r: .08, col: '210,235,255', pulse: 1.5, a: .5 }],
     labels: [{ t: .4, x: .06, y: .1, text: '04H02 — G. BASTION (appel manqué ×6)' }],
     sfx: [{ t: .6, type: 'clunk', amp: .4 }, { t: 1.1, type: 'clunk', amp: .4 }, { t: 1.6, type: 'clunk', amp: .4 }, { t: 2.1, type: 'clunk', amp: .4 }, { t: 2.6, type: 'clunk', amp: .4 }] } },
   { img: '17', desc: 'Gérard, nuit, appelle et envoie des messages en rafale', cam: 'push', mood: 'villain', min: 9, fx: {
@@ -81,12 +81,12 @@ window.SHOTS = [
   { img: '21', desc: 'Gros plan : visage de Ren, yeux fermés, goutte d’eau', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .5, y1: .48 }, mood: 'silence', min: 7, fx: {
     sfx: [{ t: 2.4, type: 'glint', amp: .7 }] }, lines: [
     { k: 'think', who: 'REN', text: 'Respire. Ce n’est pas toi qu’il attaque. C’est la peur de perdre le contrôle.', at: 2.8 }] },
-  { img: '22', desc: 'TRANSFORMATION : aura bleu-blanc immobile, cheveux qui retombent', cam: 'up', mood: 'hero', min: 9, fx: {
+  { img: '22', desc: 'TRANSFORMATION : aura bleu-blanc immobile, cheveux qui retombent', cam: 'up', mood: 'hero', min: 9, fx: { ripples: { u: .5, v: .5, r: 600, flat: .9, per: 2.0, col: '170,220,255', a: .4 },
     impact: [{ t: .5, text: 'MODE SÉRÉNITÉ', x: .5, y: .16, size: 110, sfx: 'gong', flash: .25, grad: ['#ffffff', '#bfe6ff', '#2a8fe0'] }],
     gauge: { t: 2.4, from: .9, to: 1, ...G, ...REN, label: 'MODE SÉRÉNITÉ — 100 %' } } },
-  { img: '23', desc: 'Le dôme bleu enveloppe toute l’équipe', cam: 'pull', mood: 'hero', min: 7, fx: { sfx: [{ t: .4, type: 'riser', amp: .5 }] }, lines: [
+  { img: '23', desc: 'Le dôme bleu enveloppe toute l’équipe', cam: 'pull', mood: 'hero', min: 7, fx: { ripples: { u: .5, v: .9, r: 700, flat: .35, per: 2.5, col: '150,220,255', a: .35 }, sfx: [{ t: .4, type: 'riser', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Pas une aura de combat. Une aura qui protège.', at: 1.4 }] },
-  { img: '24', desc: 'La Tour de nuit, un étage baigné de lueur bleue', cam: 'up', mood: 'night', min: 5, fx: { rain: .25 } },
+  { img: '24', desc: 'La Tour de nuit, un étage baigné de lueur bleue', cam: 'up', mood: 'night', min: 5, fx: { glow: { u: .5, v: .4, r: .3, col: '120,190,255', pulse: .4, a: .5 }, rain: .25 } },
   { img: '25', desc: 'Split-screen : Ren calme appelle / Gérard décroche', cam: 'still', mood: 'tension', min: 11, lines: [
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Enfin. Vous allez leur dire de rentrer, Takeda ?', at: .8, em: 'au téléphone' },
     { k: 'say', who: 'REN', side: 'l', text: 'Non. Je vous appelle pour vous dire qu’ils ne répondront plus. C’est moi qui réponds pour eux.', em: 'parfaitement calme' },
@@ -114,11 +114,11 @@ window.SHOTS = [
   { img: '31', desc: 'Écran de supervision : la courbe des clients remonte', cam: 'push', mood: 'hope', min: 8, fx: {
     labels: [{ t: .6, x: .06, y: .08, text: 'Clients connectés : 0' }, { t: 2.2, x: .06, y: .17, text: '41 → 187' }, { t: 3.8, x: .06, y: .26, text: '312 / 312' }],
     sfx: [{ t: .6, type: 'beep' }, { t: 2.2, type: 'beep' }, { t: 3.8, type: 'fanfare', amp: .6 }] } },
-  { img: '32', desc: 'Lever du soleil : soulagement, Yuki pleure, Marco la serre', cam: 'pull', mood: 'hope', min: 10, lines: [
+  { img: '32', desc: 'Lever du soleil : soulagement, Yuki pleure, Marco la serre', cam: 'pull', mood: 'hope', min: 10, fx: { sunbeams: { u: .05, v: .3, ang: .3, col: '255,220,160', a: .8 } }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Ils sont tous revenus… Les trois cent douze.', at: .8, em: 'en larmes' },
     { k: 'say', who: 'MARCO', side: 'l', text: 'Tu vois, petite ? Personne n’a rien fait rater.' },
     { k: 'say', who: 'JO', side: 'r', text: 'Café pour tout le monde ! Le vrai, cette fois !' }] },
-  { img: '33', desc: 'Plan iconique : les cinq silhouettes devant le soleil levant', cam: 'pull', mood: 'epic', min: 8, lines: [
+  { img: '33', desc: 'Plan iconique : les cinq silhouettes devant le soleil levant', cam: 'pull', mood: 'epic', min: 8, fx: { sunbeams: { u: .5, v: .55, ang: -1.57, n: 9, spread: .5, col: '255,225,170', a: .7 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: '7h14. Le produit est en ligne. Plus stable qu’avant.', at: 1.2 },
     { k: 'narr', who: 'NARRATEUR', text: 'Personne ne leur a dit quoi faire.' }] },
   { img: '34', desc: 'Gros plan Ren qui sourit en regardant son équipe', cam: 'push', mood: 'soft', min: 7, lines: [
@@ -182,7 +182,7 @@ window.SHOTS = [
   { img: '50', desc: 'Les directeurs se tournent lentement vers Gérard', cam: 'pull', mood: 'silence', min: 8, fx: {
     gauge: { t: 2.0, from: .55, to: .3, ...G, ...GER } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Douze têtes se tournent. Lentement. Sans un mot.', at: 1.0 }] },
-  { img: '51', desc: 'Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'sting', min: 6, fx: { heartbeat: [.2, 5.5] }, lines: [
+  { img: '51', desc: 'Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'sting', min: 6, fx: { tunnel: { t: 0, end: 1.2, max: .6 }, heartbeat: [.2, 5.5] }, lines: [
     { k: 'think', who: 'GÉRARD', text: 'Non. Non, non, non. Pas comme ça. Pas devant eux.', at: 1.4 }] },
   { img: '52', desc: 'Aura gris acier chaotique, le Gantt-cape se déchire', cam: 'up', mood: 'dark', min: 6, fx: {
     impact: [{ t: .4, text: 'RUPTURE', x: .5, y: .14, size: 110, sfx: 'thunder', shake: 12, flash: .2, grad: ['#ffffff', '#c8d0da', '#5a6470'] }], sfx: [{ t: 1.6, type: 'crunch' }] } },
@@ -199,7 +199,7 @@ window.SHOTS = [
   { img: '57', desc: 'Ren pose un verre d’eau devant lui', cam: 'push', mood: 'soft', min: 8, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Buvez un peu d’eau, Gérard.', at: 1.6, em: 'doucement, sans triomphe' },
     { k: 'say', who: 'REN', side: 'l', text: 'Ça m’a aidé, la dernière fois.' }] },
-  { img: '58', desc: 'Très gros plan : le verre d’eau dont la surface s’immobilise', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .5 }, mood: 'silence', min: 5, fx: { sfx: [{ t: 1.0, type: 'glint', amp: .6 }] } },
+  { img: '58', desc: 'Très gros plan : le verre d’eau dont la surface s’immobilise', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .5 }, mood: 'silence', min: 5, fx: { ripples: { u: .5, v: .3, r: 120, flat: .3, per: 1.5, col: '255,255,255', a: .5, w: 2 }, sfx: [{ t: 1.0, type: 'glint', amp: .6 }] } },
   { img: '59', desc: 'Gérard fixe le verre, il a l’air vieux', cam: 'push', mood: 'soft', min: 7, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Pour la première fois, Gérard Bastion a l’air de son âge.', at: 1.2 }] },
   { img: '60', desc: 'Hélène debout, froide, prononce la suspension', cam: 'push', mood: 'tension', min: 11, lines: [
@@ -230,7 +230,7 @@ window.SHOTS = [
     { k: 'think', who: 'KEVIN', text: 'CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.', at: 1.0 }] },
   { img: '69', desc: 'Le vieux fax dans une vitrine à l’accueil', cam: 'push', mood: 'comedy', min: 6, fx: {
     posterLabels: [['« Ici a reposé la dernière spécification de 4 327 pages »', .5, .82]], sfx: [{ t: 2.4, type: 'fax', amp: .5 }] } },
-  { img: '70', desc: 'Toit au coucher du soleil : Ren assis avec son équipe', cam: 'pull', mood: 'soft', min: 12, lines: [
+  { img: '70', desc: 'Toit au coucher du soleil : Ren assis avec son équipe', cam: 'pull', mood: 'soft', min: 12, fx: { sunbeams: { u: .02, v: .2, ang: .35, col: '255,190,130', a: .6 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Et maintenant, Ren ? Tu vas partir sauver une autre boîte ?', at: .8 },
     { k: 'say', who: 'REN', side: 'r', text: 'Un Scrum Master réussit quand on n’a plus besoin de lui.' },
     { k: 'say', who: 'MARCO', side: 'r', text: 'Alors t’as raté. On a encore besoin de toi pour les cafés.' }] },

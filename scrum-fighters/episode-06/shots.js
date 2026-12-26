@@ -18,7 +18,7 @@ window.SHOTS = [
   { img: 'R43', desc: 'La clé USB, le fichier complet', cam: { z0: 1.1, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .5 }, mood: 'sting', min: 5, fx: {
     darken: .25, labels: [{ t: .6, x: .06, y: .12, text: 'PI_Planning_RUSH_complet.mp4 — 6 min 48 s' }, { t: 2.2, x: .06, y: .22, text: '▶ LECTURE' }],
     sfx: [{ t: 2.2, type: 'beep' }] } },
-  { img: '02', desc: 'Gros plan Sofia, éclairée par l’écran', cam: 'push', mood: 'tension', min: 9, lines: [
+  { img: '02', desc: 'Gros plan Sofia, éclairée par l’écran', cam: 'push', mood: 'tension', min: 9, fx: { glow: { u: .1, v: .75, r: .4, col: '150,190,255', flick: .25, a: .45 } }, lines: [
     { k: 'off', who: 'GÉRARD', text: '…Comme dans votre ancienne entreprise.', em: 'haut-parleur, lointain', at: 1.0 },
     { k: 'whisper', who: 'GÉRARD', pos: [.06, .08], text: '…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.', em: 'chuchoté, à peine audible' }] },
   { img: '03', desc: 'La main de Sofia se crispe sur son genou', cam: 'push', mood: 'drama', min: 4.5, fx: { heartbeat: [.2, 4.5] } },
@@ -29,7 +29,7 @@ window.SHOTS = [
   { img: '01', desc: 'Ren, toujours à la fenêtre, dos à elle', cam: { z0: 1.6, x0: .74, y0: .42, z1: 1.7, x1: .74, y1: .4 }, mood: 'doubt', min: 7, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Ça n’excuse pas ce que j’ai fait. J’ai hurlé sur quelqu’un devant cent vingt personnes.' },
     { k: 'off', who: 'SOFIA', text: 'Ren… il t’a poussé jusqu’au bord. Et il avait installé la caméra pour filmer ta chute.' }] },
-  { img: '02', desc: 'Sofia baisse les yeux', cam: { z0: 1.3, x0: .5, y0: .42, z1: 1.4, x1: .5, y1: .44 }, mood: 'soft', min: 7, lines: [
+  { img: '02', desc: 'Sofia baisse les yeux', cam: { z0: 1.3, x0: .5, y0: .42, z1: 1.4, x1: .5, y1: .44 }, mood: 'soft', min: 7, fx: { glow: { u: .1, v: .75, r: .4, col: '150,190,255', flick: .25, a: .45 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Il m’a dit que tu me trouvais trop junior pour être PO. Je l’ai cru.' },
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Je t’ai traité comme un ennemi pendant des semaines.' }] },
   { img: '05', desc: 'Ren se retourne enfin', cam: 'push', mood: 'soft', min: 7, lines: [
@@ -40,7 +40,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', text: 'Non. Si je balance ça demain, ce sera ma parole contre la sienne. Il retournera tout, encore une fois.', em: 'calmement' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Alors quoi ?' },
     { k: 'say', who: 'REN', side: 'r', text: 'Alors je reviens. Et je le laisse se montrer tel qu’il est.' }] },
-  { img: '07', desc: 'Très gros plan : les yeux de Ren, reflet bleu net', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .48 }, mood: 'hero', min: 6, fx: {
+  { img: '07', desc: 'Très gros plan : les yeux de Ren, reflet bleu net', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .48 }, mood: 'hero', min: 6, fx: { glow: [{ u: .31, v: .5, r: .09, col: '120,180,255', pulse: .6, a: .5 }, { u: .71, v: .5, r: .09, col: '120,180,255', pulse: .6, a: .5 }],
     glint: [{ t: 1.0, x: .28, y: .48 }, { t: 1.2, x: .73, y: .48 }], sfx: [{ t: 1.0, type: 'glint' }],
     gauge: { t: 2.2, from: .6, to: .7, ...G, ...REN, label: 'MODE SÉRÉNITÉ (EN ÉVEIL)' } } },
   { img: 'R01', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'ÉPISODE 6 — LE RETOUR' } } },
@@ -68,7 +68,7 @@ window.SHOTS = [
       { t: 8.4, x: .04, y: .78, text: 'ENVOYÉ ✓' }], sfx: [{ t: 8.4, type: 'whoosh', amp: .8 }] } },
   { img: '13', desc: 'Gérard lit le mail, reflet dans ses lunettes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.35, x1: .5, y1: .38 }, mood: 'villain', min: 7, fx: {
     glint: [{ t: 2.6, x: .53, y: .3 }], labels: [{ t: 1.6, x: .06, y: .12, text: 'Cc : RH' }], sfx: [{ t: 1.6, type: 'sting' }] } },
-  { img: '14', desc: 'Vue scouter de Gérard : filtre vert sur Ren au loin', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .5 }, mood: 'analysis', min: 8, fx: {
+  { img: '14', desc: 'Vue scouter de Gérard : filtre vert sur Ren au loin', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .5 }, mood: 'analysis', min: 8, fx: { scan: { a: .3 },
     labels: [{ t: .6, x: .06, y: .82, text: 'CIBLE : REN TAKEDA' }, { t: 1.8, x: .4, y: .82, text: 'STRESS : 12… 10… 8…' }, { t: 4.0, x: .66, y: .82, text: 'ANOMALIE DÉTECTÉE' }],
     sfx: [{ t: .6, type: 'beep' }, { t: 1.8, type: 'beep' }, { t: 4.0, type: 'alarm', amp: .6 }] } },
   { img: '13', desc: 'Gérard plisse les yeux', cam: { z0: 1.45, x0: .5, y0: .34, z1: 1.55, x1: .5, y1: .33 }, mood: 'villain', min: 6, lines: [
@@ -99,7 +99,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'l', y: 560, text: 'Ren, pourquoi avez-vous présenté des chiffres de vélocité au comité ? Je ne vous ai jamais demandé ça.' },
     { k: 'say', who: 'REN', side: 'r', y: 560, text: 'Votre mail de mardi, 14h02 : « Merci d’ajouter vos chiffres de vélocité pour le comité de jeudi. »', em: 'il tourne l’écran' },
     { k: 'say', who: 'REN', side: 'r', y: 560, text: 'Je peux le transférer à tout le monde, si c’est utile.' }] },
-  { img: '19', desc: 'Une goutte de sueur sur la tempe de Gérard', cam: { z0: 1.0, x0: .55, y0: .5, z1: 1.25, x1: .66, y1: .55 }, mood: 'silence', min: 6, fx: {
+  { img: '19', desc: 'Une goutte de sueur sur la tempe de Gérard', cam: { z0: 1.0, x0: .55, y0: .5, z1: 1.25, x1: .66, y1: .55 }, mood: 'silence', min: 6, fx: { tunnel: { t: .3, end: 4, max: .5 },
     glint: [{ t: 1.2, x: .67, y: .55 }], sfx: [{ t: 1.0, type: 'glint' }, { t: 3.6, type: 'gong' }], impact: [win(3, 4.0)] } },
   { type: 'black', mood: 'hero', min: 3.2, fx: round(4) },
   { img: '20', desc: 'Round 4 : la cafétéria, Gérard lance sa pique', cam: 'push', mood: 'villain', min: 11, fx: {
@@ -114,7 +114,7 @@ window.SHOTS = [
     { k: 'narr', who: 'NARRATEUR', text: 'Plus personne ne rit. Cette fois, c’est Gérard qu’on regarde.', at: .8 },
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Je… plaisantais.', em: 'il cherche ses mots' },
     { k: 'off', who: 'REN', text: 'Je sais.' }], fx: { sfx: [{ t: 8.0, type: 'gong' }], impact: [win(4, 8.2)] } },
-  { img: '14', desc: 'Le scouter de Gérard s’affole et grésille', cam: { z0: 1.25, x0: .5, y0: .5, z1: 1.4, x1: .52, y1: .48 }, mood: 'sting', min: 6, fx: {
+  { img: '14', desc: 'Le scouter de Gérard s’affole et grésille', cam: { z0: 1.25, x0: .5, y0: .5, z1: 1.4, x1: .52, y1: .48 }, mood: 'sting', min: 6, fx: { scan: { a: .5 }, wave: { t: .3, amp: 4 },
     darken: .2, labels: [{ t: .4, x: .06, y: .82, text: 'STRESS DE LA CIBLE : 5… 3… 2…' }],
     impact: [{ t: 2.4, text: 'ERREUR', x: .5, y: .4, size: 120, sfx: 'glass', shake: 14, flash: .2, grad: ['#ffffff', '#a0ffb0', '#10803a'] },
       { t: 3.4, text: 'CIBLE NON RÉACTIVE', x: .5, y: .62, size: 64, grad: ['#ffffff', '#a0ffb0', '#10803a'] }],
@@ -125,7 +125,7 @@ window.SHOTS = [
     { k: 'whisper', who: 'GÉRARD', pos: [.55, .08], text: 'Qu’est-ce qui lui est arrivé ?', em: 'au miroir, entre ses dents' }] },
 
   // ---------------- ACTE 3 : LA RÉTRO DE LA VÉRITÉ ----------------
-  { img: '24', desc: 'La Tour de nuit, une seule salle éclairée', cam: 'push', mood: 'night', min: 7, fx: {
+  { img: '24', desc: 'La Tour de nuit, une seule salle éclairée', cam: 'push', mood: 'night', min: 7, fx: { glow: { u: .63, v: .55, r: .22, col: '255,220,140', pulse: .3, a: .4 },
     labels: [{ t: .6, x: .06, y: .12, text: 'MERCREDI — 20H00' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'L’étage est désert. Une seule salle est encore allumée, au bout du couloir.', at: 1.6 }] },
   { img: '25', desc: 'Ren, Sofia, et Marco méfiant avec son badge de RTE', cam: 'push', mood: 'tension', min: 7, lines: [
@@ -147,7 +147,7 @@ window.SHOTS = [
   { img: '29', desc: 'Ren poursuit', cam: { z0: 1.5, x0: .5, y0: .36, z1: 1.6, x1: .5, y1: .34 }, mood: 'calm', min: 7, lines: [
     { k: 'say', who: 'REN', side: 'r', text: 'Maintenant, je vais vous montrer ce que j’ai. Je ne vous demande pas de me croire.' },
     { k: 'say', who: 'REN', side: 'r', text: 'Je vous demande de regarder. Et de décider par vous-mêmes.' }] },
-  { img: '31', desc: 'Jo projette les preuves, une par une', cam: 'push', mood: 'analysis', min: 13, fx: {
+  { img: '31', desc: 'Jo projette les preuves, une par une', cam: 'push', mood: 'analysis', min: 13, fx: { glow: { u: .72, v: .3, r: .35, col: '220,235,255', flick: .15, a: .4 },
     labels: [{ t: .6, x: .05, y: .08, text: 'VIDÉO COMPLÈTE — segment coupé : 12 s' },
       { t: 2.6, x: .05, y: .17, text: 'Slack « anonyme » — poste DIR-04 — session : g.bastion' },
       { t: 4.6, x: .05, y: .26, text: 'Imprimante — étage direction — 14h12 (Ren : rendez-vous client, hors site)' },
@@ -176,7 +176,7 @@ window.SHOTS = [
     { k: 'say', who: 'MARCO', side: 'r', text: 'T’es le premier qui s’excuse.', em: 'presque un sourire' }] },
   { img: '36', desc: 'Les mains se posent les unes sur les autres', cam: 'push', mood: 'hope', min: 6, fx: {
     sfx: [{ t: .8, type: 'clunk', amp: .25 }, { t: 1.6, type: 'clunk', amp: .25 }, { t: 2.4, type: 'clunk', amp: .25 }, { t: 3.2, type: 'clunk', amp: .25 }] } },
-  { img: '37', desc: 'Fusion des auras autour du bleu de Ren', cam: { z0: 1.0, x0: .5, y0: .55, z1: 1.2, x1: .5, y1: .4 }, mood: 'hero', min: 10, fx: {
+  { img: '37', desc: 'Fusion des auras autour du bleu de Ren', cam: { z0: 1.0, x0: .5, y0: .55, z1: 1.2, x1: .5, y1: .4 }, mood: 'hero', min: 10, fx: { ripples: { u: .5, v: .5, r: 600, flat: .8, per: 2.4, col: '120,190,255', a: .4 },
     sfx: [{ t: .3, type: 'riser', amp: .7 }, { t: 6.6, type: 'impact', amp: .6 }], glint: [{ t: 6.6, x: .48, y: .3 }],
     auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .48, v: .55, col: '#4ab8ff' }, src: [
       { u: .16, v: .8, w: .12, h: .26, col: '#ff8a2a' }, { u: .32, v: .66, w: .09, h: .2, col: '#3ddc6a' },
@@ -201,21 +201,21 @@ window.SHOTS = [
     { k: 'off', who: 'HÉLÈNE', text: '…l’équipe pilote présentera vendredi…', em: 'étouffé, à travers la vitre', at: .6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Hélène ne voit pas son visage. Une fraction de seconde, il se décompose.' },
     { k: 'narr', who: 'NARRATEUR', text: 'Puis le sourire revient. Plus mince. Plus froid.' }] },
-  { img: '43', desc: 'Nuit, 23h04 : Gérard seul devant la console', cam: 'push', mood: 'villain', min: 9, fx: {
+  { img: '43', desc: 'Nuit, 23h04 : Gérard seul devant la console', cam: 'push', mood: 'villain', min: 9, fx: { glow: { u: .15, v: .55, r: .3, col: '160,200,255', flick: .3, a: .45 },
     labels: [{ t: .4, x: .06, y: .12, text: 'JEUDI — 23H04' }] }, lines: [
     { k: 'whisper', who: 'GÉRARD', pos: [.06, .74], text: 'Vingt minutes… pour présenter un produit qui n’existe plus.', at: 2.0, em: 'murmure' }] },
   { img: '44', desc: 'Très gros plan : le doigt de Gérard sur la souris', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .55 }, mood: 'sting', min: 9, fx: {
     labels: [{ t: .4, x: .05, y: .08, text: 'ENVIRONNEMENT : PROD-PILOTE' }, { t: 1.2, x: .05, y: .17, text: 'ACTION : SUPPRIMER' }, { t: 2.0, x: .05, y: .26, text: 'Êtes-vous sûr ?  [OUI]  [NON]' }],
     heartbeat: [2.4, 5.6], gauge: { t: 3.0, from: .85, to: .78, ...G, ...GER }, sfx: [{ t: 6.6, type: 'clunk', amp: .9 }],
     impact: [{ t: 6.6, text: 'CLIC.', x: .78, y: .7, size: 90, shake: 6, grad: ['#ffffff', '#ff9090', '#c01010'] }] } },
-  { img: '45', desc: 'Salle serveurs : Jo à moitié endormi, alerte rouge', cam: 'push', mood: 'drama', min: 8, fx: {
+  { img: '45', desc: 'Salle serveurs : Jo à moitié endormi, alerte rouge', cam: 'push', mood: 'drama', min: 8, fx: { glow: { u: .75, v: .45, r: .45, col: '255,50,30', pulse: .8, a: .55 },
     labels: [{ t: .4, x: .05, y: .08, text: '23H12' }, { t: 1.6, x: .05, y: .17, text: 'CRITIQUE : PROD-PILOTE — SUPPRESSION EN COURS' },
       { t: 3.2, x: .05, y: .26, text: 'Clients connectés : 312 → 187 → 41 → 0' }],
     sfx: [{ t: 1.6, type: 'alarm' }, { t: 3.2, type: 'alarm', amp: .8 }] } },
   { img: '46', desc: 'Jo se redresse d’un bond', cam: 'push', mood: 'drama', min: 6, fx: {
     sfx: [{ t: .3, type: 'alarm', amp: .5 }] }, lines: [
     { k: 'say', who: 'JO', side: 'r', text: '…Oh, le salaud.', at: 1.6, em: 'le visage fermé' }] },
-  { img: '47', desc: 'Ren se réveille et décroche dans la pénombre', cam: 'push', mood: 'night', min: 12, fx: {
+  { img: '47', desc: 'Ren se réveille et décroche dans la pénombre', cam: 'push', mood: 'night', min: 12, fx: { sunbeams: { u: .1, v: 0, ang: 1.0, col: '170,195,255', a: .5, dust: 0 }, glow: { u: .45, v: .45, r: .1, col: '200,225,255', a: .5 },
     labels: [{ t: .4, x: .05, y: .08, text: '23H14 — NE PAS DÉRANGER' }, { t: 1.4, x: .05, y: .17, text: 'Jo — Admin Nuit (contact d’urgence)' }],
     sfx: [{ t: 1.0, type: 'clunk', amp: .5 }, { t: 1.6, type: 'clunk', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Une seule exception à son mode « Ne pas déranger ».', at: 2.4 },
