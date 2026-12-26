@@ -220,9 +220,9 @@ Durée : 15:15 — 81 plans. Généré automatiquement depuis `shots.js`.
 
 - **HÉLÈNE** (pensée) : En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle.  `E07-076`
 
-### Plan 48 — 9:20 (20.4 s) — illustration 46 — Jo au pupitre dans un costume emprunté
+### Plan 48 — 9:20 (20.4 s) — illustration 46 — Jo au pupitre, dans son sweat noir
 
-- **JO** (dialogue, dans un costume trop grand) : Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.  `E07-077`
+- **JO** (dialogue, calme, voix basse et posée) : Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.  `E07-077`
 - **JO** (dialogue) : Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là.  `E07-078`
 - **JO** (dialogue) : Le « incident majeur », il a un nom d’utilisateur.  `E07-079`
 

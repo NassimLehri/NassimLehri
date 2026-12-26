@@ -59,7 +59,7 @@ Durée visée : 12 minutes, l'épisode final, allongé. Pendant la nuit, l'équi
 | 43 | Acte 4 : le Codir | Sofia au pupitre lance la démo en direct |
 | 44 | Acte 4 : le Codir | Yuki présente, voix d'abord tremblante puis assurée |
 | 45 | Acte 4 : le Codir | Hélène se penche en avant, captivée |
-| 46 | Acte 4 : le Codir | Jo au pupitre dans un costume emprunté |
+| 46 | Acte 4 : le Codir | Jo au pupitre, dans son sweat noir |
 | 47 | Acte 4 : le Codir | Gérard crispé sur le pupitre |
 | 48 | Acte 4 : le Codir | Marco pose son badge sur la table du Codir |
 | 49 | Acte 4 : le Codir | Kevin projette la vidéo complète |

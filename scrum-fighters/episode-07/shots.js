@@ -163,9 +163,9 @@ window.SHOTS = [
     { k: 'say', who: 'YUKI', side: 'r', text: 'Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question.', em: 'de plus en plus assurée' }] },
   { img: '45', desc: 'Hélène se penche en avant, captivée', cam: 'push', mood: 'tension', min: 6, lines: [
     { k: 'think', who: 'HÉLÈNE', text: 'En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle.', at: 1.0 }] },
-  { img: '46', desc: 'Jo au pupitre dans un costume emprunté', cam: 'push', mood: 'tension', min: 12, fx: {
+  { img: '46', desc: 'Jo au pupitre, dans son sweat noir', cam: 'push', mood: 'tension', min: 12, fx: {
     labels: [{ t: 1.0, x: .45, y: .08, text: 'JEUDI 23H04 — PROD-PILOTE : SUPPRIMER' }, { t: 2.4, x: .45, y: .17, text: 'UTILISATEUR : g.bastion' }], sfx: [{ t: 2.4, type: 'beep' }] }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.', at: .8, em: 'dans un costume trop grand' },
+    { k: 'say', who: 'JO', side: 'l', text: 'Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.', at: .8, em: 'calme, voix basse et posée' },
     { k: 'say', who: 'JO', side: 'l', text: 'Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là.' },
     { k: 'say', who: 'JO', side: 'l', text: 'Le « incident majeur », il a un nom d’utilisateur.' }] },
   { img: '47', desc: 'Gérard crispé sur le pupitre', cam: 'push', mood: 'sting', min: 8, fx: {
