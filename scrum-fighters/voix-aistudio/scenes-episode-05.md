@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (2 scènes, 2 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (1 scènes, 1 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -47,32 +47,3 @@ Jo: Sept.
 </details>
 
 Répliques : E05-042 ✓, E05-043
-
-## Scène 2 — plans 44, 45 — Single-speaker
-
-*Très gros plan : reflet bleu dans l’œil de Ren / Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-
-**Bloc 1 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Être l’eau…`
-
-**Bloc 2 — Ren** (Orus) ✓ — Style : *pensée intérieure, voix intime, proche du micro*  
-`Deux cents mètres. Pathétique.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Très gros plan : reflet bleu dans l’œil de Ren / Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Être l’eau…
-Ren: Deux cents mètres. Pathétique.
-```
-</details>
-
-Répliques : E05-091, E05-092 ✓

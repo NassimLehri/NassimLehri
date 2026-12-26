@@ -1055,6 +1055,19 @@
     "heard": "Tu avais 26 ans et tu avais raison surtout."
   },
   {
+    "id": "E05-091",
+    "order": 81,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Être l’eau…",
+    "filename": "E05-091.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.84,
+    "durationMs": 1840,
+    "sizeBytes": 88364
+  },
+  {
     "id": "E05-082",
     "order": 82,
     "character": "REN",
@@ -1253,21 +1266,6 @@
     "sizeBytes": 114318,
     "fidelity": 0.75,
     "heard": "Sois l'eau reine."
-  },
-  {
-    "id": "E05-091",
-    "order": 91,
-    "character": "REN",
-    "voice": "Orus",
-    "intention": "pensée intérieure, voix intime, proche du micro",
-    "text": "Être l’eau…",
-    "filename": "E05-091.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 1.06,
-    "durationMs": 1060,
-    "sizeBytes": 50958,
-    "fidelity": 0.4,
-    "heard": "être loupe."
   },
   {
     "id": "E05-092",
