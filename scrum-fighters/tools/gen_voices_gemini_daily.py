@@ -10,7 +10,7 @@ les personnages se répondent avec le bon ton, et le quota du jour couvre bien p
 L'audio de la scène est redécoupé en répliques ; seules les répliques encore en voix gratuite sont remplacées
 (les autres servent seulement à donner la réplique).
 
-Usage : python3 tools/gen_voices_gemini_daily.py [--episodes 02,03,04,05,06] [--une-par-une]
+Usage : python3 tools/gen_voices_gemini_daily.py [--episodes 02,03,04,05,06,07] [--une-par-une]
 """
 import argparse, csv, glob, importlib.util, json, os, re, sys, time, wave
 
@@ -107,7 +107,7 @@ def main_scenes(episodes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--episodes', default='02,03,04,05,06')
+    ap.add_argument('--episodes', default='02,03,04,05,06,07')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
     if not args.une_par_une:
