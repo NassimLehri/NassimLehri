@@ -567,12 +567,12 @@
     "intention": "un temps",
     "text": "Sept.",
     "filename": "E05-043.wav",
-    "model": "chatterbox-multilingual",
-    "durationSeconds": 0.68,
-    "durationMs": 680,
-    "sizeBytes": 32718,
-    "fidelity": 0.0,
-    "heard": "Set."
+    "model": "aistudio",
+    "durationSeconds": 0.5,
+    "durationMs": 500,
+    "sizeBytes": 24078,
+    "fidelity": 1.0,
+    "heard": "sept (contrôle acoustique)"
   },
   {
     "id": "E05-044",

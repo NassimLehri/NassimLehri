@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (1 scènes, 1 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (0 scènes, 0 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -17,33 +17,3 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
-
-## Scène 1 — plans 23 — Multi-speaker
-
-*Ren et Jo marchent dans la rue déserte*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Jo | Umbriel |
-
-**Bloc 1 — Ren** (Orus) ✓ — Style : *naturel*  
-`Combien ?`
-
-**Bloc 2 — Jo** (Umbriel) — Style : *un temps*  
-`Sept.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Ren et Jo marchent dans la rue déserte. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 2 (Jo) un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Combien ?
-Jo: Sept.
-```
-</details>
-
-Répliques : E05-042 ✓, E05-043
