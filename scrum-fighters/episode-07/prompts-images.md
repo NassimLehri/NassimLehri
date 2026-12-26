@@ -55,7 +55,7 @@ Durée visée : 12 minutes, l'épisode final, allongé. Pendant la nuit, l'équi
 | 39 | Acte 4 : le Codir | La porte s'ouvre : l'équipe entre côte à côte |
 | 40 | Acte 4 : le Codir | Gérard se retourne, ombre puis sourire |
 | 41 | Acte 4 : le Codir | Ren, trois secondes de silence, regard presque triste |
-| 42 | Acte 4 : le Codir | Ren s'assoit au fond de la salle |
+| 42 | Acte 4 : le Codir | Ren reste debout au fond, avec son équipe |
 | 43 | Acte 4 : le Codir | Sofia au pupitre lance la démo en direct |
 | 44 | Acte 4 : le Codir | Yuki présente, voix d'abord tremblante puis assurée |
 | 45 | Acte 4 : le Codir | Hélène se penche en avant, captivée |

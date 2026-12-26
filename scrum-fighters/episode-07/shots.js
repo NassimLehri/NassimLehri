@@ -151,9 +151,9 @@ window.SHOTS = [
   { type: 'vs', left: '77', right: '78', labelL: 'REN — 100 %', labelR: 'GÉRARD — 78 %', top: 'ROUND FINAL', mood: 'epic', min: 6.5 },
   { img: '41', desc: 'Ren, trois secondes de silence, regard presque triste', cam: { z0: 1.0, x0: .5, y0: .45, z1: 1.12, x1: .5, y1: .42 }, mood: 'silence', min: 7, lines: [
     { k: 'say', who: 'REN', side: 'r', text: 'Ce n’est pas moi qui vais présenter.', at: 3.2, em: 'après trois secondes de silence' }] },
-  { img: '42', desc: 'Ren s’assoit au fond de la salle', cam: 'pull', mood: 'calm', min: 7, lines: [
+  { img: '42', desc: 'Ren reste debout au fond, avec son équipe', cam: 'pull', mood: 'calm', min: 7, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'C’est leur produit. C’est à eux de parler.', at: .8 },
-    { k: 'narr', who: 'NARRATEUR', text: 'Et le Scrum Master s’assoit au dernier rang.' }] },
+    { k: 'narr', who: 'NARRATEUR', text: 'Et le Scrum Master reste au dernier rang. Debout, avec son équipe.' }] },
   { img: '43', desc: 'Sofia au pupitre lance la démo en direct', cam: 'push', mood: 'hero', min: 9, fx: {
     labels: [{ t: 2.4, x: .06, y: .08, text: 'EN DIRECT — 312 clients connectés' }], sfx: [{ t: 2.4, type: 'beep' }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même.', at: .8 },

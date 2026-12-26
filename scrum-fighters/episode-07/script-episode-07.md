@@ -201,10 +201,10 @@ Durée : 15:15 — 81 plans. Généré automatiquement depuis `shots.js`.
 
 - **REN** (dialogue, après trois secondes de silence) : Ce n’est pas moi qui vais présenter.  `E07-069`
 
-### Plan 44 — 8:31 (11.4 s) — illustration 42 — Ren s’assoit au fond de la salle
+### Plan 44 — 8:31 (11.4 s) — illustration 42 — Ren reste debout au fond, avec son équipe
 
 - **REN** (dialogue) : C’est leur produit. C’est à eux de parler.  `E07-070`
-- **NARRATEUR** (récitatif) : Et le Scrum Master s’assoit au dernier rang.  `E07-071`
+- **NARRATEUR** (récitatif) : Et le Scrum Master reste au dernier rang. Debout, avec son équipe.  `E07-071`
 
 ### Plan 45 — 8:42 (13.7 s) — illustration 43 — Sofia au pupitre lance la démo en direct
 
