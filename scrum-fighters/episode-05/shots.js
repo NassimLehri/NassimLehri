@@ -18,7 +18,7 @@ window.SHOTS = [
     labels: [{ t: 1.2, x: .52, y: .24, text: 'BOÎTE DE RÉCEPTION : 147 NON LUS' }, { t: 2.4, x: .52, y: .34, text: 'G. BASTION — URGENT (x 12)' }],
     sfx: [{ t: 1.2, type: 'beep' }, { t: 2.4, type: 'beep' }] }, lines: [
     { k: 'think', who: 'REN', text: 'Juste un. Je lis juste un mail.', at: 3.6 }] },
-  { img: '04', desc: 'Vue subjective : crise de panique, l’écran ondule', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .5 }, mood: 'tension', min: 7, fx: {
+  { img: '04', desc: 'Vue subjective : crise de panique, l’écran ondule', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .5 }, mood: 'tension', min: 7, fx: { wave: { t: .5, amp: 7 }, tunnel: { t: .3, end: 6.5 },
     heartbeat: [.3, 6.5] }, lines: [
     { k: 'think', who: 'REN', text: 'Respire. Respire… Pourquoi je n’arrive plus à respirer ?', at: 1.6 }] },
   { img: '05', desc: 'Ren au sol, dos contre le canapé, mains sur le visage', cam: 'pull', mood: 'drama', min: 8, lines: [
@@ -30,7 +30,7 @@ window.SHOTS = [
   { img: '05', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .6, logo: .1, subtitle: { t: 1.4, text: 'ÉPISODE 5 — AU FOND DU TROU' } } },
 
   // ---------------- ACTE 1 : LE CORPS DIT STOP ----------------
-  { img: '06', desc: 'Rue, matin gris : Ren lent au milieu des passants pressés', cam: 'panR', mood: 'doubt', min: 7, lines: [
+  { img: '06', desc: 'Rue, matin gris : Ren lent au milieu des passants pressés', cam: 'panR', mood: 'doubt', min: 7, fx: { rain: .42 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'J+6. Ren sort pour la première fois.' },
     { k: 'think', who: 'REN', text: 'Tout le monde court. Moi, j’ai l’impression de marcher dans de l’eau.' }] },
   { img: '07', desc: 'Cabinet médical : Dr Morel face à Ren', cam: 'push', mood: 'calm', lines: [
@@ -51,7 +51,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', text: 'Quatre semaines ? Mais l’équipe… le pilote… Gérard va dire que j’ai fui.', em: 'inquiet, voix posée' },
     { k: 'say', who: 'DR MOREL', side: 'r', text: 'S’arrêter, ce n’est pas perdre.' },
     { k: 'say', who: 'DR MOREL', side: 'r', text: 'C’est refuser de se faire détruire.', em: 'lentement' }] },
-  { img: '11', desc: 'Ren dans la rue lève les yeux vers le ciel', cam: 'up', mood: 'hope', min: 7, lines: [
+  { img: '11', desc: 'Ren dans la rue lève les yeux vers le ciel', cam: 'up', mood: 'hope', min: 7, fx: { rain: .36 }, lines: [
     { k: 'think', who: 'REN', text: 'Refuser de se faire détruire…', at: 1.2 },
     { k: 'think', who: 'REN', text: 'Depuis combien de temps je n’ai pas regardé le ciel ?' }] },
 
@@ -150,20 +150,20 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', text: 'Maître Okabe… J’ai perdu. Tout. Il a gagné.' },
     { k: 'say', who: 'OKABE', side: 'r', text: 'Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?' },
     { k: 'say', who: 'OKABE', side: 'r', text: 'Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.' }] },
-  { img: '32', desc: 'Flashback N&B : jeune Ren frappe la table', cam: { z0: 1.12, x0: .5, y0: .45, z1: 1.0, x1: .5, y1: .5 }, mood: 'drama', min: 6.5, fx: {
+  { img: '32', desc: 'Flashback N&B : jeune Ren frappe la table', cam: { z0: 1.12, x0: .5, y0: .45, z1: 1.0, x1: .5, y1: .5 }, mood: 'drama', min: 6.5, fx: { film: true,
     impact: [{ t: .4, text: 'BAM !', x: .78, y: .2, size: 110, rot: .1, sfx: 'bam', shake: 14, flash: .12 }] }, lines: [
     { k: 'say', who: 'REN', text: 'Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !', em: 'jeune, furieux, souvenir', at: 1.4 }] },
-  { img: '33', desc: 'Flashback N&B : Okabe ramasse les post-its', cam: 'push', mood: 'doubt', min: 7, lines: [
+  { img: '33', desc: 'Flashback N&B : Okabe ramasse les post-its', cam: 'push', mood: 'doubt', min: 7, fx: { film: true }, lines: [
     { k: 'off', who: 'OKABE', text: 'Ce jour-là, tu as gagné l’argument.' },
     { k: 'off', who: 'OKABE', text: 'Et tu as perdu l’homme en face de toi. Puis toute l’équipe.' }] },
-  { img: '34', desc: 'Flashback N&B : Okabe verse de l’eau dans une tasse', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .55 }, mood: 'calm', min: 9, lines: [
+  { img: '34', desc: 'Flashback N&B : Okabe verse de l’eau dans une tasse', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .55 }, mood: 'calm', min: 9, fx: { film: true, ripples: { t: 1.5, u: .55, v: .74, r: 140, flat: .3, per: 1.8 } }, lines: [
     { k: 'off', who: 'OKABE', text: 'Regarde l’eau.', em: 'lent, apaisant' },
     { k: 'off', who: 'OKABE', text: 'Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.' },
     { k: 'off', who: 'OKABE', text: 'Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé.' }] },
   { img: '31', desc: 'Retour au présent : Okabe sourit', cam: { z0: 1.3, x0: .6, y0: .42, z1: 1.4, x1: .6, y1: .4 }, mood: 'calm', lines: [
     { k: 'say', who: 'OKABE', text: 'Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.' },
     { k: 'say', who: 'OKABE', text: 'La colère te rend prévisible. Le calme te rend imprenable.' }] },
-  { img: '35', desc: 'Très gros plan : reflet bleu dans l’œil de Ren', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.22, x1: .5, y1: .5 }, mood: 'hope', min: 7, fx: {
+  { img: '35', desc: 'Très gros plan : reflet bleu dans l’œil de Ren', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.22, x1: .5, y1: .5 }, mood: 'hope', min: 7, fx: { ripples: { t: 1.0, u: .5, v: .49, r: 560, flat: .9, per: 2.2, a: .45 },
     glint: [{ t: 1.8, x: .5, y: .48 }], sfx: [{ t: 1.8, type: 'glint' }] }, lines: [
     { k: 'off', who: 'OKABE', text: 'Sois l’eau, Ren.', em: 'murmuré', at: .8 },
     { k: 'think', who: 'REN', text: 'Être l’eau…', at: 3.6 }] },
@@ -191,7 +191,7 @@ window.SHOTS = [
     labels: [{ t: .6, x: .06, y: .12, text: 'DIMANCHE — 22:14' }, { t: 1.4, x: .4, y: .3, text: 'G. Bastion : « Votre arrêt se termine bientôt. On a beaucoup à discuter. »' }],
     sfx: [{ t: .5, type: 'beep' }, { t: 1.0, type: 'beep' }], heartbeat: [1.2, 3.6] }, lines: [
     { k: 'think', who: 'REN', text: 'Avant, ce message m’aurait volé ma nuit.', at: 3.4 }] },
-  { img: '41', desc: 'Même plan, resserré : Ren inspire, expire', cam: { z0: 1.4, x0: .35, y0: .4, z1: 1.5, x1: .35, y1: .4 }, mood: 'calm', min: 8, lines: [
+  { img: '41', desc: 'Même plan, resserré : Ren inspire, expire', cam: { z0: 1.4, x0: .35, y0: .4, z1: 1.5, x1: .35, y1: .4 }, mood: 'calm', min: 8, fx: { breath: { line: 0, x: .74, y: .5 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Inspire. Quatre secondes.', at: .6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Expire. Six secondes.' },
     { k: 'think', who: 'REN', text: 'Ce n’est qu’un message. Je répondrai lundi. À 9h30.' }] },
@@ -201,7 +201,7 @@ window.SHOTS = [
     { k: 'narr', who: 'NARRATEUR', text: 'Elle se remplit lentement. Comme une tasse qu’on remplit d’eau.' }] },
 
   // ---------------- ÉPILOGUE : IL MANQUE LE DÉBUT ----------------
-  { img: '42', desc: 'Ren ouvre grand les rideaux, la lumière inonde la pièce', cam: 'pull', mood: 'hope', min: 7, lines: [
+  { img: '42', desc: 'Ren ouvre grand les rideaux, la lumière inonde la pièce', cam: 'pull', mood: 'hope', min: 7, fx: { sunbeams: { u: .3, v: .04, ang: 1.0, a: 1.0 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'J+28.', at: 1.0 },
     { k: 'think', who: 'REN', text: 'Bonjour, le monde. Ça faisait longtemps.' }] },
   { img: '43', desc: 'La clé USB sur le rebord de la fenêtre, dans la lumière', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .55 }, mood: 'calm', min: 8, fx: {

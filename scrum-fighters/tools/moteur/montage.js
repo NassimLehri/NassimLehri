@@ -111,6 +111,66 @@ function auras(A, lt, tf) {
   }
   c.restore();
 }
+// ---------- effets d'ambiance (ajoutés pour l'épisode 5) ----------
+// fx.wave {t, amp} : l'image ondule (crise de panique). fx.tunnel {t, end} : vignette qui se resserre en pulsant.
+// fx.sunbeams {u, v, ang, a} : rayons de soleil et poussières. fx.ripples {u, v, r, flat, per, n, a, t} : ondes sur l'eau.
+// fx.film : pellicule ancienne (grain, rayures, scintillement). fx.breath {line, x, y} : cercle de respiration calé sur les répliques.
+const WB = document.createElement('canvas');
+function waveWarp(Wv, lt) {
+  const a = (Wv.amp || 8) * easeIO(P(lt, Wv.t || 0, (Wv.t || 0) + 2)); if (a <= .2) return;
+  WB.width = cv.width; WB.height = cv.height; WB.getContext('2d').drawImage(cv, 0, 0);
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0); const n = 72, hh = cv.height / n;
+  for (let i = 0; i < n; i++) { const dx = (Math.sin(i * .33 + lt * 4.2) + .4 * Math.sin(i * .9 - lt * 7)) * a * S; c.drawImage(WB, 0, i * hh, cv.width, hh + 1, dx, i * hh, cv.width, hh + 1); }
+  c.restore();
+}
+function tunnel(Tn, lt) {
+  const q = easeIO(P(lt, Tn.t || 0, Tn.end || 6)), pulse = .5 + .5 * Math.sin(lt * (5 + q * 7)), r0 = lerp(H * .8, H * .3, q) * (1 - .05 * pulse);
+  const g = c.createRadialGradient(W / 2, H / 2, r0 * .55, W / 2, H / 2, r0 * 1.6); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(12,0,0,${.15 + .8 * q})`);
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+}
+function sunbeams(Sb, lt, tf) {
+  const a = easeOut(P(lt, Sb.t || 0, (Sb.t || 0) + 1.5)) * (Sb.a || .6); if (a <= 0) return; const [x, y] = tf.map(Sb.u, Sb.v);
+  c.save(); c.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 9; i++) {
+    const ang = (Sb.ang ?? .6) + (i - 4) * .085 + Math.sin(lt * .4 + i) * .015, len = 1700, w = .02 + rnd(i) * .03, fl = .6 + .4 * Math.sin(lt * .9 + i * 1.7);
+    const g = c.createLinearGradient(x, y, x + Math.cos(ang) * len, y + Math.sin(ang) * len); g.addColorStop(0, `rgba(255,238,195,${.2 * a * fl})`); g.addColorStop(1, 'rgba(255,238,195,0)');
+    c.fillStyle = g; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(ang - w) * len, y + Math.sin(ang - w) * len); c.lineTo(x + Math.cos(ang + w) * len, y + Math.sin(ang + w) * len); c.closePath(); c.fill();
+  }
+  for (let i = 0; i < 80; i++) {
+    const px = ((rnd(i * 3.3) * W + Math.sin(lt * .3 + i) * 30 + lt * 6) % W + W) % W, py = ((rnd(i * 7.1) * H - lt * (4 + rnd(i) * 9)) % H + H) % H, sz = 1 + rnd(i * 1.9) * 2.2, tw = .5 + .5 * Math.sin(lt * 2 + i);
+    c.fillStyle = `rgba(255,246,218,${.5 * a * tw})`; c.beginPath(); c.arc(px, py, sz, 0, 7); c.fill();
+  }
+  c.restore();
+}
+function ripples(R, lt, tf) {
+  const t = lt - (R.t || 0); if (t < 0) return; const [x, y] = tf.map(R.u ?? .5, R.v ?? .5), per = R.per || 1.6, n = R.n || 4, fl = R.flat ?? .35, a0 = (R.a || .6) * easeOut(P(t, 0, .6));
+  c.save(); c.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < n; i++) {
+    const k = (t / per + i / n) % 1, r = lerp(8, R.r || 420, easeOut(k)), a = a0 * (1 - k) * clamp(k * 6);
+    c.lineWidth = 2.5; c.strokeStyle = `rgba(140,210,255,${a})`; c.beginPath(); c.ellipse(x, y, r, r * fl, 0, 0, 7); c.stroke();
+    c.lineWidth = 1.2; c.strokeStyle = `rgba(225,246,255,${a * .55})`; c.beginPath(); c.ellipse(x, y, r * .95, r * .95 * fl, 0, 0, 7); c.stroke();
+  }
+  c.restore();
+}
+function filmAge(F, T) {
+  const k = F === true ? 1 : F, f = Math.floor(T * 24);
+  c.save(); c.fillStyle = `rgba(255,248,230,${.05 * k * (rnd(f) * .8 + .2)})`; c.fillRect(0, 0, W, H);
+  for (let i = 0; i < 900 * k; i++) { c.fillStyle = rnd(i + f * 1.3) > .5 ? 'rgba(255,255,255,0.10)' : 'rgba(0,0,0,0.14)'; c.fillRect(rnd(i * 2.1 + f * .9) * W, rnd(i * 4.3 + f * .31) * H, 1.6, 1.6); }
+  for (let i = 0; i < 3; i++) { if (rnd(i * 9.1 + Math.floor(f / 3) * .17) < .45) continue; const x = rnd(i * 3.7 + Math.floor(f / 3)) * W; c.strokeStyle = `rgba(235,235,225,${.2 + rnd(i + f) * .3})`; c.lineWidth = 1 + rnd(i * 5 + f); c.beginPath(); c.moveTo(x, 0); c.lineTo(x + (rnd(i + f * .5) - .5) * 8, H); c.stroke(); }
+  if (rnd(f * .77) < .12) { c.fillStyle = 'rgba(20,20,20,0.5)'; c.beginPath(); c.arc(rnd(f * 1.1) * W, rnd(f * 2.2) * H, 2 + rnd(f) * 5, 0, 7); c.fill(); }
+  const g = c.createRadialGradient(W / 2, H / 2, H * .3, W / 2, H / 2, H * .85); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${.5 * k})`); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
+}
+function breathCircle(B, lt, sh) {
+  const L = sh.lines, i0 = B.line || 0; if (!L[i0] || !L[i0 + 1]) return;
+  const t0 = L[i0].t0, t1 = L[i0 + 1].t0, t2 = L[i0 + 2] ? L[i0 + 2].t0 : t1 + 4; if (lt < t0 - .3) return;
+  const q = lt < t1 ? easeSine(P(lt, t0, t1)) : 1 - easeSine(P(lt, t1, t2)), a = clamp((lt - t0 + .3) / .6) * (1 - P(lt, t2 + 1, t2 + 2)); if (a <= 0) return;
+  const x = (B.x ?? .72) * W, y = (B.y ?? .55) * H, r = lerp(45, 125, q);
+  c.save(); c.globalAlpha = a; c.globalCompositeOperation = 'lighter';
+  const g = c.createRadialGradient(x, y, r * .2, x, y, r * 1.5); g.addColorStop(0, 'rgba(120,200,255,0.28)'); g.addColorStop(.7, 'rgba(80,160,255,0.10)'); g.addColorStop(1, 'rgba(80,160,255,0)');
+  c.fillStyle = g; c.beginPath(); c.arc(x, y, r * 1.5, 0, 7); c.fill();
+  c.globalCompositeOperation = 'source-over'; c.strokeStyle = 'rgba(205,238,255,0.9)'; c.lineWidth = 3; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
+  font(26); c.fillStyle = '#eaf6ff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(lt < t1 ? 'INSPIRE' : 'EXPIRE', x, y); c.restore();
+}
 function black(a) { if (a > 0) { c.fillStyle = `rgba(0,0,0,${clamp(a)})`; c.fillRect(0, 0, W, H); } }
 function impactText(lt, m) {
   if (lt < m.t || lt > (m.end ?? 99)) return;
@@ -217,6 +277,7 @@ function gauge(x, y, fill, a, warn, col = '#2ee86b', label = 'RÉSISTANCE DE REN
 // ---------- rendu d'un plan ----------
 function drawShot(sh, T) {
   const lt = T - sh.t0, p = lt / sh.dur, fx = sh.fx || {};
+  if (fx.film) { const f = Math.floor(T * 24); c.translate((rnd(f * 1.7) - .5) * 2.5, (rnd(f * 2.9) - .5) * 2.5); }
   let tf = { map: (u, v) => [u * W, v * H] };
   if (sh.type === 'black') { c.fillStyle = '#000'; c.fillRect(0, 0, W, H); for (let i = 0; i < 50; i++) { c.fillStyle = `rgba(120,150,255,${.12 + rnd(i) * .25})`; c.beginPath(); c.arc((rnd(i * 3) * W + T * 8) % W, (rnd(i * 5) * H - T * 12 * rnd(i + 1) + H) % H, 1 + rnd(i * 7) * 2, 0, 7); c.fill(); } }
   else if (sh.type === 'parallax') {
@@ -239,9 +300,15 @@ function drawShot(sh, T) {
   else { const im = IMG[sh.img]; tf = im ? drawImg(im, sh.cam || 'still', p, sh, T, lt) : placeholder(sh, lt); }
 
   // effets
+  if (fx.wave) waveWarp(fx.wave, lt);
+  if (fx.tunnel) tunnel(fx.tunnel, lt);
   if (fx.darken) black(fx.darken);
   if (fx.speed) speedLines(W / 2, H / 2, 110, 'rgba(255,255,255,0.5)', 300, T, fx.speed);
   if (fx.rain) rain(T, fx.rain);
+  if (fx.sunbeams) sunbeams(fx.sunbeams, lt, tf);
+  if (fx.ripples) ripples(fx.ripples, lt, tf);
+  if (fx.film) filmAge(fx.film, T);
+  if (fx.breath) breathCircle(fx.breath, lt, sh);
   if (fx.scouter) scouterHUD(T, lt, fx.scouter, tf);
   (fx.labels || []).forEach(L => { if (lt < L.t) return; c.save(); c.globalAlpha = easeOut(P(lt, L.t, L.t + .2)); font(22); const w = c.measureText(L.text).width + 26, x = L.x * W, y = L.y * H; c.fillStyle = 'rgba(0,0,0,0.65)'; c.fillRect(x, y, w, 40); c.strokeStyle = 'rgba(90,255,160,0.95)'; c.lineWidth = 2; c.strokeRect(x, y, w, 40); c.fillStyle = 'rgba(120,255,170,1)'; c.textBaseline = 'middle'; c.fillText(L.text, x + 13, y + 21); c.restore(); });
   (fx.posterLabels || []).forEach(([t, u, v], i) => { const a = easeOut(P(lt, .6 + i * .5, .9 + i * .5)); if (a <= 0) return; const [x, y] = tf.map(u, v); c.save(); c.globalAlpha = a; font(24); c.textAlign = 'center'; c.textBaseline = 'middle'; const w = c.measureText(t).width + 24; c.fillStyle = 'rgba(20,20,30,0.85)'; rr(x - w / 2, y - 18, w, 36, 6); c.fill(); c.fillStyle = '#fff'; c.fillText(t, x, y); c.restore(); });
