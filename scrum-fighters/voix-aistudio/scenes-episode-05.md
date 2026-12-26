@@ -1,4 +1,4 @@
-# Épisode 5 : scènes à deux voix pour AI Studio (0 scènes, 0 répliques à faire)
+# Épisode 5 : scènes à deux voix pour AI Studio (1 scènes, 1 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -17,3 +17,37 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
+
+## Scène 1 — plans 38, 39 — Multi-speaker
+
+*Appartement, rideaux à moitié ouverts, appel vidéo / Okabe à l’écran, dans son jardin, tasse de thé*
+
+| Nom | Voix |
+|---|---|
+| Okabe | Gacrux |
+| Ren | Orus |
+
+**Bloc 1 — Okabe** (Gacrux) ✓ — Style : *malicieux*  
+`Renne. Tu as une tête de chat tombé dans une rivière.`
+
+**Bloc 2 — Ren** (Orus) — Style : *naturel*  
+`Maître Okabe… J’ai perdu. Tout. Il a gagné.`
+
+**Bloc 3 — Okabe** (Gacrux) ✓ — Style : *naturel*  
+`Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?`
+
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Appartement, rideaux à moitié ouverts, appel vidéo / Okabe à l’écran, dans son jardin, tasse de thé. Okabe : vieux maître japonais, ancien coach, voix lente, douce et profonde. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Okabe) malicieux. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Okabe: Renne. Tu as une tête de chat tombé dans une rivière.
+Ren: Maître Okabe… J’ai perdu. Tout. Il a gagné.
+Okabe: Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?
+```
+</details>
+
+Répliques : E05-078 ✓, E05-079, E05-080 ✓

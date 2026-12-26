@@ -1017,7 +1017,7 @@
     "intention": "",
     "text": "Maître Okabe… J’ai perdu. Tout. Il a gagné.",
     "filename": "E05-079.wav",
-    "model": "gemini-3.1-flash-tts-preview",
+    "model": "chatterbox-multilingual",
     "durationSeconds": 5.24,
     "durationMs": 5240,
     "sizeBytes": 251598,
