@@ -150,7 +150,7 @@ Durée : 11:29 — 58 plans. Généré automatiquement depuis `shots.js`.
 ### Plan 30 — 5:44 (10.6 s) — illustration 24 — Marco serre son badge, mal à l’aise
 
 - **MARCO** (pensée) : Un titre ronflant. Un badge neuf.  `E05-058`
-- **MARCO** (pensée) : Et pas une seule question sur ce que je pense.  `E05-059`
+- **MARCO** (pensée, amer, voix grave et posée) : Et pas une seule question sur ce que je pense.  `E05-059`
 
 ### Plan 31 — 5:55 (15.8 s) — illustration 25 — Gérard dicte ses priorités à Sofia par-dessus son épaule
 
