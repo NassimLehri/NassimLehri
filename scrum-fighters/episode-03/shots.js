@@ -9,7 +9,7 @@ window.SHOTS = [
     labels: [{ t: 1.2, x: .34, y: .16, text: 'OPÉRATION POINT DE RUPTURE' }, { t: 2.2, x: .34, y: .26, text: 'PHASE 1 : ÉPUISER' }] }, lines: [
     { k: 'off', who: 'GÉRARD', text: 'On ne casse pas un homme en un jour.', at: 3.2, em: 'calme, presque tendre' },
     { k: 'off', who: 'GÉRARD', text: 'On lui retire ses nuits. Une par une.' }] },
-  { img: '02', desc: 'Réveil dans le noir', cam: 'push', mood: 'night', min: 6, fx: {
+  { img: '02', desc: 'Réveil dans le noir', cam: 'push', mood: 'night', min: 6, fx: { glow: { u: .4, v: .62, r: .32, col: '255,60,40', pulse: .5, flick: .05, a: .55 }, tunnel: { t: 0, end: 5, max: .5 },
     labels: [{ t: .5, x: .38, y: .58, text: '05:12' }], sfx: [{ t: .4, type: 'alarm', amp: .5 }, { t: 1.4, type: 'alarm', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Lundi. 5h12. Le réveil n’a pas encore sonné. Ren est déjà debout.', at: 2.2 }] },
   { img: 'R01', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'ÉPISODE 3 — L’USURE' } } },
@@ -55,7 +55,7 @@ window.SHOTS = [
     { k: 'think', who: 'REN', text: 'Désactivé. Le jour du point d’avancement avec la direction. Comme par hasard.' }] },
 
   // ---------------- JEUDI : LE MESSAGE DE 23H47 ----------------
-  { img: '10', desc: 'Le visage de Ren éclairé par son téléphone, dans le noir', cam: 'push', mood: 'night', min: 7.5, fx: {
+  { img: '10', desc: 'Le visage de Ren éclairé par son téléphone, dans le noir', cam: 'push', mood: 'night', min: 7.5, fx: { glow: { u: .7, v: .35, r: .35, col: '140,180,255', flick: .3, a: .55 },
     sfx: [{ t: .4, type: 'beep' }], labels: [{ t: .6, x: .06, y: .12, text: 'JEUDI — 23:47' }, { t: 1.6, x: .06, y: .22, text: 'G. Bastion : « Roadmap complète revue pour demain 9h. Toutes les équipes. Merci. »' }] }, lines: [
     { k: 'think', who: 'REN', text: 'Toutes les équipes… Pour demain neuf heures.', at: 3.4 },
     { k: 'think', who: 'REN', text: 'Ça prend une semaine, ce travail.' }] },
@@ -72,7 +72,7 @@ window.SHOTS = [
     glint: [{ t: .6, x: .55, y: .38 }] }, lines: [
     { k: 'say', who: 'GÉRARD', text: 'Comme demandé ? Mais… je ne vous ai jamais demandé ça, Ren.', em: 'surpris, désolé, parfait' },
     { k: 'say', who: 'GÉRARD', text: 'Vous avez l’air fatigué. Vous dormez bien, en ce moment ?' }] },
-  { img: '14', desc: 'Vue subjective : la pièce se met à tourner', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .52, y1: .5 }, mood: 'drama', min: 7, fx: {
+  { img: '14', desc: 'Vue subjective : la pièce se met à tourner', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .52, y1: .5 }, mood: 'drama', min: 7, fx: { wave: { t: .4, amp: 6 }, tunnel: { t: .3, end: 6, max: .45 },
     heartbeat: [.2, 6.5], impact: [{ t: .3, text: 'DOKUN !', x: .78, y: .18, size: 110, rot: .12, sfx: 'bam', shake: 14, flash: .1 }],
     gauge: { t: 3.0, from: .72, to: .65, x: 380, y: 640 } }, lines: [
     { k: 'whisper', who: 'DIRECTEUR', pos: [.05, .08], text: 'Il a inventé la demande ?', at: 1.4 },
@@ -88,7 +88,7 @@ window.SHOTS = [
   { img: '16', desc: 'Ren saute le déjeuner, seul à son bureau', cam: 'push', mood: 'doubt', lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Elle commence par un repas qu’on oublie.' },
     { k: 'whisper', who: 'COLLÈGUE', pos: [.62, .1], text: 'On va manger ? …Non, pas lui.' }] },
-  { img: '17', desc: 'Gros plan : sa main tremble sur la tasse de café', cam: 'still', mood: 'silence', min: 6, fx: {
+  { img: '17', desc: 'Gros plan : sa main tremble sur la tasse de café', cam: 'still', mood: 'silence', min: 6, fx: { ripples: { u: .69, v: .32, r: 90, flat: .35, per: 1.1, col: '210,180,140', a: .5, w: 2 },
     heartbeat: [.5, 5.5] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Puis par une main qui ne tient plus tout à fait droite.', at: 1.4 }] },
   { img: '18', desc: 'Ren dans le miroir des toilettes, cernes creusés', cam: 'push', mood: 'drama', min: 7, lines: [
@@ -137,11 +137,11 @@ window.SHOTS = [
     { k: 'say', who: 'REN', text: 'Ça va, Yuki. Vraiment. Je gère.', em: 'sourire forcé' },
     { k: 'think', who: 'YUKI', text: 'Tu mens tellement mal, Ren.' }] },
   { img: '29', desc: 'Toit, nuit, pluie : Ren à genoux, post-its trempés', cam: 'pull', mood: 'drama', min: 9, fx: {
-    rain: true, sfx: [{ t: 1.0, type: 'thunder', amp: .5 }] }, lines: [
+    rain: .45, lightning: [1.0] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Vendredi soir. Le toit de la Tour Monolithe.', at: .8 },
     { k: 'think', who: 'REN', text: 'Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »' },
     { k: 'think', who: 'REN', text: 'Je les ai laissés tomber. Tous.' }] },
-  { img: '29', desc: 'Même plan, resserré : une voix derrière Ren', cam: { z0: 1.5, x0: .5, y0: .45, z1: 1.6, x1: .5, y1: .43 }, mood: 'night', min: 7, fx: { rain: true }, lines: [
+  { img: '29', desc: 'Même plan, resserré : une voix derrière Ren', cam: { z0: 1.5, x0: .5, y0: .45, z1: 1.6, x1: .5, y1: .43 }, mood: 'night', min: 7, fx: { rain: .45 }, lines: [
     { k: 'off', who: 'JO', text: 'Il pleut, Scrum Master. Même les héros rentrent quand il pleut.', em: 'calme, amusé' },
     { k: 'say', who: 'REN', text: 'Qui… qui êtes-vous ?' }] },
   { img: '30', desc: 'Jo apparaît sous un auvent, cigarette électronique à la main', cam: 'push', mood: 'night', min: 9, fx: {
@@ -149,7 +149,7 @@ window.SHOTS = [
     { k: 'say', who: 'JO', side: 'r', text: 'Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.', em: 'calme' },
     { k: 'say', who: 'JO', side: 'r', text: 'Ton message de 23h47 ? Effacé de ta boîte.' },
     { k: 'say', who: 'JO', side: 'r', text: 'Pas de mes serveurs.' }] },
-  { img: '29', desc: 'Retour au toit', cam: { z0: 1.2, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .5 }, mood: 'hope', min: 6.5, fx: { rain: true }, lines: [
+  { img: '29', desc: 'Retour au toit', cam: { z0: 1.2, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .5 }, mood: 'hope', min: 6.5, fx: { rain: .45 }, lines: [
     { k: 'say', who: 'REN', text: 'Alors je ne suis pas fou.', em: 'souffle coupé' },
     { k: 'off', who: 'JO', text: 'Non. Tu es fatigué. Ce n’est pas pareil.' }] },
   { img: '31', desc: 'Gros plan sur Jo sous la pluie', cam: { z0: 1.0, x0: .45, y0: .45, z1: 1.15, x1: .45, y1: .42 }, mood: 'hope', min: 7, fx: { rain: true }, lines: [

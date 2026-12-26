@@ -8,7 +8,7 @@ window.SHOTS = [
   { img: 'R14', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .52, y1: .46 }, mood: 'silence', fx: { heartbeat: [1.2, 5.5] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Précédemment, dans Scrum Fighters…' },
     { k: 'say', who: 'GÉRARD', text: 'Trois mois, c’est long. Il peut se passer… beaucoup de choses.', em: 'sans le regarder' }] },
-  { img: '01', desc: 'Gérard seul à l’aube, ouvre un carnet noir', cam: 'push', mood: 'villain', fx: { glint: [{ t: 1.0, x: .47, y: .2 }] }, lines: [
+  { img: '01', desc: 'Gérard seul à l’aube, ouvre un carnet noir', cam: 'push', mood: 'villain', fx: { sunbeams: { u: .78, v: .05, ang: 2.3, col: '205,222,255', a: .75 }, glint: [{ t: 1.0, x: .47, y: .2 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Le lendemain. 6h47.' },
     { k: 'think', who: 'GÉRARD', text: 'Hélène veut des résultats. Très bien.' }] },
   { img: '02', desc: 'Sa main écrit une liste de noms, trois sont entourés', cam: { z0: 1.0, x0: .55, y0: .45, z1: 1.25, x1: .52, y1: .42 }, mood: 'villain', lines: [
@@ -51,7 +51,7 @@ window.SHOTS = [
     { k: 'whisper', who: 'GÉRARD', pos: [.55, .08], text: 'Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?', em: 'chuchoté, complice' },
     { k: 'say', who: 'EMPLOYÉ', side: 'l', text: 'Sérieux ?' },
     { k: 'whisper', who: 'GÉRARD', pos: [.55, .08], text: 'Une équipe entière a démissionné à cause de lui. Mais je n’ai rien dit, hein.' }] },
-  { img: '09', desc: 'La rumeur se propage de bureau en bureau', cam: 'panL', mood: 'tension', min: 9, fx: {
+  { img: '09', desc: 'La rumeur se propage de bureau en bureau', cam: 'panL', mood: 'tension', min: 9, fx: { ripples: { u: .5, v: .55, r: 700, flat: .4, per: 2.6, col: '150,90,200', a: .35, w: 4 },
     scouter: { label: 'CONFIANCE DANS LE PILOTE', steps: [[1.2, '72 %'], [3.0, '41 %'], [4.8, '12 %']], alert: 5.4 } }, lines: [
     { k: 'whisper', who: 'COLLÈGUE', pos: [.06, .14], text: 'Il paraît qu’il s’est fait virer…', at: .8 },
     { k: 'whisper', who: 'COLLÈGUE', pos: [.62, .22], text: 'Une équipe entière a démissionné !', at: 2.4 },
@@ -69,7 +69,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', text: 'Moi, je crois en toi. Dans mon Train, tu serais Product Manager. Avec une vraie équipe.', em: 'séducteur, généreux' }] },
   { img: '14', desc: 'Gérard regarde Sofia partir, sourire froid dans le reflet', cam: 'push', mood: 'villain', lines: [
     { k: 'think', who: 'GÉRARD', text: 'Et d’une.' }] },
-  { img: '15', desc: 'Nuit : un téléphone s’allume sur un bureau', cam: 'push', mood: 'night', min: 7, fx: {
+  { img: '15', desc: 'Nuit : un téléphone s’allume sur un bureau', cam: 'push', mood: 'night', min: 7, fx: { glow: { u: .7, v: .45, r: .35, col: '205,228,255', pulse: .5, flick: .08, a: .6 },
     labels: [{ t: 1.6, x: .14, y: .3, text: 'Anonyme : « Le Scrum Master note tout en rétro et l’envoie à la DG. Plan social ? »' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Rumeur n°3. 23h12. Canal de l’équipe pilote.' }] },
   { img: '16', desc: 'L’équipe découvre le message, chacun chez soi', cam: 'still', mood: 'tension', lines: [
@@ -111,7 +111,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', y: 560, text: 'Gérard. Il faut qu’on parle.' },
     { k: 'say', who: 'GÉRARD', y: 560, text: 'Toujours, Ren. Ma porte est toujours ouverte.' },
     { k: 'say', who: 'REN', side: 'l', y: 560, text: 'Des rumeurs circulent sur moi. Mon ancienne entreprise, des notes envoyées à la direction…' }] },
-  { img: '27', desc: 'Gérard, faussement innocent, ombre de serpent', cam: 'push', mood: 'villain', fx: { glint: [{ t: .8, x: .43, y: .3 }] }, lines: [
+  { img: '27', desc: 'Gérard, faussement innocent, ombre de serpent', cam: 'push', mood: 'villain', fx: { tunnel: { t: .5, end: 6 }, glint: [{ t: .8, x: .43, y: .3 }] }, lines: [
     { k: 'say', who: 'GÉRARD', text: 'Des rumeurs ? Ici ? Voyons, Ren…', em: 'faussement surpris' },
     { k: 'say', who: 'GÉRARD', text: 'Vous savez, quand une équipe ne vous fait pas confiance, il faut parfois se demander pourquoi.' }] },
   { img: '28', desc: 'Gérard, la main sur l’épaule de Ren', cam: { z0: 1.0, x0: .5, y0: .45, z1: 1.15, x1: .48, y1: .4 }, mood: 'villain', lines: [
@@ -135,7 +135,7 @@ window.SHOTS = [
   { img: '31', desc: 'Même plan, resserré sur les écrans de Jo', cam: { z0: 1.5, x0: .75, y0: .35, z1: 1.65, x1: .78, y1: .33 }, mood: 'night', min: 6.5, fx: {
     labels: [{ t: .8, x: .08, y: .2, text: 'EXPÉDITEUR : ANONYME' }, { t: 2.0, x: .08, y: .32, text: 'POSTE : DIR-04 — ÉTAGE DIRECTION' }, { t: 3.2, x: .08, y: .44, text: 'HEURE : 23:12:07' }], sfx: [{ t: .8, type: 'beep' }, { t: 2.0, type: 'beep' }, { t: 3.2, type: 'beep' }] }, lines: [
     { k: 'think', who: 'JO', text: 'Je garde ça au chaud.', at: 4.2 }] },
-  { img: '32', desc: 'Ren, seul le soir dans l’open space vide', cam: 'pull', mood: 'doubt', lines: [
+  { img: '32', desc: 'Ren, seul le soir dans l’open space vide', cam: 'pull', mood: 'doubt', fx: { glow: { u: .72, v: .72, r: .3, col: '150,190,255', flick: .2 } }, lines: [
     { k: 'think', who: 'REN', text: 'Je pourrais me défendre. Expliquer. Démentir.' },
     { k: 'think', who: 'REN', text: 'Mais une rumeur… plus on la combat, plus elle grossit.' }] },
   { img: '33', desc: 'Gérard devant un tableau blanc à cinq colonnes', cam: 'push', mood: 'villain', lines: [
@@ -144,11 +144,11 @@ window.SHOTS = [
   { type: 'black', mood: 'villain', min: 9, lines: [
     { k: 'off', who: 'GÉRARD', text: 'Épuiser. Isoler. Déstabiliser. Humilier. Provoquer.', em: 'calme, comme une liste de courses' }],
     fx: { impact: [{ t: 5.4, text: 'OPÉRATION POINT DE RUPTURE', x: .5, y: .5, size: 72, sfx: 'impact', shake: 10, grad: ['#ffffff', '#ff9090', '#c01010'] }] } },
-  { img: '34', desc: 'Gérard rebouche son feutre, lunettes opaques', cam: { z0: 1.0, x0: .5, y0: .4, z1: 1.18, x1: .5, y1: .35 }, mood: 'villain', fx: { glint: [{ t: .5, x: .5, y: .25 }], sfx: [{ t: .3, type: 'clunk', amp: .6 }] }, lines: [
+  { img: '34', desc: 'Gérard rebouche son feutre, lunettes opaques', cam: { z0: 1.0, x0: .5, y0: .4, z1: 1.18, x1: .5, y1: .35 }, mood: 'villain', fx: { glow: { u: .5, v: .26, r: .16, col: '255,255,255', flick: .05, a: .45 }, glint: [{ t: .5, x: .5, y: .25 }], sfx: [{ t: .3, type: 'clunk', amp: .6 }] }, lines: [
     { k: 'say', who: 'GÉRARD', text: 'On ne bat pas un idéaliste en l’attaquant.', at: 1.0 },
     { k: 'say', who: 'GÉRARD', text: 'On le laisse s’user… jusqu’à ce qu’il se brise tout seul.', em: 'murmuré, satisfait' }] },
   { type: 'vs', left: '35', right: '36', labelL: 'REN TAKEDA', labelR: 'GÉRARD BASTION', top: 'ROUND 1', mood: 'epic', min: 7 },
-  { img: '32', desc: 'Ren dans l’open space vide, la jauge baisse', cam: 'still', mood: 'drama', min: 7.5, fx: { darken: .45, gauge: { t: .6, from: .9, to: .8 } }, lines: [
+  { img: '32', desc: 'Ren dans l’open space vide, la jauge baisse', cam: 'still', mood: 'drama', min: 7.5, fx: { glow: { u: .72, v: .72, r: .3, col: '150,190,255', flick: .2 }, dim: { t: 1, to: .35 }, darken: .45, gauge: { t: .6, from: .9, to: .8 } }, lines: [
     { k: 'think', who: 'REN', text: 'Tenir. Il faut juste tenir.', at: 3.4 }] },
   { img: 'R15', cam: 'push', mood: 'teaser', min: 12, fx: { darken: .35, nextEp: { t: .6, title: 'L’USURE' }, logo2: 7.0, fadeOut: 1.4 } },
 ];

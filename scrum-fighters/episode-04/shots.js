@@ -6,18 +6,18 @@ const G = { x: 380, y: 640 };
 window.HOLD = { calme: 3.6, dialogue: 1.4 };  // allonge les plans d'ambiance (cible : plus de 8 min)
 window.SHOTS = [
   // ---------------- PRÉ-GÉNÉRIQUE : TROIS NUITS ----------------
-  { img: '01', desc: 'Appartement de Ren, nuit, écran bleu et post-its froissés', cam: 'push', mood: 'night', min: 7, fx: {
+  { img: '01', desc: 'Appartement de Ren, nuit, écran bleu et post-its froissés', cam: 'push', mood: 'night', min: 7, fx: { glow: { u: .23, v: .5, r: .35, col: '170,200,255', flick: .35, a: .5 },
     labels: [{ t: .8, x: .6, y: .2, text: 'J-3 AVANT LE PI PLANNING — 02:14' }], sfx: [{ t: 2.4, type: 'clunk', amp: .2 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Trois jours avant le grand PI Planning de Gérard Bastion.', at: 2.6 }] },
-  { img: '02', desc: 'Gros plan Ren, yeux rouges, il répète à voix basse', cam: { z0: 1.0, x0: .55, y0: .45, z1: 1.15, x1: .58, y1: .42 }, mood: 'night', min: 7, lines: [
+  { img: '02', desc: 'Gros plan Ren, yeux rouges, il répète à voix basse', cam: { z0: 1.0, x0: .55, y0: .45, z1: 1.15, x1: .58, y1: .42 }, mood: 'night', min: 7, fx: { glow: { u: .1, v: .72, r: .4, col: '150,190,255', flick: .3, a: .45 } }, lines: [
     { k: 'whisper', who: 'REN', pos: [.05, .08], text: 'Faits. Seulement des faits.', em: 'murmure' },
     { k: 'whisper', who: 'REN', pos: [.05, .08], text: 'Ne pas réagir. Ne pas réagir…' }] },
-  { img: '01', desc: 'Le téléphone vibre sur le bureau', cam: { z0: 1.6, x0: .3, y0: .5, z1: 1.75, x1: .3, y1: .52 }, mood: 'sting', min: 6.5, fx: {
+  { img: '01', desc: 'Le téléphone vibre sur le bureau', cam: { z0: 1.6, x0: .3, y0: .5, z1: 1.75, x1: .3, y1: .52 }, mood: 'sting', min: 6.5, fx: { glow: { u: .23, v: .5, r: .35, col: '170,200,255', flick: .35, a: .5 },
     darken: .35, sfx: [{ t: .5, type: 'clunk', amp: .6 }, { t: 1.1, type: 'clunk', amp: .6 }],
     labels: [{ t: .6, x: .06, y: .12, text: 'Gérard Bastion — 1 nouveau message' }, { t: 1.8, x: .06, y: .22, text: '« Il me faudrait aussi l’historique complet de vos 6 sprints. Pour demain 8h. »' }] } },
-  { img: '03', desc: 'J-2 : Ren endormi sur son clavier', cam: 'pull', mood: 'night', min: 6, fx: {
+  { img: '03', desc: 'J-2 : Ren endormi sur son clavier', cam: 'pull', mood: 'night', min: 6, fx: { glow: { u: .3, v: .35, r: .35, col: '170,200,255', flick: .35, a: .5 },
     labels: [{ t: .4, x: .78, y: .2, text: 'J-2 — 03:40' }, { t: 1.6, x: .2, y: .34, text: 'jjjjjjjjjjjjjjjjjjjjjjjjjjjjjj' }] } },
-  { img: '02', desc: 'J-1 : il ne se reconnaît plus', cam: { z0: 1.5, x0: .58, y0: .42, z1: 1.6, x1: .58, y1: .4 }, mood: 'doubt', min: 5.5, fx: {
+  { img: '02', desc: 'J-1 : il ne se reconnaît plus', cam: { z0: 1.5, x0: .58, y0: .42, z1: 1.6, x1: .58, y1: .4 }, mood: 'doubt', min: 5.5, fx: { glow: { u: .1, v: .72, r: .4, col: '150,190,255', flick: .3, a: .45 },
     darken: .2, labels: [{ t: .4, x: .78, y: .2, text: 'J-1 — 01:12' }] }, lines: [
     { k: 'think', who: 'REN', text: 'C’est qui, ce type ?', at: 1.6 }] },
   { img: '04', desc: 'Jour J : Ren au bord du lit, sa main tremble', cam: 'push', mood: 'drama', min: 9, fx: {
@@ -29,7 +29,7 @@ window.SHOTS = [
   { img: 'R01', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'ÉPISODE 4 — LE CRAQUAGE' } } },
 
   // ---------------- ACTE 1 : LES PRÉPARATIFS ----------------
-  { img: '05', desc: 'La Tour à l’aube, immense bannière sur la façade', cam: 'up', mood: 'pompous', min: 7, fx: {
+  { img: '05', desc: 'La Tour à l’aube, immense bannière sur la façade', cam: 'up', mood: 'pompous', min: 7, fx: { sunbeams: { u: 1.0, v: .55, ang: 3.25, a: .7, spread: .06 },
     labels: [{ t: 1.4, x: .42, y: .5, text: 'PI PLANNING' }, { t: 2.0, x: .38, y: .58, text: 'ENSEMBLE VERS L’EXCELLENCE' }], sfx: [{ t: .4, type: 'fanfare', amp: .4 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Le jour du PI Planning. Cent vingt personnes. Une seule vérité autorisée.', at: 2.8 }] },
   { img: '06', desc: 'Auditorium vide, Gérard dirige comme un général', cam: 'panR', mood: 'pompous', min: 7, lines: [
@@ -56,7 +56,7 @@ window.SHOTS = [
     gauge: { t: .6, from: .42, to: .38, ...G } } },
 
   // ---------------- ACTE 2 : LE TRAIN DE L'ILLUSION ----------------
-  { img: '11', desc: 'Auditorium plein, Gérard sur l’estrade sous les projecteurs', cam: 'pull', mood: 'pompous', min: 9, fx: {
+  { img: '11', desc: 'Auditorium plein, Gérard sur l’estrade sous les projecteurs', cam: 'pull', mood: 'pompous', min: 9, fx: { sunbeams: [{ u: .22, v: .02, ang: 1.25, n: 3, spread: .035, col: '255,250,235', a: .8, dust: 40 }, { u: .78, v: .02, ang: 1.9, n: 3, spread: .035, col: '255,250,235', a: .8, dust: 0 }],
     sfx: [{ t: .3, type: 'murmur', amp: .6 }] }, lines: [
     { k: 'say', who: 'GÉRARD', text: 'Bienvenue à tous dans notre Train ! Aujourd’hui, nous planifions ensemble les dix prochaines semaines.', em: 'voix de tribun', at: .8 },
     { k: 'say', who: 'GÉRARD', text: 'Ensemble. Alignés. Vers l’excellence.' }] },
@@ -77,7 +77,7 @@ window.SHOTS = [
   { img: '16', desc: 'Panoramique : visages figés, Marco baisse les yeux', cam: 'panR', mood: 'silence', min: 7.5, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Une développeuse ouvre la bouche. Croise le regard de son manager. La referme.', at: 1.6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Marco baisse les yeux.' }] },
-  { img: '11', desc: 'Gérard au micro, bienveillant', cam: { z0: 1.9, x0: .66, y0: .46, z1: 2.0, x1: .66, y1: .44 }, mood: 'villain', min: 7, lines: [
+  { img: '11', desc: 'Gérard au micro, bienveillant', cam: { z0: 1.9, x0: .66, y0: .46, z1: 2.0, x1: .66, y1: .44 }, mood: 'villain', min: 7, fx: { sunbeams: [{ u: .22, v: .02, ang: 1.25, n: 3, spread: .035, col: '255,250,235', a: .8, dust: 40 }, { u: .78, v: .02, ang: 1.9, n: 3, spread: .035, col: '255,250,235', a: .8, dust: 0 }] }, lines: [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Merci, Ren. Très bonne question.', em: 'sourire bienveillant' },
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Venez donc nous rejoindre sur l’estrade. Ce sera plus convivial.' }] },
   { img: '17', desc: 'Ren descend l’allée centrale, 120 regards le suivent', cam: 'down', mood: 'drama', min: 8, fx: {
@@ -100,7 +100,7 @@ window.SHOTS = [
     sfx: [{ t: .2, type: 'murmur', amp: .4 }] }, lines: [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Toujours la faute des autres, Ren. N’est-ce pas ?', em: 'voix basse au micro' },
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Comme dans votre ancienne entreprise.' }] },
-  { img: '20', desc: 'Acouphène : le son de la salle s’étouffe', cam: { z0: 1.4, x0: .5, y0: .42, z1: 1.6, x1: .5, y1: .42 }, mood: 'silence', min: 5, fx: {
+  { img: '20', desc: 'Acouphène : le son de la salle s’étouffe', cam: { z0: 1.4, x0: .5, y0: .42, z1: 1.6, x1: .5, y1: .42 }, mood: 'silence', min: 5, fx: { muffle: { t: .3 },
     darken: .3, sfx: [{ t: .2, type: 'glint', amp: 1.5 }], gauge: { t: 1.0, from: .24, to: .15, ...G } } },
   { img: '21', desc: 'La main de Ren se crispe sur le pupitre', cam: 'push', mood: 'drama', min: 5, fx: {
     heartbeat: [.2, 5] }, lines: [
@@ -111,7 +111,7 @@ window.SHOTS = [
     { k: 'whisper', who: 'GÉRARD', pos: [.3, .74], text: 'Regardez-les.' }] },
   { img: '23', desc: 'Vue subjective : Sofia détourne les yeux, des inconnus filment', cam: 'panL', mood: 'drama', min: 6, fx: {
     heartbeat: [.2, 6] } },
-  { img: '24', desc: 'Très gros plan : yeux de Ren, pupilles rétractées', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'drama', min: 4.5, fx: {
+  { img: '24', desc: 'Très gros plan : yeux de Ren, pupilles rétractées', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'drama', min: 4.5, fx: { tunnel: { t: 0, end: 1.2, max: .6 },
     heartbeat: [.1, 4.5] } },
   { img: '19', desc: 'Gérard reprend le micro, voix forte et compatissante', cam: 'push', mood: 'villain', min: 6.5, lines: [
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.' }] },
@@ -149,7 +149,7 @@ window.SHOTS = [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Monsieur, c’est… c’est pas un peu sorti de son contexte ?', em: 'mal à l’aise' },
     { k: 'off', who: 'GÉRARD', text: 'Votre stage se termine bien en juin, Kevin ?', em: 'sans le regarder' },
     { k: 'off', who: 'GÉRARD', text: 'Ce serait dommage de ne pas avoir de lettre de recommandation.' }] },
-  { img: '34', desc: 'Mur de téléphones et d’écrans qui diffusent la vidéo', cam: 'pull', mood: 'tension', min: 8, fx: {
+  { img: '34', desc: 'Mur de téléphones et d’écrans qui diffusent la vidéo', cam: 'pull', mood: 'tension', min: 8, fx: { scan: { a: .3 }, glow: { u: .5, v: .5, r: .8, col: '170,210,255', flick: .5, a: .3 },
     sfx: [{ t: .3, type: 'beep' }, { t: .8, type: 'beep' }, { t: 1.2, type: 'beep' }, { t: 1.5, type: 'beep' }, { t: 1.8, type: 'beep' }, { t: 2.0, type: 'beep' }, { t: 2.2, type: 'beep' }],
     labels: [{ t: 1.0, x: .05, y: .12, text: '« Le Scrum Master a pété les plombs »' }, { t: 2.4, x: .4, y: .3, text: '« Je vous avais dit qu’il était instable »' }, { t: 3.8, x: .1, y: .7, text: '« Pauvre Gérard, il est resté super calme »' }] } },
   { img: '35', desc: 'Sofia regarde la vidéo et fronce les sourcils', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .38 }, mood: 'doubt', min: 7, lines: [
