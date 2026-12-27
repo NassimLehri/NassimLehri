@@ -3,6 +3,7 @@ Usage : python3 miniatures_shorts.py <images_dir> <out_dir> <fonts_dir/> <n°ép
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 I, OUT, S, EP = sys.argv[1:5]
+SAISON = (sys.argv[5] + '-') if len(sys.argv) > 5 and sys.argv[5] != 's1' else ''  # 's2' → préfixe s2-
 F = lambda s: ImageFont.truetype(S + 'bangers.ttf', s)
 W, H = 1080, 1920
 SH = {  # fichier de sortie : (image, centre x dans l'image 1344, échelle, lignes de titre)
@@ -61,4 +62,4 @@ for n, (f, cx, sc, lines) in SH.items():
     yb = min(H - 80, y0 + im.height + 110)
     d = ImageDraw.Draw(bg); d.rounded_rectangle((W // 2 - 190, yb - 50, W // 2 + 190, yb + 50), 18, fill=(255, 214, 0), outline=(0, 0, 0), width=6)
     d.text((W // 2, yb), 'ÉPISODE ' + EP, font=F(66), fill=(0, 0, 0), anchor='mm')
-    bg.convert('RGB').save(f'{OUT}/episode-{EP}-miniature-short-{n}.jpg', quality=92)
+    bg.convert('RGB').save(f'{OUT}/{SAISON}episode-{EP}-miniature-short-{n}.jpg', quality=92)

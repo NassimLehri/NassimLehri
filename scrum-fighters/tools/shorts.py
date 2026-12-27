@@ -37,7 +37,7 @@ for spec in sys.argv[4:]:
            f'[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2[v];[v][1:v]overlay=0:0,'
            f'fade=t=in:d=0.4,fade=t=out:st={fo:.2f}:d=0.6[vo];'
            f'[0:a]afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=0.6[ao]')
-    m = re.search(r'episode-(\d\d)', os.path.basename(src)); pre = f'episode-{m.group(1)}-' if m else ''
+    m = re.search(r'(s\d+-)?episode-(\d\d)', os.path.basename(src)); pre = f'{m.group(1) or ""}episode-{m.group(2)}-' if m else ''  # saison 2+ : s2-episode-01-
     dst = os.path.join(out, f'{pre}short-{n}-{name}.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t0:.2f}', '-t', f'{d:.2f}', '-i', src, '-i', png,
                     '-filter_complex', flt, '-map', '[vo]', '-map', '[ao]', '-r', '30',

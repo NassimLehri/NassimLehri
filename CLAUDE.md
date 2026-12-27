@@ -6,3 +6,4 @@
 - « Ren » se prononce « Renne » : l'écrire « Renne » dans les textes envoyés à la synthèse vocale.
 - Noms de fichiers de publication et des Shorts préfixés par `episode-NN-` (sauf la vidéo d'épisode, déjà numérotée).
 - Les vidéos `*-1080p.mp4` ne sont pas versionnées.
+- **Saisons 2 et suivantes** : préciser la saison dans le nom de **tous** les fichiers de publication (vidéo, Shorts, miniatures, couvertures, textes) avec `sN-` : vidéo `scrum-fighters-s2-episode-01-1080p.mp4`, Short `s2-episode-01-short-01-nom.mp4`, miniature `s2-episode-01-miniature.jpg`, couverture `s2-episode-01-miniature-short-01.jpg`, publication `s2-episode-01-publication.md`. La saison 1 garde ses noms actuels.
