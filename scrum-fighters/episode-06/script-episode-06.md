@@ -126,7 +126,7 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (dialogue, sourire tranquille) : C’est gentil de t’inquiéter, Gérard.  `E06-032`
 - **REN** (dialogue) : Si tu as quelque chose à me dire sur ma santé, on peut en parler en tête-à-tête. Ou avec les RH, si tu préfères.  `E06-033`
 
-### Plan 31 — 4:34 (11.8 s) — illustration 22 — La cafétéria regarde Gérard, malaise
+### Plan 31 — 4:34 (12.0 s) — illustration 22 — La cafétéria regarde Gérard, malaise
 
 - **NARRATEUR** (récitatif) : Plus personne ne rit. Cette fois, c’est Gérard qu’on regarde.  `E06-034`
 - **GÉRARD** (dialogue, il cherche ses mots) : Je… plaisantais.  `E06-035`
@@ -183,12 +183,12 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 ### Plan 43 — 6:39 (4.5 s) — illustration 32 — Yuki, la main sur la bouche
 
 
-### Plan 44 — 6:43 (14.0 s) — illustration 31 — Jo pose son gobelet
+### Plan 44 — 6:44 (14.0 s) — illustration 31 — Jo pose son gobelet
 
 - **JO** (dialogue) : Et ce n’est pas la première fois. Sept personnes avant Ren, en douze ans.  `E06-052`
 - **JO** (dialogue) : Même schéma : épuisement, rumeurs, départ. Toutes dans l’équipe de Gérard.  `E06-053`
 
-### Plan 45 — 6:57 (15.8 s) — illustration 33 — Marco retire son badge et le pose sur la table
+### Plan 45 — 6:58 (15.8 s) — illustration 33 — Marco retire son badge et le pose sur la table
 
 - **MARCO** (dialogue) : Il m’a promis ce poste trois semaines avant ton craquage.  `E06-054`
 - **MARCO** (dialogue) : Il m’a dit : « Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. »  `E06-055`
