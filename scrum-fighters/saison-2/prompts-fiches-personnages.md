@@ -4,7 +4,7 @@
 
 **Mode d'emploi**
 - Une fiche par message. Le prompt est en anglais : le générateur le comprend mieux.
-- Pour les **variantes de personnages existants** (Gérard, Kevin, Marco, Ren jeune), joins la fiche de la saison 1 (`00_REF_…` de l'épisode 1 ; pour Kevin, voir sa fiche plus bas) et demande de garder exactement le même visage.
+- Pour les **variantes de personnages existants** (Gérard, Kevin, Marco, Ren jeune), joins la fiche de la saison 1 (`00_REF_…` de l'épisode 1 ; pour Kevin et Marco, voir leur fiche plus bas) et demande de garder exactement le même visage.
 - Nomme les fichiers comme indiqué (`00_REF_…`), puis envoie-les-moi : je les range dans `saison-2/references/`.
 - Aucun texte dans les images, sur fond blanc uni.
 
@@ -75,12 +75,18 @@ Fichier : `00_REF_KEVIN_CDI.png`. Kevin n'a pas de fiche dans la saison 1 : join
 [REF_KEVIN_S2] Character reference sheet of Kevin (same face, round glasses and messy light brown hair as the attached reference), a 23-year-old French employee, the same light blue shirt but now well-fitting and neatly tucked in, sleeves rolled up, dark trousers, a lanyard with a regular employee badge instead of an intern badge, straighter and more confident posture than before, still a bit shy, often holding a marker or a stack of sticky notes, front view, three-quarter view, side view, full body plus four facial expressions (confident smile, nervous, determined, moved), plain white background, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no watermark --ar 16:9
 ```
 
+### Marco, son look de fin de saison 1 (nouvelle fiche de référence)
+Fichier : `00_REF_MARCO_S2.png`. Le look de Marco a changé pendant la saison 1, et sa fiche de l'épisode 1 est dépassée : elle montre des cheveux encore foncés et un pull sans manches gris. **Ne plus utiliser `00_REF_Marco.png`.** Joins à la place `episode-07/images/64_Marco_anime_un_PI_Planning.png` (Marco en pied) et `episode-06/images/35_Marco_tend_la_main.png` (Marco à gauche).
+```
+[REF_MARCO] Character reference sheet of Marco (same face as the attached images), a 58-year-old French veteran software tester, sturdy build, thick silver-grey hair swept back, well-groomed full grey beard, warm tired eyes with laugh lines, light blue shirt with sleeves rolled up to the forearms, fitted black suit waistcoat buttoned over it, dark charcoal trousers, brown leather shoes, often holding a coffee mug, front view, three-quarter view, side view, full body plus four facial expressions (grumpy, warm laugh, suspicious, moved), plain white background, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no watermark --ar 16:9
+```
+
 ### Marco au siège Hegemon (épisodes 3 à 5)
-Fichier : `00_REF_MARCO_HEGEMON.png`, à générer avec `00_REF_Marco.png` joint.
+Fichier : `00_REF_MARCO_HEGEMON.png`, à générer avec la nouvelle fiche `00_REF_MARCO_S2.png` jointe.
 ```
-[REF_MARCO_S2] Character reference sheet of Marco (same face, grey hair and grey beard as the attached reference), a 58-year-old veteran tester, now wearing a stiff new black corporate suit that does not suit him, white shirt buttoned to the top, thin black tie, a black corporate badge with a small hexagon symbol, uncomfortable posture as if the suit were too tight, front view, three-quarter view, side view, full body plus four facial expressions (forced pride, uneasy, lonely, guilty), plain white background, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no watermark --ar 16:9
+[REF_MARCO_S2] Character reference sheet of Marco (same face, silver-grey swept-back hair and full grey beard as the attached reference), a 58-year-old veteran tester, now wearing a stiff new black corporate suit that does not suit him, white shirt buttoned to the top, thin black tie, a black corporate badge with a small hexagon symbol, uncomfortable posture as if the suit were too tight, front view, three-quarter view, side view, full body plus four facial expressions (forced pride, uneasy, lonely, guilty), plain white background, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no watermark --ar 16:9
 ```
-Au retour de Marco à l'épisode 6, on réutilise `00_REF_Marco.png` (chemise bleu clair et gilet noir).
+Au retour de Marco à l'épisode 6, on réutilise `00_REF_MARCO_S2.png` (chemise bleu clair et gilet de costume noir).
 
 ### Ren et Daichi jeunes (flashback de l'épisode 3, en noir et blanc)
 Fichier : `00_REF_REN_DAICHI_JEUNES.png`, à générer avec `00_REF_Ren_Takeda.png` et `00_REF_DAICHI.png` joints.
@@ -92,7 +98,7 @@ Fichier : `00_REF_REN_DAICHI_JEUNES.png`, à générer avec `00_REF_Ren_Takeda.p
 
 ## 3. Fiches inchangées (rien à générer)
 
-Ren, Sofia, Yuki, Jo et Hélène gardent leur fiche de la saison 1 (`00_REF_…` de l'épisode 1), et Okabe celle de l'épisode 5. Pour les plans de Ren en Mode Sérénité, on réutilise les images de l'épisode 7.
+Ren, Sofia, Yuki, Jo et Hélène gardent leur fiche de la saison 1. Marco a une nouvelle fiche (voir plus haut), car son look a changé pendant la saison 1 (`00_REF_…` de l'épisode 1), et Okabe celle de l'épisode 5. Pour les plans de Ren en Mode Sérénité, on réutilise les images de l'épisode 7.
 
 ## 4. Ordre conseillé
 
@@ -100,6 +106,7 @@ Ren, Sofia, Yuki, Jo et Hélène gardent leur fiche de la saison 1 (`00_REF_…`
 2. `00_REF_GERARD_HEGEMON`, puis `00_REF_GERARD_DECHU`.
 3. `00_REF_MONSIEUR_H`, puis `00_REF_MONSIEUR_H_VISAGE`.
 4. `00_REF_LINA_CHENG`, `00_REF_NADIA` et `00_REF_KEVIN_CDI`.
-5. `00_REF_MARCO_HEGEMON` et `00_REF_REN_DAICHI_JEUNES`, utiles seulement à partir de l'épisode 3.
+5. `00_REF_MARCO_S2`, à faire tôt car Marco apparaît dès l'épisode 1.
+6. `00_REF_MARCO_HEGEMON` et `00_REF_REN_DAICHI_JEUNES`, utiles seulement à partir de l'épisode 3.
 
-Pour l'épisode 1, il suffit de 4 fiches : `00_REF_DAICHI`, `00_REF_GERARD_HEGEMON`, `00_REF_MONSIEUR_H` (post-générique) et `00_REF_KEVIN_CDI`. Lina Cheng et Nadia n'arrivent qu'à l'épisode 4.
+Pour l'épisode 1, il suffit de 5 fiches : `00_REF_DAICHI`, `00_REF_GERARD_HEGEMON`, `00_REF_MONSIEUR_H` (post-générique), `00_REF_KEVIN_CDI` et `00_REF_MARCO_S2`. Lina Cheng et Nadia n'arrivent qu'à l'épisode 4.
