@@ -243,7 +243,14 @@ Format identique à la saison 1 : *plan, image, puis répliques* (`narr` = réci
 
 ---
 
-## 5. Pour la suite
+## 5. Place dans la série
+
+La saison 2 est le deuxième volet d'une trilogie : saison 1 « L'Éveil du Sprint », saison 2 « L'Empire Hegemon », saison 3 « Les Maîtres ». Le plan complet, les épisodes spéciaux et les idées pour plus tard sont dans `../plan-serie.md`.
+Indices à semer dans cette saison :
+- pour la saison 3 : la tasse d'Okabe, Daichi repenti, la première facilitation de Kevin ;
+- pour l'héritage : quelques moments discrets entre Ren et Sofia.
+
+## 6. Pour la suite
 
 - **Images** : il faudra des fiches personnages pour Daichi, Lina Cheng, Monsieur H. et Nadia, plus Gérard avec son badge Hegemon. Je peux écrire leurs prompts, puis ceux des illustrations de l'épisode 1 (environ 30 images, dont 6 réutilisées de la saison 1 : Tour, open space, auditorium, salle du Codir, bureau d'Hélène, toit).
 - **Voix** : il faudra deux nouvelles voix Gemini, une pour Daichi (chaleureuse et posée, proche de celle de Ren, mais plus lisse) et une pour Monsieur H. (grave, très lente, celle du « ??? » de l'épisode 7).
