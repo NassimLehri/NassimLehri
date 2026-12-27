@@ -1,0 +1,69 @@
+# Épisode 6 : publication YouTube (mardi 26 janvier, 17 h)
+
+Fichiers :
+- Vidéo : `scrum-fighters-episode-06-1080p.mp4` (10 min 18, voix Gemini, motion design)
+- Miniature : `miniature-episode-06.jpg` (1280x720)
+- Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-06-textes-shorts.md`)
+
+## Titre (à copier)
+
+SCRUM FIGHTERS – Épisode 6 : Le retour | Anime sur l'agilité en entreprise
+
+## Description (à copier en entier)
+
+La vidéo complète du PI Planning révèle ce que Gérard a fait couper. Ren pourrait tout balancer. Il choisit autre chose : revenir, calme, et laisser Gérard se montrer tel qu'il est.
+
+Quatre rounds sans un seul coup porté. Puis, un soir, cinq personnes autour d'une table : pas un conseil de guerre, une rétro. Et pendant que l'équipe se retrouve, Gérard prépare son dernier coup.
+
+SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des années 90, sur le monde du travail, l'agilité et les jeux de pouvoir en entreprise.
+
+▶️ Épisode 1 « Deux visions » : [colle ici le lien de l'épisode 1]
+▶️ Épisode 2 « Le poison des rumeurs » : [colle ici le lien de l'épisode 2]
+▶️ Épisode 3 « L'usure » : [colle ici le lien de l'épisode 3]
+▶️ Épisode 4 « Le craquage » : [colle ici le lien de l'épisode 4]
+▶️ Épisode 5 « Au fond du trou » : [colle ici le lien de l'épisode 5]
+
+⏱️ Chapitres
+0:00 La vidéo complète
+0:20 Ce qu'ils ont coupé
+1:10 Alors je reviens
+1:37 Lundi matin
+1:53 Les rumeurs s'écartent
+2:32 Gérard lit le mail
+2:56 Round 1 : la réunion fantôme
+3:10 Round 2 : la nuit
+3:31 Round 3 : « Je ne vous ai jamais demandé ça »
+3:59 Round 4 : la cafétéria
+4:52 La jauge de Gérard
+5:07 Une seule salle allumée
+5:48 Des excuses
+6:26 Les preuves
+7:27 Pas de vengeance
+8:06 Le bureau d'Hélène
+8:30 Le couloir
+8:58 23 h 04
+9:16 Alerte rouge
+9:54 Vendredi, 10 h
+10:03 Prochain épisode
+
+🔔 Abonne-toi pour ne pas rater le dernier épisode : « Le Sprint Ultime ».
+💬 Ren commence par s'excuser avant de montrer ses preuves. Toi, tu aurais fait pareil ? Raconte en commentaire.
+
+Histoire, personnages et entreprise fictifs. Toute ressemblance avec ton open space serait purement fortuite.
+Images générées avec l'aide de l'IA, voix de synthèse.
+
+#ScrumFighters #Scrum #Agile #ScrumMaster #retrospective #managementtoxique #anime
+
+## Tags (champ « Tags », séparés par des virgules)
+
+scrum fighters, scrum, agile, agilité, scrum master, safe, rétrospective, rétro, retour au travail, manager toxique, harcèlement au travail, résilience, calme, équipe, confiance, anime, anime français, série animée, monde du travail, entreprise
+
+## Réglages dans YouTube Studio
+
+- Miniature : « Importer une miniature » → `miniature-episode-06.jpg`
+- Playlist : « Scrum Fighters – Saison 1 »
+- Public : « Non, cette vidéo n'est pas conçue pour les enfants »
+- Contenu modifié ou synthétique : « Oui »
+- Catégorie : Divertissement (ou Film et animation)
+- Langue de la vidéo : Français
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 5 » (ou la playlist)
