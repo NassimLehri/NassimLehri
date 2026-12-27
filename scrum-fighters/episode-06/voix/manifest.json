@@ -315,6 +315,19 @@
     "heard": "votre mail de mardi 14.02.  Merci d'ajouter vos chiffres de velocité pour le comité de jeudi."
   },
   {
+    "id": "E06-035",
+    "order": 27,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "il cherche ses mots",
+    "text": "Je… plaisantais.",
+    "filename": "E06-035.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.411,
+    "durationMs": 2410,
+    "sizeBytes": 115770
+  },
+  {
     "id": "E06-028",
     "order": 28,
     "character": "REN",
@@ -388,21 +401,6 @@
     "sizeBytes": 313998,
     "fidelity": 0.83,
     "heard": "Si tu as quelque chose à me dire sur ma santé, on te l'a parlé en tête à tête.  Ou avec les R si tu préfères."
-  },
-  {
-    "id": "E06-035",
-    "order": 35,
-    "character": "GÉRARD",
-    "voice": "Algenib",
-    "intention": "il cherche ses mots",
-    "text": "Je… plaisantais.",
-    "filename": "E06-035.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 2.26,
-    "durationMs": 2260,
-    "sizeBytes": 108558,
-    "fidelity": 1.0,
-    "heard": "Je plaisantais."
   },
   {
     "id": "E06-036",
