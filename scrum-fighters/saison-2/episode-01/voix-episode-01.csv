@@ -1,0 +1,58 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E01-001;;1;NARRATEUR;voix off;Un an. Un an que la Tour Monolithe livre toutes les deux semaines.;
+S2E01-002;;1;NARRATEUR;voix off;Un an sans Gantt sur les murs.;
+S2E01-003;;2;YUKI;dialogue;Vingt-six sprints ! Vingt-six démos ! Et zéro nuit blanche !;joyeuse
+S2E01-004;;2;JO;dialogue;Et une plante. Regardez. Elle est vivante. Comme moi.;il désigne un pot, pince-sans-rire
+S2E01-005;;2;MARCO;dialogue;Elle a l'air plus en forme que toi, Jo.;taquin
+S2E01-006;;3;REN;pensée;Ils n'ont plus besoin de moi pour avancer. C'est exactement ce que je voulais.;apaisé, un sourire
+S2E01-007;;3;REN;pensée;Alors pourquoi j'ai l'impression que quelque chose approche ?;une inquiétude sourde
+S2E01-008;;4;KEVIN;dialogue;Monsieur Takeda… Il y a un mail d'Hélène. À toute l'entreprise. Objet : « Une nouvelle étape ».;inquiet
+S2E01-009;;5;HÉLÈNE;dialogue;Ce matin, notre actionnaire principal a vendu ses parts.;la voix blanche
+S2E01-010;;5;HÉLÈNE;dialogue;Monolithe appartient désormais au groupe Hegemon.;après un temps, la voix blanche
+S2E01-011;;5;SOFIA;chuchotement;Hegemon… Ce n'est pas eux qui ont racheté la moitié de l'Europe en deux ans ?;inquiète
+S2E01-012;;6;NARRATEUR;voix off;Hegemon. Quatre cents entreprises. Une seule promesse.;
+S2E01-013;;6;NARRATEUR;voix off;« Rien ne changera. Nous croyons en votre culture. »;voix de communiqué, lisse
+S2E01-014;;7;MARCO;dialogue;En trente ans, j'ai lu ce communiqué six fois. Ça finit toujours pareil.;bras croisés, amer
+S2E01-015;;8;NARRATEUR;voix off;Lundi. Les techniciens arrivent à six heures.;
+S2E01-016;;8;NARRATEUR;voix off;À neuf heures, les écrans s'allument.;
+S2E01-017;;9;YUKI;dialogue;Vingt-troisième ? Sur vingt-trois ?;choquée
+S2E01-018;;9;SOFIA;dialogue;Les points de complexité, ça ne se compare pas d'une équipe à l'autre ! Ils le savent, non ?;indignée
+S2E01-019;;10;JO;dialogue;Ils n'ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.;à voix basse, inquiet
+S2E01-020;;11;NARRATEUR;voix off;Et à dix heures…;suspense
+S2E01-021;;13;GÉRARD;dialogue;Mesdames, messieurs ! Gérard Bastion. Directeur de la transformation, groupe Hegemon.;trop fort, sourire crispé
+S2E01-022;;13;GÉRARD;dialogue;Je sais. Vous ne vous attendiez pas à me revoir.;faussement jovial
+S2E01-023;;14;MARCO;chuchotement;Dites-moi que c'est une blague.;les poings serrés
+S2E01-024;;14;SOFIA;chuchotement;Hélène l'a suspendu. Comment il peut revenir ?;incrédule
+S2E01-025;;14;JO;chuchotement;Il n'est pas revenu chez nous. Il est revenu chez eux.;sombre
+S2E01-026;;15;NARRATEUR;voix off;Il ne regarde pas Ren. Pas une seule fois.;
+S2E01-027;;15;REN;pensée;Ce n'est pas de la haine, dans ses yeux. C'est… de la peur.;surpris, lucide
+S2E01-028;;16;HÉLÈNE;dialogue;Je n'ai rien pu faire. Hegemon a exigé son retour. « Sa connaissance du terrain. »;épuisée
+S2E01-029;;16;REN;dialogue;Vous êtes toujours CEO ?;doucement
+S2E01-030;;16;HÉLÈNE;dialogue;Sur le papier.;un sourire amer
+S2E01-031;;17;NARRATEUR;voix off;En trois jours, les conversations changent.;
+S2E01-032;;17;NARRATEUR;voix off;On ne parle plus de clients. On parle de rang.;
+S2E01-033;;18;DÉV 1;chuchotement;Cette histoire vaut trois points. On met huit ?;complice
+S2E01-034;;18;DÉV 2;chuchotement;Mets treize. L'équipe Phénix met treize partout.;blasé
+S2E01-035;;19;YUKI;pensée;Si on reste derniers, ils vont nous séparer.;angoissée
+S2E01-036;;19;YUKI;pensée;Juste un peu plus. Personne ne verra la différence.;hésitante, tentée
+S2E01-037;;20;KEVIN;dialogue;Obligatoire… pour une conférence sur l'auto-organisation ?;perplexe
+S2E01-038;;20;REN;dialogue;On va y aller. Je veux savoir à qui on parle.;calme
+S2E01-039;;21;NARRATEUR;voix off;Le même auditorium. Les mêmes projecteurs.;
+S2E01-040;;21;MARCO;chuchotement;Je n'aime pas cette salle.;méfiant
+S2E01-041;;22;DAICHI;dialogue;L'agilité, ce n'est pas un processus. C'est la confiance.;sur scène, voix chaleureuse et assurée
+S2E01-042;;22;DAICHI;dialogue;Un bon Scrum Master réussit quand on n'a plus besoin de lui.;sur scène, charismatique
+S2E01-043;;23;SOFIA;chuchotement;Ren… C'est ta phrase. Mot pour mot.;stupéfaite
+S2E01-044;;24;REN;pensée;Mes mots. Ma façon de les dire. Ma façon de faire les pauses.;le visage fermé, tendu
+S2E01-045;;24;REN;pensée;Il n'y a qu'une personne au monde qui parle comme ça.;il comprend, glacé
+S2E01-046;;25;DAICHI;dialogue;Et chez Hegemon, la confiance… se mesure. Chaque jour. Pour chacun d'entre vous.;sur scène, chaleureux mais froid
+S2E01-047;;26;JO;chuchotement;« La confiance se mesure. » Voilà à quoi servent les sondes.;sourcils froncés
+S2E01-048;;27;NARRATEUR;voix off;Il traverse la salle. Il ne serre aucune main.;
+S2E01-049;;27;NARRATEUR;voix off;Il s'arrête devant une seule personne.;
+S2E01-050;;28;DAICHI;dialogue;Ça fait longtemps, Ren.;doucement, sourire chaleureux, regard froid
+S2E01-051;;29;REN;chuchotement;Daichi…;sous le choc
+S2E01-052;;31;DAICHI;voix off;Tu as bien travaillé ici. Vraiment.;chaleureux, un peu condescendant
+S2E01-053;;31;DAICHI;voix off;Maintenant, on va le faire à grande échelle. À ma façon.;calme, menaçant
+S2E01-054;;32;NARRATEUR;voix off;Prochain épisode : « L'indice ».;
+S2E01-055;;33;MONSIEUR H.;dialogue;Alors, monsieur Mori ? Il vous a reconnu ?;voix grave, très calme
+S2E01-056;;33;DAICHI;voix off;Il m'a reconnu.;au téléphone, posé
+S2E01-057;;33;MONSIEUR H.;dialogue;Bien. Les gens résistent aux étrangers. Jamais à leurs amis.;très calme, satisfait

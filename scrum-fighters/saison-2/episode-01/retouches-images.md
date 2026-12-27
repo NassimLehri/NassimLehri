@@ -72,7 +72,7 @@ The red screen in the background: remove all text, letters and numbers; it only 
 
 # Lot 2 (plans 22 à 33)
 
-Les 11 images sont validées. Une seule retouche est facultative.
+Les 11 images sont validées. **Plan 23 : fait** (fauteuils passés en rouge par recoloriage, script `tools/retouches/s2e01_plan23_fauteuils_rouges.py`). Le prompt ci-dessous reste utile si vous préférez une version refaite dans Gemini.
 
 ## 23 : Sofia se tourne vers Ren (facultatif)
 **À joindre** :

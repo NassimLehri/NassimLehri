@@ -18,7 +18,7 @@ def main():
     args = ap.parse_args()
     os.makedirs(os.path.join(ROOT, 'voix-aistudio'), exist_ok=True)
     for e in args.episodes.split(','):
-        ep = os.path.join(ROOT, f'episode-{e}')
+        ep = d.sv.ep_path(e)
         f = glob.glob(os.path.join(ep, 'voix-episode-*.csv'))
         if not f:
             continue
@@ -35,7 +35,7 @@ def main():
                          'intention': ', '.join(x for x in (d.KIND.get(r['type'], ''), r.get('intention') or '') if x),
                          'text': re.sub(r'\bRen\b', 'Renne', r['réplique']).replace('«', '').replace('»', '')})
         chars = sorted({r['character'] for r in rows}, key=lambda c: (-d.PRIO.get(c, 2), -sum(r['character'] == c for r in rows)))
-        out = [f'# Épisode {int(e)} : répliques restantes pour AI Studio ({len(rows)} sur {total})', '',
+        out = [f'# {d.sv.ep_label(e)} : répliques restantes pour AI Studio ({len(rows)} sur {total})', '',
                'Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).', '',
                '1. Choisis la voix indiquée pour le personnage, puis enchaîne toutes ses répliques.',
                '2. Colle la ligne « À coller », génère, écoute, télécharge (régénère si la prise est ratée).',
@@ -53,7 +53,7 @@ def main():
                 out += [f'**{r["id"]}**  ', f'À coller : `{g.prompt_for(r)}`', '']
         path = os.path.join(ROOT, 'voix-aistudio', f'restantes-episode-{e}.md')
         open(path, 'w', encoding='utf-8').write('\n'.join(out))
-        print(f'Épisode {e} : {len(rows)} répliques restantes sur {total} → {os.path.relpath(path, ROOT)}')
+        print(f'{d.sv.ep_label(e)} : {len(rows)} répliques restantes sur {total} → {os.path.relpath(path, ROOT)}')
 
 
 if __name__ == '__main__':

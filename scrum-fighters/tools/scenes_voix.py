@@ -12,9 +12,25 @@ import argparse, csv, difflib, glob, json, os, re, subprocess, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIALOGUE = {'dialogue', 'chuchotement'}     # les pensées et voix off restent seules (voix intime, pas de partenaire)
-SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel'}
+SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel',
+           'MONSIEUR H.': 'MonsieurH', 'DÉV 1': 'Dev1', 'DÉV 2': 'Dev2'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
+
+
+def ep_path(e):
+    """'07' → episode-07 (saison 1) ; 's2-01' → saison-2/episode-01."""
+    m = re.fullmatch(r's(\d+)-(\d+)', e, re.I)
+    return os.path.join(ROOT, f'saison-{m.group(1)}', f'episode-{m.group(2)}') if m else os.path.join(ROOT, f'episode-{e}')
+
+
+def ep_label(e):
+    m = re.fullmatch(r's(\d+)-(\d+)', e, re.I)
+    return f'Saison {m.group(1)}, épisode {int(m.group(2))}' if m else f'Épisode {int(e)}'
+
+
+def line_order(iid):
+    return int(iid.rsplit('-', 1)[1])
 
 
 def speaker(c):
@@ -250,10 +266,10 @@ def write_md(e):
     import importlib.util
     spec = importlib.util.spec_from_file_location('d', os.path.join(ROOT, 'tools', 'gen_voices_gemini_daily.py'))
     d = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
-    ep = os.path.join(ROOT, f'episode-{e}')
+    ep = ep_path(e)
     S = scenes(ep)
     n_todo = sum(l['todo'] for s in S for l in s['lines'])
-    out = [f'# Épisode {int(e)} : scènes à deux voix pour AI Studio ({len(S)} scènes, {n_todo} répliques à faire)', '',
+    out = [f'# {ep_label(e)} : scènes à deux voix pour AI Studio ({len(S)} scènes, {n_todo} répliques à faire)', '',
            'Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).', '',
            '## Mode d\'emploi (AI Studio, Gemini 3.8 Flash TTS)', '',
            '1. Modèle **Gemini 3.8 Flash TTS** → **Create new dialog**.',
@@ -284,7 +300,7 @@ def write_md(e):
               open(os.path.join(ROOT, 'voix-aistudio', f'scenes-episode-{e}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     path = os.path.join(ROOT, 'voix-aistudio', f'scenes-episode-{e}.md')
     open(path, 'w', encoding='utf-8').write('\n'.join(out))
-    print(f'Épisode {e} : {len(S)} scènes, {n_todo} répliques à faire → {os.path.relpath(path, ROOT)}')
+    print(f'{ep_label(e)} : {len(S)} scènes, {n_todo} répliques à faire → {os.path.relpath(path, ROOT)}')
     return path
 
 

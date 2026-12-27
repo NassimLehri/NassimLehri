@@ -1,0 +1,28 @@
+[
+  {
+    "id": "S2E01-001",
+    "order": 1,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "voix off, narrée",
+    "text": "Un an. Un an que la Tour Monolithe livre toutes les deux semaines.",
+    "filename": "S2E01-001.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.34,
+    "durationMs": 5340,
+    "sizeBytes": 256398
+  },
+  {
+    "id": "S2E01-002",
+    "order": 2,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "voix off, narrée",
+    "text": "Un an sans Gantt sur les murs.",
+    "filename": "S2E01-002.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 3.1,
+    "durationMs": 3100,
+    "sizeBytes": 148878
+  }
+]

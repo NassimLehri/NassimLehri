@@ -23,10 +23,15 @@ import scenes_voix as sv  # noqa: E402
 VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ': 'Achird', 'COLLÈGUE': 'Enceladus',
          'SOFIA': 'Zephyr', 'YUKI': 'Leda', 'MARCO': 'Rasalgethi', 'GÉRARD': 'Algenib', 'HÉLÈNE': 'Kore',
          'DIRECTEUR FINANCIER': 'Sadachbia', 'DIRECTEUR': 'Zubenelgenubi', 'DIRECTRICE': 'Vindemiatrix',
-         'JO': 'Umbriel', 'KEVIN': 'Puck', 'OKABE': 'Gacrux', 'DR MOREL': 'Sulafat'}
+         'JO': 'Umbriel', 'KEVIN': 'Puck', 'OKABE': 'Gacrux', 'DR MOREL': 'Sulafat',
+         'DAICHI': 'Algieba', 'MONSIEUR H.': 'Alnilam', 'DÉV 1': 'Fenrir', 'DÉV 2': 'Enceladus'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
-               'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante"})
+               'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
+               'DAICHI': "homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond",
+               'MONSIEUR H.': "président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante",
+               'DÉV 1': "jeune développeur qui chuchote, voix nerveuse",
+               'DÉV 2': "développeuse blasée qui chuchote, voix sèche et pressée"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}
@@ -63,7 +68,7 @@ def save_line(ep, iid, src, order, character, intention, text, model):
 
 def main_scenes(episodes):
     import tempfile
-    jobs = [(os.path.join(ROOT, f'episode-{e}'), sc) for e in episodes for sc in sv.scenes(os.path.join(ROOT, f'episode-{e}'))]
+    jobs = [(sv.ep_path(e), sc) for e in episodes for sc in sv.scenes(sv.ep_path(e))]
     total = sum(l['todo'] for _, sc in jobs for l in sc['lines'])
     print(f'{total} répliques encore en voix gratuite, en {len(jobs)} scènes', flush=True)
     models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']  # pas les 3.8 : ils lisent les consignes à voix haute
@@ -97,7 +102,7 @@ def main_scenes(episodes):
             if not l['todo']:
                 continue
             seg = os.path.join(tmp, f'{l["id"]}.wav'); sv.cut(raw, t0, t1, seg)
-            save_line(ep, l['id'], seg, int(l['id'][4:]), l['who'],
+            save_line(ep, l['id'], seg, sv.line_order(l['id']), l['who'],
                       ', '.join(x for x in (KIND.get(l['type'], ''), l['em']) if x), l['text'], models[0])
             done += 1
             print(f'{l["id"]} {l["who"]} ({models[0]}, scène) : {l["text"][:60]}', flush=True)
@@ -107,7 +112,7 @@ def main_scenes(episodes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--episodes', default='02,03,04,05,06,07')
+    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
     if not args.une_par_une:
@@ -115,7 +120,7 @@ def main():
 
     todo = []
     for e in args.episodes.split(','):
-        ep = os.path.join(ROOT, f'episode-{e}')
+        ep = sv.ep_path(e)
         f = glob.glob(os.path.join(ep, 'voix-episode-*.csv'))
         if not f:
             continue
@@ -130,7 +135,7 @@ def main():
                          'voice': VOICE.get(r['personnage'], 'Achird'),
                          'intention': ', '.join(x for x in (KIND.get(r['type'], ''), r.get('intention') or '') if x),
                          'text': r['réplique']})
-    todo.sort(key=lambda d: (d['id'][:3], PRIO.get(d['character'], 2), d['id']))  # épisode par épisode (le 2 d'abord)
+    todo.sort(key=lambda d: (d['id'].rsplit('-', 1)[0], PRIO.get(d['character'], 2), d['id']))  # épisode par épisode (le 2 d'abord)
     print(f'{len(todo)} répliques encore en voix gratuite', flush=True)
 
     models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']  # pas les 3.8 : ils lisent les consignes à voix haute
