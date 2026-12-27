@@ -69,3 +69,17 @@ The woman at the desk is Hélène Vasseur (see attached reference): give her a s
 ```
 The red screen in the background: remove all text, letters and numbers; it only shows glowing horizontal bars in red and light blue, like the attached leaderboard image. Keep Yuki and everything else identical.
 ```
+
+# Lot 2 (plans 22 à 33)
+
+Les 11 images sont validées. Une seule retouche est facultative.
+
+## 23 : Sofia se tourne vers Ren (facultatif)
+**À joindre** :
+- `images/23_Sofia_se_tourne_vers_Ren.png`
+- `images/28_Daichi_tend_la_main.png`
+
+**Problème** : les fauteuils sont gris foncé, alors qu'ils sont rouges dans les plans 24, 26, 27 et 28.
+```
+Garde exactement cette image (même cadrage, mêmes personnages). Change seulement la couleur des fauteuils de l'auditorium : velours rouge sombre avec accoudoirs en bois, comme dans l'image jointe.
+```
