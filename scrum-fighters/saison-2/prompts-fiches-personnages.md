@@ -4,7 +4,7 @@
 
 **Mode d'emploi**
 - Une fiche par message. Le prompt est en anglais : le générateur le comprend mieux.
-- Pour les **variantes de personnages existants** (Gérard, Kevin, Marco, Ren jeune), joins la fiche de la saison 1 (`00_REF_…` de l'épisode 1, Kevin de l'épisode 4) et demande de garder exactement le même visage.
+- Pour les **variantes de personnages existants** (Gérard, Kevin, Marco, Ren jeune), joins la fiche de la saison 1 (`00_REF_…` de l'épisode 1 ; pour Kevin, voir sa fiche plus bas) et demande de garder exactement le même visage.
 - Nomme les fichiers comme indiqué (`00_REF_…`), puis envoie-les-moi : je les range dans `saison-2/references/`.
 - Aucun texte dans les images, sur fond blanc uni.
 
@@ -70,7 +70,7 @@ Fichier : `00_REF_GERARD_DECHU.png`, à générer avec `00_REF_GERARD_HEGEMON.pn
 ```
 
 ### Kevin en CDI
-Fichier : `00_REF_KEVIN_CDI.png`, à générer avec la fiche Kevin de l'épisode 4 jointe.
+Fichier : `00_REF_KEVIN_CDI.png`. Kevin n'a pas de fiche dans la saison 1 : joins `episode-07/images/36_Kevin_vers_Ren.png` (Kevin en pied, à gauche) et `episode-04/images/33_Kevin_mal_a_l_aise.png` (son visage en gros plan).
 ```
 [REF_KEVIN_S2] Character reference sheet of Kevin (same face, round glasses and messy light brown hair as the attached reference), a 23-year-old French employee, the same light blue shirt but now well-fitting and neatly tucked in, sleeves rolled up, dark trousers, a lanyard with a regular employee badge instead of an intern badge, straighter and more confident posture than before, still a bit shy, often holding a marker or a stack of sticky notes, front view, three-quarter view, side view, full body plus four facial expressions (confident smile, nervous, determined, moved), plain white background, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no watermark --ar 16:9
 ```
