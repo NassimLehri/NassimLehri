@@ -63,7 +63,9 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 **La fille de Ren (spin-off)**
 - **Nom** : **Lwiz Takeda**. Pour la synthèse vocale, écrire « Louiz ».
 - **Personnage** : vive, impatiente, plus proche de Sofia que de Ren. Elle refuse au début d'être « la fille de » : elle trouve le nom Takeda trop lourd à porter.
-- **Arc** : elle devient Scrum Master contre l'avis de ses parents. Elle découvre que ce que son père a construit est devenu à son tour une institution rigide, celle de la saison 3. Elle doit casser l'héritage pour le faire vivre. Son mentor pourrait être Kevin, devenu vétéran, ou Daichi, très âgé.
+- **Arc** : elle devient Scrum Master contre l'avis de ses parents, qui veulent lui éviter le poids du nom. Ren, lui, n'a pas changé : toujours calme, il aide sans imposer. Ce qui s'est figé, c'est ce que les autres ont fait de son nom : « La Méthode Takeda », des certifications et des équipes qui copient ses rituels sans les comprendre. Le cadre est resté, l'esprit a disparu, et c'est la suite du thème de la saison 3. Lwiz ne s'oppose pas à son père : elle s'oppose à ceux qui l'ont transformé en statue. Elle doit casser la « méthode » pour faire vivre ce qu'il a vraiment transmis, et elle lui ressemble davantage en la cassant qu'en la suivant.
+- **Ren dans le spin-off** : un allié discret, jamais un obstacle. Réplique clé, quand elle hésite à tout remettre en cause : « Casse-la. Je l'aurais fait. »
+- **Mentor** : Kevin, devenu vétéran, ou Daichi, très âgé.
 - **Clin d'œil** : la plante de Jo, toujours vivante, dans son bureau.
 
 ---
