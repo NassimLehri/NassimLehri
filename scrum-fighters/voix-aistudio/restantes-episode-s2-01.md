@@ -73,19 +73,33 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-056**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone, posé: "Il m'a reconnu."`
 
-## YUKI — voix : Leda (4 répliques)
+## HÉLÈNE — voix : Kore (4 répliques)
 
-**S2E01-003**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, joyeuse: "Vingt-six sprints ! Vingt-six démos ! Et zéro nuit blanche !"`
+**S2E01-009**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, la voix blanche: "Ce matin, notre actionnaire principal a vendu ses parts."`
 
-**S2E01-017**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, choquée: "Vingt-troisième ? Sur vingt-trois ?"`
+**S2E01-010**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, après un temps, la voix blanche: "Monolithe appartient désormais au groupe Hegemon."`
 
-**S2E01-035**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
+**S2E01-028**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, épuisée: "Je n'ai rien pu faire. Hegemon a exigé son retour.  Sa connaissance du terrain. "`
 
-**S2E01-036**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
+**S2E01-030**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, un sourire amer: "Sur le papier."`
+
+## MARCO — voix : Rasalgethi (4 répliques)
+
+**S2E01-005**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, taquin: "Elle a l'air plus en forme que toi, Jo."`
+
+**S2E01-014**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, bras croisés, amer: "En trente ans, j'ai lu ce communiqué six fois. Ça finit toujours pareil."`
+
+**S2E01-023**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, les poings serrés: "Dites-moi que c'est une blague."`
+
+**S2E01-040**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, méfiant: "Je n'aime pas cette salle."`
 
 ## SOFIA — voix : Zephyr (4 répliques)
 
@@ -101,20 +115,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-043**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C'est ta phrase. Mot pour mot."`
 
-## HÉLÈNE — voix : Kore (4 répliques)
-
-**S2E01-009**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, la voix blanche: "Ce matin, notre actionnaire principal a vendu ses parts."`
-
-**S2E01-010**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, après un temps, la voix blanche: "Monolithe appartient désormais au groupe Hegemon."`
-
-**S2E01-028**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, épuisée: "Je n'ai rien pu faire. Hegemon a exigé son retour.  Sa connaissance du terrain. "`
-
-**S2E01-030**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, un sourire amer: "Sur le papier."`
-
 ## JO — voix : Umbriel (4 répliques)
 
 **S2E01-004**  
@@ -129,19 +129,19 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-047**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sourcils froncés: " La confiance se mesure.  Voilà à quoi servent les sondes."`
 
-## MARCO — voix : Rasalgethi (4 répliques)
+## YUKI — voix : Leda (4 répliques)
 
-**S2E01-005**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, taquin: "Elle a l'air plus en forme que toi, Jo."`
+**S2E01-003**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, joyeuse: "Vingt-six sprints ! Vingt-six démos ! Et zéro nuit blanche !"`
 
-**S2E01-014**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, bras croisés, amer: "En trente ans, j'ai lu ce communiqué six fois. Ça finit toujours pareil."`
+**S2E01-017**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, choquée: "Vingt-troisième ? Sur vingt-trois ?"`
 
-**S2E01-023**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, les poings serrés: "Dites-moi que c'est une blague."`
+**S2E01-035**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
 
-**S2E01-040**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, méfiant: "Je n'aime pas cette salle."`
+**S2E01-036**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
 
 ## KEVIN — voix : Puck (2 répliques)
 
