@@ -100,6 +100,8 @@ Fichier : `00_REF_REN_DAICHI_JEUNES.png`, à générer avec `00_REF_Ren_Takeda.p
 
 Ren, Sofia, Yuki, Jo et Hélène gardent leur fiche de la saison 1. Marco a une nouvelle fiche (voir plus haut), car son look a changé pendant la saison 1 (`00_REF_…` de l'épisode 1), et Okabe celle de l'épisode 5. Pour les plans de Ren en Mode Sérénité, on réutilise les images de l'épisode 7.
 
+J'ai comparé leurs fiches à leurs images des épisodes 6 et 7 : Ren, Yuki, Jo et Hélène sont identiques. Pour Sofia, le gilet beige et la queue de cheval sont les mêmes, mais le haut porté dessous varie : chemise blanche à col sur la fiche, souvent un tee-shirt taupe dans les épisodes 6 et 7. Pour la saison 2, on garde **la chemise blanche à col de la fiche**. Ajoute « white collared shirt under her beige cardigan » dans les prompts où elle apparaît.
+
 ## 4. Ordre conseillé
 
 1. `00_REF_DAICHI` : c'est le personnage le plus important, et la fiche « jeunes » en dépend.
