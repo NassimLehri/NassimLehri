@@ -413,11 +413,10 @@
     "text": "Je sais.",
     "filename": "E06-036.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 2.2,
-    "durationMs": 2200,
-    "sizeBytes": 105678,
-    "fidelity": 1.0,
-    "heard": "Je sais."
+    "durationSeconds": 1.07,
+    "durationMs": 1070,
+    "sizeBytes": 51404,
+    "fidelity": 1.0
   },
   {
     "id": "E06-038",

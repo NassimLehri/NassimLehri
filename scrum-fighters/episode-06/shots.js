@@ -197,7 +197,7 @@ window.SHOTS = [
     sfx: [{ t: .4, type: 'whoosh', amp: .5 }, { t: 2.6, type: 'whoosh', amp: .4 }] } },
   { img: '41', desc: 'Très gros plans : yeux durs, yeux calmes', cam: 'still', mood: 'tension', min: 6, fx: {
     speed: .4, glint: [{ t: 1.4, x: .25, y: .45 }, { t: 2.6, x: .75, y: .45 }], sfx: [{ t: 1.4, type: 'glint' }, { t: 2.6, type: 'glint' }] } },
-  { img: '42', desc: 'Gérard dos à la porte, le visage qui se décompose', cam: 'push', mood: 'villain', min: 10, lines: [
+  { img: '42', desc: 'Gérard dos à la porte, le visage qui se décompose', cam: { z0: 1.35, x0: .52, y0: .2, z1: 1.55, x1: .52, y1: .2 }, mood: 'villain', min: 10, lines: [
     { k: 'off', who: 'HÉLÈNE', text: '…l’équipe pilote présentera vendredi…', em: 'étouffé, à travers la vitre', at: .6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Hélène ne voit pas son visage. Une fraction de seconde, il se décompose.' },
     { k: 'narr', who: 'NARRATEUR', text: 'Puis le sourire revient. Plus mince. Plus froid.' }] },
