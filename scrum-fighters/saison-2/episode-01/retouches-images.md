@@ -1,5 +1,7 @@
 # Saison 2, épisode 1 : retouches à faire (lot 1)
 
+**Lot 1 terminé** : les 6 retouches sont faites et validées (05, 11, 13, 16, 17, 19).
+
 Pour chaque retouche, ouvre l'image dans Gemini avec les fiches indiquées, puis commence par : « Garde exactement cette image (même cadrage, même décor, mêmes personnages). Change seulement ce qui suit. »
 
 ## 05 : salle du Codir, Hélène annonce le rachat
