@@ -1,4 +1,4 @@
-# Épisode 7 : répliques restantes pour AI Studio (43 sur 94)
+# Épisode 7 : répliques restantes pour AI Studio (36 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -49,23 +49,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-111**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Alors t’as raté. On a encore besoin de toi pour les cafés."`
 
-## SOFIA — voix : Zephyr (5 répliques)
-
-**E07-066**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Désolés pour le retard. On remettait le produit en ligne."`
-
-**E07-072**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même."`
-
-**E07-073**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Remis en ligne cette nuit. En sept heures."`
-
-**E07-105**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Règle numéro un : un PO dit non. Souvent. Et poliment."`
-
-**E07-109**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Et maintenant, Renne ? Tu vas partir sauver une autre boîte ?"`
-
 ## JO — voix : Umbriel (4 répliques)
 
 **E07-077**  
@@ -80,16 +63,16 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-107**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
 
-## YUKI — voix : Leda (3 répliques)
+## SOFIA — voix : Zephyr (3 répliques)
 
-**E07-074**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, la voix tremblante: "J’ai… j’ai corrigé le bug de connexion. Avec Jo."`
+**E07-073**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Remis en ligne cette nuit. En sept heures."`
 
-**E07-075**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, de plus en plus assurée: "Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question."`
+**E07-105**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Règle numéro un : un PO dit non. Souvent. Et poliment."`
 
-**E07-106**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
+**E07-109**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Et maintenant, Renne ? Tu vas partir sauver une autre boîte ?"`
 
 ## KEVIN — voix : Puck (2 répliques)
 
@@ -115,10 +98,12 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-119**  
 À coller : `Say in French from France, acting as: : "Ici, ce n’est pas vous qui tenez le Gantt."`
 
-## GÉRARD — voix : Algenib (8 répliques)
+## YUKI — voix : Leda (1 répliques)
 
-**E07-068**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix: "Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge."`
+**E07-106**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
+
+## GÉRARD — voix : Algenib (7 répliques)
 
 **E07-080**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, la voix serrée: "C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…"`
@@ -141,13 +126,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-117**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, en chuchotant, sourire froid: "Nouvelle entreprise. Nouveau Gantt. Et cette fois… pas de Scrum Master."`
 
-## REN — voix : Orus (6 répliques)
-
-**E07-069**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, après trois secondes de silence: "Ce n’est pas moi qui vais présenter."`
-
-**E07-070**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue: "C’est leur produit. C’est à eux de parler."`
+## REN — voix : Orus (4 répliques)
 
 **E07-092**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, doucement, sans triomphe: "Buvez un peu d’eau, Gérard."`

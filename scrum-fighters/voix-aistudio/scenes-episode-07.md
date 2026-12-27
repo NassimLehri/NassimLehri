@@ -1,4 +1,4 @@
-# Épisode 7 : scènes à deux voix pour AI Studio (21 scènes, 49 répliques à faire)
+# Épisode 7 : scènes à deux voix pour AI Studio (19 scènes, 41 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,79 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 39, 40, 41 — Multi-speaker
-
-*Les directeurs hochent la tête devant les slides vertes / La porte s’ouvre : l’équipe entre côte à côte / Gérard se retourne, ombre puis sourire*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Sofia | Zephyr |
-
-**Bloc 1 — Gerard** (Algenib) ✓ — Style : *naturel*  
-`Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.`
-
-**Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
-`Désolés pour le retard. On remettait le produit en ligne.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *naturel*  
-`Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Les directeurs hochent la tête devant les slides vertes / La porte s’ouvre : l’équipe entre côte à côte / Gérard se retourne, ombre puis sourire. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.
-Sofia: Désolés pour le retard. On remettait le produit en ligne.
-Gerard: Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge.
-```
-</details>
-
-Répliques : E07-064 ✓, E07-066, E07-068
-
-## Scène 2 — plans 43, 44, 45 — Multi-speaker
-
-*Ren, trois secondes de silence, regard presque triste / Ren reste debout au fond, avec son équipe / Sofia au pupitre lance la démo en direct*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Sofia | Zephyr |
-
-**Bloc 1 — Ren** (Orus) — Style : *après trois secondes de silence*  
-`Ce n’est pas moi qui vais présenter.`
-
-**Bloc 2 — Ren** (Orus) — Style : *naturel*  
-`C’est leur produit. C’est à eux de parler.`
-
-**Bloc 3 — Sofia** (Zephyr) — Style : *naturel*  
-`Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même.`
-
-**Bloc 4 — Sofia** (Zephyr) — Style : *naturel*  
-`Remis en ligne cette nuit. En sept heures.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Ren, trois secondes de silence, regard presque triste / Ren reste debout au fond, avec son équipe / Sofia au pupitre lance la démo en direct. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Ren) après trois secondes de silence. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Ce n’est pas moi qui vais présenter.
-Ren: C’est leur produit. C’est à eux de parler.
-Sofia: Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même.
-Sofia: Remis en ligne cette nuit. En sept heures.
-```
-</details>
-
-Répliques : E07-069, E07-070, E07-072, E07-073
-
-## Scène 3 — plans 45, 46 — Multi-speaker
+## Scène 1 — plans 45, 46 — Multi-speaker
 
 *Sofia au pupitre lance la démo en direct / Yuki présente, voix d’abord tremblante puis assurée*
 
@@ -102,29 +30,25 @@ Répliques : E07-069, E07-070, E07-072, E07-073
 **Bloc 1 — Sofia** (Zephyr) — Style : *naturel*  
 `Remis en ligne cette nuit. En sept heures.`
 
-**Bloc 2 — Yuki** (Leda) — Style : *la voix tremblante*  
+**Bloc 2 — Yuki** (Leda) ✓ — Style : *la voix tremblante*  
 `J’ai… j’ai corrigé le bug de connexion. Avec Jo.`
-
-**Bloc 3 — Yuki** (Leda) — Style : *de plus en plus assurée*  
-`Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Sofia au pupitre lance la démo en direct / Yuki présente, voix d’abord tremblante puis assurée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Jeu : réplique 2 (Yuki) la voix tremblante ; réplique 3 (Yuki) de plus en plus assurée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Sofia au pupitre lance la démo en direct / Yuki présente, voix d’abord tremblante puis assurée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Jeu : réplique 2 (Yuki) la voix tremblante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Sofia: Remis en ligne cette nuit. En sept heures.
 Yuki: J’ai… j’ai corrigé le bug de connexion. Avec Jo.
-Yuki: Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question.
 ```
 </details>
 
-Répliques : E07-073, E07-074, E07-075
+Répliques : E07-073, E07-074 ✓
 
-## Scène 4 — plans 47 — Single-speaker
+## Scène 2 — plans 47 — Single-speaker
 
 *Hélène se penche en avant, captivée*
 
@@ -149,7 +73,7 @@ Helene: En vingt ans, personne ne m’a jamais montré un produit en marche dans
 
 Répliques : E07-076
 
-## Scène 5 — plans 48, 49 — Multi-speaker
+## Scène 3 — plans 48, 49 — Multi-speaker
 
 *Jo au pupitre, dans son sweat noir / Gérard crispé sur le pupitre*
 
@@ -187,7 +111,7 @@ Gerard: C’est… une erreur de manipulation. Un test. N’importe qui aurait p
 
 Répliques : E07-077, E07-078, E07-079, E07-080
 
-## Scène 6 — plans 49, 50 — Multi-speaker
+## Scène 4 — plans 49, 50 — Multi-speaker
 
 *Gérard crispé sur le pupitre / Marco pose son badge sur la table du Codir*
 
@@ -225,7 +149,7 @@ Marco: Je le lui rends.
 
 Répliques : E07-080, E07-081, E07-082, E07-083
 
-## Scène 7 — plans 50, 51 — Multi-speaker
+## Scène 5 — plans 50, 51 — Multi-speaker
 
 *Marco pose son badge sur la table du Codir / Kevin projette la vidéo complète*
 
@@ -255,7 +179,7 @@ Kevin: C’est la version complète. Celle d’avant le montage. C’est moi qui
 
 Répliques : E07-083, E07-084
 
-## Scène 8 — plans 51 — Single-speaker
+## Scène 6 — plans 51 — Single-speaker
 
 *Kevin projette la vidéo complète*
 
@@ -280,7 +204,7 @@ Gerard: …Personne ne vous croit, Renne. Même pas votre équipe. Regardez-les.
 
 Répliques : E07-085
 
-## Scène 9 — plans 53 — Single-speaker
+## Scène 7 — plans 53 — Single-speaker
 
 *Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)*
 
@@ -305,7 +229,7 @@ Gerard: Non. Non, non, non. Pas comme ça. Pas devant eux.
 
 Répliques : E07-087
 
-## Scène 10 — plans 55 — Single-speaker
+## Scène 8 — plans 55 — Single-speaker
 
 *BAM : Gérard frappe le pupitre et hurle*
 
@@ -334,7 +258,7 @@ Gerard: Ces gens-là ne sont RIEN sans un chef !
 
 Répliques : E07-088, E07-089
 
-## Scène 11 — plans 58, 59 — Multi-speaker
+## Scène 9 — plans 58, 59 — Multi-speaker
 
 *Gérard comprend, goutte de sueur / Ren pose un verre d’eau devant lui*
 
@@ -368,7 +292,7 @@ Ren: Ça m’a aidé, la dernière fois.
 
 Répliques : E07-091, E07-092, E07-093
 
-## Scène 12 — plans 62 — Single-speaker
+## Scène 10 — plans 62 — Single-speaker
 
 *Hélène debout, froide, prononce la suspension*
 
@@ -401,7 +325,7 @@ Helene: La sécurité vous raccompagnera.
 
 Répliques : E07-095, E07-096, E07-097
 
-## Scène 13 — plans 64 — Multi-speaker
+## Scène 11 — plans 64 — Multi-speaker
 
 *Hélène se tourne vers Ren et l’équipe*
 
@@ -435,7 +359,7 @@ Helene: Alors c’est eux qui décideront de la suite. Pas un comité.
 
 Répliques : E07-099, E07-100, E07-101
 
-## Scène 14 — plans 66, 67 — Multi-speaker
+## Scène 12 — plans 66, 67 — Multi-speaker
 
 *Marco anime un PI Planning, les équipes collent leurs objectifs / Sofia forme trois nouveaux PO*
 
@@ -465,7 +389,7 @@ Sofia: Règle numéro un : un PO dit non. Souvent. Et poliment.
 
 Répliques : E07-103, E07-105
 
-## Scène 15 — plans 67, 68 — Multi-speaker
+## Scène 13 — plans 67, 68 — Multi-speaker
 
 *Sofia forme trois nouveaux PO / Yuki fait une démo devant 200 personnes*
 
@@ -495,7 +419,7 @@ Yuki: Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre tou
 
 Répliques : E07-105, E07-106
 
-## Scène 16 — plans 68, 69 — Multi-speaker
+## Scène 14 — plans 68, 69 — Multi-speaker
 
 *Yuki fait une démo devant 200 personnes / Jo de jour, il plisse les yeux au soleil*
 
@@ -525,7 +449,7 @@ Jo: C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.
 
 Répliques : E07-106, E07-107
 
-## Scène 17 — plans 70 — Single-speaker
+## Scène 15 — plans 70 — Single-speaker
 
 *Kevin embauché, lettre encadrée sur son bureau*
 
@@ -550,7 +474,7 @@ Kevin: CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.
 
 Répliques : E07-108
 
-## Scène 18 — plans 72 — Multi-speaker
+## Scène 16 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -580,7 +504,7 @@ Ren: Un Scrum Master réussit quand on n’a plus besoin de lui.
 
 Répliques : E07-109, E07-110
 
-## Scène 19 — plans 72 — Multi-speaker
+## Scène 17 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -610,7 +534,7 @@ Marco: Alors t’as raté. On a encore besoin de toi pour les cafés.
 
 Répliques : E07-110, E07-111
 
-## Scène 20 — plans 74 — Single-speaker
+## Scène 18 — plans 74 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -637,7 +561,7 @@ Narrateur: Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin.
 
 Répliques : E07-114, E07-115
 
-## Scène 21 — plans 77, 78 — Multi-speaker
+## Scène 19 — plans 77, 78 — Multi-speaker
 
 *Gérard ouvre un carnet neuf / Une main se pose sur son épaule : homme sans visage, lunettes brillantes*
 

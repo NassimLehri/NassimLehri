@@ -1,40 +1,12 @@
 [
  {
   "ids": [
-   "E07-064",
-   "E07-066",
-   "E07-068"
-  ],
-  "texts": [
-   "Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.",
-   "Désolés pour le retard. On remettait le produit en ligne.",
-   "Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge."
-  ]
- },
- {
-  "ids": [
-   "E07-069",
-   "E07-070",
-   "E07-072",
-   "E07-073"
-  ],
-  "texts": [
-   "Ce n’est pas moi qui vais présenter.",
-   "C’est leur produit. C’est à eux de parler.",
-   "Ce que vous voyez n’est pas une slide. C’est le produit. En ce moment même.",
-   "Remis en ligne cette nuit. En sept heures."
-  ]
- },
- {
-  "ids": [
    "E07-073",
-   "E07-074",
-   "E07-075"
+   "E07-074"
   ],
   "texts": [
    "Remis en ligne cette nuit. En sept heures.",
-   "J’ai… j’ai corrigé le bug de connexion. Avec Jo.",
-   "Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question."
+   "J’ai… j’ai corrigé le bug de connexion. Avec Jo."
   ]
  },
  {

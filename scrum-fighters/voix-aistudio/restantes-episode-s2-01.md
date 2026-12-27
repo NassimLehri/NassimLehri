@@ -73,20 +73,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-056**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone, posé: "Il m'a reconnu."`
 
-## HÉLÈNE — voix : Kore (4 répliques)
-
-**S2E01-009**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, la voix blanche: "Ce matin, notre actionnaire principal a vendu ses parts."`
-
-**S2E01-010**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, après un temps, la voix blanche: "Monolithe appartient désormais au groupe Hegemon."`
-
-**S2E01-028**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, épuisée: "Je n'ai rien pu faire. Hegemon a exigé son retour.  Sa connaissance du terrain. "`
-
-**S2E01-030**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, un sourire amer: "Sur le papier."`
-
 ## MARCO — voix : Rasalgethi (4 répliques)
 
 **S2E01-005**  
@@ -101,19 +87,33 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-040**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, méfiant: "Je n'aime pas cette salle."`
 
-## SOFIA — voix : Zephyr (4 répliques)
+## HÉLÈNE — voix : Kore (4 répliques)
 
-**S2E01-011**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, inquiète: "Hegemon… Ce n'est pas eux qui ont racheté la moitié de l'Europe en deux ans ?"`
+**S2E01-009**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, la voix blanche: "Ce matin, notre actionnaire principal a vendu ses parts."`
 
-**S2E01-018**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, indignée: "Les points de complexité, ça ne se compare pas d'une équipe à l'autre ! Ils le savent, non ?"`
+**S2E01-010**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, après un temps, la voix blanche: "Monolithe appartient désormais au groupe Hegemon."`
 
-**S2E01-024**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, incrédule: "Hélène l'a suspendu. Comment il peut revenir ?"`
+**S2E01-028**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, épuisée: "Je n'ai rien pu faire. Hegemon a exigé son retour.  Sa connaissance du terrain. "`
 
-**S2E01-043**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C'est ta phrase. Mot pour mot."`
+**S2E01-030**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, un sourire amer: "Sur le papier."`
+
+## YUKI — voix : Leda (4 répliques)
+
+**S2E01-003**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, joyeuse: "Vingt-six sprints ! Vingt-six démos ! Et zéro nuit blanche !"`
+
+**S2E01-017**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, choquée: "Vingt-troisième ? Sur vingt-trois ?"`
+
+**S2E01-035**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
+
+**S2E01-036**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
 
 ## JO — voix : Umbriel (4 répliques)
 
@@ -129,19 +129,19 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-047**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sourcils froncés: " La confiance se mesure.  Voilà à quoi servent les sondes."`
 
-## YUKI — voix : Leda (4 répliques)
+## SOFIA — voix : Zephyr (4 répliques)
 
-**S2E01-003**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, joyeuse: "Vingt-six sprints ! Vingt-six démos ! Et zéro nuit blanche !"`
+**S2E01-011**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, inquiète: "Hegemon… Ce n'est pas eux qui ont racheté la moitié de l'Europe en deux ans ?"`
 
-**S2E01-017**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, choquée: "Vingt-troisième ? Sur vingt-trois ?"`
+**S2E01-018**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, indignée: "Les points de complexité, ça ne se compare pas d'une équipe à l'autre ! Ils le savent, non ?"`
 
-**S2E01-035**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
+**S2E01-024**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, incrédule: "Hélène l'a suspendu. Comment il peut revenir ?"`
 
-**S2E01-036**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
+**S2E01-043**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C'est ta phrase. Mot pour mot."`
 
 ## KEVIN — voix : Puck (2 répliques)
 
@@ -159,15 +159,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-057**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme, satisfait: "Bien. Les gens résistent aux étrangers. Jamais à leurs amis."`
 
-## DÉV 1 — voix : Fenrir (1 répliques)
-
-**S2E01-033**  
-À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, complice: "Cette histoire vaut trois points. On met huit ?"`
-
 ## DÉV 2 — voix : Enceladus (1 répliques)
 
 **S2E01-034**  
 À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, blasé: "Mets treize. L'équipe Phénix met treize partout."`
+
+## DÉV 1 — voix : Fenrir (1 répliques)
+
+**S2E01-033**  
+À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, complice: "Cette histoire vaut trois points. On met huit ?"`
 
 ## GÉRARD — voix : Algenib (2 répliques)
 
