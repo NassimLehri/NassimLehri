@@ -72,14 +72,38 @@ The red screen in the background: remove all text, letters and numbers; it only 
 
 # Lot 2 (plans 22 à 33)
 
-Les 11 images sont validées. **Plan 23 : fait** (fauteuils passés en rouge par recoloriage, script `tools/retouches/s2e01_plan23_fauteuils_rouges.py`). Le prompt ci-dessous reste utile si vous préférez une version refaite dans Gemini.
+Les 11 images sont validées, sauf pour le public : dans les plans 23, 24, 26, 27 et 28, des spectateurs assis n'ont **pas de visage** (faces vides). L'utilisateur préfère des visages : retouches ci-dessous, à faire dans Gemini.
 
-## 23 : Sofia se tourne vers Ren (facultatif)
+Phrase commune à ajouter à chaque prompt (déjà incluse) : les spectateurs ont des visages dessinés, simples, avec des expressions variées.
+
+## 23 : Sofia se tourne vers Ren
 **À joindre** :
-- `images/23_Sofia_se_tourne_vers_Ren.png`
+- `images/23_Sofia_se_tourne_vers_Ren.png` (version aux fauteuils déjà rouges)
 - `images/28_Daichi_tend_la_main.png`
-
-**Problème** : les fauteuils sont gris foncé, alors qu'ils sont rouges dans les plans 24, 26, 27 et 28.
 ```
-Garde exactement cette image (même cadrage, mêmes personnages). Change seulement la couleur des fauteuils de l'auditorium : velours rouge sombre avec accoudoirs en bois, comme dans l'image jointe.
+Keep exactly this image: same framing, same main characters (the woman in the beige cardigan, the man in the navy blazer, the grey-bearded man behind them), same poses, faces and clothes. Change only: 1) every seated person in the audience has a real drawn face with eyes, nose and mouth, simple background-character faces, varied expressions (attentive, surprised, curious), no blank faceless heads; 2) all auditorium seats are dark red velvet with wooden armrests, like the second attached image. No text, no letters, no watermark.
+```
+
+## 24 : Ren, le visage fermé
+**À joindre** : `images/24_Ren_visage_ferme.png`
+```
+Keep exactly this image: same framing, same man in the foreground with his blue aura, same face and expression. Change only the blurred audience behind him: every seated person has a real drawn face with eyes, nose and mouth, simple background-character faces, softly blurred and dim, looking toward the stage, no blank faceless heads. No text, no letters, no watermark.
+```
+
+## 26 : Jo
+**À joindre** : `images/26_Jo_sourcils_fronces.png`
+```
+Keep exactly this image: same framing, same man in the black hoodie with stubble, arms crossed, same face and expression. Change only the audience around him: every seated person has a real drawn face with eyes, nose and mouth, simple background-character faces, slightly dim, looking toward the stage, no blank faceless heads. No text, no letters, no watermark.
+```
+
+## 27 : Daichi traverse la foule
+**À joindre** : `images/27_Daichi_traverse_foule.png`
+```
+Keep exactly this image: same framing, same man walking down the aisle, same front rows. Change only the people in the back rows: every seated person, even far away, has a real drawn face with simple eyes and mouth, varied expressions, turning to look at the man in the aisle, no blank faceless heads. No text, no letters, no watermark.
+```
+
+## 28 : Daichi tend la main à Ren
+**À joindre** : `images/28_Daichi_tend_la_main.png`
+```
+Keep exactly this image: same framing, same two men in the foreground, same poses, faces and lighting. Change only the audience behind them: every seated person has a real drawn face with eyes, nose and mouth, simple background-character faces, surprised and curious, watching the two men, no blank faceless heads. No text, no letters, no watermark.
 ```
