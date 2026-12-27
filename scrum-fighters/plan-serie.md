@@ -61,7 +61,7 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 - **Épilogue de la saison 3** : quelques secondes, une photo de famille sur un bureau, une petite fille avec le carnet de Ren.
 
 **La fille de Ren (spin-off)**
-- **Nom provisoire** : Emi Takeda (« bénédiction, sourire »).
+- **Nom** : **Lwiz Takeda**. Pour la synthèse vocale, écrire « Louiz ».
 - **Personnage** : vive, impatiente, plus proche de Sofia que de Ren. Elle refuse au début d'être « la fille de » : elle trouve le nom Takeda trop lourd à porter.
 - **Arc** : elle devient Scrum Master contre l'avis de ses parents. Elle découvre que ce que son père a construit est devenu à son tour une institution rigide, celle de la saison 3. Elle doit casser l'héritage pour le faire vivre. Son mentor pourrait être Kevin, devenu vétéran, ou Daichi, très âgé.
 - **Clin d'œil** : la plante de Jo, toujours vivante, dans son bureau.
