@@ -152,3 +152,4 @@ Durée visée : environ 11 minutes. Un an après la saison 1, la Tour Monolithe 
 - **Plans 22, 25 et 27** : garde la même tenue pour Daichi (costume anthracite et col roulé noir), et vérifie qu'il n'a pas de cravate.
 - **Plan 30** : c'est un flash d'une seconde, une seule bonne image suffit.
 - **Fonds verts (12b, 31b)** : un vert bien uni, sans ombre au sol.
+- **Public et figurants** : toujours des visages dessinés (yeux, nez, bouche), jamais de têtes vides sans visage. Ajouter au prompt : « every person in the background has a real drawn face, no blank faceless heads ».
