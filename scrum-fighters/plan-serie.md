@@ -39,6 +39,35 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 | S7 | **Le gardien du Gantt** | Gérard | Gérard jeune chef de projet, sincère et dévoué, broyé par son propre patron. Comment la peur l'a changé en ce qu'il est devenu. | Sa chute et sa rédemption en saison 2 |
 | S8 | **L'eau et la pierre** | Okabe | Okabe jeune, dans une usine japonaise des années 80, qui apprend à « être l'eau ». | « Sois l'eau » (épisode 5) ; la saison 3 |
 | S9 | **La CEO** | Hélène | Comment Hélène est devenue CEO, et pourquoi elle a laissé Gérard faire si longtemps. | Ses excuses (épisode 7) ; sa perte de pouvoir en saison 2 |
+| S10 | **Vingt-six ans** | Okabe et Ren | Comment Okabe est devenu le maître de Ren : sa première équipe, la colère, l'argument gagné et l'équipe perdue. Puis, des années plus tard, après le burn-out, le jardin d'Okabe où Ren se reconstruit avant d'arriver à la Tour. | Les flashbacks de l'épisode 5 (« Tu avais vingt-six ans », les post-its ramassés, « Sois l'eau ») ; la tasse d'Okabe en saison 2 et 3 |
+
+### Épisode spécial S10 : « Vingt-six ans » (Okabe et Ren), le détail
+
+Cet épisode est celui qui relie tous les autres : il explique qui est Ren avant la Tour Monolithe. Durée visée : 8 à 9 minutes, avec deux époques en alternance.
+
+**Partie 1 : Tokyo, Ren a 26 ans (noir et blanc, puis la couleur revient peu à peu)**
+- Ren, jeune Scrum Master brillant, sûr de lui, cite le Guide Scrum par cœur. Okabe, coach discret de l'entreprise, plus âgé, l'observe sans rien dire.
+- Ren a raison sur tout et le fait savoir. Il corrige ses collègues en réunion, réécrit le tableau la nuit et impose « la bonne façon de faire ».
+- C'est la scène de l'épisode 5, vue en entier : Ren frappe la table, « Vous ne comprenez rien ! ». Le développeur senior quitte la salle, puis l'équipe se défait en quelques semaines.
+- Le soir, Okabe ramasse les post-its tombés par terre. Il ne fait aucun reproche. Il invite Ren à boire le thé.
+- Première leçon : Okabe verse de l'eau dans une tasse, en silence. Ren ne comprend pas, s'énerve et s'en va.
+- Okabe le garde quand même sous son aile. Il lui apprend à se taire en réunion, à poser des questions au lieu de donner des réponses, et à laisser l'équipe se tromper un peu.
+- Réplique clé d'Okabe : « Tu veux qu'ils fassent ce que tu dis. Moi, je veux qu'ils n'aient plus besoin de moi. »
+
+**Partie 2 : des années plus tard, après le burn-out (en couleur)**
+- Ren quitte « l'ancienne entreprise » brisé, après la nuit où Daichi l'a porté jusqu'à l'ambulance (épisode spécial S6 et saison 2, épisode 3).
+- Il arrive chez Okabe sans prévenir, sous la pluie : c'est l'écho de son arrivée à la Tour dans l'épisode 1. Okabe ouvre la porte comme s'il l'attendait.
+- Des semaines dans le jardin d'Okabe : tailler les arbres, préparer le thé, ne rien faire. Ren n'arrive pas à « ne rien faire ».
+- Okabe ressort la tasse d'eau. Cette fois, Ren comprend. Il pleure, pour la première fois depuis le burn-out.
+- Le départ : Ren reçoit une offre de la Tour Monolithe. « Ils disent que l'équipe est en train de mourir. »
+- Okabe : « Alors vas-y. Mais n'y va pas pour gagner. Vas-y pour qu'ils n'aient plus besoin de toi. »
+- Dernier plan : Ren sous la pluie devant la Tour Monolithe, le premier plan de la saison 1, vu cette fois depuis son passé.
+
+**Ce que l'épisode apporte**
+- Il donne tout son sens à « Un Scrum Master réussit quand on n'a plus besoin de lui » (épisode 7) : c'est la phrase d'Okabe.
+- Il montre que le calme de Ren s'apprend, et qu'il vient d'une colère qu'il a dû dépasser.
+- Il prépare la saison 3 : Okabe, ses autres élèves, et la question de la transmission.
+- Il rend plus fort ce qui attend Lwiz : la phrase d'Okabe, Ren pourra la lui redire un jour.
 
 ---
 
