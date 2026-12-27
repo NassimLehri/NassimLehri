@@ -1,4 +1,4 @@
-# Épisode 7 : scènes à deux voix pour AI Studio (28 scènes, 77 répliques à faire)
+# Épisode 7 : scènes à deux voix pour AI Studio (21 scènes, 49 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,269 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 26, 27 — Multi-speaker
-
-*Split-screen : Ren calme appelle / Gérard décroche / Gérard, la main crispée sur le téléphone*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Ren | Orus |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *au téléphone*  
-`Enfin. Vous allez leur dire de rentrer, Takeda ?`
-
-**Bloc 2 — Ren** (Orus) — Style : *parfaitement calme*  
-`Non. Je vous appelle pour vous dire qu’ils ne répondront plus. C’est moi qui réponds pour eux.`
-
-**Bloc 3 — Ren** (Orus) — Style : *naturel*  
-`Et je vous invite à 10 heures. Vous verrez le produit. En direct.`
-
-**Bloc 4 — Gerard** (Algenib) — Style : *naturel*  
-`Vous n’avez rien à montrer. Il n’y a plus rien.`
-
-**Bloc 5 — Ren** (Orus) — Style : *voix off, narrée, posée*  
-`Justement. Bonne nuit, Gérard.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Split-screen : Ren calme appelle / Gérard décroche / Gérard, la main crispée sur le téléphone. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Gerard) au téléphone ; réplique 2 (Ren) parfaitement calme ; réplique 5 (Ren) voix off, narrée, posée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Enfin. Vous allez leur dire de rentrer, Takeda ?
-Ren: Non. Je vous appelle pour vous dire qu’ils ne répondront plus. C’est moi qui réponds pour eux.
-Ren: Et je vous invite à 10 heures. Vous verrez le produit. En direct.
-Gerard: Vous n’avez rien à montrer. Il n’y a plus rien.
-Ren: Justement. Bonne nuit, Gérard.
-```
-</details>
-
-Répliques : E07-036, E07-037, E07-038, E07-039, E07-040
-
-## Scène 2 — plans 30 — Multi-speaker
-
-*Marco et Yuki penchés sur les deux tests rouges*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Yuki | Leda |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *naturel*  
-`Là. La ligne 212. Tu compares une date d’hier avec une date de demain.`
-
-**Bloc 2 — Yuki** (Leda) — Style : *naturel*  
-`Oh non… J’ai changé le fuseau horaire à trois heures du matin.`
-
-**Bloc 3 — Marco** (Rasalgethi) — Style : *naturel*  
-`Tout le monde fait ça à trois heures du matin.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco et Yuki penchés sur les deux tests rouges. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Là. La ligne 212. Tu compares une date d’hier avec une date de demain.
-Yuki: Oh non… J’ai changé le fuseau horaire à trois heures du matin.
-Marco: Tout le monde fait ça à trois heures du matin.
-```
-</details>
-
-Répliques : E07-044, E07-045, E07-046
-
-## Scène 3 — plans 30, 31 — Multi-speaker
-
-*Marco et Yuki penchés sur les deux tests rouges / Sofia décide : « On remet les clients »*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Sofia | Zephyr |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *naturel*  
-`Tout le monde fait ça à trois heures du matin.`
-
-**Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
-`Tout est vert.`
-
-**Bloc 3 — Sofia** (Zephyr) — Style : *sans trembler*  
-`On remet les clients. C’est ma décision.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco et Yuki penchés sur les deux tests rouges / Sofia décide : « On remet les clients ». Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 3 (Sofia) sans trembler. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Tout le monde fait ça à trois heures du matin.
-Sofia: Tout est vert.
-Sofia: On remet les clients. C’est ma décision.
-```
-</details>
-
-Répliques : E07-046, E07-047, E07-048
-
-## Scène 4 — plans 33 — Multi-speaker
-
-*Lever du soleil : soulagement, Yuki pleure, Marco la serre*
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Yuki** (Leda) — Style : *en larmes*  
-`Ils sont tous revenus… Les trois cent douze.`
-
-**Bloc 2 — Marco** (Rasalgethi) — Style : *naturel*  
-`Tu vois, petite ? Personne n’a rien fait rater.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Lever du soleil : soulagement, Yuki pleure, Marco la serre. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Yuki) en larmes. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Ils sont tous revenus… Les trois cent douze.
-Marco: Tu vois, petite ? Personne n’a rien fait rater.
-```
-</details>
-
-Répliques : E07-049, E07-050
-
-## Scène 5 — plans 33 — Multi-speaker
-
-*Lever du soleil : soulagement, Yuki pleure, Marco la serre*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Jo | Umbriel |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *naturel*  
-`Tu vois, petite ? Personne n’a rien fait rater.`
-
-**Bloc 2 — Jo** (Umbriel) — Style : *naturel*  
-`Café pour tout le monde ! Le vrai, cette fois !`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Lever du soleil : soulagement, Yuki pleure, Marco la serre. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Tu vois, petite ? Personne n’a rien fait rater.
-Jo: Café pour tout le monde ! Le vrai, cette fois !
-```
-</details>
-
-Répliques : E07-050, E07-051
-
-## Scène 6 — plans 35, 36, 37 — Multi-speaker
-
-*Gros plan Ren qui sourit en regardant son équipe / Kevin sur le seuil, 7h50, il découvre l’équipe / Kevin s’avance vers Ren, voix tremblante*
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Kevin | Puck |
-
-**Bloc 1 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Ils n’ont plus besoin de moi pour se battre.`
-
-**Bloc 2 — Ren** (Orus) — Style : *pensée intérieure, voix intime, proche du micro*  
-`C’est exactement ce que je voulais.`
-
-**Bloc 3 — Kevin** (Puck) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.`
-
-**Bloc 4 — Kevin** (Puck) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Et moi, j’ai effacé le début de la vidéo.`
-
-**Bloc 5 — Kevin** (Puck) — Style : *voix tremblante*  
-`Monsieur Takeda… C’est moi qui ai coupé la vidéo du PI Planning. Il me l’a demandé.`
-
-**Bloc 6 — Kevin** (Puck) — Style : *naturel*  
-`J’ai gardé l’original. Les six minutes. Tout ce qu’il vous a dit avant.`
-
-**Bloc 7 — Ren** (Orus) — Style : *naturel*  
-`Tu sais ce que ça peut te coûter, Kevin ?`
-
-**Bloc 8 — Kevin** (Puck) — Style : *naturel*  
-`Mon stage. Je sais. Mais je ne veux pas devenir comme lui.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gros plan Ren qui sourit en regardant son équipe / Kevin sur le seuil, 7h50, il découvre l’équipe / Kevin s’avance vers Ren, voix tremblante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 3 (Kevin) pensée intérieure, voix intime, proche du micro ; réplique 4 (Kevin) pensée intérieure, voix intime, proche du micro ; réplique 5 (Kevin) voix tremblante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Ils n’ont plus besoin de moi pour se battre.
-Ren: C’est exactement ce que je voulais.
-Kevin: Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.
-Kevin: Et moi, j’ai effacé le début de la vidéo.
-Kevin: Monsieur Takeda… C’est moi qui ai coupé la vidéo du PI Planning. Il me l’a demandé.
-Kevin: J’ai gardé l’original. Les six minutes. Tout ce qu’il vous a dit avant.
-Ren: Tu sais ce que ça peut te coûter, Kevin ?
-Kevin: Mon stage. Je sais. Mais je ne veux pas devenir comme lui.
-```
-</details>
-
-Répliques : E07-054, E07-055, E07-056, E07-057, E07-058, E07-059, E07-060, E07-061
-
-## Scène 7 — plans 37, 38, 39 — Multi-speaker
-
-*Kevin s’avance vers Ren, voix tremblante / Gérard au pupitre, yeux rougis, costume impeccable / Les directeurs hochent la tête devant les slides vertes*
-
-| Nom | Voix |
-|---|---|
-| Kevin | Puck |
-| Gerard | Algenib |
-
-**Bloc 1 — Kevin** (Puck) — Style : *naturel*  
-`Mon stage. Je sais. Mais je ne veux pas devenir comme lui.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *naturel*  
-`Mesdames, messieurs. Hier soir, l’équipe pilote a subi un incident majeur.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *naturel*  
-`Le produit est perdu. Je recommande la fin de l’expérimentation.`
-
-**Bloc 4 — Gerard** (Algenib) — Style : *naturel*  
-`Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin s’avance vers Ren, voix tremblante / Gérard au pupitre, yeux rougis, costume impeccable / Les directeurs hochent la tête devant les slides vertes. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Kevin: Mon stage. Je sais. Mais je ne veux pas devenir comme lui.
-Gerard: Mesdames, messieurs. Hier soir, l’équipe pilote a subi un incident majeur.
-Gerard: Le produit est perdu. Je recommande la fin de l’expérimentation.
-Gerard: Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.
-```
-</details>
-
-Répliques : E07-061, E07-062, E07-063, E07-064
-
-## Scène 8 — plans 39, 40, 41 — Multi-speaker
+## Scène 1 — plans 39, 40, 41 — Multi-speaker
 
 *Les directeurs hochent la tête devant les slides vertes / La porte s’ouvre : l’équipe entre côte à côte / Gérard se retourne, ombre puis sourire*
 
@@ -289,7 +27,7 @@ Répliques : E07-061, E07-062, E07-063, E07-064
 | Gerard | Algenib |
 | Sofia | Zephyr |
 
-**Bloc 1 — Gerard** (Algenib) — Style : *naturel*  
+**Bloc 1 — Gerard** (Algenib) ✓ — Style : *naturel*  
 `Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.`
 
 **Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
@@ -312,9 +50,9 @@ Gerard: Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge.
 ```
 </details>
 
-Répliques : E07-064, E07-066, E07-068
+Répliques : E07-064 ✓, E07-066, E07-068
 
-## Scène 9 — plans 43, 44, 45 — Multi-speaker
+## Scène 2 — plans 43, 44, 45 — Multi-speaker
 
 *Ren, trois secondes de silence, regard presque triste / Ren reste debout au fond, avec son équipe / Sofia au pupitre lance la démo en direct*
 
@@ -352,7 +90,7 @@ Sofia: Remis en ligne cette nuit. En sept heures.
 
 Répliques : E07-069, E07-070, E07-072, E07-073
 
-## Scène 10 — plans 45, 46 — Multi-speaker
+## Scène 3 — plans 45, 46 — Multi-speaker
 
 *Sofia au pupitre lance la démo en direct / Yuki présente, voix d’abord tremblante puis assurée*
 
@@ -386,7 +124,7 @@ Yuki: Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle quest
 
 Répliques : E07-073, E07-074, E07-075
 
-## Scène 11 — plans 47 — Single-speaker
+## Scène 4 — plans 47 — Single-speaker
 
 *Hélène se penche en avant, captivée*
 
@@ -411,7 +149,7 @@ Helene: En vingt ans, personne ne m’a jamais montré un produit en marche dans
 
 Répliques : E07-076
 
-## Scène 12 — plans 48, 49 — Multi-speaker
+## Scène 5 — plans 48, 49 — Multi-speaker
 
 *Jo au pupitre, dans son sweat noir / Gérard crispé sur le pupitre*
 
@@ -449,7 +187,7 @@ Gerard: C’est… une erreur de manipulation. Un test. N’importe qui aurait p
 
 Répliques : E07-077, E07-078, E07-079, E07-080
 
-## Scène 13 — plans 49, 50 — Multi-speaker
+## Scène 6 — plans 49, 50 — Multi-speaker
 
 *Gérard crispé sur le pupitre / Marco pose son badge sur la table du Codir*
 
@@ -487,7 +225,7 @@ Marco: Je le lui rends.
 
 Répliques : E07-080, E07-081, E07-082, E07-083
 
-## Scène 14 — plans 50, 51 — Multi-speaker
+## Scène 7 — plans 50, 51 — Multi-speaker
 
 *Marco pose son badge sur la table du Codir / Kevin projette la vidéo complète*
 
@@ -517,7 +255,7 @@ Kevin: C’est la version complète. Celle d’avant le montage. C’est moi qui
 
 Répliques : E07-083, E07-084
 
-## Scène 15 — plans 51 — Single-speaker
+## Scène 8 — plans 51 — Single-speaker
 
 *Kevin projette la vidéo complète*
 
@@ -542,7 +280,7 @@ Gerard: …Personne ne vous croit, Renne. Même pas votre équipe. Regardez-les.
 
 Répliques : E07-085
 
-## Scène 16 — plans 53 — Single-speaker
+## Scène 9 — plans 53 — Single-speaker
 
 *Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)*
 
@@ -567,7 +305,7 @@ Gerard: Non. Non, non, non. Pas comme ça. Pas devant eux.
 
 Répliques : E07-087
 
-## Scène 17 — plans 55 — Single-speaker
+## Scène 10 — plans 55 — Single-speaker
 
 *BAM : Gérard frappe le pupitre et hurle*
 
@@ -596,7 +334,7 @@ Gerard: Ces gens-là ne sont RIEN sans un chef !
 
 Répliques : E07-088, E07-089
 
-## Scène 18 — plans 58, 59 — Multi-speaker
+## Scène 11 — plans 58, 59 — Multi-speaker
 
 *Gérard comprend, goutte de sueur / Ren pose un verre d’eau devant lui*
 
@@ -630,7 +368,7 @@ Ren: Ça m’a aidé, la dernière fois.
 
 Répliques : E07-091, E07-092, E07-093
 
-## Scène 19 — plans 62 — Single-speaker
+## Scène 12 — plans 62 — Single-speaker
 
 *Hélène debout, froide, prononce la suspension*
 
@@ -663,7 +401,7 @@ Helene: La sécurité vous raccompagnera.
 
 Répliques : E07-095, E07-096, E07-097
 
-## Scène 20 — plans 64 — Multi-speaker
+## Scène 13 — plans 64 — Multi-speaker
 
 *Hélène se tourne vers Ren et l’équipe*
 
@@ -697,7 +435,7 @@ Helene: Alors c’est eux qui décideront de la suite. Pas un comité.
 
 Répliques : E07-099, E07-100, E07-101
 
-## Scène 21 — plans 66, 67 — Multi-speaker
+## Scène 14 — plans 66, 67 — Multi-speaker
 
 *Marco anime un PI Planning, les équipes collent leurs objectifs / Sofia forme trois nouveaux PO*
 
@@ -727,7 +465,7 @@ Sofia: Règle numéro un : un PO dit non. Souvent. Et poliment.
 
 Répliques : E07-103, E07-105
 
-## Scène 22 — plans 67, 68 — Multi-speaker
+## Scène 15 — plans 67, 68 — Multi-speaker
 
 *Sofia forme trois nouveaux PO / Yuki fait une démo devant 200 personnes*
 
@@ -757,7 +495,7 @@ Yuki: Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre tou
 
 Répliques : E07-105, E07-106
 
-## Scène 23 — plans 68, 69 — Multi-speaker
+## Scène 16 — plans 68, 69 — Multi-speaker
 
 *Yuki fait une démo devant 200 personnes / Jo de jour, il plisse les yeux au soleil*
 
@@ -787,7 +525,7 @@ Jo: C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.
 
 Répliques : E07-106, E07-107
 
-## Scène 24 — plans 70 — Single-speaker
+## Scène 17 — plans 70 — Single-speaker
 
 *Kevin embauché, lettre encadrée sur son bureau*
 
@@ -812,7 +550,7 @@ Kevin: CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.
 
 Répliques : E07-108
 
-## Scène 25 — plans 72 — Multi-speaker
+## Scène 18 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -842,7 +580,7 @@ Ren: Un Scrum Master réussit quand on n’a plus besoin de lui.
 
 Répliques : E07-109, E07-110
 
-## Scène 26 — plans 72 — Multi-speaker
+## Scène 19 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -872,7 +610,7 @@ Marco: Alors t’as raté. On a encore besoin de toi pour les cafés.
 
 Répliques : E07-110, E07-111
 
-## Scène 27 — plans 74 — Single-speaker
+## Scène 20 — plans 74 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -899,7 +637,7 @@ Narrateur: Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin.
 
 Répliques : E07-114, E07-115
 
-## Scène 28 — plans 77, 78 — Multi-speaker
+## Scène 21 — plans 77, 78 — Multi-speaker
 
 *Gérard ouvre un carnet neuf / Une main se pose sur son épaule : homme sans visage, lunettes brillantes*
 
