@@ -74,6 +74,8 @@ The red screen in the background: remove all text, letters and numbers; it only 
 
 Les 11 images sont validées, sauf pour le public : dans les plans 23, 24, 26, 27 et 28, des spectateurs assis n'ont **pas de visage** (faces vides). L'utilisateur préfère des visages : retouches ci-dessous, à faire dans Gemini.
 
+**Lot 2 terminé** : les 5 retouches sont faites et validées (23, 24, 26, 27, 28). Toutes les images de l'épisode sont prêtes.
+
 Phrase commune à ajouter à chaque prompt (déjà incluse) : les spectateurs ont des visages dessinés, simples, avec des expressions variées.
 
 ## 23 : Sofia se tourne vers Ren
