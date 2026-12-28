@@ -1,65 +1,13 @@
 [
  {
   "ids": [
-   "E07-073",
-   "E07-074"
-  ],
-  "texts": [
-   "Remis en ligne cette nuit. En sept heures.",
-   "J’ai… j’ai corrigé le bug de connexion. Avec Jo."
-  ]
- },
- {
-  "ids": [
-   "E07-076"
-  ],
-  "texts": [
-   "En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle."
-  ]
- },
- {
-  "ids": [
-   "E07-077",
-   "E07-078",
-   "E07-079",
-   "E07-080"
-  ],
-  "texts": [
-   "Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout.",
-   "Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là.",
-   "Le « incident majeur », il a un nom d’utilisateur.",
-   "C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…"
-  ]
- },
- {
-  "ids": [
-   "E07-080",
-   "E07-081",
    "E07-082",
-   "E07-083"
-  ],
-  "texts": [
-   "C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…",
-   "Mon badge de Release Train Engineer. Il me l’a offert trois semaines avant le craquage de Ren.",
-   "« Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. » Ce sont ses mots.",
-   "Je le lui rends."
-  ]
- },
- {
-  "ids": [
    "E07-083",
-   "E07-084"
-  ],
-  "texts": [
-   "Je le lui rends.",
-   "C’est la version complète. Celle d’avant le montage. C’est moi qui avais coupé le début."
-  ]
- },
- {
-  "ids": [
    "E07-085"
   ],
   "texts": [
+   "« Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. » Ce sont ses mots.",
+   "Je le lui rends.",
    "…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les."
   ]
  },

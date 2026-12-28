@@ -1,4 +1,4 @@
-# Épisode 7 : répliques restantes pour AI Studio (36 sur 94)
+# Épisode 7 : répliques restantes pour AI Studio (27 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,10 +12,7 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## HÉLÈNE — voix : Kore (6 répliques)
-
-**E07-076**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, pensée intérieure, voix intime, proche du micro: "En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle."`
+## HÉLÈNE — voix : Kore (5 répliques)
 
 **E07-095**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, froide, sans hausser le ton: "Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne."`
@@ -32,16 +29,10 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-101**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Alors c’est eux qui décideront de la suite. Pas un comité."`
 
-## MARCO — voix : Rasalgethi (5 répliques)
-
-**E07-081**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Mon badge de Release Train Engineer. Il me l’a offert trois semaines avant le craquage de Renne."`
+## MARCO — voix : Rasalgethi (3 répliques)
 
 **E07-082**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: " Ne t’inquiète pas pour Renne. Il ne sera bientôt plus un problème.  Ce sont ses mots."`
-
-**E07-083**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Je le lui rends."`
 
 **E07-103**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "C’est vous qui fixez vos objectifs. Moi, je tiens juste les post-its !"`
@@ -49,46 +40,13 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-111**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Alors t’as raté. On a encore besoin de toi pour les cafés."`
 
-## JO — voix : Umbriel (4 répliques)
-
-**E07-077**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, calme, voix basse et posée: "Je suis l’admin de nuit. Personne ne me voit jamais. Mais moi, je vois tout."`
-
-**E07-078**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là."`
-
-**E07-079**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Le  incident majeur , il a un nom d’utilisateur."`
-
-**E07-107**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
-
-## SOFIA — voix : Zephyr (3 répliques)
-
-**E07-073**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Remis en ligne cette nuit. En sept heures."`
+## SOFIA — voix : Zephyr (2 répliques)
 
 **E07-105**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Règle numéro un : un PO dit non. Souvent. Et poliment."`
 
 **E07-109**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Et maintenant, Renne ? Tu vas partir sauver une autre boîte ?"`
-
-## KEVIN — voix : Puck (2 répliques)
-
-**E07-084**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, les mains qui tremblent: "C’est la version complète. Celle d’avant le montage. C’est moi qui avais coupé le début."`
-
-**E07-108**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
-
-## NARRATEUR — voix : Charon (2 répliques)
-
-**E07-114**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "SCRUM FIGHTERS — FIN DE LA SAISON 1"`
-
-**E07-115**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin."`
 
 ## ??? — voix : Achird (2 répliques)
 
@@ -98,15 +56,30 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-119**  
 À coller : `Say in French from France, acting as: : "Ici, ce n’est pas vous qui tenez le Gantt."`
 
+## NARRATEUR — voix : Charon (2 répliques)
+
+**E07-114**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "SCRUM FIGHTERS — FIN DE LA SAISON 1"`
+
+**E07-115**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin."`
+
+## JO — voix : Umbriel (1 répliques)
+
+**E07-107**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
+
 ## YUKI — voix : Leda (1 répliques)
 
 **E07-106**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
 
-## GÉRARD — voix : Algenib (7 répliques)
+## KEVIN — voix : Puck (1 répliques)
 
-**E07-080**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, la voix serrée: "C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…"`
+**E07-108**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
+
+## GÉRARD — voix : Algenib (6 répliques)
 
 **E07-085**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, voix off, narrée, enregistrement, chuchoté: "…Personne ne vous croit, Renne. Même pas votre équipe. Regardez-les."`
