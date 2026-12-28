@@ -179,3 +179,5 @@ Au fond, au centre, l'homme aux bras croisés et la femme à côté de lui n'ont
 ```
 Keep this exact image (same office, same people, same poses, same clothes, same framing, same lighting). Only fix the background: the man with crossed arms and the woman standing next to him near the window, and every other small figure in the background, must have a real drawn face with eyes, nose and mouth, in the same 1990s shonen anime style. No blank faceless heads. Do not change Gérard, Sofia or Jo. No text, no watermark --ar 16:9
 ```
+
+**Lot 4 terminé** : 20b et 18b retouchés, tous les figurants ont un visage. Toutes les images de l'épisode (54 plans) sont définitives.
