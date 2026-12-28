@@ -17,6 +17,7 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 - **Le danger** : depuis l'affaire Hegemon, Ren est célèbre. Un éditeur publie « La Méthode Takeda », des certifications « Takeda Certified » se vendent et des équipes copient ses rituels sans les comprendre. Daichi, repenti, le met en garde : « C'est comme ça que j'ai commencé. »
 - **L'arc** : Ren découvre que l'agilité ne ressemble pas à la même chose partout. Chaque maître lui apprend une forme différente de confiance.
 - **Le final** : Ren refuse le titre de « maître » et transmet le rôle aux équipes elles-mêmes. Il disparaît de la scène, et sa jauge s'efface pour de bon. Dernier plan : le toit de la Tour, avec Kevin qui anime une rétro sans lui.
+- **Pratiques** : le lean à sa source. Okabe a appris « l'eau » dans une usine japonaise (épisode spécial S8) : le flux, le respect des personnes, le kaizen. Chaque maître montre une pratique dans son métier : le Kanban à l'hôpital (la file des patients), l'andon à l'atelier, le no estimate dans la start-up, la rétro à l'école.
 - **À semer en saison 2** :
   - la tasse d'eau d'Okabe au post-générique de l'épisode 7 ;
   - Daichi qui démissionne de Hegemon pour « aider les 400 entreprises » ;

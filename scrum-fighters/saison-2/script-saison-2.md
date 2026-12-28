@@ -41,6 +41,15 @@ Thème central : *quand une mesure devient un objectif, elle cesse d'être une b
 - **Le siège Hegemon** : une tour noire plus haute dans une autre ville, intérieurs blancs, minimalistes et vides.
 - **Le toit** : le refuge de l'équipe (saison 1).
 
+### Pratiques Kanban, lean et no estimate, épisode par épisode
+Au-delà de Scrum, chaque épisode met en scène une pratique concrète, toujours par une scène et jamais par un cours :
+- **Épisode 2** : le **no estimate** (l'équipe arrête les points et compte ce qu'elle termine), le **Kanban** avec limites de travail en cours (« arrêter de commencer, commencer à finir ») et le **délai client** du lean (le temps entre une demande et sa mise en ligne).
+- **Épisode 3** : le **gemba** du lean, « aller voir sur place ». Pendant que le Bootcamp fait passer des QCM, Ren emmène Kevin observer une équipe au travail au lieu de lire des rapports.
+- **Épisode 4** : la **carte de la chaîne de valeur** (value stream map). Jo et Lina montrent qu'une demande passe 2 jours en travail et 19 jours en attente de validations Hegemon. ARGUS mesure les gens, alors que le problème est le flux.
+- **Épisode 5** : le Gantt de Gérard face au **tableau visuel**. Sur le toit, Ren lui montre qu'un tableau Kanban dit la vérité en temps réel, là où son Gantt racontait un plan.
+- **Épisode 6** : la **corde d'andon** (« arrêter la chaîne ») : au forum ouvert, toutes les équipes « tirent la corde » en même temps en publiant leurs vrais chiffres. Avec aussi la **prévision par le débit** : Kevin projette une date de livraison sans une seule estimation, à partir du nombre de demandes terminées chaque semaine.
+- **Épisode 7** : le **kaizen**. La coopérative remplace l'indice par une amélioration continue décidée par les équipes, et Hegemon découvre que le respect des personnes est le second pilier du lean, celui qu'on oublie toujours.
+
 ### Les jauges
 Celle de Ren démarre à 100 % et ne descend plus par épuisement, mais par **doute**. Une nouvelle jauge apparaît : la **confiance de l'équipe**, collective. Celle de Gérard réapparaît à l'épisode 5.
 

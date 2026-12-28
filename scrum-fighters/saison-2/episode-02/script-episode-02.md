@@ -1,11 +1,12 @@
 # SCRUM FIGHTERS, saison 2, épisode 2 : « L'indice » (≈ 11 min)
 
-Suite directe de l'épisode 1 (« Le rachat »). 56 plans, 115 répliques : environ 11 minutes avec de vraies voix, comme l'épisode 1 (116 répliques).
+Suite directe de l'épisode 1 (« Le rachat »). 57 plans, 117 répliques : environ 11 minutes avec de vraies voix, comme l'épisode 1 (116 répliques).
 
 Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = dialogue, `think` = pensée, `off` = voix off, `whisper` = chuchotement). Pour la synthèse vocale, « Ren » s'écrira « Renne ».
 
 - **Personnages** : Ren, Sofia, Yuki, Marco, Jo, Kevin, Hélène, Gérard, Daichi, Monsieur H. (post-générique), Dév 1 et Dév 2 (les deux développeurs de l'épisode 1). Aucune nouvelle voix.
 - **Jauges** : celle de Ren reprend à 88 % (fin de l'épisode 1) et descend par **doute**. Première apparition de la jauge **confiance de l'équipe**, collective : elle chute quand Sofia découvre la triche, puis remonte quand l'équipe choisit la vérité.
+- **Pratiques mises en scène** : la loi de Goodhart, le no estimate (compter ce qui est terminé au lieu d'estimer en points), le Kanban (limites de travail en cours : « arrêter de commencer, commencer à finir »), le délai client du lean (le temps entre une demande et sa mise en ligne).
 - **Indices à semer** : la tasse d'Okabe (saison 3), un moment discret entre Ren et Sofia (héritage), « la dernière fois » de Daichi (le flashback de l'épisode 3), les sondes qui enregistrent tout (ARGUS, épisode 4).
 
 ---
@@ -200,7 +201,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 
 ### Plan 41 : l'équipe autour de la table, penchée vers le centre
 - **KEVIN** (dialogue) : Alors on fait quoi ? On remet les vraies estimations ?
-- **SOFIA** (dialogue) : On les remet. Toutes. Et on redescend.
+- **SOFIA** (dialogue) : Mieux : on arrête d'estimer en points. On compte ce qu'on termine, et combien de jours un client attend sa demande.
 
 ### Plan 42 : Yuki appuie sur « Entrée » ; le classement repasse à 23 (texte ajouté à l'animation)
 - *Libellés* : « 23. Équipe Pilote – 58 »
@@ -211,6 +212,12 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **REN** (dialogue) : Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.
 - **MARCO** (dialogue) : Tu veux qu'on avoue qu'on a triché ?
 - **REN** (dialogue) : Je veux qu'on explique pourquoi on a arrêté.
+
+### Plan 43b : Jo redessine le tableau en colonnes Kanban ; trois aimants rouges en haut de chaque colonne (texte ajouté à l'animation)
+- *Libellés* : « À FAIRE » ; « EN COURS (MAX 3) » ; « EN TEST (MAX 2) » ; « CHEZ LE CLIENT »
+- **JO** (dialogue) : Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.
+- **MARCO** (dialogue) : « Arrêter de commencer, commencer à finir. » Il m'a fallu trente ans pour comprendre cette phrase.
+- *Effets* : libellé « KANBAN », glint sur les aimants.
 
 ### Plan 44 : la nuit, sur le toit, Sofia et Ren seuls, accoudés au muret
 - **SOFIA** (dialogue) : J'ai été dure avec elle.
@@ -224,11 +231,11 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **NARRATEUR** : Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.
 
 ### Plan 46 : Sofia présente, le produit à l'écran
-- **SOFIA** (dialogue) : Ce sprint, nous avons livré trois fonctionnalités. Les clients les utilisent déjà. Voici leurs retours.
+- **SOFIA** (dialogue) : Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Voici ses retours.
 
 ### Plan 47 : Yuki s'avance, les mains qui tremblent ; Sofia juste à côté d'elle
 - **YUKI** (dialogue) : Et je dois vous dire autre chose. La semaine dernière, j'ai doublé nos estimations. Pour monter au classement.
-- **YUKI** (dialogue) : On les a remises. Nous sommes derniers. Et ce sont nos vrais chiffres.
+- **YUKI** (dialogue) : On a tout remis. Et on n'estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres.
 
 ### Plan 48 : murmures dans la salle ; les deux développeurs de l'acte 1 transpirent
 - **DÉV 1** (chuchotement) : Elle est folle. Ils vont contrôler tout le monde.
@@ -236,7 +243,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - *Effets* : murmure de foule.
 
 ### Plan 49 : Ren se lève au dernier rang
-- **REN** (dialogue) : Votre indice mesure des points. Les points ne se comparent pas d'une équipe à l'autre. Toute la Tour le sait.
+- **REN** (dialogue) : Votre indice mesure des points. Les points ne se comparent pas d'une équipe à l'autre. Le temps qu'un client attend, si.
 - **REN** (dialogue) : Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.
 
 ### Plan 50 : Gérard se penche vers Daichi, nerveux
@@ -248,7 +255,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - *Effets* : applaudissements lents (un seul homme), aura rouge en grille.
 
 ### Plan 52 : gros plan Daichi, regard froid
-- **DAICHI** (dialogue) : L'honnêteté ne figure pas dans l'indice, Ren. Vous êtes toujours derniers.
+- **DAICHI** (dialogue) : L'honnêteté ne figure pas dans l'indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.
 - **DAICHI** (dialogue) : Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.
 
 ### Plan 53 : l'équipe figée ; la jauge de Ren descend (84 → 78 %)
@@ -274,7 +281,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 
 ## Récapitulatif
 
-- **56 plans**, dont 4 sans nouvelle image : carton titre (8), écran VS (17), fond noir (55), post-générique (56, image 33 de l'épisode 1).
-- **115 répliques** : Ren 25, Yuki 18, Sofia 14, Daichi 14, Marco 9, narrateur 9, Gérard 7, Jo 6, Kevin 5, Dév 1 et Dév 2 4, Hélène 2, Monsieur H. 2. Même longueur de texte que l'épisode 1 (environ 6 000 caractères), donc environ 11 minutes avec de vraies voix.
-- **Images à générer** : environ 50. Plusieurs décors de l'épisode 1 servent de référence : open space avec l'écran de classement, toit, bureau d'Hélène, salle de rétro, salle serveurs, bureau vitré de Gérard.
-- **Moments pour les Shorts** : le thermomètre (plans 32 à 36), « On aurait eu peur ensemble » (plans 27 à 31 et 39), l'aveu de Yuki en revue (plans 47 à 49), « Magnifique. Et totalement inutile. » (plans 51 et 52).
+- **57 plans**, dont 4 sans nouvelle image : carton titre (8), écran VS (17), fond noir (55), post-générique (56, image 33 de l'épisode 1).
+- **117 répliques** : Ren 25, Yuki 18, Sofia 14, Daichi 14, Marco 10, narrateur 9, Gérard 7, Jo 7, Kevin 5, Dév 1 et Dév 2 4, Hélène 2, Monsieur H. 2. Même longueur de texte que l'épisode 1 (environ 6 000 caractères), donc environ 11 minutes avec de vraies voix.
+- **Images à générer** : 49 (voir `prompts-images.md`). Plusieurs décors de l'épisode 1 servent de référence : open space avec l'écran de classement, toit, bureau d'Hélène, salle de rétro, salle serveurs, bureau vitré de Gérard.
+- **Moments pour les Shorts** : le thermomètre (plans 32 à 36), le tableau Kanban et le no estimate (plans 41 à 43b), « On aurait eu peur ensemble » (plans 27 à 31 et 39), l'aveu de Yuki en revue (plans 47 à 49), « Magnifique. Et totalement inutile. » (plans 51 et 52).
