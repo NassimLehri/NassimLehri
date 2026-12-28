@@ -1,4 +1,4 @@
-# Épisode 7 : scènes à deux voix pour AI Studio (15 scènes, 31 répliques à faire)
+# Épisode 7 : scènes à deux voix pour AI Studio (10 scènes, 22 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,158 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 36 — Single-speaker
-
-*Kevin sur le seuil, 7h50, il découvre l’équipe*
-
-| Nom | Voix |
-|---|---|
-| Kevin | Puck |
-
-**Bloc 1 — Kevin** (Puck) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.`
-
-**Bloc 2 — Kevin** (Puck) ✓ — Style : *pensée intérieure, voix intime, proche du micro*  
-`Et moi, j’ai effacé le début de la vidéo.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin sur le seuil, 7h50, il découvre l’équipe. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Kevin) pensée intérieure, voix intime, proche du micro ; réplique 2 (Kevin) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Kevin: Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.
-Kevin: Et moi, j’ai effacé le début de la vidéo.
-```
-</details>
-
-Répliques : E07-056, E07-057 ✓
-
-## Scène 2 — plans 50, 51 — Multi-speaker
-
-*Marco pose son badge sur la table du Codir / Kevin projette la vidéo complète*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Gerard | Algenib |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *naturel*  
-`Ne t’inquiète pas pour Renne. Il ne sera bientôt plus un problème.  Ce sont ses mots.`
-
-**Bloc 2 — Marco** (Rasalgethi) ✓ — Style : *naturel*  
-`Je le lui rends.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *voix off, narrée, posée, enregistrement, chuchoté*  
-`…Personne ne vous croit, Renne. Même pas votre équipe. Regardez-les.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco pose son badge sur la table du Codir / Kevin projette la vidéo complète. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 3 (Gerard) voix off, narrée, posée, enregistrement, chuchoté. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Ne t’inquiète pas pour Renne. Il ne sera bientôt plus un problème.  Ce sont ses mots.
-Marco: Je le lui rends.
-Gerard: …Personne ne vous croit, Renne. Même pas votre équipe. Regardez-les.
-```
-</details>
-
-Répliques : E07-082, E07-083 ✓, E07-085
-
-## Scène 3 — plans 53 — Single-speaker
-
-*Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Non. Non, non, non. Pas comme ça. Pas devant eux.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4). Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: Non. Non, non, non. Pas comme ça. Pas devant eux.
-```
-</details>
-
-Répliques : E07-087
-
-## Scène 4 — plans 55 — Single-speaker
-
-*BAM : Gérard frappe le pupitre et hurle*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *hurlant*  
-`ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *hurlant*  
-`Ces gens-là ne sont RIEN sans un chef !`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : BAM : Gérard frappe le pupitre et hurle. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) hurlant ; réplique 2 (Gerard) hurlant. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !
-Gerard: Ces gens-là ne sont RIEN sans un chef !
-```
-</details>
-
-Répliques : E07-088, E07-089
-
-## Scène 5 — plans 58, 59 — Multi-speaker
-
-*Gérard comprend, goutte de sueur / Ren pose un verre d’eau devant lui*
-
-| Nom | Voix |
-|---|---|
-| Gerard | Algenib |
-| Ren | Orus |
-
-**Bloc 1 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
-`C’est ce que je lui ai fait. Exactement ça.`
-
-**Bloc 2 — Ren** (Orus) — Style : *doucement, sans triomphe*  
-`Buvez un peu d’eau, Gérard.`
-
-**Bloc 3 — Ren** (Orus) — Style : *naturel*  
-`Ça m’a aidé, la dernière fois.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard comprend, goutte de sueur / Ren pose un verre d’eau devant lui. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Gerard) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) doucement, sans triomphe. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Gerard: C’est ce que je lui ai fait. Exactement ça.
-Ren: Buvez un peu d’eau, Gérard.
-Ren: Ça m’a aidé, la dernière fois.
-```
-</details>
-
-Répliques : E07-091, E07-092, E07-093
-
-## Scène 6 — plans 62 — Single-speaker
+## Scène 1 — plans 62 — Single-speaker
 
 *Hélène debout, froide, prononce la suspension*
 
@@ -202,7 +51,7 @@ Helene: La sécurité vous raccompagnera.
 
 Répliques : E07-095, E07-096, E07-097
 
-## Scène 7 — plans 64 — Multi-speaker
+## Scène 2 — plans 64 — Multi-speaker
 
 *Hélène se tourne vers Ren et l’équipe*
 
@@ -236,7 +85,7 @@ Helene: Alors c’est eux qui décideront de la suite. Pas un comité.
 
 Répliques : E07-099, E07-100, E07-101
 
-## Scène 8 — plans 66, 67 — Multi-speaker
+## Scène 3 — plans 66, 67 — Multi-speaker
 
 *Marco anime un PI Planning, les équipes collent leurs objectifs / Sofia forme trois nouveaux PO*
 
@@ -266,7 +115,7 @@ Sofia: Règle numéro un : un PO dit non. Souvent. Et poliment.
 
 Répliques : E07-103, E07-105
 
-## Scène 9 — plans 67, 68 — Multi-speaker
+## Scène 4 — plans 67, 68 — Multi-speaker
 
 *Sofia forme trois nouveaux PO / Yuki fait une démo devant 200 personnes*
 
@@ -296,7 +145,7 @@ Yuki: Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre tou
 
 Répliques : E07-105, E07-106
 
-## Scène 10 — plans 68, 69 — Multi-speaker
+## Scène 5 — plans 68, 69 — Multi-speaker
 
 *Yuki fait une démo devant 200 personnes / Jo de jour, il plisse les yeux au soleil*
 
@@ -326,7 +175,7 @@ Jo: C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.
 
 Répliques : E07-106, E07-107
 
-## Scène 11 — plans 70 — Single-speaker
+## Scène 6 — plans 70 — Single-speaker
 
 *Kevin embauché, lettre encadrée sur son bureau*
 
@@ -351,7 +200,7 @@ Kevin: CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.
 
 Répliques : E07-108
 
-## Scène 12 — plans 72 — Multi-speaker
+## Scène 7 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -381,7 +230,7 @@ Ren: Un Scrum Master réussit quand on n’a plus besoin de lui.
 
 Répliques : E07-109, E07-110
 
-## Scène 13 — plans 72 — Multi-speaker
+## Scène 8 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -411,7 +260,7 @@ Marco: Alors t’as raté. On a encore besoin de toi pour les cafés.
 
 Répliques : E07-110, E07-111
 
-## Scène 14 — plans 74 — Single-speaker
+## Scène 9 — plans 74 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -438,7 +287,7 @@ Narrateur: Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin.
 
 Répliques : E07-114, E07-115
 
-## Scène 15 — plans 77, 78 — Multi-speaker
+## Scène 10 — plans 77, 78 — Multi-speaker
 
 *Gérard ouvre un carnet neuf / Une main se pose sur son épaule : homme sans visage, lunettes brillantes*
 

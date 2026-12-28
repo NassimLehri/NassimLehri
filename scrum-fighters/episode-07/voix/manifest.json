@@ -546,6 +546,19 @@
     "sizeBytes": 97038
   },
   {
+    "id": "E07-056",
+    "order": 56,
+    "character": "KEVIN",
+    "voice": "Puck",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.",
+    "filename": "E07-056.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 5.0,
+    "durationMs": 5000,
+    "sizeBytes": 240078
+  },
+  {
     "id": "E07-057",
     "order": 57,
     "character": "KEVIN",
@@ -832,6 +845,19 @@
     "sizeBytes": 280398
   },
   {
+    "id": "E07-082",
+    "order": 82,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "",
+    "text": "« Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. » Ce sont ses mots.",
+    "filename": "E07-082.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.72,
+    "durationMs": 4720,
+    "sizeBytes": 226638
+  },
+  {
     "id": "E07-083",
     "order": 83,
     "character": "MARCO",
@@ -856,5 +882,96 @@
     "durationSeconds": 3.911,
     "durationMs": 3910,
     "sizeBytes": 187804
+  },
+  {
+    "id": "E07-085",
+    "order": 85,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "voix off, narrée, enregistrement, chuchoté",
+    "text": "…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.",
+    "filename": "E07-085.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.1,
+    "durationMs": 4100,
+    "sizeBytes": 196878
+  },
+  {
+    "id": "E07-087",
+    "order": 87,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "Non. Non, non, non. Pas comme ça. Pas devant eux.",
+    "filename": "E07-087.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 6.52,
+    "durationMs": 6520,
+    "sizeBytes": 313038
+  },
+  {
+    "id": "E07-088",
+    "order": 88,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "hurlant",
+    "text": "ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !",
+    "filename": "E07-088.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 8.22,
+    "durationMs": 8220,
+    "sizeBytes": 394638
+  },
+  {
+    "id": "E07-089",
+    "order": 89,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "hurlant",
+    "text": "Ces gens-là ne sont RIEN sans un chef !",
+    "filename": "E07-089.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.651,
+    "durationMs": 3650,
+    "sizeBytes": 175324
+  },
+  {
+    "id": "E07-091",
+    "order": 91,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "pensée intérieure, voix intime, proche du micro",
+    "text": "C’est ce que je lui ai fait. Exactement ça.",
+    "filename": "E07-091.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.22,
+    "durationMs": 4220,
+    "sizeBytes": 202638
+  },
+  {
+    "id": "E07-092",
+    "order": 92,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "doucement, sans triomphe",
+    "text": "Buvez un peu d’eau, Gérard.",
+    "filename": "E07-092.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.7,
+    "durationMs": 1700,
+    "sizeBytes": 81678
+  },
+  {
+    "id": "E07-093",
+    "order": 93,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "",
+    "text": "Ça m’a aidé, la dernière fois.",
+    "filename": "E07-093.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.96,
+    "durationMs": 1960,
+    "sizeBytes": 94158
   }
 ]
