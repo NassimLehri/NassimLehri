@@ -1,0 +1,118 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E02-001;;1;NARRATEUR;voix off;Deux semaines après l’arrivée de Daichi Mori.;
+S2E02-002;;1;NARRATEUR;voix off;Le classement se met à jour toutes les heures. Plus personne ne lève les yeux de l’écran.;
+S2E02-003;;2;YUKI;dialogue;Cinquante-huit. On a encore perdu trois points.;abattue
+S2E02-004;;2;KEVIN;dialogue;Phénix a gagné vingt-six points en une semaine. Ils ont livré quoi ?;incrédule
+S2E02-005;;2;JO;dialogue;Rien. J’ai regardé les mises en production. Zéro.;pince-sans-rire
+S2E02-006;;3;SOFIA;dialogue;Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.;fière
+S2E02-007;;3;MARCO;dialogue;Et zéro bug en recette. Je l’ai cassé dans tous les sens.;satisfait
+S2E02-008;;3;YUKI;dialogue;Et ça ne compte pour rien.;les yeux sur l’écran, amère
+S2E02-009;;4;REN;dialogue;Ça compte pour les clients, Yuki. C’est eux qu’on sert.;doux
+S2E02-010;;4;YUKI;dialogue;Les clients ne décident pas qui reste dans la Tour.;tendue, elle détourne la tête
+S2E02-011;;5;DÉV 1;dialogue;Huitièmes ! Pour une histoire de connexion à treize points !;surexcité
+S2E02-012;;5;DÉV 2;dialogue;Personne ne vérifie. Phénix fait pareil.;rigolard
+S2E02-013;;6;GÉRARD;dialogue;Équipe pilote. Vingt-troisième. Encore.;sec, faussement triomphant
+S2E02-014;;6;GÉRARD;dialogue;Vous qui aimez tant la transparence, Takeda… La voilà, votre transparence.;grinçant
+S2E02-015;;6;REN;dialogue;Ce chiffre ne dit pas ce que vous croyez, Gérard.;calme
+S2E02-016;;6;GÉRARD;dialogue;Ce que je crois n’a plus aucune importance.;à voix basse, un œil vers le plafond
+S2E02-017;;7;NARRATEUR;voix off;Au plafond, une petite lumière verte clignote. Elle ne s’éteint jamais.;inquiétant
+S2E02-018;;9;DAICHI;dialogue;Bonjour à tous. Hegemon croit en vous. Et pour que chacun puisse grandir…;voix chaleureuse, en vidéo
+S2E02-019;;9;DAICHI;dialogue;…les trois dernières équipes du trimestre seront réorganisées.;toujours souriant, glaçant
+S2E02-020;;10;NARRATEUR;voix off;Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.;
+S2E02-021;;10;MARCO;chuchotement;En trente ans, « réorganisé », ça a toujours voulu dire la même chose. Des cartons.;amer
+S2E02-022;;11;HÉLÈNE;dialogue;J’ai demandé les critères de réorganisation. On m’a répondu : « confidentiel ».;lasse
+S2E02-023;;11;REN;dialogue;Même pour la CEO ?;surpris
+S2E02-024;;11;HÉLÈNE;dialogue;Surtout pour la CEO.;amère
+S2E02-025;;12;JO;dialogue;Il reste six semaines dans le trimestre. Trois sprints.;il compte sur ses doigts
+S2E02-026;;12;KEVIN;dialogue;Si on reste derniers, ils séparent l’équipe ?;inquiet
+S2E02-027;;12;SOFIA;dialogue;Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré.;indignée
+S2E02-028;;12;MARCO;dialogue;Ils peuvent tout faire, Sofia. Ils ont acheté la Tour.;sombre
+S2E02-029;;13;REN;dialogue;On ne jouera pas à leur jeu. Si on gonfle nos chiffres, on perd la seule chose qu’ils ne peuvent pas acheter.;déterminé, calme
+S2E02-030;;13;YUKI;dialogue;Et c’est quoi ?;à voix basse
+S2E02-031;;13;REN;dialogue;La vérité sur ce qu’on livre.;simple, sûr de lui
+S2E02-032;;14;YUKI;pensée;La vérité ne paiera le loyer de personne.;amère
+S2E02-033;;14;YUKI;pensée;Si l’équipe explose, ce sera parce qu’on a été trop fiers.;une décision qui se forme
+S2E02-034;;15;DAICHI;dialogue;Café noir, sans sucre. Certaines choses ne changent pas.;chaleureux, complice
+S2E02-035;;15;REN;dialogue;Qu’est-ce que tu fais ici, Daichi ?;sur ses gardes
+S2E02-036;;16;DAICHI;dialogue;Tu as gardé la tasse d’Okabe.;nostalgique
+S2E02-037;;16;REN;dialogue;Elle me rappelle d’où je viens.;posé
+S2E02-038;;16;DAICHI;dialogue;Moi aussi, je me souviens d’où on vient. C’est pour ça que je fais ce que je fais.;doucement, une ombre dans la voix
+S2E02-039;;17;REN;voix off;Ton indice pousse les équipes à mentir.;ferme
+S2E02-040;;17;DAICHI;voix off;Mon indice montre qui joue le jeu. Les équipes mentent toutes seules, Ren.;calme, souriant
+S2E02-041;;17;DAICHI;voix off;Je ne fais que leur tendre un miroir.;doux, implacable
+S2E02-042;;18;DAICHI;dialogue;Tu es dernier. Je ne peux pas te protéger si tu restes dernier.;faussement bienveillant
+S2E02-043;;18;REN;dialogue;Je ne t’ai jamais demandé de me protéger.;sec
+S2E02-044;;18;DAICHI;dialogue;Non. La dernière fois non plus.;très doucement, ça frappe juste
+S2E02-045;;19;REN;pensée;Il sait exactement où appuyer. Il l’a toujours su.;troublé
+S2E02-046;;20;GÉRARD;dialogue;Oui, monsieur Mori. L’équipe pilote est toujours dernière.;obéissant, tendu
+S2E02-047;;20;GÉRARD;dialogue;Takeda ? Non. Il ne se doute de rien.;empressé
+S2E02-048;;20;GÉRARD;pensée;Il y a un an, c’est moi qui donnais les ordres au téléphone.;il raccroche, le regard vide
+S2E02-049;;21;NARRATEUR;voix off;Ce soir-là, Yuki reste tard. Encore.;
+S2E02-050;;21;YUKI;pensée;Trois points… cinq. Cinq… huit.;hésitante, puis décidée
+S2E02-051;;22;YUKI;chuchotement;Ce n’est pas mentir. C’est… de la marge.;elle se convainc
+S2E02-052;;23;JO;pensée;Les sondes enregistrent chaque clic. Même à vingt-deux heures.;méfiant
+S2E02-053;;24;KEVIN;dialogue;On remonte ! Dix-neuvièmes ! Comment c’est possible ?;ravi
+S2E02-054;;24;MARCO;dialogue;On a livré la même chose que la semaine dernière. Exactement la même.;sourcils froncés
+S2E02-055;;25;YUKI;dialogue;On a peut-être… mieux estimé, cette fois.;sourire forcé, gênée
+S2E02-056;;25;SOFIA;pensée;Mieux estimé ? On n’a fait aucune séance d’estimation.;soupçonneuse
+S2E02-057;;26;SOFIA;pensée;Quatorze histoires. Toutes modifiées. Hier soir.;choquée
+S2E02-058;;26;SOFIA;chuchotement;Yuki… Non.;blessée
+S2E02-059;;27;SOFIA;dialogue;Tu as doublé toutes les estimations. Sans rien dire à personne.;en colère, la voix qui tremble
+S2E02-060;;27;YUKI;dialogue;Pour nous sauver ! Tu préfères qu’on soit séparés ?;sur la défensive
+S2E02-061;;28;SOFIA;dialogue;Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.;blessée, ferme
+S2E02-062;;28;SOFIA;dialogue;J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.;les larmes aux yeux
+S2E02-063;;29;YUKI;dialogue;Facile, pour toi ! Tu es PO, on aura toujours besoin de toi !;elle crie, en larmes
+S2E02-064;;29;YUKI;dialogue;Moi, je suis la dernière arrivée. Si on coupe, c’est moi qu’on coupe.;désespérée, la voix brisée
+S2E02-065;;30;REN;dialogue;Arrêtez. Toutes les deux.;ferme, sans crier
+S2E02-066;;31;SOFIA;dialogue;Tu savais ?;froide
+S2E02-067;;31;REN;dialogue;Non. Mais j’aurais dû le voir venir.;touché, honnête
+S2E02-068;;32;NARRATEUR;voix off;Le lendemain, Ren réunit l’équipe. Sans tableau. Sans post-its.;
+S2E02-069;;32;REN;dialogue;J’ai apporté quelque chose.;calme, un sourire
+S2E02-070;;33;REN;dialogue;Si je frotte ce thermomètre entre mes mains… il monte.;joueur, pédagogue
+S2E02-071;;33;REN;dialogue;Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?;faussement inquiet
+S2E02-072;;34;KEVIN;dialogue;Non… Vous avez juste chauffé le thermomètre.;hésitant, il comprend
+S2E02-073;;35;REN;dialogue;Si tu veux que le thermomètre monte, tu n’as pas besoin de soigner la fièvre.;serein
+S2E02-074;;35;REN;dialogue;Il suffit de le chauffer.;un temps, puis simple
+S2E02-075;;36;REN;dialogue;Ça a un nom : la loi de Goodhart. Quand une mesure devient un objectif, elle cesse d’être une bonne mesure.;posé, clair
+S2E02-076;;36;REN;dialogue;Hegemon ne regarde plus les clients. Il regarde le thermomètre. Et toute la Tour le frotte.;grave
+S2E02-077;;37;YUKI;dialogue;Et moi, je l’ai frotté aussi.;tout bas, honteuse
+S2E02-078;;37;YUKI;dialogue;Je voulais juste qu’on reste ensemble.;la voix qui tremble
+S2E02-079;;38;MARCO;dialogue;Tu sais combien de rapports verts j’ai signés sur des projets rouges, petite ? Pendant vingt ans.;doux, un sourire amer
+S2E02-080;;38;MARCO;dialogue;Ça n’a jamais sauvé personne. Ça a juste repoussé le jour où tout explose.;sage
+S2E02-081;;39;SOFIA;dialogue;Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble.;adoucie, émue
+S2E02-082;;39;YUKI;dialogue;…Pardon.;tout bas
+S2E02-083;;40;JO;dialogue;Et pour info : les sondes enregistrent tout. Chaque modification, avec l’heure et le nom.;pince-sans-rire, sérieux
+S2E02-084;;40;JO;dialogue;Si quelqu’un regarde un jour, ce n’est pas Phénix qu’ils choisiront de regarder. C’est nous.;grave
+S2E02-085;;41;KEVIN;dialogue;Alors on fait quoi ? On remet les vraies estimations ?;hésitant
+S2E02-086;;41;SOFIA;dialogue;Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.;décidée
+S2E02-087;;42;YUKI;dialogue;C’est fait. Vingt-troisièmes.;soulagée, presque fière
+S2E02-088;;42;JO;dialogue;Bienvenue à la maison.;un demi-sourire
+S2E02-089;;43;REN;dialogue;Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.;calme, déterminé
+S2E02-090;;43;MARCO;dialogue;Tu veux qu’on avoue qu’on a triché ?;sceptique
+S2E02-091;;43;REN;dialogue;Je veux qu’on explique pourquoi on a arrêté.;un sourire
+S2E02-092;;44;JO;dialogue;Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.;méthodique
+S2E02-093;;44;MARCO;dialogue;« Arrêter de commencer, commencer à finir. » Il m’a fallu trente ans pour comprendre cette phrase.;nostalgique, amusé
+S2E02-094;;45;SOFIA;dialogue;J’ai été dure avec elle.;fatiguée
+S2E02-095;;45;REN;dialogue;Tu as été honnête. Demain, elle aura besoin que tu sois à côté d’elle.;doux
+S2E02-096;;45;SOFIA;dialogue;Je serai à côté d’elle.;un petit sourire
+S2E02-097;;46;NARRATEUR;voix off;Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.;
+S2E02-098;;47;SOFIA;dialogue;Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots.;assurée, fière
+S2E02-099;;48;YUKI;dialogue;Et je dois vous dire autre chose. La semaine dernière, j’ai doublé nos estimations. Pour monter au classement.;la voix tremblante, courageuse
+S2E02-100;;48;YUKI;dialogue;On a tout remis. Et on n’estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres.;plus ferme
+S2E02-101;;49;DÉV 1;chuchotement;Elle est folle. Ils vont contrôler tout le monde.;paniqué
+S2E02-102;;49;DÉV 2;chuchotement;Treize points pour une connexion… Ils vont voir.;livide
+S2E02-103;;50;REN;dialogue;Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.;calme, clair
+S2E02-104;;50;REN;dialogue;Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.;ferme, un demi-sourire
+S2E02-105;;51;GÉRARD;chuchotement;Monsieur Mori… Voulez-vous que j’interrompe ?;nerveux, servile
+S2E02-106;;52;DAICHI;dialogue;Magnifique.;lentement, il applaudit
+S2E02-107;;52;DAICHI;dialogue;Et totalement inutile.;sourire glacé
+S2E02-108;;53;DAICHI;dialogue;L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.;poli, glacial
+S2E02-109;;53;DAICHI;dialogue;Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.;calme, définitif
+S2E02-110;;54;REN;pensée;Il ne s’est même pas fâché. Il savait déjà comment ça finirait.;ébranlé
+S2E02-111;;55;NARRATEUR;voix off;Le soir même.;
+S2E02-112;;55;MARCO;pensée;RTE Global… Le poste que j’attends depuis vingt ans.;troublé, ému
+S2E02-113;;55;MARCO;pensée;Pourquoi maintenant ?;méfiant
+S2E02-114;;56;NARRATEUR;voix off;Prochain épisode : « Le coach ».;
+S2E02-115;;57;MONSIEUR H.;dialogue;Une équipe honnête… et dernière. Intéressant.;voix grave, très calme
+S2E02-116;;57;DAICHI;voix off;Ils se croient libres parce qu’ils disent la vérité.;au téléphone, posé
+S2E02-117;;57;MONSIEUR H.;dialogue;Retirez-leur leur testeur. Nous verrons combien de temps dure leur vérité.;très calme, implacable

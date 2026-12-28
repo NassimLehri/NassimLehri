@@ -1,0 +1,263 @@
+// SCRUM FIGHTERS — Saison 2, épisode 2 « L’indice » — découpage plan par plan (script : script-episode-02.md)
+// img : numéro de l'illustration (images/NN_xxx.png). Réutilisées de l'épisode 1 : 02 (écran de classement vierge, aussi aux plans 24 et 42),
+// 08 (la Tour, carton titre), 11 (bureau d'Hélène), 17a / 17b (écran VS Ren / Daichi, fonds verts), 56 (Monsieur H.).
+// Répliques S2E02-001 à 117, dans l'ordre de voix-episode-02.csv. Le narrateur est doublé (voix Charon).
+// Jauge de Ren (mode sérénité) : 88 % (fin de l'épisode 1) → 84 % (plan 19) → 78 % (plan 53).
+// Jauge « confiance de l'équipe » (première apparition) : 100 → 70 (plan 26) → 55 (31) → 80 (39) → 95 (43).
+// Pratiques mises en scène : loi de Goodhart, no estimate, Kanban (limites de travail en cours), délai client (lean),
+// recherche utilisateurs et voix du client (discovery produit).
+window.EP_TITLE = 'L’indice';
+window.SEASON_TITLE = 'L’EMPIRE HEGEMON';
+window.HOLD = { calme: 2.0, dialogue: .8 };  // respiration en fin de plan, comme à l'épisode 1 (cible : environ 11 min)
+const G = { x: 380, y: 640 };
+const REN = { col: '#4ab0ff', label: 'MODE SÉRÉNITÉ' };
+const TEAM = { col: '#ffc83a', label: 'CONFIANCE DE L’ÉQUIPE' };
+const RANK = (n, s) => [['INDICE DE VÉLOCITÉ HEGEMON', .64, .15], ['1. ÉQUIPE PHÉNIX — 168', .36, .31], [`${n}. ÉQUIPE PILOTE — ${s}`, .36, .78]];
+
+window.SHOTS = [
+  // ---------------- ACTE 1 : LE CLASSEMENT ----------------
+  { img: '01', desc: 'L’open space le matin, l’écran de classement géant domine la salle', cam: 'up', mood: 'tension', min: 10, fx: {
+    glow: { u: .5, v: .22, r: .3, col: '200,225,255', flick: .15, a: .3 }, scan: { a: .15 },
+    labels: [{ t: .5, x: .06, y: .08, text: 'DEUX SEMAINES PLUS TARD' }], sfx: [{ t: .3, type: 'murmur', amp: .35 }, { t: 5.0, type: 'beep', amp: .5 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Deux semaines après l’arrivée de Daichi Mori.', at: 1.4 },
+    { k: 'narr', who: 'NARRATEUR', text: 'Le classement se met à jour toutes les heures. Plus personne ne lève les yeux de l’écran.' }] },
+  { img: '02', desc: 'Gros plan sur l’écran de classement', cam: 'push', mood: 'drama', min: 9, fx: {
+    glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .25 }, sfx: [{ t: .3, type: 'beep' }, { t: 1.4, type: 'alarm', amp: .3 }],
+    posterLabels: RANK(23, 58) }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Cinquante-huit. On a encore perdu trois points.', at: 2.0, em: 'abattue' },
+    { k: 'say', who: 'KEVIN', side: 'l', text: 'Phénix a gagné vingt-six points en une semaine. Ils ont livré quoi ?', em: 'incrédule' },
+    { k: 'say', who: 'JO', side: 'r', text: 'Rien. J’ai regardé les mises en production. Zéro.', em: 'pince-sans-rire' }] },
+  { img: '03', desc: 'Le daily de l’équipe pilote, Kevin chronomètre', cam: 'panR', mood: 'calm', min: 9, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'DAILY — 9H30' }], sfx: [{ t: .6, type: 'beep', amp: .5 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'r', text: 'Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.', at: .8, em: 'fière' },
+    { k: 'say', who: 'MARCO', side: 'r', text: 'Et zéro bug en recette. Je l’ai cassé dans tous les sens.', em: 'satisfait' },
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Et ça ne compte pour rien.', em: 'les yeux sur l’écran, amère' }] },
+  { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, lines: [
+    { k: 'say', who: 'REN', side: 'l', text: 'Ça compte pour les clients, Yuki. C’est eux qu’on sert.', at: .8, em: 'doux' },
+    { k: 'say', who: 'YUKI', side: 'r', text: 'Les clients ne décident pas qui reste dans la Tour.', em: 'tendue, elle détourne la tête' }] },
+  { img: '05', desc: 'Deux développeurs se tapent dans la main devant l’écran', cam: 'panL', mood: 'comedy', min: 7, fx: {
+    impact: [{ t: .6, text: 'CLAP !', x: .5, y: .22, size: 90, rot: -.08, sfx: 'bam', shake: 6 }] }, lines: [
+    { k: 'say', who: 'DÉV 1', side: 'l', text: 'Huitièmes ! Pour une histoire de connexion à treize points !', at: 1.0, em: 'surexcité' },
+    { k: 'say', who: 'DÉV 2', side: 'r', text: 'Personne ne vérifie. Phénix fait pareil.', em: 'rigolard' }] },
+  { img: '06', desc: 'Gérard s’arrête devant l’équipe, tablette à la main', cam: 'push', mood: 'villain', min: 11, fx: {
+    heartbeat: [7.5, 11], glint: [{ t: .6, x: .4, y: .3 }] }, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Équipe pilote. Vingt-troisième. Encore.', at: .8, em: 'sec, faussement triomphant' },
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Vous qui aimez tant la transparence, Takeda… La voilà, votre transparence.', em: 'grinçant' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Ce chiffre ne dit pas ce que vous croyez, Gérard.', em: 'calme' },
+    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Ce que je crois n’a plus aucune importance.', em: 'à voix basse, un œil vers le plafond' }] },
+  { img: '07', desc: 'Gros plan au plafond : un petit capteur noir à lumière verte', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .5 }, mood: 'villain', min: 6, fx: {
+    glow: { u: .52, v: .55, r: .06, col: '90,255,140', pulse: 1.5, a: .6 }, sfx: [{ t: .5, type: 'beep', amp: .5 }, { t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .3 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Au plafond, une petite lumière verte clignote. Elle ne s’éteint jamais.', at: 1.2, em: 'inquiétant' }] },
+  { img: '08', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'SAISON 2 — ÉPISODE 2 — L’INDICE' } } },
+
+  // ---------------- ACTE 2 : LA MENACE ----------------
+  { img: '09', desc: 'Les écrans de l’open space affichent Daichi en vidéo', cam: 'pull', mood: 'villain', min: 10, fx: {
+    scan: { a: .3 }, glow: { u: .5, v: .35, r: .5, col: '170,210,255', flick: .4, a: .25 }, sfx: [{ t: .3, type: 'beep', amp: .6 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', text: 'Bonjour à tous. Hegemon croit en vous. Et pour que chacun puisse grandir…', at: 1.0, em: 'voix chaleureuse, en vidéo' },
+    { k: 'say', who: 'DAICHI', side: 'r', text: '…les trois dernières équipes du trimestre seront réorganisées.', em: 'toujours souriant, glaçant' }] },
+  { img: '10', desc: 'L’open space figé, les têtes se tournent vers l’équipe pilote', cam: 'push', mood: 'drama', min: 9, fx: {
+    speed: .2, heartbeat: [.3, 5], sfx: [{ t: .2, type: 'sting', amp: .6 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.', at: 1.0 },
+    { k: 'whisper', who: 'MARCO', pos: [.06, .1], text: 'En trente ans, « réorganisé », ça a toujours voulu dire la même chose. Des cartons.', em: 'amer' }] },
+  { img: '11', desc: 'Le bureau d’Hélène, Ren debout devant elle', cam: { z0: 1.2, x0: .45, y0: .45, z1: 1.1, x1: .5, y1: .45 }, mood: 'doubt', min: 9, lines: [
+    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'J’ai demandé les critères de réorganisation. On m’a répondu : « confidentiel ».', at: .8, em: 'lasse' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Même pour la CEO ?', em: 'surpris' },
+    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Surtout pour la CEO.', em: 'amère' }] },
+  { img: '12', desc: 'Le toit à midi, l’équipe sur le muret, les sandwichs à peine entamés', cam: 'panR', mood: 'doubt', min: 10, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'MIDI — SUR LE TOIT' }], sunbeams: { u: .5, v: 0, ang: .2, col: '255,250,230', a: .25 } }, lines: [
+    { k: 'say', who: 'JO', side: 'l', text: 'Il reste six semaines dans le trimestre. Trois sprints.', at: .8, em: 'il compte sur ses doigts' },
+    { k: 'say', who: 'KEVIN', side: 'l', text: 'Si on reste derniers, ils séparent l’équipe ?', em: 'inquiet' },
+    { k: 'say', who: 'SOFIA', side: 'r', text: 'Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré.', em: 'indignée' },
+    { k: 'say', who: 'MARCO', side: 'r', text: 'Ils peuvent tout faire, Sofia. Ils ont acheté la Tour.', em: 'sombre' }] },
+  { img: '13', desc: 'Ren debout, dos à la ville, face à l’équipe', cam: 'up', mood: 'hero', min: 9, fx: {
+    glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', text: 'On ne jouera pas à leur jeu. Si on gonfle nos chiffres, on perd la seule chose qu’ils ne peuvent pas acheter.', at: .8, em: 'déterminé, calme' },
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Et c’est quoi ?', em: 'à voix basse' },
+    { k: 'say', who: 'REN', side: 'r', text: 'La vérité sur ce qu’on livre.', em: 'simple, sûr de lui' }] },
+  { img: '14', desc: 'Gros plan Yuki, qui fixe son sandwich sans le manger', cam: 'push', mood: 'doubt', min: 8, fx: { heartbeat: [3.5, 8] }, lines: [
+    { k: 'think', who: 'YUKI', text: 'La vérité ne paiera le loyer de personne.', at: 1.0, em: 'amère' },
+    { k: 'think', who: 'YUKI', text: 'Si l’équipe explose, ce sera parce qu’on a été trop fiers.', em: 'une décision qui se forme' }] },
+
+  // ---------------- ACTE 3 : LE VIEIL AMI ----------------
+  { img: '15', desc: 'Le petit bureau de Ren ; Daichi entre avec deux cafés', cam: 'push', mood: 'tension', min: 8, fx: {
+    sfx: [{ t: .3, type: 'clunk', amp: .4 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', text: 'Café noir, sans sucre. Certaines choses ne changent pas.', at: 1.0, em: 'chaleureux, complice' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Qu’est-ce que tu fais ici, Daichi ?', em: 'sur ses gardes' }] },
+  { img: '16', desc: 'Daichi sur le coin du bureau regarde la tasse d’Okabe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .62, y1: .4 }, mood: 'soft', min: 10, fx: {
+    glint: [{ t: 1.0, x: .7, y: .35 }], sunbeams: { u: .9, v: .1, ang: .9, col: '255,215,160', a: .3 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu as gardé la tasse d’Okabe.', at: 1.6, em: 'nostalgique' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Elle me rappelle d’où je viens.', em: 'posé' },
+    { k: 'say', who: 'DAICHI', side: 'l', text: 'Moi aussi, je me souviens d’où on vient. C’est pour ça que je fais ce que je fais.', em: 'doucement, une ombre dans la voix' }] },
+  { type: 'vs', left: '17a', right: '17b', labelL: 'REN TAKEDA', labelR: 'DAICHI MORI', top: 'LE MIROIR', mood: 'epic', min: 8, lines: [
+    { k: 'off', who: 'REN', text: 'Ton indice pousse les équipes à mentir.', at: 2.2, y: 545, em: 'ferme' },
+    { k: 'off', who: 'DAICHI', text: 'Mon indice montre qui joue le jeu. Les équipes mentent toutes seules, Ren.', y: 545, em: 'calme, souriant' },
+    { k: 'off', who: 'DAICHI', text: 'Je ne fais que leur tendre un miroir.', y: 545, em: 'doux, implacable' }] },
+  { img: '18', desc: 'Daichi à la porte, il se retourne, sourire', cam: 'pull', mood: 'villain', min: 9, fx: {
+    glow: { u: .45, v: .45, r: .3, col: '255,70,70', pulse: .7, a: .22 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu es dernier. Je ne peux pas te protéger si tu restes dernier.', at: .8, em: 'faussement bienveillant' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Je ne t’ai jamais demandé de me protéger.', em: 'sec' },
+    { k: 'say', who: 'DAICHI', side: 'l', text: 'Non. La dernière fois non plus.', em: 'très doucement, ça frappe juste' }] },
+  { img: '19', desc: 'Ren seul, la main serrée sur la tasse d’Okabe', cam: 'push', mood: 'doubt', min: 8, fx: {
+    heartbeat: [.3, 5], gauge: { t: 1.0, from: .88, to: .84, ...G, ...REN } }, lines: [
+    { k: 'think', who: 'REN', text: 'Il sait exactement où appuyer. Il l’a toujours su.', at: 2.6, em: 'troublé' }] },
+  { img: '20', desc: 'Le soir, Gérard au téléphone dans son bureau vitré', cam: 'panL', mood: 'night', min: 10, fx: {
+    rain: .15, labels: [{ t: .4, x: .06, y: .08, text: 'LE SOIR' }] }, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Oui, monsieur Mori. L’équipe pilote est toujours dernière.', at: 1.0, em: 'obéissant, tendu' },
+    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Takeda ? Non. Il ne se doute de rien.', em: 'empressé' },
+    { k: 'think', who: 'GÉRARD', text: 'Il y a un an, c’est moi qui donnais les ordres au téléphone.', em: 'il raccroche, le regard vide' }] },
+
+  // ---------------- ACTE 4 : LA TRICHE ----------------
+  { img: '21', desc: 'La nuit, l’open space vide, Yuki seule devant son écran', cam: 'push', mood: 'night', min: 9, fx: {
+    glow: { u: .5, v: .55, r: .15, col: '160,200,255', flick: .2, a: .35 }, labels: [{ t: .4, x: .06, y: .08, text: '22H14' }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Ce soir-là, Yuki reste tard. Encore.', at: 1.2 },
+    { k: 'think', who: 'YUKI', text: 'Trois points… cinq. Cinq… huit.', em: 'hésitante, puis décidée' }] },
+  { img: '22', desc: 'Gros plan sur l’écran de Yuki : les estimations changent', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .55, y1: .5 }, mood: 'tension', min: 8, fx: {
+    heartbeat: [.5, 8], sfx: [{ t: 1.2, type: 'beep', amp: .4 }, { t: 2.4, type: 'beep', amp: .4 }, { t: 3.6, type: 'beep', amp: .4 }],
+    labels: [{ t: 1.2, x: .52, y: .34, text: '3 → 5' }, { t: 2.4, x: .52, y: .46, text: '5 → 8' }, { t: 3.6, x: .52, y: .58, text: '8 → 13' }] }, lines: [
+    { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Ce n’est pas mentir. C’est… de la marge.', at: 4.4, em: 'elle se convainc' }] },
+  { img: '23', desc: 'La salle serveurs, Jo devant les journaux des sondes', cam: 'push', mood: 'night', min: 7, fx: {
+    scan: { a: .35 }, glow: { u: .5, v: .5, r: .35, col: '120,255,170', flick: .3, a: .3 } }, lines: [
+    { k: 'think', who: 'JO', text: 'Les sondes enregistrent chaque clic. Même à vingt-deux heures.', at: 1.0, em: 'méfiant' }] },
+  { img: '02', desc: 'Le lendemain : l’équipe pilote remonte au classement', cam: 'pull', mood: 'comedy', min: 8, fx: {
+    glow: { u: .5, v: .5, r: .45, col: '140,255,180', flick: .2, a: .2 }, sfx: [{ t: .3, type: 'fanfare', amp: .4 }],
+    labels: [{ t: .2, x: .06, y: .08, text: 'LE LENDEMAIN MATIN' }], posterLabels: RANK(19, 81) }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', text: 'On remonte ! Dix-neuvièmes ! Comment c’est possible ?', at: 1.4, em: 'ravi' },
+    { k: 'say', who: 'MARCO', side: 'r', text: 'On a livré la même chose que la semaine dernière. Exactement la même.', em: 'sourcils froncés' }] },
+  { img: '25', desc: 'Yuki, sourire forcé ; Sofia la regarde en plissant les yeux', cam: 'push', mood: 'tension', min: 8, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', text: 'On a peut-être… mieux estimé, cette fois.', at: .8, em: 'sourire forcé, gênée' },
+    { k: 'think', who: 'SOFIA', text: 'Mieux estimé ? On n’a fait aucune séance d’estimation.', em: 'soupçonneuse' }] },
+  { img: '26', desc: 'Sofia à son bureau ouvre l’historique du backlog', cam: 'push', mood: 'drama', min: 10, fx: {
+    board: { t: .8, u0: .55, v0: .3, u1: .9, v1: .5, size: 22, text: 'Modifié par : Yuki — 22 h 14 — 14 histoires' },
+    heartbeat: [2.5, 10], gauge: { t: 5.0, from: 1, to: .7, ...G, ...TEAM }, sfx: [{ t: 2.2, type: 'sting', amp: .7 }] }, lines: [
+    { k: 'think', who: 'SOFIA', text: 'Quatorze histoires. Toutes modifiées. Hier soir.', at: 2.4, em: 'choquée' },
+    { k: 'whisper', who: 'SOFIA', pos: [.06, .1], text: 'Yuki… Non.', em: 'blessée' }] },
+
+  // ---------------- ACTE 5 : LA TRAHISON ----------------
+  { img: '27', desc: 'Petite salle vitrée : Sofia face à Yuki, l’ordinateur entre elles', cam: 'push', mood: 'drama', min: 8, fx: { speed: .15 }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu as doublé toutes les estimations. Sans rien dire à personne.', at: .8, em: 'en colère, la voix qui tremble' },
+    { k: 'say', who: 'YUKI', side: 'r', text: 'Pour nous sauver ! Tu préfères qu’on soit séparés ?', em: 'sur la défensive' }] },
+  { img: '28', desc: 'Gros plan Sofia, blessée', cam: 'push', mood: 'drama', min: 9, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.', at: .8, em: 'blessée, ferme' },
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.', em: 'les larmes aux yeux' }] },
+  { img: '29', desc: 'Yuki, les larmes aux yeux, elle crie', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .45 }, mood: 'drama', min: 9, fx: {
+    speed: .35, impact: [{ t: .5, text: '!!', x: .86, y: .2, size: 110, rot: .1, sfx: 'impact', shake: 10, flash: .1 }] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'r', text: 'Facile, pour toi ! Tu es PO, on aura toujours besoin de toi !', at: .8, em: 'elle crie, en larmes' },
+    { k: 'say', who: 'YUKI', side: 'r', text: 'Moi, je suis la dernière arrivée. Si on coupe, c’est moi qu’on coupe.', em: 'désespérée, la voix brisée' }] },
+  { img: '30', desc: 'Ren ouvre la porte, Marco derrière la vitre', cam: 'still', mood: 'tension', min: 5, fx: {
+    sfx: [{ t: .2, type: 'clunk', amp: .6 }] }, lines: [
+    { k: 'say', who: 'REN', side: 'l', text: 'Arrêtez. Toutes les deux.', at: .7, em: 'ferme, sans crier' }] },
+  { img: '31', desc: 'Sofia sort et passe devant Ren sans le regarder', cam: 'panL', mood: 'doubt', min: 8, fx: {
+    gauge: { t: 1.0, from: .7, to: .55, ...G, ...TEAM }, heartbeat: [1, 4] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu savais ?', at: 2.4, em: 'froide' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Non. Mais j’aurais dû le voir venir.', em: 'touché, honnête' }] },
+
+  // ---------------- ACTE 6 : LE THERMOMÈTRE ----------------
+  { img: '32', desc: 'La salle de rétro : l’équipe tendue, Ren tient un thermomètre', cam: 'pull', mood: 'calm', min: 8, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'LE LENDEMAIN' }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Le lendemain, Ren réunit l’équipe. Sans tableau. Sans post-its.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', text: 'J’ai apporté quelque chose.', em: 'calme, un sourire' }] },
+  { img: '33', desc: 'Gros plan : Ren frotte le thermomètre entre ses paumes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'analysis', min: 9, fx: {
+    labels: [{ t: 2.5, x: .62, y: .3, text: '37,0°' }, { t: 4.5, x: .62, y: .42, text: '38,5°' }, { t: 6.5, x: .62, y: .54, text: '40,1°' }],
+    sfx: [{ t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .5 }, { t: 6.5, type: 'beep', amp: .6 }] }, lines: [
+    { k: 'say', who: 'REN', side: 'l', text: 'Si je frotte ce thermomètre entre mes mains… il monte.', at: .8, em: 'joueur, pédagogue' },
+    { k: 'say', who: 'REN', side: 'l', text: 'Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?', em: 'faussement inquiet' }] },
+  { img: '34', desc: 'Kevin, hésitant', cam: 'push', mood: 'comedy', min: 5, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', text: 'Non… Vous avez juste chauffé le thermomètre.', at: .8, em: 'hésitant, il comprend' }] },
+  { img: '35', desc: 'Ren, calme, une légère aura bleue', cam: 'push', mood: 'hero', min: 8, fx: {
+    glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .3 }, sunbeams: { u: .2, v: 0, ang: .5, col: '200,225,255', a: .25 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', text: 'Si tu veux que le thermomètre monte, tu n’as pas besoin de soigner la fièvre.', at: .8, em: 'serein' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Il suffit de le chauffer.', em: 'un temps, puis simple' }] },
+  { img: '36', desc: 'Ren face à l’équipe, le classement derrière la vitre', cam: 'pull', mood: 'analysis', min: 11, fx: {
+    labels: [{ t: 1.0, x: .06, y: .08, text: 'LOI DE GOODHART' }], glint: [{ t: 1.0, x: .2, y: .1 }],
+    glow: { u: .5, v: .25, r: .25, col: '200,225,255', flick: .2, a: .2 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', text: 'Ça a un nom : la loi de Goodhart. Quand une mesure devient un objectif, elle cesse d’être une bonne mesure.', at: 1.4, em: 'posé, clair' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Hegemon ne regarde plus les clients. Il regarde le thermomètre. Et toute la Tour le frotte.', em: 'grave' }] },
+  { img: '37', desc: 'Yuki, la tête baissée', cam: 'push', mood: 'soft', min: 8, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Et moi, je l’ai frotté aussi.', at: 1.0, em: 'tout bas, honteuse' },
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Je voulais juste qu’on reste ensemble.', em: 'la voix qui tremble' }] },
+  { img: '38', desc: 'Marco pose la main sur l’épaule de Yuki', cam: 'push', mood: 'soft', min: 10, lines: [
+    { k: 'say', who: 'MARCO', side: 'l', text: 'Tu sais combien de rapports verts j’ai signés sur des projets rouges, petite ? Pendant vingt ans.', at: .8, em: 'doux, un sourire amer' },
+    { k: 'say', who: 'MARCO', side: 'l', text: 'Ça n’a jamais sauvé personne. Ça a juste repoussé le jour où tout explose.', em: 'sage' }] },
+  { img: '39', desc: 'Sofia, bras croisés, se radoucit', cam: 'push', mood: 'hope', min: 8, fx: {
+    gauge: { t: 1.0, from: .55, to: .8, ...G, ...TEAM }, sunbeams: { u: .85, v: 0, ang: .8, col: '255,225,170', a: .3 } }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'r', text: 'Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble.', at: 1.8, em: 'adoucie, émue' },
+    { k: 'say', who: 'YUKI', side: 'l', text: '…Pardon.', em: 'tout bas' }] },
+  { img: '40', desc: 'Jo, adossé au mur, bras croisés', cam: 'push', mood: 'tension', min: 9, fx: {
+    glint: [{ t: 3.5, x: .8, y: .12 }] }, lines: [
+    { k: 'say', who: 'JO', side: 'l', text: 'Et pour info : les sondes enregistrent tout. Chaque modification, avec l’heure et le nom.', at: .8, em: 'pince-sans-rire, sérieux' },
+    { k: 'say', who: 'JO', side: 'l', text: 'Si quelqu’un regarde un jour, ce n’est pas Phénix qu’ils choisiront de regarder. C’est nous.', em: 'grave' }] },
+
+  // ---------------- ACTE 7 : LE CHOIX ----------------
+  { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: 'down', mood: 'hope', min: 9, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', text: 'Alors on fait quoi ? On remet les vraies estimations ?', at: .8, em: 'hésitant' },
+    { k: 'say', who: 'SOFIA', side: 'r', text: 'Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.', em: 'décidée' }] },
+  { img: '02', desc: 'Le classement repasse à 23', cam: 'push', mood: 'hope', min: 7, fx: {
+    glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .2 }, sfx: [{ t: .5, type: 'beep', amp: .6 }], posterLabels: RANK(23, 58) }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', text: 'C’est fait. Vingt-troisièmes.', at: 1.2, em: 'soulagée, presque fière' },
+    { k: 'say', who: 'JO', side: 'r', text: 'Bienvenue à la maison.', em: 'un demi-sourire' }] },
+  { img: '43', desc: 'Ren sourit ; l’équipe se tourne vers lui', cam: 'push', mood: 'hope', min: 10, fx: {
+    gauge: { t: 1.0, from: .8, to: .95, ...G, ...TEAM } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', text: 'Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.', at: 2.4, em: 'calme, déterminé' },
+    { k: 'say', who: 'MARCO', side: 'l', text: 'Tu veux qu’on avoue qu’on a triché ?', em: 'sceptique' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Je veux qu’on explique pourquoi on a arrêté.', em: 'un sourire' }] },
+  { img: '43b', desc: 'Jo redessine le tableau en colonnes Kanban', cam: 'panR', mood: 'comedy', min: 10, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'KANBAN' }], glint: [{ t: 1.2, x: .35, y: .2 }, { t: 1.6, x: .55, y: .2 }],
+    posterLabels: [['À FAIRE', .25, .32], ['EN COURS (MAX 3)', .42, .32], ['EN TEST (MAX 2)', .6, .32], ['CHEZ LE CLIENT', .77, .32]] }, lines: [
+    { k: 'say', who: 'JO', side: 'l', text: 'Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.', at: 1.0, em: 'méthodique' },
+    { k: 'say', who: 'MARCO', side: 'r', text: '« Arrêter de commencer, commencer à finir. » Il m’a fallu trente ans pour comprendre cette phrase.', em: 'nostalgique, amusé' }] },
+  { img: '44', desc: 'La nuit, sur le toit, Sofia et Ren seuls', cam: 'pull', mood: 'soft', min: 10, fx: {
+    sunbeams: { u: .8, v: 0, ang: .7, col: '190,210,255', a: .2 }, labels: [{ t: .4, x: .06, y: .08, text: 'LA NUIT — SUR LE TOIT' }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai été dure avec elle.', at: 1.4, em: 'fatiguée' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Tu as été honnête. Demain, elle aura besoin que tu sois à côté d’elle.', em: 'doux' },
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Je serai à côté d’elle.', em: 'un petit sourire' }] },
+
+  // ---------------- ACTE 8 : LA REVUE DE SPRINT ----------------
+  { img: '45', desc: 'La grande salle de revue, comble ; Daichi et Gérard au premier rang', cam: 'pull', mood: 'tension', min: 8, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'VENDREDI — REVUE DE SPRINT' }], sfx: [{ t: .3, type: 'murmur', amp: .5 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.', at: 1.4 }] },
+  { img: '46', desc: 'Sofia présente ; des citations de clients s’affichent', cam: 'push', mood: 'hope', min: 11, fx: {
+    labels: [{ t: 1.5, x: .06, y: .88, text: '11 DEMANDES TERMINÉES — DÉLAI CLIENT : 4 JOURS' },
+      { t: 6.5, x: .52, y: .3, text: '« ENFIN, JE PEUX PAYER EN TROIS FOIS ! » — CLAIRE, CLIENTE' },
+      { t: 8.0, x: .52, y: .4, text: '« SIMPLE. RAPIDE. MERCI. » — KARIM, CLIENT' }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots.', at: 1.0, em: 'assurée, fière' }] },
+  { img: '47', desc: 'Yuki s’avance, les mains qui tremblent ; Sofia juste à côté', cam: 'push', mood: 'drama', min: 11, fx: { heartbeat: [.3, 6] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', text: 'Et je dois vous dire autre chose. La semaine dernière, j’ai doublé nos estimations. Pour monter au classement.', at: 1.2, em: 'la voix tremblante, courageuse' },
+    { k: 'say', who: 'YUKI', side: 'l', text: 'On a tout remis. Et on n’estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres.', em: 'plus ferme' }] },
+  { img: '48', desc: 'Murmures ; les deux développeurs transpirent', cam: 'panR', mood: 'comedy', min: 7, fx: {
+    sfx: [{ t: .2, type: 'murmur', amp: .7 }] }, lines: [
+    { k: 'whisper', who: 'DÉV 1', pos: [.06, .1], text: 'Elle est folle. Ils vont contrôler tout le monde.', at: .8, em: 'paniqué' },
+    { k: 'whisper', who: 'DÉV 2', pos: [.54, .1], text: 'Treize points pour une connexion… Ils vont voir.', em: 'livide' }] },
+  { img: '49', desc: 'Ren se lève au dernier rang', cam: 'up', mood: 'hero', min: 10, fx: {
+    glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', text: 'Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.', at: .8, em: 'calme, clair' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.', em: 'ferme, un demi-sourire' }] },
+  { img: '50', desc: 'Gérard se penche vers Daichi, nerveux', cam: 'push', mood: 'tension', min: 6, fx: { heartbeat: [.3, 5] }, lines: [
+    { k: 'whisper', who: 'GÉRARD', pos: [.06, .1], text: 'Monsieur Mori… Voulez-vous que j’interrompe ?', at: .8, em: 'nerveux, servile' }] },
+  { img: '51', desc: 'Daichi se lève et applaudit lentement, seul', cam: 'push', mood: 'villain', min: 9, fx: {
+    glow: { u: .5, v: .45, r: .4, col: '255,60,60', pulse: .5, a: .3 },
+    sfx: [{ t: .6, type: 'impact', amp: .25 }, { t: 1.8, type: 'impact', amp: .25 }, { t: 3.0, type: 'impact', amp: .25 }, { t: 4.2, type: 'impact', amp: .25 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', text: 'Magnifique.', at: 4.8, em: 'lentement, il applaudit' },
+    { k: 'say', who: 'DAICHI', side: 'r', text: 'Et totalement inutile.', em: 'sourire glacé' }] },
+  { img: '52', desc: 'Gros plan Daichi, regard froid', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .45 }, mood: 'villain', min: 10, fx: {
+    glint: [{ t: .5, x: .42, y: .4 }], tunnel: { t: .3, end: 10, max: .25 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', text: 'L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.', at: .8, em: 'poli, glacial' },
+    { k: 'say', who: 'DAICHI', side: 'r', text: 'Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.', em: 'calme, définitif' }] },
+  { img: '53', desc: 'L’équipe figée devant l’écran', cam: 'pull', mood: 'drama', min: 8, fx: {
+    heartbeat: [.3, 5], gauge: { t: 1.0, from: .84, to: .78, ...G, ...REN } }, lines: [
+    { k: 'think', who: 'REN', text: 'Il ne s’est même pas fâché. Il savait déjà comment ça finirait.', at: 2.6, em: 'ébranlé' }] },
+
+  // ---------------- ACTE 9 : L'OFFRE ----------------
+  { img: '54', desc: 'Le soir, Marco seul, son téléphone allumé', cam: 'push', mood: 'night', min: 10, fx: {
+    board: { t: 1.2, u0: .5, v0: .3, u1: .85, v1: .5, size: 22, text: 'Proposition : RTE Global — Hegemon Europe     De : Daichi Mori' },
+    sfx: [{ t: 1.0, type: 'beep', amp: .6 }], heartbeat: [4, 10] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Le soir même.', at: .6 },
+    { k: 'think', who: 'MARCO', text: 'RTE Global… Le poste que j’attends depuis vingt ans.', em: 'troublé, ému' },
+    { k: 'think', who: 'MARCO', text: 'Pourquoi maintenant ?', em: 'méfiant' }] },
+  { type: 'black', mood: 'silence', min: 6, fx: { nextEp: { t: .6, title: 'LE COACH' } }, lines: [
+    { k: 'narr', who: 'NARRATEUR', text: 'Prochain épisode : « Le coach ».', at: 1.0 }] },
+  { img: '56', desc: 'Siège Hegemon : Monsieur H. devant son mur d’écrans', cam: 'push', mood: 'teaser', min: 12, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'SIÈGE DE HEGEMON — CETTE NUIT' }], glint: [{ t: 1.4, x: .58, y: .3 }], sfx: [{ t: .8, type: 'sting', amp: .7 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Une équipe honnête… et dernière. Intéressant.', at: 2.0, em: 'voix grave, très calme' },
+    { k: 'off', who: 'DAICHI', text: 'Ils se croient libres parce qu’ils disent la vérité.', em: 'au téléphone, posé' },
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Retirez-leur leur testeur. Nous verrons combien de temps dure leur vérité.', em: 'très calme, implacable' }] },
+];

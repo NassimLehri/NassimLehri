@@ -1,0 +1,2 @@
+window.IMAGES = {};
+window.CUTS = {};
