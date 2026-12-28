@@ -1,4 +1,4 @@
-# Épisode 7 : répliques restantes pour AI Studio (27 sur 94)
+# Épisode 7 : répliques restantes pour AI Studio (28 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -40,13 +40,13 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-111**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Alors t’as raté. On a encore besoin de toi pour les cafés."`
 
-## SOFIA — voix : Zephyr (2 répliques)
+## KEVIN — voix : Puck (2 répliques)
 
-**E07-105**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Règle numéro un : un PO dit non. Souvent. Et poliment."`
+**E07-056**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "Ils ont passé la nuit ici. Pour le produit que Gérard a effacé."`
 
-**E07-109**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Et maintenant, Renne ? Tu vas partir sauver une autre boîte ?"`
+**E07-108**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
 
 ## ??? — voix : Achird (2 répliques)
 
@@ -56,6 +56,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-119**  
 À coller : `Say in French from France, acting as: : "Ici, ce n’est pas vous qui tenez le Gantt."`
 
+## SOFIA — voix : Zephyr (2 répliques)
+
+**E07-105**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Règle numéro un : un PO dit non. Souvent. Et poliment."`
+
+**E07-109**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Et maintenant, Renne ? Tu vas partir sauver une autre boîte ?"`
+
 ## NARRATEUR — voix : Charon (2 répliques)
 
 **E07-114**  
@@ -64,20 +72,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-115**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique: "Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin."`
 
-## JO — voix : Umbriel (1 répliques)
-
-**E07-107**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
-
 ## YUKI — voix : Leda (1 répliques)
 
 **E07-106**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
 
-## KEVIN — voix : Puck (1 répliques)
+## JO — voix : Umbriel (1 répliques)
 
-**E07-108**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
+**E07-107**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
 
 ## GÉRARD — voix : Algenib (6 répliques)
 

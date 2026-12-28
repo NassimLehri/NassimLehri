@@ -546,19 +546,6 @@
     "sizeBytes": 97038
   },
   {
-    "id": "E07-056",
-    "order": 56,
-    "character": "KEVIN",
-    "voice": "Puck",
-    "intention": "pensée intérieure, voix intime, proche du micro",
-    "text": "Ils ont passé la nuit ici. Pour le produit que Gérard a effacé.",
-    "filename": "E07-056.wav",
-    "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 5.14,
-    "durationMs": 5140,
-    "sizeBytes": 246798
-  },
-  {
     "id": "E07-057",
     "order": 57,
     "character": "KEVIN",
