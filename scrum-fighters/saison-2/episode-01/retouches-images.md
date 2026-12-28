@@ -109,3 +109,29 @@ Keep exactly this image: same framing, same man walking down the aisle, same fro
 ```
 Keep exactly this image: same framing, same two men in the foreground, same poses, faces and lighting. Change only the audience behind them: every seated person has a real drawn face with eyes, nose and mouth, simple background-character faces, surprised and curious, watching the two men, no blank faceless heads. No text, no letters, no watermark.
 ```
+
+# Lot 3 : revue complète des 34 images
+
+32 images sont bonnes. Deux retouches restent à faire.
+
+## 15 : les yeux de Gérard qui fuient
+**À joindre** :
+- `images/15_Yeux_Gerard_fuient.png`
+- `saison-2/references/00_REF_GERARD_HEGEMON.png`
+
+**Problème** : Gérard paraît chauve sur le dessus (front très haut, cheveux seulement sur les côtés). Sur sa fiche et aux plans 11, 12b et 13, il a des cheveux gris fournis, coiffés en arrière.
+```
+Keep exactly this image: same extreme close-up, same framing, same glasses with the small blue reflection, same eyes, sweat and expression. Change only his hair: like the attached reference, he has full thick grey hair combed back, with a normal hairline starting just above the forehead; the top of the head is covered with hair, not bald. No text, no letters, no watermark.
+```
+
+## 25 : Daichi face au public
+**À joindre** :
+- `images/25_Daichi_face_public.png`
+- `images/21_Auditorium_comble.png`
+
+**Problèmes** :
+- La salle derrière lui est **vide**, alors qu'elle est comble (plans 21, 22 et 27).
+- La scène ne ressemble pas à celle des plans 21 et 22 : rideaux rouges au lieu des rideaux noirs, et pas de grand écran.
+```
+Keep exactly the man in the foreground: same pose, face, smile, hand on chest, open hand, charcoal suit, black turtleneck, hexagon pin, and the dark red grid aura behind him. Change only the background to match the attached auditorium: dark wood-panelled walls, black stage curtains, a large dark screen at the back of the stage with a small glowing white hexagon, and every seat in the hall filled with seated employees who have real drawn faces, looking at him. No text, no letters, no watermark.
+```
