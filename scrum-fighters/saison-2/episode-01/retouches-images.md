@@ -156,3 +156,8 @@ Problème du deuxième essai : Daichi est dans la salle et tourne le dos à la s
 ```
 New image, view from inside the audience: in the foreground at the bottom of the frame, the backs of the heads and shoulders of seated employees in dark red seats, looking up at the stage. On the lit stage, the man from the first attached image (Daichi: long black hair in a low ponytail, charcoal suit, black turtleneck, small black hexagon pin on the lapel, no tie) faces the audience with the same pose: warm smile, cold grey eyes, one hand on his chest, the other open toward the crowd, a faint dark red aura shaped like a precise geometric grid behind him. Behind him, the same stage as the second attached image: black curtains and a large dark screen with a small glowing white hexagon, spotlights from above. Low angle, dramatic lighting, 1990s Japanese shonen anime style, clean confident bold ink lines, flat cel shading, hand-drawn cel animation look, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 ```
+
+**Lot 3 terminé** :
+- 25 : validé (Daichi sur scène face à la salle comble, même décor que 21 et 22).
+- 15 : Gemini garde le front dégarni malgré deux essais ; l'image est recadrée plus serré sur les yeux (sourcils, lunettes, reflet de Ren), le haut du crâne n'est plus visible.
+Toutes les images de l'épisode sont définitives.
