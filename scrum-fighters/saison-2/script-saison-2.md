@@ -243,6 +243,113 @@ Format identique à la saison 1 : *plan, image, puis répliques* (`narr` = réci
 
 ---
 
+## 4 bis. Scènes ajoutées pour atteindre 11 minutes
+
+L'épisode passe de 34 à 54 plans et de 57 à 116 répliques (S2E01-001 à 116). La durée estimée avec de vraies voix est d'environ 10 min 50. Les prompts des 18 nouvelles images sont dans `episode-01/prompts-images-allongement.md`. L'ordre de référence des plans et des répliques est celui de `episode-01/shots.js` et de `episode-01/voix-episode-01.csv`.
+
+### Plan 00 : prologue, la tour noire de Hegemon, la nuit, dans une autre ville (avant le plan 1 ; image 72 de l’épisode 7 réutilisée)
+- **NARRATEUR** (récitatif) : Il y a un an, dans une autre ville, un homme sans visage a ouvert sa porte à Gérard Bastion.
+- **NARRATEUR** (récitatif) : Depuis, Hegemon a acheté quarante entreprises. La quarante et unième ne le sait pas encore.
+
+### Plan 02a : le daily : l’équipe debout devant son tableau, Kevin chronomètre (après le plan 01)
+- **NARRATEUR** (récitatif) : Le daily dure quinze minutes. Pas une de plus.
+- **SOFIA** (dialogue, confiante) : Objectif du sprint : le paiement en un clic. On y est presque.
+- **YUKI** (dialogue, fière, amusée) : J’ai fini l’API hier soir. À dix-huit heures. Une heure normale !
+- **KEVIN** (dialogue, il brandit son chronomètre, ravi) : Quatorze minutes trente. Nouveau record !
+
+### Plan 03b : Sofia rejoint Ren près du pilier, une part de gâteau à la main (après le plan 02)
+- **SOFIA** (dialogue, chaleureuse, elle lui tend une part de gâteau) : Tu ne viens pas fêter ça ?
+- **REN** (dialogue, doux) : Je profite de la vue.
+- **SOFIA** (dialogue, taquine) : Un an sans incendie… Tu vas finir par t’ennuyer, Ren.
+- **REN** (dialogue, un sourire) : J’espère bien.
+
+### Plan 05 (reprise) : salle du Codir : Hélène reprend, Jo au fond (après le plan 07)
+- **HÉLÈNE** (dialogue, lasse, elle cite le communiqué) : Une équipe Hegemon arrive lundi. Ils veulent « comprendre notre succès ».
+- **JO** (chuchotement, méfiant) : Comprendre… ou copier ?
+
+### Plan 07c : le toit au coucher du soleil : l’équipe inquiète, assise sur le muret (après le plan 05)
+- **NARRATEUR** (récitatif) : Le soir, l’équipe monte sur le toit. Comme toujours quand ça va mal.
+- **YUKI** (dialogue, inquiète) : Ils vont nous imposer leurs outils, leurs process… On va redevenir une usine ?
+- **MARCO** (dialogue, amer, posé) : J’ai connu trois rachats. Le premier mois, on vous sourit. Le deuxième, on vous compte.
+- **KEVIN** (dialogue, naïf, pour détendre) : Ils ne peuvent pas racheter le coucher de soleil, au moins.
+- **JO** (dialogue, pince-sans-rire) : Laisse-leur une semaine.
+
+### Plan 07d : Ren debout face au soleil couchant, sûr de lui (après le plan 07c)
+- **REN** (dialogue, calme, sûr de lui) : On a survécu à Gérard. Aux Gantt, aux nuits blanches, au craquage.
+- **REN** (dialogue, confiant, un sourire) : Ce qu’on a construit, ce n’est pas un process. Personne ne peut l’acheter.
+- **NARRATEUR** (récitatif, grave) : Ce soir-là, Ren est sûr de lui. C’est sa première erreur.
+
+### Plan 10b : salle serveurs, la nuit : Ren penché derrière Jo, devant l’écran (après le plan 10)
+- **REN** (dialogue, à voix basse) : Qui les a installées ?
+- **JO** (dialogue, inquiet) : Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.
+- **REN** (dialogue, posé, ferme) : Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.
+
+### Plan 16b : gros plan sur le bureau : Hélène fait glisser un dossier noir à l’hexagone vers Ren (après le plan 16)
+- **HÉLÈNE** (dialogue, amère) : Ils m’ont donné ça. Cent jours pour « aligner » la Tour sur le modèle Hegemon.
+- **REN** (dialogue, calme) : Cent jours… Il nous en a fallu trois cents pour apprendre à nous faire confiance.
+- **HÉLÈNE** (dialogue, grave, sincère) : Promettez-moi une chose, Ren. Ne les laissez pas casser l’équipe.
+- **REN** (dialogue, sûr de lui, trop sûr) : Ils ne la casseront pas.
+
+### Plan 16c : le soir, Gérard seul dans son nouveau bureau vitré, son téléphone s’allume (après le plan 16b)
+- **GÉRARD** (pensée, il desserre sa cravate, fatigué) : Directeur de la transformation… Le plus beau titre de ma carrière.
+- **GÉRARD** (chuchotement, les mains qui tremblent) : …Il voit tout.
+
+### Plan 17b : rétrospective : l’équipe autour des post-its, l’écran de classement visible derrière la vitre (après le plan 17)
+- **NARRATEUR** (récitatif) : Vendredi, rétrospective. Pour la première fois en un an, personne ne parle de ce qui s’est bien passé.
+- **YUKI** (dialogue, blessée) : On est derniers. Les autres nous regardent dans les couloirs.
+- **SOFIA** (dialogue, agacée) : Les autres équipes ne comptent pas comme nous, c’est tout.
+- **MARCO** (dialogue, posé) : En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.
+- **REN** (dialogue, calme, ferme) : On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.
+
+### Plan 17c : Kevin pose la question ; Yuki détourne le regard vers l’écran rouge (après le plan 17b)
+- **KEVIN** (dialogue, timide, naïf) : Mais… si c’est l’écran qui décide qui reste ?
+- **REN** (dialogue, après un silence, calme) : Alors on lui montrera qu’il se trompe.
+
+### Plan 18b : Gérard félicite bruyamment l’équipe Phénix, l’équipe pilote au fond (après le plan 18)
+- **GÉRARD** (dialogue, trop fort, il applaudit) : Bravo, l’équipe Phénix ! Cent quarante-deux ! Voilà l’esprit Hegemon !
+- **GÉRARD** (dialogue, en passant, sans regarder personne) : Et courage aux derniers, hein…
+
+### Plan 19b : Sofia passe derrière Yuki, qui referme vite sa fenêtre (après le plan 19)
+- **SOFIA** (dialogue, surprise, douce) : Tu es encore là ? Il est vingt-deux heures.
+- **YUKI** (dialogue, trop vite, gênée) : Je… je vérifiais un truc. J’y vais.
+
+### Plan 20b : le couloir vers l’auditorium : la foule, Marco et Jo dans le flot (après le plan 20)
+- **MARCO** (dialogue, grinçant) : Obligatoire. Le mot préféré des gens qui n’ont rien à dire.
+- **JO** (dialogue, il désigne une caméra au plafond) : Ou de ceux qui veulent compter qui vient.
+
+### Plan 21b : Gérard au micro sur scène, en sueur, présente le coach (après le plan 21)
+- **GÉRARD** (dialogue, au micro, emphatique, en sueur) : Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !
+
+### Plan 22b : le coach de profil sous le projecteur, visage encore dans l’ombre (après le plan 22)
+- **COACH** (dialogue, sur scène, posé) : On m’a appris qu’un Scrum Master protège son équipe. C’est vrai.
+- **COACH** (dialogue, sur scène, doux, insidieux) : Mais une équipe qu’on ne voit pas… on ne peut pas l’aider.
+
+### Plan 23b : Kevin prend des notes avec enthousiasme, Marco lui donne un coup de coude (après le plan 23)
+- **KEVIN** (chuchotement, admiratif, sans comprendre) : Il est génial… Il parle exactement comme vous, monsieur Takeda !
+- **MARCO** (chuchotement, il lui donne un coup de coude) : Chut, Kevin.
+
+### Plan 28b : Ren et Daichi face à face, la poignée de main, l’équipe figée derrière Ren (après le plan 30)
+- **REN** (dialogue, la voix serrée) : Qu’est-ce que tu fais ici, Daichi ?
+- **DAICHI** (dialogue, doux, souriant) : Mon travail. Le même que le tien. Juste… en plus grand.
+- **DAICHI** (dialogue, affectueux, un peu condescendant) : Tu n’as pas changé. Toujours debout au fond de la salle.
+
+### Plan 31c : l’auditorium se vide ; l’équipe autour de Ren, Daichi s’éloigne au loin (après l’écran VS du plan 31)
+- **SOFIA** (dialogue, inquiète, doucement) : Ren… Tu le connais ?
+- **REN** (dialogue, le regard lointain) : C’était mon meilleur ami.
+- **JO** (dialogue, sourcil levé) : « C’était » ?
+- **REN** (dialogue, après un long silence) : …Je ne sais plus.
+
+### Plan 31d : la nuit, Ren seul sur le toit, de dos, devant les lumières de la ville (après le plan 31c)
+- **REN** (pensée, intime) : Un an que je n’avais plus peur.
+- **REN** (pensée, troublé) : Et il a suffi d’une poignée de main.
+- **NARRATEUR** (récitatif, grave) : Sur l’écran du hall, l’équipe pilote est toujours vingt-troisième. Mais ce soir, ce n’est pas le classement qui inquiète Ren.
+
+Répliques ajoutées à des plans existants :
+- **GÉRARD**, plan 13 (récité, trop enthousiaste) : Hegemon aime ce que vous faites. Nous allons le mesurer… pour le reproduire partout.
+- **COACH** (voix de Daichi), plan 25 (sur scène, un sourire) : Ce que l'on mesure, on peut le protéger.
+
+---
+
 ## 5. Place dans la série
 
 La saison 2 est le deuxième volet d'une trilogie : saison 1 « L'Éveil du Sprint », saison 2 « L'Empire Hegemon », saison 3 « Les Maîtres ». Le plan complet, les épisodes spéciaux et les idées pour plus tard sont dans `../plan-serie.md`.
