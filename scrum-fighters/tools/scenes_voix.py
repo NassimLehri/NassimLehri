@@ -13,7 +13,9 @@ import argparse, csv, difflib, glob, json, os, re, subprocess, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIALOGUE = {'dialogue', 'chuchotement'}     # les pensées et voix off restent seules (voix intime, pas de partenaire)
 SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel',
-           'MONSIEUR H.': 'MonsieurH', 'DÉV 1': 'Dev1', 'DÉV 2': 'Dev2'}
+           'MONSIEUR H.': 'MonsieurH', 'DÉV 1': 'Dev1', 'DÉV 2': 'Dev2',
+           'JEUNE REN': 'JeuneRen', 'JEUNE DAICHI': 'JeuneDaichi', 'NOUVEAU PO': 'NouveauPO', 'EMPLOYÉ HEGEMON': 'EmployeHegemon',
+           'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
 

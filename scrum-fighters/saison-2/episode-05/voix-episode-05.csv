@@ -1,0 +1,106 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E05-001;;1;NARRATEUR;voix off;Lundi. Comité de transformation. Gérard présente son plan.;
+S2E05-002;;1;GÉRARD;dialogue;Phase un, phase deux, phase trois. Tout est planifié jusqu’en décembre. Chaque jalon a un responsable.;
+S2E05-003;;2;DAICHI;dialogue;Un Gantt, Gérard ? En pleine transformation agile ?;
+S2E05-004;;3;GÉRARD;dialogue;C’est… un outil de pilotage. Il a fait ses preuves.;
+S2E05-005;;3;DAICHI;voix off;Il a fait ses preuves en mille neuf cent quatre-vingt-quinze.;
+S2E05-006;;4;DAICHI;dialogue;ARGUS vous classe obsolète depuis trois mois. Je voulais vous laisser une chance de me prouver le contraire.;
+S2E05-007;;4;DAICHI;dialogue;Vous venez de me prouver qu’il a raison.;
+S2E05-008;;5;DAICHI;voix off;À partir d’aujourd’hui, votre équipe passe sous mon autorité. Votre bureau est réattribué. Votre titre aussi.;
+S2E05-009;;6;NARRATEUR;voix off;Le badge noir à l’hexagone. Il l’avait porté comme une couronne.;
+S2E05-010;;7;REN;pensée;Il y a un an, c’est moi qu’on humiliait dans une salle comme celle-ci. J’aurais cru que ça me ferait plaisir.;
+S2E05-011;;7;REN;pensée;Ça ne me fait rien. J’ai juste froid.;
+S2E05-012;;7b;HÉLÈNE;dialogue;Je l’ai suspendu il y a un an. Je devrais me sentir vengée.;
+S2E05-013;;7b;REN;dialogue;Moi aussi.;
+S2E05-014;;7b;HÉLÈNE;dialogue;Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage.;
+S2E05-015;;9;DAICHI;dialogue;Sofia. Monsieur H. veut une nouvelle fonctionnalité pour le salon de Francfort : un tableau de bord en 3D. Pour la vitrine.;
+S2E05-016;;9;DAICHI;dialogue;Vous la livrez dans trois semaines. Tout le reste attendra.;
+S2E05-017;;10;SOFIA;dialogue;Je vais d’abord vérifier si les clients en ont besoin.;
+S2E05-018;;10;DAICHI;dialogue;Ce n’était pas une question, Sofia.;en partant
+S2E05-019;;11;NARRATEUR;voix off;Cette nuit-là, Sofia ouvre trois cents tickets du support. Un par un.;
+S2E05-020;;11;NADIA;dialogue;Personne ne parle de 3D. Pas un seul client.;
+S2E05-021;;11;YUKI;dialogue;Par contre, cent douze tickets parlent de l’export. Ils n’arrivent pas à sortir leurs données.;
+S2E05-022;;12;SOFIA;dialogue;Un arbre d’opportunités. En haut, ce qu’on veut : que les clients restent. Dessous, ce dont ils ont besoin. Et seulement en bas, les solutions.;
+S2E05-023;;12;KEVIN;dialogue;Le tableau 3D n’est accroché à aucune branche.;
+S2E05-024;;13;KEVIN;dialogue;Madame Lemoine, la semaine dernière : « Je ne veux pas un plus joli tableau. Je veux mes chiffres dans mon tableur. »;
+S2E05-025;;13;SOFIA;dialogue;Voilà. Ça, c’est la voix du client. Pas un indice. Pas un salon.;
+S2E05-026;;13b;KEVIN;dialogue;Trois appels de plus. Trois fois l’export. Personne ne veut de 3D.;
+S2E05-027;;13b;NADIA;dialogue;Un client m’a dit : « Je ne vais pas au salon de Francfort. Moi, je vais au bureau. »;
+S2E05-028;;14;SOFIA;dialogue;Non.;
+S2E05-029;;14;DAICHI;dialogue;Pardon ?;
+S2E05-030;;14;SOFIA;dialogue;Non. Nous ne ferons pas le tableau 3D. Trois cents tickets. Cent douze demandes d’export. Zéro demande de 3D.;
+S2E05-031;;15;DAICHI;dialogue;Hegemon paie votre salaire, Sofia.;
+S2E05-032;;15;SOFIA;dialogue;Les clients paient celui de Hegemon.;
+S2E05-033;;15;SOFIA;dialogue;Je livre l’export en deux semaines. Si vous voulez une vitrine, montrez au salon des clients qui restent.;
+S2E05-034;;16;DAICHI;dialogue;Vous avez dit non à Hegemon. Notez bien ce jour, Sofia.;
+S2E05-035;;16;SOFIA;pensée;Mes mains tremblent. Mais je l’ai dit.;en refermant la porte
+S2E05-036;;17;JO;dialogue;Première PO de l’histoire à dire non à quatre cents entreprises.;
+S2E05-037;;17;YUKI;dialogue;Marco aurait adoré voir ça.;
+S2E05-038;;18;NARRATEUR;voix off;Le soir même, Gérard vide son bureau. Il n’y a presque rien dedans.;
+S2E05-039;;19;GÉRARD;pensée;Trente ans de carrière. Un carton. Et un Gantt encadré.;
+S2E05-040;;20;DÉV 1;chuchotement;C’est lui qui faisait pleurer les stagiaires ?;
+S2E05-041;;20;DÉV 2;chuchotement;Laisse. Il ne fait plus peur à personne.;
+S2E05-042;;20b;KEVIN;dialogue;Monsieur Bastion… Vous voulez que je vous aide à porter ?;
+S2E05-043;;20b;GÉRARD;dialogue;Pourquoi tu ferais ça, petit ? Après ce que je t’ai fait faire ?;
+S2E05-044;;20b;KEVIN;dialogue;Parce que personne ne l’a fait pour moi, au début.;
+S2E05-045;;21;NARRATEUR;voix off;Cette nuit-là, il pleut sur la Tour. Comme la nuit où Ren avait tout perdu.;
+S2E05-046;;22;REN;dialogue;Gérard.;
+S2E05-047;;22;GÉRARD;dialogue;Takeda. Vous venez admirer la vue ? Elle est belle, d’en bas.;un rire amer
+S2E05-048;;23;REN;dialogue;Tenez. De l’eau.;
+S2E05-049;;23;GÉRARD;dialogue;De l’eau…;
+S2E05-050;;24;GÉRARD;dialogue;Vous me rendez mon verre d’eau. Vous savez ce que c’est, l’humiliation, Takeda ? Moi, je le sais depuis ce matin.;
+S2E05-051;;24;GÉRARD;dialogue;Je l’ai fait subir à tant de gens…;en pleurant
+S2E05-052;;25;REN;dialogue;Je sais. Je n’ai pas oublié.;
+S2E05-053;;25;REN;dialogue;Mais ce soir, vous êtes juste un homme sous la pluie. Et personne ne devrait rester seul sous la pluie.;
+S2E05-054;;26;NARRATEUR;voix off;Au-dessus de Gérard, une jauge réapparaît. Trois pour cent.;
+S2E05-055;;27;GÉRARD;dialogue;Vous voulez savoir pourquoi ils m’ont fait revenir ? Ce n’était pas pour ma « connaissance du terrain ».;
+S2E05-056;;27;GÉRARD;dialogue;C’était pour avoir un coupable tout trouvé le jour où tout s’effondrerait.;
+S2E05-057;;28;GÉRARD;dialogue;Le Projet Monolithe. Prouver avec l’indice et ARGUS que la Tour est improductive.;
+S2E05-058;;28;GÉRARD;dialogue;Puis la vendre en morceaux. Les bureaux à un fonds, les clients à un concurrent. Et les gens… à personne.;
+S2E05-059;;29;REN;dialogue;Le classement. ARGUS. Le plan d’accompagnement. Tout servait à fabriquer des preuves.;
+S2E05-060;;29;GÉRARD;dialogue;Des chiffres qui accusent. Et un ancien tyran pour signer le rapport.;
+S2E05-061;;30;REN;pensée;Si Gérard témoigne, Hegemon tombe. Il suffit de l’utiliser.;
+S2E05-062;;30;REN;pensée;Comme ils l’ont utilisé, lui.;
+S2E05-063;;30b;GÉRARD;dialogue;Alors ? Vous allez vous servir de moi ? Je l’aurais fait, à votre place.;
+S2E05-064;;30b;REN;dialogue;Je sais. C’est pour ça que je ne le ferai pas.;
+S2E05-065;;30b;GÉRARD;dialogue;… Je ne comprends pas.;
+S2E05-066;;30b;REN;dialogue;Je sais aussi.;
+S2E05-067;;31;GÉRARD;dialogue;Pourquoi vous m’amenez ici ?;
+S2E05-068;;31;REN;dialogue;Pour vous montrer ce que votre Gantt ne vous a jamais dit.;
+S2E05-069;;32;REN;dialogue;Votre Gantt racontait un plan. Ce tableau raconte ce qui se passe. Cette carte rouge est bloquée depuis hier : tout le monde le voit.;
+S2E05-070;;32;GÉRARD;dialogue;Dans mon Gantt, on ne voyait les retards qu’à la fin. Quand il était trop tard pour avoir honte.;
+S2E05-071;;33;GÉRARD;dialogue;Un tableau qui dit la vérité à tout le monde en même temps… C’est terrifiant.;
+S2E05-072;;33;REN;dialogue;Au début. Après, c’est reposant.;
+S2E05-073;;34;REN;dialogue;Gérard m’a tout raconté. Le Projet Monolithe. Et je vais l’aider.;
+S2E05-074;;35;SOFIA;dialogue;L’aider ? Ren, il t’a détruit ! Il t’a fait craquer devant toute l’entreprise !;
+S2E05-075;;35;SOFIA;dialogue;Utilise ce qu’il sait, d’accord. Mais ne me demande pas de le plaindre.;
+S2E05-076;;36;JO;dialogue;Moi, je dis : on prend ses preuves et on le laisse sous la pluie. Chacun son tour.;
+S2E05-077;;36;YUKI;dialogue;Jo…;
+S2E05-078;;37;REN;dialogue;Si je l’utilise comme une arme, je deviens Daichi. Un système qui se sert des gens, puis qui les jette.;
+S2E05-079;;37;REN;dialogue;Je ne vous demande pas de lui pardonner. Je vous demande de ne pas devenir ce qui nous a fait mal.;
+S2E05-080;;37b;YUKI;dialogue;Moi, j’ai triché il y a deux mois. Vous m’avez laissé une chance. Pourquoi pas lui ?;
+S2E05-081;;37b;JO;dialogue;Toi, tu ne m’as jamais fait passer trois nuits blanches pour un Gantt.;
+S2E05-082;;38;NADIA;dialogue;Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul.;
+S2E05-083;;38;KEVIN;dialogue;Moi, je le connais. Il m’a fait couper la vidéo du PI Planning. Et on m’a pardonné, moi aussi.;
+S2E05-084;;39;SOFIA;dialogue;Tu nous demandes beaucoup, Ren.;sans se retourner
+S2E05-085;;39;REN;pensée;Elle a raison. Je leur demande beaucoup.;
+S2E05-086;;40;NARRATEUR;voix off;Deux semaines plus tard, l’export en un clic est en ligne.;
+S2E05-087;;40;YUKI;dialogue;Quatre-vingts clients l’ont utilisé dès le premier jour.;
+S2E05-088;;40;SOFIA;dialogue;Et plus un seul ticket sur l’export depuis.;un vrai sourire
+S2E05-089;;41;SOFIA;pensée;Je n’ai toujours pas pardonné à Gérard. Mais je fais confiance à Ren.;
+S2E05-090;;41b;DAICHI;dialogue;Oui, Monsieur. Le tableau 3D ne sera pas prêt pour Francfort.;
+S2E05-091;;41b;DAICHI;dialogue;Non. Elle a dit non. Et les clients lui donnent raison.;
+S2E05-092;;41b;DAICHI;pensée;Tu leur as appris à dire non, Ren. C’est plus dangereux que tout le reste.;il raccroche
+S2E05-093;;42;NARRATEUR;voix off;Gérard a été relégué aux archives, au sous-sol. Ce soir-là, il fait une chose étrange.;
+S2E05-094;;42;GÉRARD;pensée;Trois colonnes. Ce que j’ai fait. Ce que je peux réparer. Ce que je n’oserai jamais dire.;
+S2E05-095;;42b;REN;dialogue;On m’a dit que vous aviez déménagé.;
+S2E05-096;;42b;GÉRARD;dialogue;Au sous-sol. Avec les dossiers dont personne ne veut. On se comprend, eux et moi.;
+S2E05-097;;43;NARRATEUR;voix off;La jauge de Gérard remonte d’un point. Un seul.;
+S2E05-098;;44;NARRATEUR;voix off;Au même moment, à Francfort.;
+S2E05-099;;44;MARCO;pensée;« Accès à tout. » Projet Monolithe. Calendrier de cession par lots.;
+S2E05-100;;45;MARCO;chuchotement;Ils vont vendre la Tour. Et l’équipe avec.;
+S2E05-101;;45;MARCO;pensée;Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test.;
+S2E05-102;;46;NARRATEUR;voix off;Prochain épisode : « L’alliance ».;
+S2E05-103;;47;LINA;dialogue;Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous.;
+S2E05-104;;47;JO;dialogue;Et ?;méfiant
+S2E05-105;;47;LINA;dialogue;Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux.;

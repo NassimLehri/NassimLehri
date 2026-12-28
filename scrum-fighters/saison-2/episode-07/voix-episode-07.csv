@@ -1,0 +1,107 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E07-001;;1;NARRATEUR;voix off;Vendredi. Huit heures cinquante. La tour noire de Hegemon.;
+S2E07-002;;1;NARRATEUR;voix off;Dix personnes traversent le parvis. Ensemble.;
+S2E07-003;;2;MARCO;dialogue;La dernière fois que je suis entré ici, j’avais un costume trop serré.;
+S2E07-004;;2;JO;dialogue;Cette fois, t’as des amis trop bruyants.;
+S2E07-005;;3;NADIA;chuchotement;Si ça tourne mal, on fait quoi ?;
+S2E07-006;;3;KEVIN;chuchotement;On reste ensemble. C’est tout le plan.;
+S2E07-007;;3;GÉRARD;pensée;Je suis déjà monté dans cet ascenseur. Seul. Pour vendre ce qui me restait.;
+S2E07-008;;3b;HÉLÈNE;dialogue;Vous avez peur, Ren ?;à voix basse
+S2E07-009;;3b;REN;dialogue;Oui. Mais cette fois, je ne la porte pas seul.;
+S2E07-010;;4;NARRATEUR;voix off;Une salle immense. Blanche. Vide. Et un homme de dos.;
+S2E07-011;;6;MONSIEUR H.;dialogue;Je vous avais demandé de venir seul, monsieur Takeda.;très calme
+S2E07-012;;6;REN;dialogue;Je sais. Je vous ai répondu.;
+S2E07-013;;7;REN;pensée;Daichi est là. Il ne me regarde pas.;
+S2E07-014;;8;MONSIEUR H.;dialogue;Vous avez fait tomber mon indice. Retourné ma directrice du bien-être. Repris mon testeur. Et même mon ancien directeur.;
+S2E07-015;;8;MONSIEUR H.;dialogue;Je n’ai pas l’habitude qu’on me prenne des choses.;
+S2E07-016;;9;MONSIEUR H.;dialogue;Alors je vous fais une offre. Vendez-moi votre méthode, monsieur Takeda.;
+S2E07-017;;9;MONSIEUR H.;dialogue;Je la déploierai dans quatre cents entreprises. Votre nom sur chaque bureau. Vous serez riche. Et célèbre.;
+S2E07-018;;10;YUKI;chuchotement;Quatre cents entreprises…;
+S2E07-019;;10;SOFIA;chuchotement;Il ne veut pas la méthode. Il veut la mettre en cage.;
+S2E07-020;;11;REN;dialogue;Ce n’est pas une méthode.;
+S2E07-021;;11;REN;dialogue;Ce sont des gens qui se font confiance. Ça ne se vend pas.;
+S2E07-022;;12;MONSIEUR H.;dialogue;Tout se vend, monsieur Takeda. Je l’ai prouvé quatre cents fois.;
+S2E07-023;;12b;MONSIEUR H.;dialogue;Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire.;
+S2E07-024;;12b;YUKI;dialogue;Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas.;
+S2E07-025;;12b;JO;dialogue;Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas.;
+S2E07-026;;12b;LINA;dialogue;Mon laboratoire, c’est ARGUS. Je le débranche.;
+S2E07-027;;13;SOFIA;dialogue;Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique.;
+S2E07-028;;13;SOFIA;dialogue;Ça ne s’achète pas. Ça se fait. Tous les jours.;
+S2E07-029;;14;MONSIEUR H.;voix off;Très touchant. Mais mes chiffres disent que votre Tour est improductive.;
+S2E07-030;;14;HÉLÈNE;dialogue;Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls.;
+S2E07-031;;15;NARRATEUR;voix off;Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct.;
+S2E07-032;;15;LINA;dialogue;Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS.;
+S2E07-033;;16;LINA;dialogue;ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements.;
+S2E07-034;;16;JO;dialogue;Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout.;
+S2E07-035;;17;KEVIN;dialogue;Et voici la chaîne de valeur de la Tour. Deux jours de travail, dix-neuf jours d’attente. Toute l’attente vient d’ici.;
+S2E07-036;;17;KEVIN;dialogue;La Tour n’est pas improductive. Elle attend vos signatures.;
+S2E07-037;;18;GÉRARD;dialogue;Je suis Gérard Bastion. On m’a fait revenir pour servir de coupable le jour de la vente. J’ai tout écrit. Douze pages.;
+S2E07-038;;18;GÉRARD;dialogue;Je n’ai pas été un homme bien. Mais aujourd’hui, je dis la vérité.;
+S2E07-039;;19;MARCO;dialogue;Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge.;
+S2E07-040;;20;MEMBRE DU CONSEIL;dialogue;Monsieur le Président… Est-ce exact ?;
+S2E07-041;;21;NARRATEUR;voix off;Alors, pour la première fois, Monsieur H. se retourne.;
+S2E07-042;;22;NARRATEUR;voix off;Pas de monstre. Pas de masque. Un vieil homme fatigué, avec une moustache blanche.;
+S2E07-043;;23;NADIA;chuchotement;C’est… juste un monsieur.;
+S2E07-044;;23;JO;chuchotement;Ils le sont presque toujours.;
+S2E07-045;;24;MONSIEUR H.;dialogue;Il y a trente ans, j’ai fondé une petite entreprise. Avec mon meilleur ami.;
+S2E07-046;;24;MONSIEUR H.;dialogue;Un matin, il est parti avec nos clients, notre argent et la moitié de l’équipe. Je n’avais rien vu venir.;
+S2E07-047;;25;MONSIEUR H.;dialogue;Depuis, je mesure tout. Chaque heure, chaque frappe, chaque sourire. Pour ne plus jamais avoir à faire confiance.;
+S2E07-048;;25;MONSIEUR H.;dialogue;Quatre cents entreprises… et je n’ai jamais dormi tranquille.;
+S2E07-049;;25b;GÉRARD;pensée;Trente ans que j’obéis à des hommes qui avaient encore plus peur que moi.;
+S2E07-050;;26;REN;pensée;Ce n’est pas le contrôle qui le fait tenir. C’est la peur.;
+S2E07-051;;26;REN;pensée;Comme Gérard. Comme moi, il y a douze ans.;
+S2E07-052;;27;REN;dialogue;Buvez un peu d’eau.;
+S2E07-053;;27;REN;dialogue;Ça nous a aidés, nous aussi. Tous, à un moment.;
+S2E07-054;;28;MONSIEUR H.;dialogue;… Merci.;presque inaudible
+S2E07-055;;28;NARRATEUR;voix off;Il retire son gant. Sa main tremble. C’est une main ordinaire.;
+S2E07-056;;29;DAICHI;dialogue;Monsieur le Président. Mesdames et messieurs du conseil.;
+S2E07-057;;29;DAICHI;dialogue;C’est moi qui ai validé les exports. Le plan d’accompagnement, c’était moi. Je l’assume.;
+S2E07-058;;30;DAICHI;dialogue;Je démissionne. Avec effet immédiat.;
+S2E07-059;;30b;MONSIEUR H.;dialogue;Vous aussi, monsieur Mori ? Je vous ai tout donné.;
+S2E07-060;;30b;DAICHI;dialogue;Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.;
+S2E07-061;;31;DAICHI;dialogue;Tu m’as demandé qui me porterait le jour où je tomberais.;
+S2E07-062;;31;DAICHI;dialogue;Je suis tombé, Ren. Ce matin. Devant tout le monde.;
+S2E07-063;;32;REN;dialogue;Alors je te porte. Comme tu l’as fait pour moi.;
+S2E07-064;;32;DAICHI;dialogue;Quatre cents entreprises. Tu veux vraiment les aider ?;
+S2E07-065;;32;REN;dialogue;Pas toutes en même temps. Une équipe à la fois. Avec elles, pas à leur place.;
+S2E07-066;;33;NARRATEUR;voix off;Pour la première fois en douze ans, les deux auras ne s’affrontent pas.;
+S2E07-067;;34;MEMBRE DU CONSEIL;dialogue;Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction.;
+S2E07-068;;34;HÉLÈNE;dialogue;Pas à sa direction.;
+S2E07-069;;35;HÉLÈNE;dialogue;À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire.;
+S2E07-070;;35;HÉLÈNE;dialogue;Et chaque équipe choisira sa façon de travailler.;
+S2E07-071;;36;YUKI;dialogue;Une coopérative ?! On est… propriétaires ?;
+S2E07-072;;36;MARCO;dialogue;Trente ans de métier. Et me voilà patron. Avec cent quarante autres.;
+S2E07-073;;36b;MONSIEUR H.;dialogue;Monsieur Takeda… Si l’une de mes entreprises vous appelait. Une seule.;
+S2E07-074;;36b;REN;dialogue;On viendrait. Et on commencerait par écouter.;
+S2E07-075;;36b;MONSIEUR H.;dialogue;Écouter… J’ai oublié comment on fait.;l’ombre d’un sourire
+S2E07-076;;36b;REN;dialogue;Ça revient. Il suffit parfois d’un verre d’eau.;
+S2E07-077;;37;NARRATEUR;voix off;Six mois plus tard.;
+S2E07-078;;38;NARRATEUR;voix off;Les clients assistent aux revues de sprint. Ils ont même une chaise à leur nom.;
+S2E07-079;;38;SOFIA;dialogue;Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?;
+S2E07-080;;39;KEVIN;dialogue;Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen.;
+S2E07-081;;39;NADIA;dialogue;Et c’est l’équipe qui la choisit. Pas un indice.;
+S2E07-082;;40;LINA;dialogue;ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent.;
+S2E07-083;;40;LINA;dialogue;Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie.;
+S2E07-084;;41;MARCO;dialogue;Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux.;
+S2E07-085;;41b;YUKI;dialogue;Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend.;
+S2E07-086;;41c;HÉLÈNE;dialogue;Qui est pour retirer les écrans de classement ? … À l’unanimité.;
+S2E07-087;;42;NARRATEUR;voix off;Gérard enseigne, maintenant. Dans une école de management.;
+S2E07-088;;42;GÉRARD;dialogue;Leçon numéro un : un Gantt ne vous dira jamais la vérité. Vos équipes, si. Si vous les écoutez.;
+S2E07-089;;43;DAICHI;dialogue;Une entreprise de Lyon nous appelle. Ils veulent un indice de vélocité.;
+S2E07-090;;43;REN;dialogue;Alors on commencera par leur demander pourquoi.;
+S2E07-091;;43;DAICHI;dialogue;Toujours le romantique de nous deux.;il rit
+S2E07-092;;44;JO;dialogue;Elle a survécu à Hegemon. Comme moi.;
+S2E07-093;;45;NARRATEUR;voix off;Il était arrivé seul, sous la pluie.;
+S2E07-094;;45;NARRATEUR;voix off;Ce matin, ils sont sept sur le toit. Et aucun d’eux n’est seul.;
+S2E07-095;;45b;KEVIN;dialogue;Monsieur Takeda… L’équipe de Nadia m’a demandé de devenir son Scrum Master.;
+S2E07-096;;45b;REN;dialogue;Et tu as répondu quoi ?;
+S2E07-097;;45b;KEVIN;dialogue;Que j’étais « à accompagner ». Et que j’acceptais.;un grand sourire
+S2E07-098;;46;SOFIA;dialogue;Tu restes, alors ?;
+S2E07-099;;46;REN;dialogue;Tant qu’on aura besoin de quelqu’un pour les cafés.;
+S2E07-100;;46;SOFIA;dialogue;Alors tu restes longtemps.;elle rit
+S2E07-101;;47;REN;pensée;Un Scrum Master réussit quand on n’a plus besoin de lui.;
+S2E07-102;;47;REN;pensée;Une équipe réussit quand elle n’a plus peur.;
+S2E07-103;;48;NARRATEUR;voix off;Scrum Fighters. Fin de la saison 2.;
+S2E07-104;;49;NARRATEUR;voix off;Tokyo.;
+S2E07-105;;49;OKABE;dialogue;Mon élève a grandi.;très calme
+S2E07-106;;49;OKABE;dialogue;Il est temps qu’il rencontre les autres.;

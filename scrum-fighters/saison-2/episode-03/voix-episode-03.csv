@@ -1,0 +1,111 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E03-001;;1;NARRATEUR;voix off;Il y a douze ans. Une autre entreprise. Deux jeunes Scrum Masters inséparables.;
+S2E03-002;;1;NARRATEUR;voix off;Ils voulaient changer le monde du travail. En commençant par le leur.;
+S2E03-003;;2;MANAGER;dialogue;Le client veut tout pour vendredi ! Tout ! Je me fiche de votre « capacité » !;hurlant
+S2E03-004;;2;JEUNE DAICHI;chuchotement;Ren… Laisse tomber. On ne gagnera pas contre lui.;
+S2E03-005;;2;JEUNE REN;dialogue;Si on laisse tomber, l’équipe va s’effondrer.;
+S2E03-006;;2;MANAGER;dialogue;Et si ça ne vous plaît pas, la porte est là !;
+S2E03-007;;3;NARRATEUR;voix off;Alors Ren porte tout. Les nuits. Les urgences. Les colères.;
+S2E03-008;;3;JEUNE REN;pensée;Encore une nuit. Juste une. Après, ça ira mieux.;
+S2E03-009;;4;JEUNE DAICHI;dialogue;Ren ! REN ! Appelez une ambulance !;criant
+S2E03-010;;5;JEUNE DAICHI;dialogue;Tiens bon. Je te tiens. Je ne te lâche pas.;à bout de souffle
+S2E03-011;;6;NARRATEUR;voix off;Le lendemain, le projet a été livré. Sans Ren.;
+S2E03-012;;6;NARRATEUR;voix off;Personne, dans cette entreprise, n’a demandé de ses nouvelles.;
+S2E03-013;;7;DAICHI;dialogue;Ce jour-là, j’ai compris quelque chose. Toi, tu étais à l’hôpital. Moi, j’étais devant le bureau de ce type.;
+S2E03-014;;7;DAICHI;dialogue;Il n’a même pas levé les yeux. Le système avait gagné. Comme toujours.;
+S2E03-015;;8;DAICHI;dialogue;On ne change pas le système de l’extérieur, Ren. On en prend le volant.;
+S2E03-016;;8;REN;voix off;Et une fois au volant, tu écrases qui ?;
+S2E03-017;;9;REN;dialogue;Tu m’as porté jusqu’à l’ambulance. Je ne l’ai jamais oublié.;
+S2E03-018;;9;REN;dialogue;Mais ce qui m’a sauvé, après, ce n’est pas un système. Ce sont des gens.;
+S2E03-019;;9;DAICHI;dialogue;Des gens. Tu as toujours été le romantique de nous deux.;sourire triste
+S2E03-020;;9;DAICHI;dialogue;Moi, j’ai choisi de ne plus jamais être celui qui porte un ami dans un escalier.;
+S2E03-021;;11;NARRATEUR;voix off;Lundi. Le Bootcamp Agile Hegemon devient obligatoire. Pour tout le monde.;
+S2E03-022;;11;JO;dialogue;Un examen pour prouver qu’on est agiles. On aura tout vu.;
+S2E03-023;;12;DAICHI;dialogue;Quarante questions. Trente minutes. Le score sera affiché sur votre profil.;voix de formateur
+S2E03-024;;12;YUKI;chuchotement;« Affiché sur votre profil »… C’est un examen ou une étiquette ?;
+S2E03-025;;12b;JO;chuchotement;Question sept : « Qui décide dans une équipe auto-organisée ? » Réponse attendue : « le coach certifié ».;
+S2E03-026;;12b;YUKI;chuchotement;C’est une blague ?;
+S2E03-027;;12b;JO;chuchotement;Non. C’est noté sur quarante.;
+S2E03-028;;13;KEVIN;pensée;« Ça dépend de l’équipe. » C’est la vraie réponse. Ça doit être un piège.;
+S2E03-029;;14;KEVIN;dialogue;À accompagner…;tout bas
+S2E03-030;;14b;YUKI;dialogue;Sofia a eu trente-neuf ?;
+S2E03-031;;14b;SOFIA;dialogue;J’ai répondu ce qu’ils voulaient entendre. Pas ce que je pense.;gênée
+S2E03-032;;14b;REN;dialogue;C’est exactement ce que ce test mesure.;
+S2E03-033;;15;DÉV 2;chuchotement;C’est lui, le « à accompagner » ?;
+S2E03-034;;15;KEVIN;pensée;Hier, j’étais en CDI. Aujourd’hui, je suis une étiquette.;
+S2E03-035;;16;GÉRARD;dialogue;Trente-huit sur quarante ! Voilà un vrai profil agile !;
+S2E03-036;;16;GÉRARD;dialogue;Courage, mon garçon. On repasse l’examen dans trois mois.;plus bas, gêné en voyant Kevin
+S2E03-037;;17;REN;dialogue;Kevin. Laisse ton ordinateur. Viens avec moi.;
+S2E03-038;;17;KEVIN;dialogue;Où ça ? Je dois réviser le Guide Scrum…;
+S2E03-039;;17;REN;dialogue;On va voir le vrai travail.;
+S2E03-040;;18;REN;chuchotement;Les Japonais appellent ça le gemba. L’endroit où le travail se fait vraiment.;
+S2E03-041;;18;REN;chuchotement;On ne pose pas de questions. On regarde. Dis-moi ce que tu vois.;
+S2E03-042;;19;KEVIN;chuchotement;Elle… elle attend. Depuis qu’on est arrivés, elle n’a rien pu faire.;
+S2E03-043;;19;KEVIN;chuchotement;Son ticket est bloqué. Il attend une signature de Hegemon.;
+S2E03-044;;20;KEVIN;chuchotement;Et lui, il commence un nouveau sujet sans avoir fini les trois autres. Comme nous, avant le Kanban.;
+S2E03-045;;21;REN;dialogue;En dix minutes, tu as vu deux problèmes que le QCM ne verra jamais.;
+S2E03-046;;21;REN;dialogue;Un Scrum Master, ce n’est pas quelqu’un qui connaît les réponses. C’est quelqu’un qui sait regarder.;
+S2E03-047;;21;KEVIN;dialogue;Alors je peux être « à accompagner »… et quand même voir des choses.;ému
+S2E03-048;;21b;KEVIN;dialogue;Excusez-moi… Depuis combien de temps votre ticket attend ? … Onze jours ? Pour une signature ?;
+S2E03-049;;21b;REN;dialogue;Note-le, Kevin. Un jour, quelqu’un aura besoin de ce chiffre.;
+S2E03-050;;22;SOFIA;dialogue;Hegemon vous donne quatorze fonctionnalités déjà décidées. Question : quel problème résolvent-elles ?;
+S2E03-051;;22;NOUVEAU PO;dialogue;Euh… Ce n’est pas écrit.;voix de Dév 1
+S2E03-052;;23;SOFIA;dialogue;Le double diamant. D’abord, on ouvre : on va voir les clients, on écoute, on comprend leur problème.;
+S2E03-053;;23;SOFIA;dialogue;Ensuite, on choisit le bon problème. Et seulement après, on cherche des solutions.;
+S2E03-054;;24;DAICHI;dialogue;Charmant, Sofia. Vraiment.;
+S2E03-055;;24;DAICHI;dialogue;Mais un peu lent. Chez Hegemon, les problèmes sont déjà choisis. Par ceux qui paient.;
+S2E03-056;;25;SOFIA;dialogue;Ceux qui paient ne sont pas ceux qui utilisent. C’est toute la différence.;
+S2E03-057;;26;SOFIA;dialogue;Bonsoir, madame Lemoine. On a dix minutes pour vous écouter. Pas pour vous vendre quelque chose.;
+S2E03-058;;26;YUKI;dialogue;Elle dit qu’elle n’utilise jamais le tableau de bord. Elle exporte tout dans un tableur.;elle note
+S2E03-059;;26;KEVIN;dialogue;La fonctionnalité numéro un de la feuille de route… c’est un tableau de bord.;à voix basse
+S2E03-060;;27;SOFIA;dialogue;On appellera un client chaque semaine. Tous les trois. C’est notre nouveau rituel.;
+S2E03-061;;28;NARRATEUR;voix off;Pendant ce temps, Marco n’a toujours rien dit.;
+S2E03-062;;28;MARCO;pensée;RTE Global. Un bureau à Francfort. Le salaire de deux vies de testeur.;
+S2E03-063;;29;MARCO;pensée;Vingt ans à entendre « l’année prochaine, Marco ». Vingt ans.;
+S2E03-064;;30;JO;dialogue;T’as une tête de type qui ne dort plus. Je m’y connais.;
+S2E03-065;;30;MARCO;dialogue;Rien. Des histoires de vieux.;il évite son regard
+S2E03-066;;31;KEVIN;pensée;Le logo de Hegemon… Pourquoi Marco a une lettre de Hegemon ?;
+S2E03-067;;31b;MARCO;dialogue;Tes tests sont bons, petite. Meilleurs que les miens.;
+S2E03-068;;31b;YUKI;dialogue;Ne dis pas ça. Tu parles comme quelqu’un qui s’en va.;inquiète
+S2E03-069;;31b;MARCO;dialogue;Moi ? Où veux-tu que j’aille ?;un rire forcé
+S2E03-070;;32;MARCO;pensée;Si je pars, l’équipe perd son testeur. Si je reste, je perds ma dernière chance.;
+S2E03-071;;32;MARCO;pensée;Et personne ne me demandera jamais ce que je veux, moi.;
+S2E03-072;;33;DAICHI;dialogue;Tu connais l’histoire de la grenouille dans l’eau qui chauffe, Ren ?;
+S2E03-073;;33;REN;dialogue;Je connais surtout l’histoire du thermomètre qu’on frotte.;
+S2E03-074;;34;DAICHI;dialogue;Ton équipe est dernière. Ton stagiaire est « à accompagner ». Et tu continues à parler de gens.;
+S2E03-075;;34;DAICHI;dialogue;Hegemon a quatre cents entreprises. Tu ne peux pas aller faire ton gemba dans chacune.;
+S2E03-076;;35;REN;dialogue;Non. Mais chacune a des gens capables de regarder. Il suffit de leur en laisser le droit.;
+S2E03-077;;35;REN;dialogue;Ton QCM ne mesure pas l’agilité, Daichi. Il mesure l’obéissance.;
+S2E03-078;;36;DAICHI;voix off;L’obéissance, c’est ce qui permet aux grandes choses de tenir debout.;
+S2E03-079;;36;REN;voix off;Non. Ça, c’est la confiance.;
+S2E03-080;;37;NARRATEUR;voix off;Deux auras. Le même vocabulaire. Deux intentions opposées.;
+S2E03-081;;38;DAICHI;dialogue;Tu crois qu’on gagne en ayant raison, Ren. On gagne en restant debout.;
+S2E03-082;;38;DAICHI;dialogue;Demande à ton testeur ce qu’il en pense.;sans se retourner
+S2E03-083;;39;REN;pensée;Mon testeur ? … Marco.;
+S2E03-084;;40;YUKI;dialogue;Quelqu’un a vu Marco ? Il n’est jamais en retard au daily.;
+S2E03-085;;40;JO;dialogue;Sa voiture n’est pas au parking.;
+S2E03-086;;41;KEVIN;dialogue;Hier, j’ai vu une lettre de Hegemon dans sa poche. Avec l’hexagone.;
+S2E03-087;;41;SOFIA;dialogue;Une lettre ? … Non. Pas Marco.;
+S2E03-088;;42;DAICHI;dialogue;Marco. Le poste que vous méritez depuis vingt ans.;
+S2E03-089;;42;MARCO;dialogue;Et l’équipe ? Qui fera les tests ?;
+S2E03-090;;42;DAICHI;dialogue;Ce ne sera plus votre problème. Vous serez au-dessus de ça.;doucement
+S2E03-091;;43;MARCO;pensée;« Au-dessus de ça. » Comme si l’équipe était un problème.;
+S2E03-092;;44;NARRATEUR;voix off;Il signe.;
+S2E03-093;;45;REN;dialogue;Marco…;tout bas
+S2E03-094;;46;YUKI;dialogue;Il n’a même pas dit au revoir.;la voix brisée
+S2E03-095;;46;JO;dialogue;Trente ans de métier. Et il part par un texto.;
+S2E03-096;;46;SOFIA;dialogue;Ce n’est pas lui qui est parti. C’est Hegemon qui l’a acheté. Comme le reste.;
+S2E03-097;;47;NARRATEUR;voix off;Sur le bureau, il a laissé une seule chose.;
+S2E03-098;;47;NARRATEUR;voix off;Son badge de l’équipe pilote.;
+S2E03-099;;47b;SOFIA;dialogue;La colonne « En test » est vide.;
+S2E03-100;;47b;JO;dialogue;Non. On la remplira à tour de rôle.;
+S2E03-101;;48;KEVIN;dialogue;Monsieur Takeda… Qui va tester, maintenant ?;
+S2E03-102;;48;REN;dialogue;Tout le monde. Ensemble. Comme Marco nous l’a appris.;
+S2E03-103;;48b;GÉRARD;pensée;Ils l’ont acheté comme ils m’ont acheté. Il découvrira vite le prix.;
+S2E03-104;;49;REN;pensée;Daichi a raison sur un point. Il sait où frapper.;
+S2E03-105;;49;REN;pensée;Mais il oublie une chose. Les gens qu’on achète ne restent jamais achetés.;
+S2E03-106;;50;NARRATEUR;voix off;Prochain épisode : « ARGUS ».;
+S2E03-107;;51;LINA;dialogue;ARGUS est prêt. Il détectera le stress de chaque employé avant qu’il ne soit trop tard.;posée
+S2E03-108;;51;MONSIEUR H.;dialogue;Admirable, docteur Cheng. Commencez par la Tour Monolithe.;très calme
+S2E03-109;;51;LINA;dialogue;Pourquoi celle-là ?;
+S2E03-110;;51;MONSIEUR H.;dialogue;Parce que c’est là qu’ils croient encore être libres.;

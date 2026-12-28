@@ -1,0 +1,103 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S2E06-001;;1;NARRATEUR;voix off;Un mardi matin, quelqu’un pousse la porte de la Tour. Avec une valise.;
+S2E06-002;;2;YUKI;dialogue;Marco ?!;
+S2E06-003;;2;JO;dialogue;Tiens. Le RTE Global.;pince-sans-rire
+S2E06-004;;3;MARCO;dialogue;Le titre était beau. Le bureau aussi.;
+S2E06-005;;3;MARCO;dialogue;Mais là-bas, personne ne m’appelait par mon prénom.;
+S2E06-006;;4;YUKI;dialogue;Marco. Marco, Marco, Marco. Voilà, ça fait quatre fois.;
+S2E06-007;;4;MARCO;dialogue;Ça me suffira pour l’année, petite.;un rire ému
+S2E06-008;;5;MARCO;dialogue;Je n’ai pas seulement démissionné. J’ai rapporté ça.;
+S2E06-009;;5;MARCO;dialogue;La Tour sera vendue par lots dans soixante jours. Les équipes de test d’abord.;
+S2E06-010;;6;REN;dialogue;Gérard disait vrai. Et maintenant, on a deux témoins.;
+S2E06-011;;6;JO;dialogue;Deux témoins, ça ne pèsera rien contre quatre cents entreprises.;
+S2E06-012;;6b;MARCO;dialogue;Tu ne me demandes pas pourquoi je suis parti ?;
+S2E06-013;;6b;REN;dialogue;Je sais pourquoi. Vingt ans de « l’année prochaine, Marco ».;
+S2E06-014;;6b;MARCO;dialogue;Et tu ne m’en veux pas ?;
+S2E06-015;;6b;REN;dialogue;Je t’en voudrais si tu n’étais pas revenu.;
+S2E06-016;;7;REN;pensée;Il a raison. Une seule équipe ne suffira jamais.;
+S2E06-017;;7;REN;pensée;Il faut toute la Tour.;
+S2E06-018;;9;REN;dialogue;Un forum ouvert. Pas d’ordre du jour imposé. Chacun propose le sujet qui le brûle, et on avance avec ceux qui veulent.;
+S2E06-019;;9;KEVIN;dialogue;Et qui va l’animer ?;
+S2E06-020;;9;REN;dialogue;Toi. Avec moi.;
+S2E06-021;;10;KEVIN;dialogue;Moi ? Je suis « à accompagner » !;
+S2E06-022;;10;REN;dialogue;Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.;
+S2E06-023;;11;NADIA;dialogue;On invite aussi Phénix ? Ceux qui trichent ?;
+S2E06-024;;11;KEVIN;dialogue;Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.;
+S2E06-025;;11b;DAICHI;pensée;Un forum ouvert. Sur le toit. Tu n’as jamais su faire autrement, Ren.;
+S2E06-026;;12;LINA;dialogue;Mes codes d’administratrice. Les journaux d’ARGUS. Tout ce que les RH ont exporté.;
+S2E06-027;;12;JO;dialogue;Pourquoi vous faites ça ? Vous allez perdre votre poste.;
+S2E06-028;;13;LINA;dialogue;J’ai créé ARGUS pour soigner les gens. Ils s’en servent pour choisir qui jeter.;
+S2E06-029;;13;LINA;dialogue;Une stagiaire de vingt ans m’a rappelé ce que veut dire écouter. J’avais oublié.;
+S2E06-030;;14;JO;dialogue;Les exports RH, avec les dates… et la signature de Daichi Mori.;
+S2E06-031;;14;JO;dialogue;Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte.;
+S2E06-032;;14b;NADIA;dialogue;Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant.;
+S2E06-033;;14b;LINA;dialogue;Je ne suis d’aucun côté, Nadia. Je suis du côté des données honnêtes.;
+S2E06-034;;14b;NADIA;dialogue;C’est un côté, ça. C’est même le nôtre.;
+S2E06-035;;14b;LINA;dialogue;… Admettons.;l’ombre d’un sourire
+S2E06-036;;15;NARRATEUR;voix off;Aux archives, Gérard écrit. À la main. Douze pages.;
+S2E06-037;;16;GÉRARD;pensée;Pour la première fois de ma vie, j’écris un document qui ne protège que les autres.;
+S2E06-038;;17;GÉRARD;dialogue;Mademoiselle… C’est pour vous. Vous m’avez détesté à juste titre.;
+S2E06-039;;17;SOFIA;dialogue;Je vous déteste encore un peu.;froide, puis plus douce
+S2E06-040;;17;SOFIA;dialogue;Mais merci.;
+S2E06-041;;17b;SOFIA;dialogue;Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté ».;
+S2E06-042;;17b;REN;dialogue;Il lui a fallu du courage pour écrire ça.;
+S2E06-043;;17b;SOFIA;dialogue;Je sais. C’est bien ce qui m’énerve.;
+S2E06-044;;18;NARRATEUR;voix off;Vingt-deux heures. Ils devaient être vingt. Ils sont cent quarante.;
+S2E06-045;;19;KEVIN;dialogue;Bonsoir… Euh. Il n’y a qu’une règle, ce soir. Les personnes présentes sont les bonnes personnes.;
+S2E06-046;;19;KEVIN;dialogue;Et si un groupe ne vous apprend rien, partez en rejoindre un autre. C’est la loi des deux pieds.;
+S2E06-047;;20;NARRATEUR;voix off;En dix minutes, le mur se couvre de sujets. Personne ne les a imposés.;
+S2E06-048;;20b;LINA;dialogue;Oui, ARGUS mesure vos frappes. Non, ce n’est pas pour votre santé. Je suis désolée.;
+S2E06-049;;20b;JO;dialogue;Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes.;
+S2E06-050;;21;CHEF DE PHÉNIX;dialogue;Je dirige l’équipe Phénix. Première au classement.;
+S2E06-051;;21;CHEF DE PHÉNIX;dialogue;Nos points sont faux. On a triplé toutes nos estimations. Et on n’en peut plus de mentir.;la voix qui se casse
+S2E06-052;;22;DÉV 2;dialogue;Nous aussi. Treize points pour une connexion. Pardon, Yuki.;
+S2E06-053;;22;YUKI;dialogue;Bienvenue au club.;émue
+S2E06-054;;23;MARCO;dialogue;Dans les usines Toyota, n’importe quel ouvrier peut tirer une corde et arrêter toute la chaîne s’il voit un défaut. Ça s’appelle l’andon.;
+S2E06-055;;23;MARCO;dialogue;Ce soir, le défaut, c’est l’indice. Et on est cent quarante à tenir la corde.;
+S2E06-056;;24;SOFIA;dialogue;Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure.;
+S2E06-057;;24;SOFIA;dialogue;Ils peuvent réorganiser trois équipes. Pas vingt-trois.;
+S2E06-058;;25;NARRATEUR;voix off;Vingt-trois équipes. Vingt-trois mains levées.;
+S2E06-059;;25b;HÉLÈNE;dialogue;Je n’ai plus le pouvoir de décider grand-chose. Mais il me reste celui de signer.;
+S2E06-060;;25b;HÉLÈNE;dialogue;Les vrais chiffres, je les transmettrai moi-même au conseil de Hegemon. Avec ma signature.;
+S2E06-061;;25b;REN;dialogue;Vous risquez votre poste.;
+S2E06-062;;25b;HÉLÈNE;dialogue;Sur le papier, Ren. Seulement sur le papier.;
+S2E06-063;;26;CHEF DE PHÉNIX;dialogue;Mais sans points, comment on promet une date aux clients ?;
+S2E06-064;;26;KEVIN;dialogue;On compte ce qu’on termine chaque semaine. Nous, c’est entre huit et douze demandes.;
+S2E06-065;;27;KEVIN;dialogue;Il reste quarante demandes. Donc entre quatre et cinq semaines. Sans une seule estimation.;
+S2E06-066;;27;MARCO;dialogue;Le petit fait de la prévision par le débit. J’ai mis trente ans à comprendre ça.;
+S2E06-067;;28;SOFIA;dialogue;Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités.;
+S2E06-068;;28;YUKI;dialogue;Le moyen le moins cher de la tester ? Du papier, des ciseaux et un vrai client.;
+S2E06-069;;29;NARRATEUR;voix off;Six heures du matin. Une cliente accepte de tester le prototype. Sur la terrasse d’un café.;
+S2E06-070;;29;NADIA;pensée;Elle ne regarde pas les boutons. Elle cherche le bouton « Annuler »… et il n’existe pas.;
+S2E06-071;;30;SOFIA;dialogue;Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code.;
+S2E06-072;;31;KEVIN;dialogue;Trois… deux… un…;
+S2E06-073;;31;KEVIN;dialogue;On tire la corde !;
+S2E06-074;;32;NARRATEUR;voix off;En une seconde, l’indice s’effondre. Toutes les équipes reviennent à leurs vrais chiffres.;
+S2E06-075;;33;DÉV 1;dialogue;On est vingtièmes ! Et on est honnêtes !;
+S2E06-076;;33;JO;dialogue;Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois.;
+S2E06-077;;33b;GÉRARD;pensée;Mon Gantt n’a jamais fait pleurer de joie un open space.;
+S2E06-078;;34;DAICHI;dialogue;Tu as détruit l’indice. Six mois de travail.;
+S2E06-079;;34;REN;dialogue;Non. On a juste arrêté de chauffer le thermomètre.;
+S2E06-080;;35;DAICHI;dialogue;Tu crois avoir gagné ? Monsieur H. peut fermer cette Tour d’un trait de stylo. Et tes cent quarante amis avec.;
+S2E06-081;;35;DAICHI;dialogue;Arrête maintenant, Ren. Pour eux. Pour toi.;
+S2E06-082;;36;DAICHI;voix off;Je t’ai protégé jusqu’ici. Je ne pourrai plus.;
+S2E06-083;;36;REN;voix off;Tu ne m’as jamais protégé, Daichi. Tu t’es protégé de moi.;
+S2E06-084;;37;REN;dialogue;Tu m’as porté jusqu’à l’ambulance. Je te dois la vie.;
+S2E06-085;;37;REN;dialogue;Mais toi, Daichi… Le jour où tu tomberas, qui te portera ?;
+S2E06-086;;38;DAICHI;pensée;Qui me portera… ?;
+S2E06-087;;38;NARRATEUR;voix off;Pour la première fois depuis douze ans, Daichi Mori n’a rien à répondre.;
+S2E06-088;;39;REN;pensée;Il y a encore quelqu’un, derrière le système. Je l’ai vu.;
+S2E06-089;;39b;DAICHI;pensée;« Je te tiens. Je ne te lâche pas. » C’est moi qui disais ça.;
+S2E06-090;;40;HÉLÈNE;dialogue;Une convocation au siège. Vendredi. Pour vous et pour moi.;
+S2E06-091;;41;MONSIEUR H.;dialogue;Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer.;très calme
+S2E06-092;;41;MONSIEUR H.;dialogue;Venez seul, monsieur Takeda.;
+S2E06-093;;42;REN;dialogue;Non.;
+S2E06-094;;42;REN;dialogue;Je ne viens plus jamais seul.;
+S2E06-095;;43;NARRATEUR;voix off;Derrière la vitre, ils sont huit. Lina Cheng. Gérard Bastion. Et toute l’équipe.;
+S2E06-096;;43b;JO;dialogue;On y va comment, au siège ? Avec les preuves, Lina, Gérard…;
+S2E06-097;;43b;MARCO;dialogue;Et un thermomètre, au cas où.;
+S2E06-098;;43b;YUKI;dialogue;Et un verre d’eau.;
+S2E06-099;;43b;REN;dialogue;Toujours.;un sourire
+S2E06-100;;44;NARRATEUR;voix off;Prochain épisode : « Le visage ». Le dernier épisode de la saison.;
+S2E06-101;;45;MONSIEUR H.;chuchotement;Dix personnes… Ils viennent à dix.;
+S2E06-102;;45;MONSIEUR H.;pensée;Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois.;
