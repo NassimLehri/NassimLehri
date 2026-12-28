@@ -6,7 +6,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 
 - **Personnages** : Ren, Sofia, Yuki, Marco, Jo, Kevin, Hélène, Gérard, Daichi, Monsieur H. (post-générique), Dév 1 et Dév 2 (les deux développeurs de l'épisode 1). Aucune nouvelle voix.
 - **Jauges** : celle de Ren reprend à 88 % (fin de l'épisode 1) et descend par **doute**. Première apparition de la jauge **confiance de l'équipe**, collective : elle chute quand Sofia découvre la triche, puis remonte quand l'équipe choisit la vérité.
-- **Pratiques mises en scène** : la loi de Goodhart, le no estimate (compter ce qui est terminé au lieu d'estimer en points), le Kanban (limites de travail en cours : « arrêter de commencer, commencer à finir »), le délai client du lean (le temps entre une demande et sa mise en ligne).
+- **Pratiques mises en scène** : la loi de Goodhart, le no estimate (compter ce qui est terminé au lieu d'estimer en points), le Kanban (limites de travail en cours : « arrêter de commencer, commencer à finir »), le délai client du lean (le temps entre une demande et sa mise en ligne), et côté produit la recherche utilisateurs (les entretiens clients de Sofia) et la voix du client (des citations de clients montrées en revue au lieu d'un score).
 - **Indices à semer** : la tasse d'Okabe (saison 3), un moment discret entre Ren et Sofia (héritage), « la dernière fois » de Daichi (le flashback de l'épisode 3), les sondes qui enregistrent tout (ARGUS, épisode 4).
 
 ---
@@ -24,7 +24,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **JO** (dialogue) : Rien. J'ai regardé les mises en production. Zéro.
 
 ### Plan 3 : le daily de l'équipe pilote devant son tableau, Kevin chronomètre
-- **SOFIA** (dialogue) : Hier, on a livré le paiement en trois fois. Les clients l'attendaient depuis un mois.
+- **SOFIA** (dialogue) : Hier, on a livré le paiement en trois fois. Douze clients nous l'avaient demandé en entretien.
 - **MARCO** (dialogue) : Et zéro bug en recette. Je l'ai cassé dans tous les sens.
 - **YUKI** (dialogue, les yeux sur l'écran) : Et ça ne compte pour rien.
 
@@ -230,8 +230,9 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 ### Plan 45 : la grande salle de revue, comble ; Daichi au premier rang, Gérard à côté avec sa tablette
 - **NARRATEUR** : Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.
 
-### Plan 46 : Sofia présente, le produit à l'écran
-- **SOFIA** (dialogue) : Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Voici ses retours.
+### Plan 46 : Sofia présente, le produit à l'écran ; des citations de clients s'affichent (texte ajouté à l'animation)
+- *Libellés* : « "Enfin, je peux payer en trois fois !" – Claire, cliente » ; « "Simple. Rapide. Merci." – Karim, client »
+- **SOFIA** (dialogue) : Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu'en disent les clients, avec leurs mots.
 
 ### Plan 47 : Yuki s'avance, les mains qui tremblent ; Sofia juste à côté d'elle
 - **YUKI** (dialogue) : Et je dois vous dire autre chose. La semaine dernière, j'ai doublé nos estimations. Pour monter au classement.

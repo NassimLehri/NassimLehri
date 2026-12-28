@@ -18,6 +18,7 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 - **L'arc** : Ren découvre que l'agilité ne ressemble pas à la même chose partout. Chaque maître lui apprend une forme différente de confiance.
 - **Le final** : Ren refuse le titre de « maître » et transmet le rôle aux équipes elles-mêmes. Il disparaît de la scène, et sa jauge s'efface pour de bon. Dernier plan : le toit de la Tour, avec Kevin qui anime une rétro sans lui.
 - **Pratiques** : le lean à sa source. Okabe a appris « l'eau » dans une usine japonaise (épisode spécial S8) : le flux, le respect des personnes, le kaizen. Chaque maître montre une pratique dans son métier : le Kanban à l'hôpital (la file des patients), l'andon à l'atelier, le no estimate dans la start-up, la rétro à l'école.
+- **Approche produit** : chaque maître écoute ses « clients » à sa façon : la carte du parcours patient à l'hôpital, l'observation sur le terrain à l'atelier, le double diamant avec les enfants à l'école, les tests utilisateurs chaque semaine dans la start-up. Face à « La Méthode Takeda », qui copie les rituels, la leçon : un rituel sans client au centre n'est qu'une cérémonie.
 - **À semer en saison 2** :
   - la tasse d'eau d'Okabe au post-générique de l'épisode 7 ;
   - Daichi qui démissionne de Hegemon pour « aider les 400 entreprises » ;
