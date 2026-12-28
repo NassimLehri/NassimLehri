@@ -161,3 +161,21 @@ New image, view from inside the audience: in the foreground at the bottom of the
 - 25 : validé (Daichi sur scène face à la salle comble, même décor que 21 et 22).
 - 15 : Gemini garde le front dégarni malgré deux essais ; l'image est recadrée plus serré sur les yeux (sourcils, lunettes, reflet de Ren), le haut du crâne n'est plus visible.
 Toutes les images de l'épisode sont définitives.
+
+## Lot 4 : visages vides sur deux images des scènes ajoutées
+
+Les 18 images des scènes ajoutées sont validées et installées. Deux d'entre elles ont des figurants sans visage, à reprendre dans Gemini en joignant l'image.
+
+### 20b : le couloir vers l'auditorium
+Au fond, autour de la porte et derrière Marco, plusieurs têtes n'ont ni yeux, ni nez, ni bouche.
+**À joindre** : `images/20b_Couloir_auditorium.png`
+```
+Keep this exact image (same corridor, same people, same poses, same clothes, same framing, same lighting). Only fix the background crowd: every person in the background, including the small figures near the auditorium doors and behind the grey-haired man, must have a real drawn face with eyes, nose and mouth, in the same 1990s shonen anime style. No blank faceless heads. Do not change Marco (grey hair, grey beard, black waistcoat) or Jo (black hoodie, stubble). No text, no watermark --ar 16:9
+```
+
+### 18b : Gérard félicite l'équipe Phénix
+Au fond, au centre, l'homme aux bras croisés et la femme à côté de lui n'ont pas de visage.
+**À joindre** : `images/18b_Gerard_felicite_Phenix.png`
+```
+Keep this exact image (same office, same people, same poses, same clothes, same framing, same lighting). Only fix the background: the man with crossed arms and the woman standing next to him near the window, and every other small figure in the background, must have a real drawn face with eyes, nose and mouth, in the same 1990s shonen anime style. No blank faceless heads. Do not change Gérard, Sofia or Jo. No text, no watermark --ar 16:9
+```

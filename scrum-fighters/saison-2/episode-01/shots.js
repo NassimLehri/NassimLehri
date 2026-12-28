@@ -32,10 +32,10 @@ window.SHOTS = [
     { k: 'say', who: 'MARCO', side: 'r', text: 'Elle a l’air plus en forme que toi, Jo.', em: 'taquin' }] },
   { img: '03b', desc: 'Sofia rejoint Ren près du pilier, une part de gâteau à la main', cam: 'push', mood: 'soft', min: 8, fx: {
     sunbeams: { u: .85, v: .05, ang: .8, col: '255,230,180', a: .35 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Tu ne viens pas fêter ça ?', at: .8, em: 'chaleureuse, elle lui tend une part de gâteau' },
-    { k: 'say', who: 'REN', side: 'l', text: 'Je profite de la vue.', em: 'doux' },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Un an sans incendie… Tu vas finir par t’ennuyer, Ren.', em: 'taquine' },
-    { k: 'say', who: 'REN', side: 'l', text: 'J’espère bien.', em: 'un sourire' }] },
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu ne viens pas fêter ça ?', at: .8, em: 'chaleureuse, elle lui tend une part de gâteau' },
+    { k: 'say', who: 'REN', side: 'r', text: 'Je profite de la vue.', em: 'doux' },
+    { k: 'say', who: 'SOFIA', side: 'l', text: 'Un an sans incendie… Tu vas finir par t’ennuyer, Ren.', em: 'taquine' },
+    { k: 'say', who: 'REN', side: 'r', text: 'J’espère bien.', em: 'un sourire' }] },
   { img: '03', desc: 'Gros plan : Ren sourit, un peu en retrait, un café à la main', cam: 'push', mood: 'soft', min: 9, lines: [
     { k: 'think', who: 'REN', text: 'Ils n’ont plus besoin de moi pour avancer. C’est exactement ce que je voulais.', at: 1.0, em: 'apaisé, un sourire' },
     { k: 'think', who: 'REN', text: 'Alors pourquoi j’ai l’impression que quelque chose approche ?', em: 'une inquiétude sourde' }] },
@@ -84,9 +84,9 @@ window.SHOTS = [
     { k: 'say', who: 'JO', side: 'r', text: 'Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.', at: 2.8, em: 'à voix basse, inquiet' }] },
   { img: '10b', desc: 'Salle serveurs, la nuit : Ren penché derrière Jo, devant l’écran', cam: 'push', mood: 'night', min: 8, fx: {
     glow: { u: .45, v: .45, r: .35, col: '120,255,170', flick: .3, a: .3 }, heartbeat: [5.5, 9] }, lines: [
-    { k: 'say', who: 'REN', side: 'r', text: 'Qui les a installées ?', at: .8, em: 'à voix basse' },
-    { k: 'say', who: 'JO', side: 'l', text: 'Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.', em: 'inquiet' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.', em: 'posé, ferme' }] },
+    { k: 'say', who: 'REN', side: 'l', text: 'Qui les a installées ?', at: .8, em: 'à voix basse' },
+    { k: 'say', who: 'JO', side: 'r', text: 'Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.', em: 'inquiet' },
+    { k: 'say', who: 'REN', side: 'l', text: 'Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.', em: 'posé, ferme' }] },
   { img: '11', desc: 'Les portes de l’ascenseur s’ouvrent : silhouette en costume neuf, badge Hegemon', cam: 'push', mood: 'villain', min: 6, fx: {
     doors: true, glint: [{ t: 2.2, x: .5, y: .27 }], labels: [{ t: .4, x: .06, y: .08, text: '10H00' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Et à dix heures…', at: 1.0, em: 'suspense' }] },
@@ -132,8 +132,8 @@ window.SHOTS = [
     { k: 'say', who: 'MARCO', side: 'r', text: 'En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.', em: 'posé' },
     { k: 'say', who: 'REN', side: 'l', text: 'On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.', em: 'calme, ferme' }] },
   { img: '17c', desc: 'Kevin pose la question ; Yuki détourne le regard vers l’écran rouge', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [3.6, 7] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Mais… si c’est l’écran qui décide qui reste ?', at: .8, em: 'timide, naïf' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Alors on lui montrera qu’il se trompe.', at: 4.2, em: 'après un silence, calme' }] },
+    { k: 'say', who: 'KEVIN', side: 'r', text: 'Mais… si c’est l’écran qui décide qui reste ?', at: .8, em: 'timide, naïf' },
+    { k: 'say', who: 'REN', side: 'l', text: 'Alors on lui montrera qu’il se trompe.', at: 4.2, em: 'après un silence, calme' }] },
   { img: '18', desc: 'Deux développeurs d’une autre équipe chuchotent devant leur tableau', cam: 'push', mood: 'comedy', min: 7, lines: [
     { k: 'whisper', who: 'DÉV 1', pos: [.5, .08], text: 'Cette histoire vaut trois points. On met huit ?', at: .8, em: 'complice' },
     { k: 'whisper', who: 'DÉV 2', pos: [.5, .08], text: 'Mets treize. L’équipe Phénix met treize partout.', em: 'blasé' }] },
