@@ -377,7 +377,12 @@ Indices à semer dans cette saison :
 
 ## 6. Pour la suite
 
-- **Épisode 2** : script complet dans `episode-02/script-episode-02.md` (56 plans, 115 répliques, environ 11 min).
+- **Épisode 2** : script complet dans `episode-02/script-episode-02.md` (57 plans, 117 répliques, environ 11 min).
+- **Épisode 3 « Le coach »** : `episode-03/script-episode-03.md` (57 plans, 110 répliques) et `episode-03/prompts-images.md` (53 images).
+- **Épisode 4 « ARGUS »** : `episode-04/script-episode-04.md` (55 plans, 106 répliques) et `episode-04/prompts-images.md` (52 images).
+- **Épisode 5 « Le gardien du Gantt »** : `episode-05/script-episode-05.md` (54 plans, 105 répliques) et `episode-05/prompts-images.md` (51 images).
+- **Épisode 6 « L'alliance »** : `episode-06/script-episode-06.md` (54 plans, 102 répliques) et `episode-06/prompts-images.md` (50 images).
+- **Épisode 7 « Le visage »** : `episode-07/script-episode-07.md` (58 plans, 106 répliques) et `episode-07/prompts-images.md` (55 images).
 
 - **Images** : il faudra des fiches personnages pour Daichi, Lina Cheng, Monsieur H. et Nadia, plus Gérard avec son badge Hegemon. Je peux écrire leurs prompts, puis ceux des illustrations de l'épisode 1 (environ 30 images, dont 6 réutilisées de la saison 1 : Tour, open space, auditorium, salle du Codir, bureau d'Hélène, toit).
 - **Voix** : il faudra deux nouvelles voix Gemini, une pour Daichi (chaleureuse et posée, proche de celle de Ren, mais plus lisse) et une pour Monsieur H. (grave, très lente, celle du « ??? » de l'épisode 7).
