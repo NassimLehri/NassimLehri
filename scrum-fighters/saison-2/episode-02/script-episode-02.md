@@ -6,7 +6,7 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 
 - **Personnages** : Ren, Sofia, Yuki, Marco, Jo, Kevin, Hélène, Gérard, Daichi, Monsieur H. (post-générique), Dév 1 et Dév 2 (les deux développeurs de l'épisode 1). Aucune nouvelle voix.
 - **Jauges** : celle de Ren reprend à 88 % (fin de l'épisode 1) et descend par **doute**. Première apparition de la jauge **confiance de l'équipe**, collective : elle chute quand Sofia découvre la triche, puis remonte quand l'équipe choisit la vérité.
-- **Pratiques mises en scène** : la loi de Goodhart, le no estimate (compter ce qui est terminé au lieu d'estimer en points), le Kanban (limites de travail en cours : « arrêter de commencer, commencer à finir »), le délai client du lean (le temps entre une demande et sa mise en ligne), et côté produit la recherche utilisateurs (les entretiens clients de Sofia) et la voix du client (des citations de clients montrées en revue au lieu d'un score).
+- **Pratiques mises en scène** : la loi de Goodhart, le no estimate (compter ce qui est terminé au lieu d'estimer en points), le Kanban (limites de travail en cours : « arrêter de commencer, commencer à finir »), le délai client du lean (le temps entre une demande et sa mise en ligne), et côté discovery produit la recherche utilisateurs (les entretiens clients de Sofia) et la voix du client (des citations de clients montrées en revue au lieu d'un score).
 - **Indices à semer** : la tasse d'Okabe (saison 3), un moment discret entre Ren et Sofia (héritage), « la dernière fois » de Daichi (le flashback de l'épisode 3), les sondes qui enregistrent tout (ARGUS, épisode 4).
 
 ---
