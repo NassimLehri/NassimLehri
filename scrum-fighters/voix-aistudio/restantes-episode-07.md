@@ -1,4 +1,4 @@
-# Épisode 7 : répliques restantes pour AI Studio (19 sur 94)
+# Épisode 7 : répliques restantes pour AI Studio (16 sur 94)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,16 +12,7 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## HÉLÈNE — voix : Kore (5 répliques)
-
-**E07-095**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, froide, sans hausser le ton: "Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne."`
-
-**E07-096**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Vous avez détruit le produit de votre propre entreprise pour gagner une réunion."`
-
-**E07-097**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "La sécurité vous raccompagnera."`
+## HÉLÈNE — voix : Kore (2 répliques)
 
 **E07-099**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, sincère: "Monsieur Takeda. Je vous dois des excuses. À vous tous."`
@@ -61,20 +52,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **E07-111**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Alors t’as raté. On a encore besoin de toi pour les cafés."`
 
-## KEVIN — voix : Puck (1 répliques)
+## YUKI — voix : Leda (1 répliques)
 
-**E07-108**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
+**E07-106**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
 
 ## JO — voix : Umbriel (1 répliques)
 
 **E07-107**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, ébloui: "C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça."`
 
-## YUKI — voix : Leda (1 répliques)
+## KEVIN — voix : Puck (1 répliques)
 
-**E07-106**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, un peu nerveuse, mais souriante: "Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines."`
+**E07-108**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro: "CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos."`
 
 ## GÉRARD — voix : Algenib (1 répliques)
 

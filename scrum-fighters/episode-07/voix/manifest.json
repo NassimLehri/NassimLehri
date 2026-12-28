@@ -973,5 +973,44 @@
     "durationSeconds": 1.96,
     "durationMs": 1960,
     "sizeBytes": 94158
+  },
+  {
+    "id": "E07-095",
+    "order": 95,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "intention": "froide, sans hausser le ton",
+    "text": "Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne.",
+    "filename": "E07-095.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.92,
+    "durationMs": 5920,
+    "sizeBytes": 284238
+  },
+  {
+    "id": "E07-096",
+    "order": 96,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "intention": "",
+    "text": "Vous avez détruit le produit de votre propre entreprise pour gagner une réunion.",
+    "filename": "E07-096.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.44,
+    "durationMs": 4440,
+    "sizeBytes": 213198
+  },
+  {
+    "id": "E07-097",
+    "order": 97,
+    "character": "HÉLÈNE",
+    "voice": "Kore",
+    "intention": "",
+    "text": "La sécurité vous raccompagnera.",
+    "filename": "E07-097.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.74,
+    "durationMs": 1740,
+    "sizeBytes": 83598
   }
 ]

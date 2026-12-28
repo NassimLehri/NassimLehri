@@ -1,4 +1,4 @@
-# Épisode 7 : scènes à deux voix pour AI Studio (10 scènes, 22 répliques à faire)
+# Épisode 7 : scènes à deux voix pour AI Studio (9 scènes, 19 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,40 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 62 — Single-speaker
-
-*Hélène debout, froide, prononce la suspension*
-
-| Nom | Voix |
-|---|---|
-| Helene | Kore |
-
-**Bloc 1 — Helene** (Kore) — Style : *froide, sans hausser le ton*  
-`Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne.`
-
-**Bloc 2 — Helene** (Kore) — Style : *naturel*  
-`Vous avez détruit le produit de votre propre entreprise pour gagner une réunion.`
-
-**Bloc 3 — Helene** (Kore) — Style : *naturel*  
-`La sécurité vous raccompagnera.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Hélène debout, froide, prononce la suspension. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Jeu : réplique 1 (Helene) froide, sans hausser le ton. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Helene: Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne.
-Helene: Vous avez détruit le produit de votre propre entreprise pour gagner une réunion.
-Helene: La sécurité vous raccompagnera.
-```
-</details>
-
-Répliques : E07-095, E07-096, E07-097
-
-## Scène 2 — plans 64 — Multi-speaker
+## Scène 1 — plans 64 — Multi-speaker
 
 *Hélène se tourne vers Ren et l’équipe*
 
@@ -85,7 +52,7 @@ Helene: Alors c’est eux qui décideront de la suite. Pas un comité.
 
 Répliques : E07-099, E07-100, E07-101
 
-## Scène 3 — plans 66, 67 — Multi-speaker
+## Scène 2 — plans 66, 67 — Multi-speaker
 
 *Marco anime un PI Planning, les équipes collent leurs objectifs / Sofia forme trois nouveaux PO*
 
@@ -115,7 +82,7 @@ Sofia: Règle numéro un : un PO dit non. Souvent. Et poliment.
 
 Répliques : E07-103, E07-105
 
-## Scène 4 — plans 67, 68 — Multi-speaker
+## Scène 3 — plans 67, 68 — Multi-speaker
 
 *Sofia forme trois nouveaux PO / Yuki fait une démo devant 200 personnes*
 
@@ -145,7 +112,7 @@ Yuki: Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre tou
 
 Répliques : E07-105, E07-106
 
-## Scène 5 — plans 68, 69 — Multi-speaker
+## Scène 4 — plans 68, 69 — Multi-speaker
 
 *Yuki fait une démo devant 200 personnes / Jo de jour, il plisse les yeux au soleil*
 
@@ -175,7 +142,7 @@ Jo: C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.
 
 Répliques : E07-106, E07-107
 
-## Scène 6 — plans 70 — Single-speaker
+## Scène 5 — plans 70 — Single-speaker
 
 *Kevin embauché, lettre encadrée sur son bureau*
 
@@ -200,7 +167,7 @@ Kevin: CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.
 
 Répliques : E07-108
 
-## Scène 7 — plans 72 — Multi-speaker
+## Scène 6 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -230,7 +197,7 @@ Ren: Un Scrum Master réussit quand on n’a plus besoin de lui.
 
 Répliques : E07-109, E07-110
 
-## Scène 8 — plans 72 — Multi-speaker
+## Scène 7 — plans 72 — Multi-speaker
 
 *Toit au coucher du soleil : Ren assis avec son équipe*
 
@@ -260,7 +227,7 @@ Marco: Alors t’as raté. On a encore besoin de toi pour les cafés.
 
 Répliques : E07-110, E07-111
 
-## Scène 9 — plans 74 — Single-speaker
+## Scène 8 — plans 74 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -287,7 +254,7 @@ Narrateur: Merci d’avoir suivi Renne, Sofia, Marco, Yuki, Jo et Kevin.
 
 Répliques : E07-114, E07-115
 
-## Scène 10 — plans 77, 78 — Multi-speaker
+## Scène 9 — plans 77, 78 — Multi-speaker
 
 *Gérard ouvre un carnet neuf / Une main se pose sur son épaule : homme sans visage, lunettes brillantes*
 
