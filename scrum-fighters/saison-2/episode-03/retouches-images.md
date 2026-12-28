@@ -2,6 +2,8 @@
 
 Les 57 images de l'épisode sont reçues et rangées. 52 sont bonnes. Cinq images restent à reprendre.
 
+**Lot 1 : 12, 20, 22 et 23 faites et validées. Reste la 02.**
+
 Pour chaque retouche, ouvre l'image dans Gemini avec les pièces indiquées (les fiches sont jointes sous les noms `s2e03-ref-…`), puis commence par : « Garde exactement cette image (même cadrage, même décor, mêmes personnages). Change seulement ce qui suit. »
 
 ---
