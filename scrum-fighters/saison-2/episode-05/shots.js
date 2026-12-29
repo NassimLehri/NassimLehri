@@ -175,10 +175,10 @@ window.SHOTS = [
   { img: '42', desc: 'La nuit, le sous-sol des archives ; Gérard, relégué, à un vieux bureau sous une ampoule ; il dessine trois colonnes sur une feuille', cam: 'pull', mood: 'night', min: 10, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'LES ARCHIVES — SOUS-SOL' }], glow: { u: .5, v: .2, r: .25, col: '255,230,160', flick: .2, a: .3 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Gérard a été relégué aux archives, au sous-sol. Ce soir-là, il fait une chose étrange.', at: 1.6 },
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'Trois colonnes. Ce que j’ai fait. Ce que je peux réparer. Ce que je n’oserai jamais dire.' }] },
-  { img: '42b', desc: 'Ren descend aux archives avec deux cafés ; Gérard lève les yeux', cam: 'panR', mood: 'soft', min: 8, fx: { glow: { u: .5, v: .35, r: .4, col: '255,210,150', pulse: .4, a: .3 }, sfx: [{ t: 1.0, type: 'clunk', amp: .3 }] }, lines: [
+  { img: '42b', desc: 'Ren descend aux archives avec deux cafés ; Gérard lève les yeux', cam: 'panR', mood: 'soft', min: 8, fx: { glow: { u: .705, v: .22, r: .35, col: '255,210,150', pulse: .4, a: .3 }, sfx: [{ t: 1.0, type: 'clunk', amp: .3 }] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'On m’a dit que vous aviez déménagé.', at: 1.0 },
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Au sous-sol. Avec les dossiers dont personne ne veut. On se comprend, eux et moi.' }] },
-  { img: '42', desc: 'Gros plan sur la jauge de Gérard (3 → 4 %)', cam: { z0: 1.3, x0: 0.5, y0: 0.45, z1: 1.5, x1: 0.5, y1: 0.45 }, mood: 'hope', min: 7, fx: { gauge: { t: 1.0, from: 0.03, to: 0.04, ...G, ...GER } }, lines: [
+  { img: '42', desc: 'Gros plan sur la jauge de Gérard (3 → 4 %)', cam: { z0: 1.6, x0: 0.8, y0: 0.6, z1: 1.75, x1: 0.8, y1: 0.62 }, mood: 'hope', min: 7, fx: { gauge: { t: 1.0, from: 0.03, to: 0.04, ...G, ...GER } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'La jauge de Gérard remonte d’un point. Un seul.', at: 2.4 }] },
   { img: '44', desc: 'Le siège de Francfort, la nuit ; Marco seul devant son écran', cam: 'push', mood: 'tension', min: 10, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'FRANCFORT — LA NUIT' }], scan: { a: .2 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Au même moment, à Francfort.', at: 1.8 },

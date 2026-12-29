@@ -1,5 +1,7 @@
 # S2E05 : les 8 dernières images
 
+✅ 42 et 42b reçues et installées le 29 décembre. Restent : 40, 41, 41b, 44, 45 et 47.
+
 À joindre à chaque prompt : la planche unique `s2e05-ref-planche-2.jpg` (personnages et décors). Une nouvelle conversation par image, un seul prompt à la fois.
 **Génère la 42 avant la 42b** : la 42b se joint avec l'image 42 obtenue, pour garder le même sous-sol.
 
