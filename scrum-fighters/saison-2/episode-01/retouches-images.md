@@ -189,3 +189,11 @@ Garde exactement cette image (même toit, même coucher de soleil, mêmes person
 
 ▶ S2E01 · image 17b · fichier 17b_Retrospective.png · à joindre : s2e01-ref-image-17b_a_retoucher.png, ref-fiche-00_REF_Yuki.png
 Garde exactement cette image (même salle, même table, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki, assise à gauche, porte une jupe courte et a les jambes nues. Habille-la d'un jean foncé et de baskets, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E01 · image 02a · fichier 02a_Daily.png · à joindre : s2e01-ref-image-02a_a_retoucher.png, ref-fiche-00_REF_Yuki.png
+Garde exactement cette image (même open space, même tableau blanc, mêmes six personnages, mêmes poses, mêmes expressions, même cadrage). Seule correction : Yuki (deuxième à gauche, sweat vert, casque autour du cou) porte une jupe courte et a les jambes nues. Habille-la d'un jean foncé jusqu'aux chevilles avec ses baskets, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E01 · image 31c · fichier 31c_Auditorium_se_vide.png · à joindre : s2e01-ref-image-31c_a_retoucher.png, ref-fiche-00_REF_Yuki.png
+Garde exactement cette image (même auditorium vide, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki (sweat vert, casque autour du cou) porte une jupe plissée. Habille-la d'un jean foncé et de baskets, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
+
+Après retouche, la 02a et la 17b remplacent aussi les décors communs `ref-decor-02a_Daily.png` et `ref-decor-17b_Retrospective.png` (je m'en charge à l'installation).
