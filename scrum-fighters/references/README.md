@@ -2,7 +2,14 @@
 
 Un seul nom par image, réutilisé d'un épisode à l'autre, sans saison ni épisode. Les prompts (« à joindre : … ») citent ces noms. Seules les images à retoucher gardent l'épisode (`s2e04-ref-image-21_a_retoucher.png`) et ne sont pas rangées ici.
 
-Gemini accepte 10 fichiers au plus par message.
+Gemini accepte 10 fichiers au plus par message. C'est pourquoi les fiches sont aussi regroupées en **deux planches** : à joindre dès qu'un plan a 3 personnages ou plus (pour 1 ou 2 personnages, les fiches seules, plus détaillées).
+
+## Planches (un seul fichier pour plusieurs personnages)
+
+- `ref-planche-equipe.jpg` : Ren, Sofia, Yuki, Jo, Kevin (CDI), Nadia, Marco (S2), Hélène, Lina Cheng
+- `ref-planche-hegemon.jpg` : Gérard (Hegemon), Gérard (déchu), Daichi, Marco (Hegemon), Monsieur H. (ombre), Monsieur H. (visage), Okabe, Ren et Daichi jeunes
+
+Les noms sous chaque fiche servent seulement à identifier les personnages : les prompts rappellent de ne jamais dessiner de texte.
 
 ## Fiches des personnages
 
