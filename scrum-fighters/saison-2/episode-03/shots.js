@@ -75,7 +75,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Courage, mon garçon. On repasse l’examen dans trois mois.', em: 'plus bas, gêné en voyant Kevin' }] },
 
   // ---------------- ACTE 4 : LE GEMBA ----------------
-  { img: '17', desc: 'Ren rattrape Kevin devant l’ascenseur', cam: 'panR', mood: 'hope', min: 8, lines: [
+  { img: '17', desc: 'Ren rattrape Kevin devant l’ascenseur', cam: 'panR', mood: 'hope', min: 8, fx: { sfx: [{ t: .3, type: 'whoosh', amp: .5 }, { t: 2.4, type: 'clunk', amp: .4 }] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Kevin. Laisse ton ordinateur. Viens avec moi.', at: 1.0 },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Où ça ? Je dois réviser le Guide Scrum…' },
     { k: 'say', who: 'REN', side: 'l', text: 'On va voir le vrai travail.' }] },
@@ -91,7 +91,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', text: 'En dix minutes, tu as vu deux problèmes que le QCM ne verra jamais.', at: 2.4 },
     { k: 'say', who: 'REN', side: 'l', text: 'Un Scrum Master, ce n’est pas quelqu’un qui connaît les réponses. C’est quelqu’un qui sait regarder.' },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Alors je peux être « à accompagner »… et quand même voir des choses.', em: 'ému' }] },
-  { img: '21b', desc: 'Kevin s’approche de la développeuse qui attend, carnet à la main ; Ren reste en retrait', cam: 'push', mood: 'soft', min: 9, lines: [
+  { img: '21b', desc: 'Kevin s’approche de la développeuse qui attend, carnet à la main ; Ren reste en retrait', cam: 'push', mood: 'soft', min: 9, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Excusez-moi… Depuis combien de temps votre ticket attend ? … Onze jours ? Pour une signature ?', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Note-le, Kevin. Un jour, quelqu’un aura besoin de ce chiffre.' }] },
 
@@ -120,12 +120,12 @@ window.SHOTS = [
     { k: 'think', who: 'MARCO', side: 'l', text: 'RTE Global. Un bureau à Francfort. Le salaire de deux vies de testeur.' }] },
   { img: '29', desc: 'Flash : Marco jeune, le jour où on lui a refusé une promotion (couleurs passées)', cam: 'still', mood: 'soft', min: 6, fx: { film: true, sfx: [{ t: 0.1, type: 'glint', amp: 0.6 }] }, lines: [
     { k: 'think', who: 'MARCO', side: 'l', text: 'Vingt ans à entendre « l’année prochaine, Marco ». Vingt ans.', at: 1.0 }] },
-  { img: '30', desc: 'Le lendemain, la machine à café ; Jo tend un gobelet à Marco', cam: 'panR', mood: 'calm', min: 7, lines: [
+  { img: '30', desc: 'Le lendemain, la machine à café ; Jo tend un gobelet à Marco', cam: 'panR', mood: 'calm', min: 7, fx: { sfx: [{ t: .8, type: 'clunk', amp: .4 }] }, lines: [
     { k: 'say', who: 'JO', side: 'l', text: 'T’as une tête de type qui ne dort plus. Je m’y connais.', at: 1.0 },
     { k: 'say', who: 'MARCO', side: 'r', text: 'Rien. Des histoires de vieux.', em: 'il évite son regard' }] },
   { img: '31', desc: 'Kevin, au loin, remarque l’hexagone noir sur une enveloppe dans la poche de Marco', cam: 'push', mood: 'tension', min: 6, fx: { glint: [{ t: .8, x: .7, y: .55 }], heartbeat: [2, 6] }, lines: [
     { k: 'think', who: 'KEVIN', side: 'l', text: 'Le logo de Hegemon… Pourquoi Marco a une lettre de Hegemon ?', at: 1.0 }] },
-  { img: '31b', desc: 'Yuki montre son plan de tests à Marco, qui le parcourt sans vraiment le lire', cam: 'push', mood: 'doubt', min: 10, lines: [
+  { img: '31b', desc: 'Yuki montre son plan de tests à Marco, qui le parcourt sans vraiment le lire', cam: 'push', mood: 'doubt', min: 10, fx: { heartbeat: [.4, 3] }, lines: [
     { k: 'say', who: 'MARCO', side: 'r', text: 'Tes tests sont bons, petite. Meilleurs que les miens.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Ne dis pas ça. Tu parles comme quelqu’un qui s’en va.', em: 'inquiète' },
     { k: 'say', who: 'MARCO', side: 'r', text: 'Moi ? Où veux-tu que j’aille ?', em: 'un rire forcé' }] },
@@ -148,7 +148,7 @@ window.SHOTS = [
     { k: 'off', who: 'REN', text: 'Non. Ça, c’est la confiance.', y: 545 }] },
   { img: '37', desc: 'Les deux auras s’affrontent au-dessus du toit, le ciel se fend en bleu et en rouge', cam: 'up', mood: 'epic', min: 8, fx: { speed: .3, ripples: { u: .5, v: .4, r: 600, flat: .5, per: 1.6, col: '180,120,255', a: .3, w: 4 }, sfx: [{ t: 0.3, type: 'thunder', amp: 0.6 }], heartbeat: [3, 8] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Deux auras. Le même vocabulaire. Deux intentions opposées.', at: 1.0 }] },
-  { img: '38', desc: 'Daichi s’éloigne vers la porte du toit, de dos', cam: 'pull', mood: 'villain', min: 9, lines: [
+  { img: '38', desc: 'Daichi s’éloigne vers la porte du toit, de dos', cam: 'pull', mood: 'villain', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '255,60,60', pulse: .8, a: .2 }, sfx: [{ t: 1.8, type: 'clunk', amp: .5 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu crois qu’on gagne en ayant raison, Ren. On gagne en restant debout.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Demande à ton testeur ce qu’il en pense.', em: 'sans se retourner' }] },
   { img: '39', desc: 'Gros plan Ren, troublé', cam: 'push', mood: 'sting', min: 6, fx: { tunnel: { t: .3, end: 6, max: .3 }, sfx: [{ t: 1.4, type: 'sting', amp: 0.7 }] }, lines: [
@@ -181,10 +181,10 @@ window.SHOTS = [
   { img: '47b', desc: 'Le tableau Kanban ; Sofia retire l’aimant de Marco de la colonne « EN TEST »', cam: 'push', mood: 'soft', min: 8, fx: { gauge: { t: 1.0, from: 0.95, to: 0.65, ...G, ...TEAM } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'La colonne « En test » est vide.', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Non. On la remplira à tour de rôle.' }] },
-  { img: '48', desc: 'Kevin prend le badge et le regarde, puis regarde Ren', cam: 'up', mood: 'hope', min: 9, lines: [
+  { img: '48', desc: 'Kevin prend le badge et le regarde, puis regarde Ren', cam: 'up', mood: 'hope', min: 9, fx: { glint: [{ t: 1.0, x: .3, y: .55 }], sfx: [{ t: 1.0, type: 'glint', amp: .5 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Monsieur Takeda… Qui va tester, maintenant ?', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Tout le monde. Ensemble. Comme Marco nous l’a appris.' }] },
-  { img: '48b', desc: 'Gérard, derrière la vitre de son bureau, regarde le bureau vide de Marco', cam: 'push', mood: 'villain', min: 7, lines: [
+  { img: '48b', desc: 'Gérard, derrière la vitre de son bureau, regarde le bureau vide de Marco', cam: 'push', mood: 'villain', min: 7, fx: { darken: .2, glint: [{ t: 1.4, x: .42, y: .3 }], sfx: [{ t: 1.4, type: 'sting', amp: .5 }] }, lines: [
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'Ils l’ont acheté comme ils m’ont acheté. Il découvrira vite le prix.', at: 1.0 }] },
   { img: '49', desc: 'Ren seul sur le toit, la nuit, le badge de Marco dans la main', cam: 'pull', mood: 'night', min: 11, fx: { glow: { u: .5, v: .2, r: .3, col: '200,220,255', a: .15 } }, lines: [
     { k: 'think', who: 'REN', side: 'l', text: 'Daichi a raison sur un point. Il sait où frapper.', at: 1.0 },

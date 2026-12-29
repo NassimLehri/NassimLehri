@@ -36,7 +36,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', text: 'Je profite de la vue.', em: 'doux' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Un an sans incendie… Tu vas finir par t’ennuyer, Ren.', em: 'taquine' },
     { k: 'say', who: 'REN', side: 'r', text: 'J’espère bien.', em: 'un sourire' }] },
-  { img: '03', desc: 'Gros plan : Ren sourit, un peu en retrait, un café à la main', cam: 'push', mood: 'soft', min: 9, lines: [
+  { img: '03', desc: 'Gros plan : Ren sourit, un peu en retrait, un café à la main', cam: 'push', mood: 'soft', min: 9, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
     { k: 'think', who: 'REN', text: 'Ils n’ont plus besoin de moi pour avancer. C’est exactement ce que je voulais.', at: 1.0, em: 'apaisé, un sourire' },
     { k: 'think', who: 'REN', text: 'Alors pourquoi j’ai l’impression que quelque chose approche ?', em: 'une inquiétude sourde' }] },
   { img: '04', desc: 'Kevin tend une tablette à Ren', cam: 'push', mood: 'tension', min: 7, fx: { sfx: [{ t: .3, type: 'beep', amp: .6 }] }, lines: [
@@ -44,7 +44,7 @@ window.SHOTS = [
   { img: 'R01', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'SAISON 2 — ÉPISODE 1 — LE RACHAT' } } },
 
   // ---------------- ACTE 1 : LE RACHAT ----------------
-  { img: '05', desc: 'Salle du Codir (lumière du jour) : Hélène debout, la voix blanche', cam: 'pull', mood: 'drama', min: 11, lines: [
+  { img: '05', desc: 'Salle du Codir (lumière du jour) : Hélène debout, la voix blanche', cam: 'pull', mood: 'drama', min: 11, fx: { heartbeat: [.3, 4], sfx: [{ t: .4, type: 'murmur', amp: .3 }] }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'r', text: 'Ce matin, notre actionnaire principal a vendu ses parts.', at: 1.0, em: 'la voix blanche' },
     { k: 'say', who: 'HÉLÈNE', side: 'r', text: 'Monolithe appartient désormais au groupe Hegemon.', at: 4.6, em: 'après un temps, la voix blanche' },
     { k: 'whisper', who: 'SOFIA', pos: [.06, .1], text: 'Hegemon… Ce n’est pas eux qui ont racheté la moitié de l’Europe en deux ans ?', em: 'inquiète' }] },
@@ -52,9 +52,9 @@ window.SHOTS = [
     glow: { u: .5, v: .5, r: .25, col: '210,230,255', pulse: .8, a: .35 }, sfx: [{ t: .4, type: 'sting', amp: .8 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Hegemon. Quatre cents entreprises. Une seule promesse.', at: 1.2 },
     { k: 'narr', who: 'NARRATEUR', text: '« Rien ne changera. Nous croyons en votre culture. »', em: 'voix de communiqué, lisse' }] },
-  { img: '07', desc: 'Marco, bras croisés', cam: 'push', mood: 'doubt', min: 6, lines: [
+  { img: '07', desc: 'Marco, bras croisés', cam: 'push', mood: 'doubt', min: 6, fx: { sfx: [{ t: 1.0, type: 'sting', amp: .4 }] }, lines: [
     { k: 'say', who: 'MARCO', side: 'r', text: 'En trente ans, j’ai lu ce communiqué six fois. Ça finit toujours pareil.', at: .8, em: 'bras croisés, amer' }] },
-  { img: '05', desc: 'Salle du Codir : Hélène reprend, Jo au fond', cam: { z0: 1.35, x0: .62, y0: .45, z1: 1.25, x1: .55, y1: .45 }, mood: 'drama', min: 7, lines: [
+  { img: '05', desc: 'Salle du Codir : Hélène reprend, Jo au fond', cam: { z0: 1.35, x0: .62, y0: .45, z1: 1.25, x1: .55, y1: .45 }, mood: 'drama', min: 7, fx: { heartbeat: [.4, 3.5] }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'r', text: 'Une équipe Hegemon arrive lundi. Ils veulent « comprendre notre succès ».', at: .8, em: 'lasse, elle cite le communiqué' },
     { k: 'whisper', who: 'JO', pos: [.06, .1], text: 'Comprendre… ou copier ?', em: 'méfiant' }] },
   { img: '07c', desc: 'Le toit au coucher du soleil : l’équipe inquiète, assise sur le muret', cam: 'panL', mood: 'doubt', min: 10, fx: {
@@ -134,7 +134,7 @@ window.SHOTS = [
   { img: '17c', desc: 'Kevin pose la question ; Yuki détourne le regard vers l’écran rouge', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [3.6, 7] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Mais… si c’est l’écran qui décide qui reste ?', at: .8, em: 'timide, naïf' },
     { k: 'say', who: 'REN', side: 'l', text: 'Alors on lui montrera qu’il se trompe.', at: 4.2, em: 'après un silence, calme' }] },
-  { img: '18', desc: 'Deux développeurs d’une autre équipe chuchotent devant leur tableau', cam: 'push', mood: 'comedy', min: 7, lines: [
+  { img: '18', desc: 'Deux développeurs d’une autre équipe chuchotent devant leur tableau', cam: 'push', mood: 'comedy', min: 7, fx: { sfx: [{ t: .5, type: 'murmur', amp: .4 }] }, lines: [
     { k: 'whisper', who: 'DÉV 1', pos: [.5, .08], text: 'Cette histoire vaut trois points. On met huit ?', at: .8, em: 'complice' },
     { k: 'whisper', who: 'DÉV 2', pos: [.5, .08], text: 'Mets treize. L’équipe Phénix met treize partout.', em: 'blasé' }] },
   { img: '18b', desc: 'Gérard félicite bruyamment l’équipe Phénix, l’équipe pilote au fond', cam: 'panL', mood: 'pompous', min: 7, fx: { sfx: [{ t: .3, type: 'murmur', amp: .4 }] }, lines: [
@@ -170,9 +170,9 @@ window.SHOTS = [
     sunbeams: { u: .5, v: 0, ang: 1.57, col: '255,250,235', a: .35 } }, lines: [
     { k: 'say', who: 'COACH', voice: 'DAICHI', side: 'r', text: 'On m’a appris qu’un Scrum Master protège son équipe. C’est vrai.', at: .8, em: 'sur scène, posé' },
     { k: 'say', who: 'COACH', voice: 'DAICHI', side: 'r', text: 'Mais une équipe qu’on ne voit pas… on ne peut pas l’aider.', em: 'sur scène, doux, insidieux' }] },
-  { img: '23', desc: 'Dans le public, Sofia se tourne vers Ren, stupéfaite', cam: 'push', mood: 'tension', min: 6, lines: [
+  { img: '23', desc: 'Dans le public, Sofia se tourne vers Ren, stupéfaite', cam: 'push', mood: 'tension', min: 6, fx: { heartbeat: [.3, 3], sfx: [{ t: .4, type: 'sting', amp: .5 }] }, lines: [
     { k: 'whisper', who: 'SOFIA', pos: [.06, .1], text: 'Ren… C’est ta phrase. Mot pour mot.', at: .8, em: 'stupéfaite' }] },
-  { img: '23b', desc: 'Kevin prend des notes avec enthousiasme, Marco lui donne un coup de coude', cam: 'push', mood: 'comedy', min: 6, lines: [
+  { img: '23b', desc: 'Kevin prend des notes avec enthousiasme, Marco lui donne un coup de coude', cam: 'push', mood: 'comedy', min: 6, fx: { sfx: [{ t: 1.4, type: 'whoosh', amp: .4 }] }, lines: [
     { k: 'whisper', who: 'KEVIN', pos: [.06, .1], text: 'Il est génial… Il parle exactement comme vous, monsieur Takeda !', at: .8, em: 'admiratif, sans comprendre' },
     { k: 'whisper', who: 'MARCO', pos: [.55, .1], text: 'Chut, Kevin.', em: 'il lui donne un coup de coude' }] },
   { img: '24', desc: 'Gros plan : Ren, le visage fermé ; sa jauge apparaît (100 %)', cam: 'push', mood: 'drama', min: 10, fx: {
@@ -204,7 +204,7 @@ window.SHOTS = [
   { type: 'vs', left: '31a', right: '31b', labelL: 'REN TAKEDA', labelR: 'DAICHI MORI', top: 'L’ANCIEN AMI', mood: 'epic', min: 7, lines: [
     { k: 'off', who: 'DAICHI', text: 'Tu as bien travaillé ici. Vraiment.', at: 2.2, y: 545, em: 'chaleureux, un peu condescendant' },
     { k: 'off', who: 'DAICHI', text: 'Maintenant, on va le faire à grande échelle. À ma façon.', y: 545, em: 'calme, menaçant' }] },
-{ img: '31c', desc: 'L’auditorium se vide ; l’équipe autour de Ren, Daichi s’éloigne au loin', cam: 'pull', mood: 'doubt', min: 9, lines: [
+{ img: '31c', desc: 'L’auditorium se vide ; l’équipe autour de Ren, Daichi s’éloigne au loin', cam: 'pull', mood: 'doubt', min: 9, fx: { glow: [{ u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, { u: .85, v: .4, r: .2, col: '255,60,60', pulse: .8, a: .2 }], sfx: [{ t: .4, type: 'murmur', amp: .4 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Ren… Tu le connais ?', at: .8, em: 'inquiète, doucement' },
     { k: 'say', who: 'REN', side: 'l', text: 'C’était mon meilleur ami.', em: 'le regard lointain' },
     { k: 'say', who: 'JO', side: 'r', text: '« C’était » ?', em: 'sourcil levé' },

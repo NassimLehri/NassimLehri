@@ -47,9 +47,9 @@ window.SHOTS = [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Et qui verra ces données, docteur ?', at: 1.0 },
     { k: 'say', who: 'LINA', side: 'r', text: 'Les ressources humaines. Uniquement pour protéger les employés.' },
     { k: 'say', who: 'DAICHI', side: 'r', text: 'Évidemment.', em: 'sourire' }] },
-  { img: '11', desc: 'Gérard prend des notes, mal à l’aise', cam: 'push', mood: 'doubt', min: 7, lines: [
+  { img: '11', desc: 'Gérard prend des notes, mal à l’aise', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [.4, 3] }, lines: [
     { k: 'think', who: 'GÉRARD', side: 'l', text: '« Pour protéger. » J’ai dit cette phrase cent fois. Je n’y ai jamais cru.', at: 1.0 }] },
-  { img: '11b', desc: 'Le couloir après la réunion ; Hélène marche à côté de Ren', cam: 'panL', mood: 'tension', min: 11, lines: [
+  { img: '11b', desc: 'Le couloir après la réunion ; Hélène marche à côté de Ren', cam: 'panL', mood: 'tension', min: 11, fx: { sfx: [{ t: .4, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Vous avez froid dans le dos, vous aussi ?', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Un outil qui mesure la peur finit toujours par la créer.' },
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Je n’ai plus le pouvoir de l’arrêter, Ren. Seulement celui de regarder.' },
@@ -64,7 +64,7 @@ window.SHOTS = [
     { k: 'say', who: 'JO', side: 'r', text: 'Justement. T’as pas encore eu le temps de t’attacher.', em: 'pince-sans-rire' }] },
   { img: '15', desc: 'L’open space ; des fenêtres rouges s’ouvrent sur plusieurs écrans, les gens se lèvent, inquiets', cam: 'pull', mood: 'tension', min: 8, fx: { sfx: [{ t: 0.3, type: 'alarm', amp: 0.5 }, { t: 0.4, type: 'murmur', amp: 0.6 }, { t: 2.0, type: 'alarm', amp: 0.4 }], glow: { u: .5, v: .5, r: .45, col: '255,60,60', flick: .3, a: .25 }, ripples: { u: .5, v: .5, r: 700, flat: .4, per: 2.2, col: '255,80,80', a: .3, w: 4 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent.', at: 1.6 }] },
-  { img: '16', desc: 'Sofia rejoint Ren près de la fenêtre', cam: 'push', mood: 'doubt', min: 8, lines: [
+  { img: '16', desc: 'Sofia rejoint Ren près de la fenêtre', cam: 'push', mood: 'doubt', min: 8, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Les gens n’osent plus faire de pause, Ren. Ils pensent qu’ARGUS compte.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Il compte.' }] },
   { img: '16b', desc: 'L’écran de Ren, une alerte à son nom', cam: 'push', mood: 'drama', min: 12, fx: { gauge: { t: 1.0, from: 0.72, to: 0.68, ...G, ...REN }, sfx: [{ t: 0.5, type: 'alarm', amp: 0.4 }], heartbeat: [.5, 5], posterLabels: [['ARGUS – REN TAKEDA – STRESS : CRITIQUE – SUIVI RECOMMANDÉ', 0.5, 0.5]] }, lines: [
@@ -74,15 +74,15 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', text: 'Moi surtout. J’ai un passé chargé.', em: 'un demi-sourire' }] },
 
   // ---------------- ACTE 5 : LA CARTE DE LA CHAÎNE DE VALEUR ----------------
-  { img: '17', desc: 'La salle de rétro ; Kevin ouvre son carnet devant l’équipe', cam: 'panR', mood: 'analysis', min: 8, lines: [
+  { img: '17', desc: 'La salle de rétro ; Kevin ouvre son carnet devant l’équipe', cam: 'panR', mood: 'analysis', min: 8, fx: { scan: { a: .2 }, sfx: [{ t: .8, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne.', at: 1.0 }] },
   { img: '18', desc: 'Sofia dessine au tableau des cases et des flèches', cam: 'push', mood: 'analysis', min: 12, fx: { posterLabels: [['TRAVAIL : 2 JOURS', .25, .45], ['ATTENTE : 19 JOURS', .7, .45], ['VALIDATION HEGEMON', .5, .58], ['COMITÉ HEGEMON', .5, .68], ['SIGNATURE HEGEMON', .5, .78]], sfx: [{ t: 5.0, type: 'sting', amp: 0.5 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente.', at: 1.6 },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon.' }] },
-  { img: '19', desc: 'Yuki, bras croisés, et Ren devant le tableau', cam: 'push', mood: 'analysis', min: 8, lines: [
+  { img: '19', desc: 'Yuki, bras croisés, et Ren devant le tableau', cam: 'push', mood: 'analysis', min: 8, fx: { scan: { a: .2 } }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Donc on n’est pas lents. On attend.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Et ARGUS mesure les gens, alors que le problème, c’est le flux.' }] },
-  { img: '20', desc: 'Jo, adossé au mur, sombre', cam: 'push', mood: 'doubt', min: 7, lines: [
+  { img: '20', desc: 'Jo, adossé au mur, sombre', cam: 'push', mood: 'doubt', min: 7, fx: { darken: .2, heartbeat: [.5, 3] }, lines: [
     { k: 'say', who: 'JO', side: 'l', text: 'Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.', at: 1.0 }] },
   { img: '20b', desc: 'Toute l’équipe devant la carte, Ren au centre', cam: 'pull', mood: 'hope', min: 12, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,235,200', a: .2 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?', at: 1.0 },
@@ -91,7 +91,7 @@ window.SHOTS = [
     { k: 'say', who: 'YUKI', side: 'r', text: 'On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier.' }] },
 
   // ---------------- ACTE 6 : LES ENTRETIENS DE NADIA ----------------
-  { img: '21', desc: 'Nadia et Sofia à la machine à café', cam: 'panR', mood: 'calm', min: 8, lines: [
+  { img: '21', desc: 'Nadia et Sofia à la machine à café', cam: 'panR', mood: 'calm', min: 8, fx: { sfx: [{ t: .6, type: 'clunk', amp: .4 }] }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'Sofia, comment on sait ce que les gens ressentent, vraiment ?', at: 1.0 },
     { k: 'say', who: 'SOFIA', side: 'r', text: 'On leur demande. En les écoutant, pas en les mesurant.' }] },
   { img: '22', desc: 'La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée', cam: 'push', mood: 'soft', min: 9, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'ENTRETIEN 1 / 5' }] }, lines: [
@@ -103,7 +103,7 @@ window.SHOTS = [
   { img: '23', desc: 'Trois visages d’employés en médaillons, des citations s’affichent', cam: 'still', mood: 'soft', min: 11, fx: { posterLabels: [['« Attendre des validations pendant des semaines. »', .5, .52], ['« Ne pas savoir ce que deviennent mes données. »', .5, .64], ['« Me sentir surveillé. »', .5, .76]] }, lines: [
     { k: 'think', who: 'NADIA', side: 'l', text: 'Cinq personnes. Cinq fois la même réponse. Ce n’est pas le travail qui les épuise.', at: 2.4 },
     { k: 'think', who: 'NADIA', side: 'l', text: 'C’est d’attendre. Et d’être regardés.' }] },
-  { img: '24', desc: 'Le couloir ; Nadia tend son carnet à Lina Cheng', cam: 'panL', mood: 'tension', min: 10, lines: [
+  { img: '24', desc: 'Le couloir ; Nadia tend son carnet à Lina Cheng', cam: 'panL', mood: 'tension', min: 10, fx: { heartbeat: [.3, 3], sfx: [{ t: 1.2, type: 'sting', amp: .4 }] }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'Docteur Cheng ? J’ai parlé aux gens qu’ARGUS a classés. Ils ne disent pas ce que disent vos graphiques.', at: 1.0 },
     { k: 'say', who: 'LINA', side: 'r', text: 'Cinq entretiens contre dix mille points de données, mademoiselle ?', em: 'froide' },
     { k: 'say', who: 'NADIA', side: 'l', text: 'Oui. Mais eux, ils m’ont répondu.' }] },
@@ -123,7 +123,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', text: 'Tu n’as pas dormi.', at: 1.6 },
     { k: 'say', who: 'JO', side: 'r', text: 'Je suis admin de nuit, Ren. Je ne dors jamais.' },
     { k: 'say', who: 'JO', side: 'r', text: 'Mais d’habitude, c’est parce que je surveille les serveurs. Pas parce que les serveurs surveillent les gens.' }] },
-  { img: '30', desc: 'Ren s’assoit à côté de Jo, face à l’écran', cam: 'push', mood: 'hope', min: 11, lines: [
+  { img: '30', desc: 'Ren s’assoit à côté de Jo, face à l’écran', cam: 'push', mood: 'hope', min: 11, fx: { glow: { u: .6, v: .4, r: .3, col: '170,210,255', pulse: .5, a: .3 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Ne fais rien seul. Cette fois, on décide ensemble.', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Ensemble, on se fait virer à six au lieu d’un.' },
     { k: 'say', who: 'REN', side: 'l', text: 'Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul.' }] },
@@ -133,7 +133,7 @@ window.SHOTS = [
     { k: 'narr', who: 'NARRATEUR', text: 'À Francfort, au siège européen de Hegemon.', at: 1.6 },
     { k: 'say', who: 'EMPLOYÉ HEGEMON', side: 'l', text: 'Bonjour, RTE Global.', em: 'en passant' },
     { k: 'think', who: 'MARCO', side: 'r', text: 'Trois semaines. Personne ne m’a appelé par mon prénom.' }] },
-  { img: '32', desc: 'Marco regarde une photo de l’équipe sur son téléphone', cam: 'push', mood: 'soft', min: 7, lines: [
+  { img: '32', desc: 'Marco regarde une photo de l’équipe sur son téléphone', cam: 'push', mood: 'soft', min: 7, fx: { glow: { u: .5, v: .55, r: .25, col: '210,235,255', pulse: .3, a: .3 } }, lines: [
     { k: 'think', who: 'MARCO', side: 'l', text: 'Le daily doit commencer, là-bas. Qui teste, maintenant ?', at: 1.0 }] },
   { img: '32b', desc: 'Daichi entre dans le bureau de Marco, les mains dans les poches', cam: 'panL', mood: 'villain', min: 11, fx: { glint: [{ t: 5.0, x: .4, y: .35 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Alors, Marco ? Ce nouveau bureau ?', at: 1.0 },
@@ -149,7 +149,7 @@ window.SHOTS = [
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.' }] },
   { img: '36', desc: 'Daichi passe derrière la vitre, voit Gérard et sourit sans s’arrêter', cam: 'panR', mood: 'villain', min: 7, fx: { glint: [{ t: .6, x: .6, y: .35 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.', at: 1.0, em: 'à travers la porte' }] },
-  { img: '36b', desc: 'Gérard seul dans l’ascenseur, son reflet dans les portes métalliques', cam: 'push', mood: 'doubt', min: 8, lines: [
+  { img: '36b', desc: 'Gérard seul dans l’ascenseur, son reflet dans les portes métalliques', cam: 'push', mood: 'doubt', min: 8, fx: { darken: .2, sfx: [{ t: .3, type: 'clunk', amp: .5 }] }, lines: [
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda.', at: 1.0 }] },
 
   // ---------------- ACTE 9 : LE PLAN D’ACCOMPAGNEMENT ----------------
@@ -159,16 +159,16 @@ window.SHOTS = [
   { img: '38', desc: 'Nadia se lève au milieu de la salle, le carnet à la main', cam: 'up', mood: 'hero', min: 9, fx: { sfx: [{ t: .2, type: 'murmur', amp: .5 }] }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'Excusez-moi, je suis stagiaire. J’ai une question naïve.', at: 1.0 },
     { k: 'say', who: 'NADIA', side: 'l', text: 'Est-ce que quelqu’un a demandé aux personnes concernées ce qu’elles voulaient ?' }] },
-  { img: '39', desc: 'Daichi, sourire inchangé, le silence de la salle', cam: 'push', mood: 'silence', min: 6, lines: [
+  { img: '39', desc: 'Daichi, sourire inchangé, le silence de la salle', cam: 'push', mood: 'silence', min: 6, fx: { glow: { u: .5, v: .45, r: .3, col: '255,60,60', pulse: .8, a: .2 }, tunnel: { t: .2, end: 3, max: .3 } }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Les données parlent pour elles, mademoiselle.', at: 1.0 }] },
   { img: '40', desc: 'Ren se lève, la carte de la chaîne de valeur imprimée à la main', cam: 'up', mood: 'hero', min: 11, fx: { glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Les données disent aussi que nos équipes passent dix-neuf jours sur vingt et un à attendre des validations Hegemon.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'l', text: 'Ce n’est pas le stress des gens qu’il faut soigner. C’est votre chaîne de validations.' }] },
-  { img: '41', desc: 'Lina, au bout de la rangée, regarde tour à tour Ren et Nadia', cam: 'push', mood: 'doubt', min: 7, lines: [
+  { img: '41', desc: 'Lina, au bout de la rangée, regarde tour à tour Ren et Nadia', cam: 'push', mood: 'doubt', min: 7, fx: { glint: [{ t: 1.2, x: .5, y: .3 }], sfx: [{ t: 1.2, type: 'glint', amp: .4 }] }, lines: [
     { k: 'think', who: 'LINA', side: 'l', text: 'Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.', at: 1.0 }] },
   { img: '42', desc: 'Daichi ferme son ordinateur', cam: 'push', mood: 'villain', min: 7, fx: { impact: [{ t: .3, text: 'CLAC', x: .6, y: .7, size: 70, sfx: 'clunk', shake: 4 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.', at: 1.0 }] },
-  { img: '42b', desc: 'Le couloir ; Lina rattrape Nadia', cam: 'panR', mood: 'soft', min: 9, lines: [
+  { img: '42b', desc: 'Le couloir ; Lina rattrape Nadia', cam: 'panR', mood: 'soft', min: 9, fx: { sfx: [{ t: .4, type: 'whoosh', amp: .4 }] }, lines: [
     { k: 'say', who: 'LINA', side: 'l', text: 'Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?', at: 1.0 },
     { k: 'say', who: 'NADIA', side: 'r', text: 'Pour vous ?', em: 'surprise' },
     { k: 'say', who: 'LINA', side: 'l', text: 'Pour moi.', em: 'après un temps' }] },
@@ -179,7 +179,7 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Alors on attend le bon moment. Et on reste ensemble.' },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Ensemble. Même ceux qui ne sont plus là.' },
     { k: 'say', who: 'REN', side: 'r', text: 'Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps.' }] },
-  { img: '44', desc: 'Kevin et Nadia, assis sur le muret', cam: 'push', mood: 'soft', min: 9, lines: [
+  { img: '44', desc: 'Kevin et Nadia, assis sur le muret', cam: 'push', mood: 'soft', min: 9, fx: { sunbeams: { u: .1, v: .1, ang: .6, col: '255,215,160', a: .5 } }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'Kevin… On est tous les deux sur la liste.', at: 1.0 },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle.' }] },
   { img: '45', desc: 'Le bureau de Lina, la nuit ; sur l’écran, le stress de toute la Tour qui monte en flèche', cam: 'push', mood: 'doubt', min: 10, fx: { scan: { a: .2 }, glow: { u: .5, v: .5, r: .45, col: '255,60,60', flick: .3, a: .25 }, posterLabels: [['INDICE DE STRESS – TOUR MONOLITHE', 0.5, 0.2], ['RACHAT', 0.5, 0.31]] }, lines: [

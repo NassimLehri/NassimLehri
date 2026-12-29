@@ -32,7 +32,7 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.', at: .8, em: 'fière' },
     { k: 'say', who: 'MARCO', side: 'r', text: 'Et zéro bug en recette. Je l’ai cassé dans tous les sens.', em: 'satisfait' },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Et ça ne compte pour rien.', em: 'les yeux sur l’écran, amère' }] },
-  { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, lines: [
+  { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [.4, 3] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Ça compte pour les clients, Yuki. C’est eux qu’on sert.', at: .8, em: 'doux' },
     { k: 'say', who: 'YUKI', side: 'r', text: 'Les clients ne décident pas qui reste dans la Tour.', em: 'tendue, elle détourne la tête' }] },
   { img: '05', desc: 'Deux développeurs se tapent dans la main devant l’écran', cam: 'panL', mood: 'comedy', min: 7, fx: {
@@ -59,7 +59,7 @@ window.SHOTS = [
     speed: .2, heartbeat: [.3, 5], sfx: [{ t: .2, type: 'sting', amp: .6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.', at: 1.0 },
     { k: 'whisper', who: 'MARCO', pos: [.06, .1], text: 'En trente ans, « réorganisé », ça a toujours voulu dire la même chose. Des cartons.', em: 'amer' }] },
-  { img: '11', desc: 'Le bureau d’Hélène, Ren debout devant elle', cam: { z0: 1.2, x0: .45, y0: .45, z1: 1.1, x1: .5, y1: .45 }, mood: 'doubt', min: 9, lines: [
+  { img: '11', desc: 'Le bureau d’Hélène, Ren debout devant elle', cam: { z0: 1.2, x0: .45, y0: .45, z1: 1.1, x1: .5, y1: .45 }, mood: 'doubt', min: 9, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'J’ai demandé les critères de réorganisation. On m’a répondu : « confidentiel ».', at: .8, em: 'lasse' },
     { k: 'say', who: 'REN', side: 'r', text: 'Même pour la CEO ?', em: 'surpris' },
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Surtout pour la CEO.', em: 'amère' }] },
@@ -123,7 +123,7 @@ window.SHOTS = [
     labels: [{ t: .2, x: .06, y: .08, text: 'LE LENDEMAIN MATIN' }], posterLabels: RANK(19, 81) }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'On remonte ! Dix-neuvièmes ! Comment c’est possible ?', at: 1.4, em: 'ravi' },
     { k: 'say', who: 'MARCO', side: 'r', text: 'On a livré la même chose que la semaine dernière. Exactement la même.', em: 'sourcils froncés' }] },
-  { img: '25', desc: 'Yuki, sourire forcé ; Sofia la regarde en plissant les yeux', cam: 'push', mood: 'tension', min: 8, lines: [
+  { img: '25', desc: 'Yuki, sourire forcé ; Sofia la regarde en plissant les yeux', cam: 'push', mood: 'tension', min: 8, fx: { sfx: [{ t: 1.2, type: 'sting', amp: .4 }] }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'On a peut-être… mieux estimé, cette fois.', at: .8, em: 'sourire forcé, gênée' },
     { k: 'think', who: 'SOFIA', text: 'Mieux estimé ? On n’a fait aucune séance d’estimation.', em: 'soupçonneuse' }] },
   { img: '26', desc: 'Sofia à son bureau ouvre l’historique du backlog', cam: 'push', mood: 'drama', min: 10, fx: {
@@ -136,7 +136,7 @@ window.SHOTS = [
   { img: '27', desc: 'Petite salle vitrée : Sofia face à Yuki, l’ordinateur entre elles', cam: 'push', mood: 'drama', min: 8, fx: { speed: .15 }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu as doublé toutes les estimations. Sans rien dire à personne.', at: .8, em: 'en colère, la voix qui tremble' },
     { k: 'say', who: 'YUKI', side: 'r', text: 'Pour nous sauver ! Tu préfères qu’on soit séparés ?', em: 'sur la défensive' }] },
-  { img: '28', desc: 'Gros plan Sofia, blessée', cam: 'push', mood: 'drama', min: 9, lines: [
+  { img: '28', desc: 'Gros plan Sofia, blessée', cam: 'push', mood: 'drama', min: 9, fx: { tunnel: { t: .3, end: 3.5, max: .3 }, heartbeat: [.4, 3.5] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.', at: .8, em: 'blessée, ferme' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.', em: 'les larmes aux yeux' }] },
   { img: '29', desc: 'Yuki, les larmes aux yeux, elle crie', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .45 }, mood: 'drama', min: 9, fx: {
@@ -161,7 +161,7 @@ window.SHOTS = [
     sfx: [{ t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .5 }, { t: 6.5, type: 'beep', amp: .6 }] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Si je frotte ce thermomètre entre mes mains… il monte.', at: .8, em: 'joueur, pédagogue' },
     { k: 'say', who: 'REN', side: 'l', text: 'Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?', em: 'faussement inquiet' }] },
-  { img: '34', desc: 'Kevin, hésitant', cam: 'push', mood: 'comedy', min: 5, lines: [
+  { img: '34', desc: 'Kevin, hésitant', cam: 'push', mood: 'comedy', min: 5, fx: { sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Non… Vous avez juste chauffé le thermomètre.', at: .8, em: 'hésitant, il comprend' }] },
   { img: '35', desc: 'Ren, calme, une légère aura bleue', cam: 'push', mood: 'hero', min: 8, fx: {
     glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .3 }, sunbeams: { u: .2, v: 0, ang: .5, col: '200,225,255', a: .25 } }, lines: [
@@ -172,10 +172,10 @@ window.SHOTS = [
     glow: { u: .5, v: .25, r: .25, col: '200,225,255', flick: .2, a: .2 } }, lines: [
     { k: 'say', who: 'REN', side: 'r', text: 'Ça a un nom : la loi de Goodhart. Quand une mesure devient un objectif, elle cesse d’être une bonne mesure.', at: 1.4, em: 'posé, clair' },
     { k: 'say', who: 'REN', side: 'r', text: 'Hegemon ne regarde plus les clients. Il regarde le thermomètre. Et toute la Tour le frotte.', em: 'grave' }] },
-  { img: '37', desc: 'Yuki, la tête baissée', cam: 'push', mood: 'soft', min: 8, lines: [
+  { img: '37', desc: 'Yuki, la tête baissée', cam: 'push', mood: 'soft', min: 8, fx: { darken: .15, heartbeat: [.6, 3] }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Et moi, je l’ai frotté aussi.', at: 1.0, em: 'tout bas, honteuse' },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Je voulais juste qu’on reste ensemble.', em: 'la voix qui tremble' }] },
-  { img: '38', desc: 'Marco pose la main sur l’épaule de Yuki', cam: 'push', mood: 'soft', min: 10, lines: [
+  { img: '38', desc: 'Marco pose la main sur l’épaule de Yuki', cam: 'push', mood: 'soft', min: 10, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Tu sais combien de rapports verts j’ai signés sur des projets rouges, petite ? Pendant vingt ans.', at: .8, em: 'doux, un sourire amer' },
     { k: 'say', who: 'MARCO', side: 'l', text: 'Ça n’a jamais sauvé personne. Ça a juste repoussé le jour où tout explose.', em: 'sage' }] },
   { img: '39', desc: 'Sofia, bras croisés, se radoucit', cam: 'push', mood: 'hope', min: 8, fx: {
@@ -188,7 +188,7 @@ window.SHOTS = [
     { k: 'say', who: 'JO', side: 'l', text: 'Si quelqu’un regarde un jour, ce n’est pas Phénix qu’ils choisiront de regarder. C’est nous.', em: 'grave' }] },
 
   // ---------------- ACTE 7 : LE CHOIX ----------------
-  { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: 'down', mood: 'hope', min: 9, lines: [
+  { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: 'down', mood: 'hope', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: .6, type: 'riser', amp: .4 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Alors on fait quoi ? On remet les vraies estimations ?', at: .8, em: 'hésitant' },
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.', em: 'décidée' }] },
   { img: '02', desc: 'Le classement repasse à 23', cam: 'push', mood: 'hope', min: 7, fx: {

@@ -21,7 +21,7 @@ window.SHOTS = [
   { img: '02', desc: 'L’équipe en plein daily devant le tableau Kanban, tous se retournent', cam: 'pull', mood: 'comedy', min: 8, fx: { impact: [{ t: .6, text: '!!', x: .5, y: .25, size: 110, sfx: 'bam', shake: 6 }] }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Marco ?!', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Tiens. Le RTE Global.', em: 'pince-sans-rire' }] },
-  { img: '03', desc: 'Gros plan Marco, honteux, le regard bas', cam: 'push', mood: 'soft', min: 9, lines: [
+  { img: '03', desc: 'Gros plan Marco, honteux, le regard bas', cam: 'push', mood: 'soft', min: 9, fx: { darken: .15, heartbeat: [.5, 3] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Le titre était beau. Le bureau aussi.', at: 1.0 },
     { k: 'say', who: 'MARCO', side: 'l', text: 'Mais là-bas, personne ne m’appelait par mon prénom.' }] },
   { img: '04', desc: 'Yuki se jette dans ses bras ; Sofia sourit derrière', cam: 'pull', mood: 'hope', min: 9, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,235,200', a: .3 } }, lines: [
@@ -30,10 +30,10 @@ window.SHOTS = [
   { img: '05', desc: 'Marco pose un dossier sur la table', cam: 'push', mood: 'tension', min: 10, fx: { sfx: [{ t: 1.0, type: 'sting', amp: 0.6 }], glint: [{ t: .8, x: .5, y: .5 }], posterLabels: [['PROJET MONOLITHE – CALENDRIER DE CESSION', 0.5, 0.55]] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Je n’ai pas seulement démissionné. J’ai rapporté ça.', at: 1.8 },
     { k: 'say', who: 'MARCO', side: 'l', text: 'La Tour sera vendue par lots dans soixante jours. Les équipes de test d’abord.' }] },
-  { img: '06', desc: 'Ren et l’équipe penchés sur le dossier', cam: 'down', mood: 'analysis', min: 9, lines: [
+  { img: '06', desc: 'Ren et l’équipe penchés sur le dossier', cam: 'down', mood: 'analysis', min: 9, fx: { scan: { a: .25 }, sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Gérard disait vrai. Et maintenant, on a deux témoins.', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Deux témoins, ça ne pèsera rien contre quatre cents entreprises.' }] },
-  { img: '06b', desc: 'Plus tard, Marco et Ren seuls devant la machine à café', cam: 'panR', mood: 'soft', min: 11, lines: [
+  { img: '06b', desc: 'Plus tard, Marco et Ren seuls devant la machine à café', cam: 'panR', mood: 'soft', min: 11, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 }, sfx: [{ t: .8, type: 'clunk', amp: .3 }] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Tu ne me demandes pas pourquoi je suis parti ?', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Je sais pourquoi. Vingt ans de « l’année prochaine, Marco ».' },
     { k: 'say', who: 'MARCO', side: 'l', text: 'Et tu ne m’en veux pas ?' },
@@ -51,7 +51,7 @@ window.SHOTS = [
   { img: '10', desc: 'Kevin, paniqué, les mains en l’air', cam: 'push', mood: 'comedy', min: 8, fx: { impact: [{ t: .5, text: 'MOI ?!', x: .5, y: .3, size: 110, rot: .08, sfx: 'bam', shake: 8 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Moi ? Je suis « à accompagner » !', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.' }] },
-  { img: '11', desc: 'Kevin et Nadia collent des affiches dans l’ascenseur et près de la machine à café', cam: 'panR', mood: 'comedy', min: 9, lines: [
+  { img: '11', desc: 'Kevin et Nadia collent des affiches dans l’ascenseur et près de la machine à café', cam: 'panR', mood: 'comedy', min: 9, fx: { sfx: [{ t: .6, type: 'clunk', amp: .4 }, { t: 1.6, type: 'clunk', amp: .4 }, { t: 2.6, type: 'whoosh', amp: .4 }] }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'On invite aussi Phénix ? Ceux qui trichent ?', at: 1.0 },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.' }] },
   { img: '11b', desc: 'Plus tard, Daichi seul dans l’ascenseur devant une affiche ; il la décolle, la plie et la met dans sa poche', cam: 'push', mood: 'villain', min: 7, fx: { glint: [{ t: .6, x: .5, y: .4 }] }, lines: [
@@ -82,7 +82,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'l', text: 'Mademoiselle… C’est pour vous. Vous m’avez détesté à juste titre.', at: 1.0 },
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Je vous déteste encore un peu.', em: 'froide, puis plus douce' },
     { k: 'say', who: 'SOFIA', side: 'r', text: 'Mais merci.' }] },
-  { img: '17b', desc: 'Sofia lit la lettre, Ren à côté d’elle', cam: 'push', mood: 'soft', min: 10, lines: [
+  { img: '17b', desc: 'Sofia lit la lettre, Ren à côté d’elle', cam: 'push', mood: 'soft', min: 10, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté ».', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Il lui a fallu du courage pour écrire ça.' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Je sais. C’est bien ce qui m’énerve.' }] },
@@ -143,7 +143,7 @@ window.SHOTS = [
   { img: '33', desc: 'L’open space explose de joie ; on s’embrasse, on applaudit', cam: 'pull', mood: 'epic', min: 9, fx: { sfx: [{ t: 0.2, type: 'applause', amp: 0.8 }], speed: .2 }, lines: [
     { k: 'say', who: 'DÉV 1', side: 'l', text: 'On est vingtièmes ! Et on est honnêtes !', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois.' }] },
-  { img: '33b', desc: 'Au sous-sol des archives, Gérard regarde la scène sur un petit écran, et rit doucement', cam: 'push', mood: 'soft', min: 7, lines: [
+  { img: '33b', desc: 'Au sous-sol des archives, Gérard regarde la scène sur un petit écran, et rit doucement', cam: 'push', mood: 'soft', min: 7, fx: { glow: { u: .4, v: .45, r: .25, col: '200,225,255', pulse: .4, a: .35 }, darken: .15 }, lines: [
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'Mon Gantt n’a jamais fait pleurer de joie un open space.', at: 1.0 }] },
 
   // ---------------- ACTE 8 : LA MENACE ----------------
