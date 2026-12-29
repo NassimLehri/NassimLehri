@@ -1,4 +1,4 @@
-# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (40 scènes, 103 répliques à faire)
+# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (37 scènes, 95 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -56,7 +56,7 @@ Répliques : S2E01-008 ✓, S2E01-009
 **Bloc 1 — Yuki** (Leda) — Style : *choquée*  
 `Vingt-troisième ? Sur vingt-trois ?`
 
-**Bloc 2 — Sofia** (Zephyr) — Style : *indignée*  
+**Bloc 2 — Sofia** (Zephyr) ✓ — Style : *indignée*  
 `Les points de complexité, ça ne se compare pas d’une équipe à l’autre ! Ils le savent, non ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -72,96 +72,9 @@ Sofia: Les points de complexité, ça ne se compare pas d’une équipe à l’a
 ```
 </details>
 
-Répliques : S2E01-037, S2E01-038
+Répliques : S2E01-037, S2E01-038 ✓
 
-## Scène 3 — plans 16, 17 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Sofia | Zephyr |
-| Jo | Umbriel |
-
-**Bloc 1 — Sofia** (Zephyr) — Style : *indignée*  
-`Les points de complexité, ça ne se compare pas d’une équipe à l’autre ! Ils le savent, non ?`
-
-**Bloc 2 — Jo** (Umbriel) — Style : *à voix basse, inquiet*  
-`Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Sofia) indignée ; réplique 2 (Jo) à voix basse, inquiet. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Sofia: Les points de complexité, ça ne se compare pas d’une équipe à l’autre ! Ils le savent, non ?
-Jo: Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.
-```
-</details>
-
-Répliques : S2E01-038, S2E01-039
-
-## Scène 4 — plans 17, 18 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Jo | Umbriel |
-| Ren | Orus |
-
-**Bloc 1 — Jo** (Umbriel) — Style : *à voix basse, inquiet*  
-`Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.`
-
-**Bloc 2 — Ren** (Orus) — Style : *à voix basse*  
-`Qui les a installées ?`
-
-**Bloc 3 — Jo** (Umbriel) — Style : *inquiet*  
-`Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.`
-
-**Bloc 4 — Ren** (Orus) — Style : *posé, ferme*  
-`Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) à voix basse, inquiet ; réplique 2 (Ren) à voix basse ; réplique 3 (Jo) inquiet ; réplique 4 (Ren) posé, ferme. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Jo: Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.
-Ren: Qui les a installées ?
-Jo: Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.
-Ren: Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.
-```
-</details>
-
-Répliques : S2E01-039, S2E01-040, S2E01-041, S2E01-042
-
-## Scène 5 — plans 19 — Single-speaker
-
-| Nom | Voix |
-|---|---|
-| Narrateur | Charon |
-
-**Bloc 1 — Narrateur** (Charon) — Style : *voix off, narrée, posée, suspense*  
-`Et à dix heures…`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée, suspense. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Narrateur: Et à dix heures…
-```
-</details>
-
-Répliques : S2E01-043
-
-## Scène 6 — plans 21 — Single-speaker
+## Scène 3 — plans 21 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -192,7 +105,7 @@ Gerard: Hegemon aime ce que vous faites. Nous allons le mesurer… pour le repro
 
 Répliques : S2E01-044, S2E01-045, S2E01-046
 
-## Scène 7 — plans 21, 22 — Multi-speaker
+## Scène 4 — plans 21, 22 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -220,7 +133,7 @@ Marco: Dites-moi que c’est une blague.
 
 Répliques : S2E01-046, S2E01-047
 
-## Scène 8 — plans 22 — Multi-speaker
+## Scène 5 — plans 22 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -248,7 +161,7 @@ Sofia: Hélène l’a suspendu. Comment il peut revenir ?
 
 Répliques : S2E01-047, S2E01-048
 
-## Scène 9 — plans 22 — Multi-speaker
+## Scène 6 — plans 22 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -276,7 +189,7 @@ Jo: Il n’est pas revenu chez nous. Il est revenu chez eux.
 
 Répliques : S2E01-048, S2E01-049
 
-## Scène 10 — plans 23 — Multi-speaker
+## Scène 7 — plans 23 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -304,7 +217,7 @@ Ren: Ce n’est pas de la haine, dans ses yeux. C’est… de la peur.
 
 Répliques : S2E01-050, S2E01-051
 
-## Scène 11 — plans 24, 25 — Multi-speaker
+## Scène 8 — plans 24, 25 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -352,7 +265,7 @@ Ren: Ils ne la casseront pas.
 
 Répliques : S2E01-052, S2E01-053, S2E01-054, S2E01-055, S2E01-056, S2E01-057, S2E01-058
 
-## Scène 12 — plans 25, 26 — Multi-speaker
+## Scène 9 — plans 25, 26 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -384,7 +297,7 @@ Gerard: …Il voit tout.
 
 Répliques : S2E01-058, S2E01-059, S2E01-060
 
-## Scène 13 — plans 27, 28 — Single-speaker
+## Scène 10 — plans 27, 28 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -415,7 +328,7 @@ Narrateur: Vendredi, rétrospective. Pour la première fois en un an, personne n
 
 Répliques : S2E01-061, S2E01-062, S2E01-063
 
-## Scène 14 — plans 28 — Multi-speaker
+## Scène 11 — plans 28 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -443,7 +356,7 @@ Sofia: Les autres équipes ne comptent pas comme nous, c’est tout.
 
 Répliques : S2E01-064, S2E01-065
 
-## Scène 15 — plans 28 — Multi-speaker
+## Scène 12 — plans 28 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -471,7 +384,7 @@ Marco: En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleur
 
 Répliques : S2E01-065, S2E01-066
 
-## Scène 16 — plans 28 — Multi-speaker
+## Scène 13 — plans 28 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -499,7 +412,7 @@ Ren: On ne travaille pas pour un écran. On travaille pour les gens qui utilisen
 
 Répliques : S2E01-066, S2E01-067
 
-## Scène 17 — plans 28, 29 — Multi-speaker
+## Scène 14 — plans 28, 29 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -531,7 +444,7 @@ Ren: Alors on lui montrera qu’il se trompe.
 
 Répliques : S2E01-067, S2E01-068, S2E01-069
 
-## Scène 18 — plans 29, 30 — Multi-speaker
+## Scène 15 — plans 29, 30 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -559,7 +472,7 @@ Dev1: Cette histoire vaut trois points. On met huit ?
 
 Répliques : S2E01-069, S2E01-070
 
-## Scène 19 — plans 30 — Multi-speaker
+## Scène 16 — plans 30 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -587,7 +500,7 @@ Dev2: Mets treize. L’équipe Phénix met treize partout.
 
 Répliques : S2E01-070, S2E01-071
 
-## Scène 20 — plans 30, 31 — Multi-speaker
+## Scène 17 — plans 30, 31 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -619,7 +532,7 @@ Gerard: Et courage aux derniers, hein…
 
 Répliques : S2E01-071, S2E01-072, S2E01-073
 
-## Scène 21 — plans 32, 33 — Multi-speaker
+## Scène 18 — plans 32, 33 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -655,7 +568,7 @@ Yuki: Je… je vérifiais un truc. J’y vais.
 
 Répliques : S2E01-074, S2E01-075, S2E01-076, S2E01-077
 
-## Scène 22 — plans 33, 34 — Multi-speaker
+## Scène 19 — plans 33, 34 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -683,7 +596,7 @@ Kevin: Obligatoire… pour une conférence sur l’auto-organisation ?
 
 Répliques : S2E01-077, S2E01-078
 
-## Scène 23 — plans 34 — Multi-speaker
+## Scène 20 — plans 34 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -711,7 +624,7 @@ Ren: On va y aller. Je veux savoir à qui on parle.
 
 Répliques : S2E01-078, S2E01-079
 
-## Scène 24 — plans 34, 35 — Multi-speaker
+## Scène 21 — plans 34, 35 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -739,7 +652,7 @@ Marco: Obligatoire. Le mot préféré des gens qui n’ont rien à dire.
 
 Répliques : S2E01-079, S2E01-080
 
-## Scène 25 — plans 35, 36 — Multi-speaker
+## Scène 22 — plans 35, 36 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -771,7 +684,7 @@ Marco: Je n’aime pas cette salle.
 
 Répliques : S2E01-080, S2E01-081, S2E01-083
 
-## Scène 26 — plans 36 — Single-speaker
+## Scène 23 — plans 36 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -794,7 +707,7 @@ Narrateur: Le même auditorium. Les mêmes projecteurs.
 
 Répliques : S2E01-082
 
-## Scène 27 — plans 36, 37 — Multi-speaker
+## Scène 24 — plans 36, 37 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -822,7 +735,7 @@ Gerard: Pour vous parler de l’agilité à l’échelle… le meilleur coach du
 
 Répliques : S2E01-083, S2E01-084
 
-## Scène 28 — plans 37, 38, 39 — Multi-speaker
+## Scène 25 — plans 37, 38, 39 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -862,7 +775,7 @@ Daichi: Mais une équipe qu’on ne voit pas… on ne peut pas l’aider.
 
 Répliques : S2E01-084, S2E01-085, S2E01-086, S2E01-087, S2E01-088
 
-## Scène 29 — plans 39, 40 — Multi-speaker
+## Scène 26 — plans 39, 40 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -890,7 +803,7 @@ Sofia: Renne… C’est ta phrase. Mot pour mot.
 
 Répliques : S2E01-088, S2E01-089
 
-## Scène 30 — plans 40, 41 — Multi-speaker
+## Scène 27 — plans 40, 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -918,7 +831,7 @@ Kevin: Il est génial… Il parle exactement comme vous, monsieur Takeda !
 
 Répliques : S2E01-089, S2E01-090
 
-## Scène 31 — plans 41 — Multi-speaker
+## Scène 28 — plans 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -946,7 +859,7 @@ Marco: Chut, Kevin.
 
 Répliques : S2E01-090, S2E01-091
 
-## Scène 32 — plans 42 — Single-speaker
+## Scène 29 — plans 42 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -973,7 +886,7 @@ Ren: Il n’y a qu’une personne au monde qui parle comme ça.
 
 Répliques : S2E01-092, S2E01-093
 
-## Scène 33 — plans 43, 44 — Multi-speaker
+## Scène 30 — plans 43, 44 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1005,7 +918,7 @@ Jo: La confiance se mesure.  Voilà à quoi servent les sondes.
 
 Répliques : S2E01-094, S2E01-095, S2E01-096
 
-## Scène 34 — plans 45 — Single-speaker
+## Scène 31 — plans 45 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1032,7 +945,7 @@ Narrateur: Il s’arrête devant une seule personne.
 
 Répliques : S2E01-097, S2E01-098
 
-## Scène 35 — plans 46, 47 — Multi-speaker
+## Scène 32 — plans 46, 47 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1060,7 +973,7 @@ Ren: Daichi…
 
 Répliques : S2E01-099, S2E01-100
 
-## Scène 36 — plans 49, 50 — Multi-speaker
+## Scène 33 — plans 49, 50 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1100,7 +1013,7 @@ Daichi: Maintenant, on va le faire à grande échelle. À ma façon.
 
 Répliques : S2E01-101, S2E01-102, S2E01-103, S2E01-104, S2E01-105
 
-## Scène 37 — plans 51 — Multi-speaker
+## Scène 34 — plans 51 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1128,7 +1041,7 @@ Ren: C’était mon meilleur ami.
 
 Répliques : S2E01-106, S2E01-107
 
-## Scène 38 — plans 51, 52 — Multi-speaker
+## Scène 35 — plans 51, 52 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1168,7 +1081,7 @@ Ren: Et il a suffi d’une poignée de main.
 
 Répliques : S2E01-107, S2E01-108, S2E01-109, S2E01-110, S2E01-111
 
-## Scène 39 — plans 52, 53, 54 — Multi-speaker
+## Scène 36 — plans 52, 53, 54 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -1204,7 +1117,7 @@ MonsieurH: Bien. Les gens résistent aux étrangers. Jamais à leurs amis.
 
 Répliques : S2E01-112, S2E01-113, S2E01-114, S2E01-116
 
-## Scène 40 — plans 54 — Single-speaker
+## Scène 37 — plans 54 — Single-speaker
 
 | Nom | Voix |
 |---|---|

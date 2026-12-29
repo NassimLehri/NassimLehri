@@ -138,26 +138,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-091**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, il rit: "Toujours le romantique de nous deux."`
 
-## SOFIA — voix : Zephyr (6 répliques)
-
-**S2E07-019**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant: "Il ne veut pas la méthode. Il veut la mettre en cage."`
-
-**S2E07-027**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique."`
-
-**S2E07-028**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Ça ne s’achète pas. Ça se fait. Tous les jours."`
-
-**S2E07-079**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?"`
-
-**S2E07-098**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Tu restes, alors ?"`
-
-**S2E07-100**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, elle rit: "Alors tu restes longtemps."`
-
 ## HÉLÈNE — voix : Kore (6 répliques)
 
 **S2E07-008**  
@@ -177,6 +157,26 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E07-086**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Qui est pour retirer les écrans de classement ? … À l’unanimité."`
+
+## SOFIA — voix : Zephyr (6 répliques)
+
+**S2E07-019**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant: "Il ne veut pas la méthode. Il veut la mettre en cage."`
+
+**S2E07-027**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique."`
+
+**S2E07-028**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Ça ne s’achète pas. Ça se fait. Tous les jours."`
+
+**S2E07-079**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?"`
+
+**S2E07-098**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Tu restes, alors ?"`
+
+**S2E07-100**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, elle rit: "Alors tu restes longtemps."`
 
 ## KEVIN — voix : Puck (6 répliques)
 
@@ -198,23 +198,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-097**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, un grand sourire: "Que j’étais  à accompagner . Et que j’acceptais."`
 
-## JO — voix : Umbriel (5 répliques)
-
-**S2E07-004**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Cette fois, t’as des amis trop bruyants."`
-
-**S2E07-025**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas."`
-
-**S2E07-034**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout."`
-
-**S2E07-044**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Ils le sont presque toujours."`
-
-**S2E07-092**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Elle a survécu à Hegemon. Comme moi."`
-
 ## LINA — voix : Erinome (5 répliques)
 
 **S2E07-026**  
@@ -232,19 +215,22 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-083**  
 À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie."`
 
-## MARCO — voix : Rasalgethi (4 répliques)
+## JO — voix : Umbriel (5 répliques)
 
-**S2E07-003**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "La dernière fois que je suis entré ici, j’avais un costume trop serré."`
+**S2E07-004**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Cette fois, t’as des amis trop bruyants."`
 
-**S2E07-039**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge."`
+**S2E07-025**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas."`
 
-**S2E07-072**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Trente ans de métier. Et me voilà patron. Avec cent quarante autres."`
+**S2E07-034**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout."`
 
-**S2E07-084**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux."`
+**S2E07-044**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Ils le sont presque toujours."`
+
+**S2E07-092**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Elle a survécu à Hegemon. Comme moi."`
 
 ## YUKI — voix : Leda (4 répliques)
 
@@ -260,6 +246,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-085**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend."`
 
+## MARCO — voix : Rasalgethi (4 répliques)
+
+**S2E07-003**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "La dernière fois que je suis entré ici, j’avais un costume trop serré."`
+
+**S2E07-039**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge."`
+
+**S2E07-072**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Trente ans de métier. Et me voilà patron. Avec cent quarante autres."`
+
+**S2E07-084**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux."`
+
 ## NADIA — voix : Laomedeia (3 répliques)
 
 **S2E07-005**  
@@ -271,14 +271,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-081**  
 À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Et c’est l’équipe qui la choisit. Pas un indice."`
 
-## MEMBRE DU CONSEIL — voix : Enceladus (2 répliques)
-
-**S2E07-040**  
-À coller : `Say in French from France, acting as: administratrice de 65 ans, voix grave, sévère et posée: "Monsieur le Président… Est-ce exact ?"`
-
-**S2E07-067**  
-À coller : `Say in French from France, acting as: administratrice de 65 ans, voix grave, sévère et posée: "Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction."`
-
 ## OKABE — voix : Gacrux (2 répliques)
 
 **S2E07-105**  
@@ -286,6 +278,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E07-106**  
 À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde: "Il est temps qu’il rencontre les autres."`
+
+## MEMBRE DU CONSEIL — voix : Enceladus (2 répliques)
+
+**S2E07-040**  
+À coller : `Say in French from France, acting as: administratrice de 65 ans, voix grave, sévère et posée: "Monsieur le Président… Est-ce exact ?"`
+
+**S2E07-067**  
+À coller : `Say in French from France, acting as: administratrice de 65 ans, voix grave, sévère et posée: "Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction."`
 
 ## GÉRARD — voix : Algenib (5 répliques)
 

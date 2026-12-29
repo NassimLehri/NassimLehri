@@ -1,4 +1,4 @@
-# Saison 2, épisode 1 : répliques restantes pour AI Studio (81 sur 116)
+# Saison 2, épisode 1 : répliques restantes pour AI Studio (75 sur 116)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -50,10 +50,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-115**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone, posé: "Il m’a reconnu."`
 
-## NARRATEUR — voix : Charon (10 répliques)
-
-**S2E01-043**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée, suspense: "Et à dix heures…"`
+## NARRATEUR — voix : Charon (9 répliques)
 
 **S2E01-050**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Il ne regarde pas Renne. Pas une seule fois."`
@@ -81,46 +78,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E01-113**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  L’indice ."`
-
-## JO — voix : Umbriel (6 répliques)
-
-**S2E01-039**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, à voix basse, inquiet: "Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout."`
-
-**S2E01-041**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, inquiet: "Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là."`
-
-**S2E01-049**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sombre: "Il n’est pas revenu chez nous. Il est revenu chez eux."`
-
-**S2E01-081**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, il désigne une caméra au plafond: "Ou de ceux qui veulent compter qui vient."`
-
-**S2E01-096**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sourcils froncés: " La confiance se mesure.  Voilà à quoi servent les sondes."`
-
-**S2E01-108**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, sourcil levé: " C’était  ?"`
-
-## SOFIA — voix : Zephyr (6 répliques)
-
-**S2E01-038**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, indignée: "Les points de complexité, ça ne se compare pas d’une équipe à l’autre ! Ils le savent, non ?"`
-
-**S2E01-048**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, incrédule: "Hélène l’a suspendu. Comment il peut revenir ?"`
-
-**S2E01-065**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, agacée: "Les autres équipes ne comptent pas comme nous, c’est tout."`
-
-**S2E01-076**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, surprise, douce: "Tu es encore là ? Il est vingt-deux heures."`
-
-**S2E01-089**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C’est ta phrase. Mot pour mot."`
-
-**S2E01-106**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, inquiète, doucement: "Renne… Tu le connais ?"`
 
 ## YUKI — voix : Leda (6 répliques)
 
@@ -159,6 +116,23 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-091**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, il lui donne un coup de coude: "Chut, Kevin."`
 
+## SOFIA — voix : Zephyr (5 répliques)
+
+**S2E01-048**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, incrédule: "Hélène l’a suspendu. Comment il peut revenir ?"`
+
+**S2E01-065**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, agacée: "Les autres équipes ne comptent pas comme nous, c’est tout."`
+
+**S2E01-076**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, surprise, douce: "Tu es encore là ? Il est vingt-deux heures."`
+
+**S2E01-089**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C’est ta phrase. Mot pour mot."`
+
+**S2E01-106**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, inquiète, doucement: "Renne… Tu le connais ?"`
+
 ## HÉLÈNE — voix : Kore (4 répliques)
 
 **S2E01-052**  
@@ -172,6 +146,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E01-057**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, grave, sincère: "Promettez-moi une chose, Renne. Ne les laissez pas casser l’équipe."`
+
+## JO — voix : Umbriel (4 répliques)
+
+**S2E01-049**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sombre: "Il n’est pas revenu chez nous. Il est revenu chez eux."`
+
+**S2E01-081**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, il désigne une caméra au plafond: "Ou de ceux qui veulent compter qui vient."`
+
+**S2E01-096**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant, sourcils froncés: " La confiance se mesure.  Voilà à quoi servent les sondes."`
+
+**S2E01-108**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, sourcil levé: " C’était  ?"`
 
 ## KEVIN — voix : Puck (3 répliques)
 
@@ -228,13 +216,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-084**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, au micro, emphatique, en sueur: "Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !"`
 
-## REN — voix : Orus (17 répliques)
-
-**S2E01-040**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, à voix basse: "Qui les a installées ?"`
-
-**S2E01-042**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, posé, ferme: "Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves."`
+## REN — voix : Orus (15 répliques)
 
 **S2E01-051**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, pensée intérieure, voix intime, proche du micro, surpris, lucide: "Ce n’est pas de la haine, dans ses yeux. C’est… de la peur."`

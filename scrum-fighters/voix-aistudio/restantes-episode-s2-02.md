@@ -265,6 +265,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E02-024**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, amère: "Surtout pour la CEO."`
 
+## DÉV 2 — voix : Enceladus (2 répliques)
+
+**S2E02-012**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, rigolard: "Personne ne vérifie. Phénix fait pareil."`
+
+**S2E02-102**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, livide: "Treize points pour une connexion… Ils vont voir."`
+
 ## MONSIEUR H. — voix : Alnilam (2 répliques)
 
 **S2E02-115**  
@@ -280,14 +288,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E02-101**  
 À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, paniqué: "Elle est folle. Ils vont contrôler tout le monde."`
-
-## DÉV 2 — voix : Enceladus (2 répliques)
-
-**S2E02-012**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, rigolard: "Personne ne vérifie. Phénix fait pareil."`
-
-**S2E02-102**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, livide: "Treize points pour une connexion… Ils vont voir."`
 
 ## GÉRARD — voix : Algenib (7 répliques)
 

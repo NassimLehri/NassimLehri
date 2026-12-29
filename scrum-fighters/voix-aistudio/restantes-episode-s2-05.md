@@ -205,14 +205,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E05-082**  
 À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul."`
 
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**S2E05-012**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Je l’ai suspendu il y a un an. Je devrais me sentir vengée."`
-
-**S2E05-014**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage."`
-
 ## LINA — voix : Erinome (2 répliques)
 
 **S2E05-103**  
@@ -221,15 +213,23 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E05-105**  
 À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux."`
 
-## DÉV 1 — voix : Fenrir (1 répliques)
+## HÉLÈNE — voix : Kore (2 répliques)
 
-**S2E05-040**  
-À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant: "C’est lui qui faisait pleurer les stagiaires ?"`
+**S2E05-012**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Je l’ai suspendu il y a un an. Je devrais me sentir vengée."`
+
+**S2E05-014**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage."`
 
 ## DÉV 2 — voix : Enceladus (1 répliques)
 
 **S2E05-041**  
 À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant: "Laisse. Il ne fait plus peur à personne."`
+
+## DÉV 1 — voix : Fenrir (1 répliques)
+
+**S2E05-040**  
+À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant: "C’est lui qui faisait pleurer les stagiaires ?"`
 
 ## GÉRARD — voix : Algenib (20 répliques)
 

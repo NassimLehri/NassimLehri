@@ -138,35 +138,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-101**  
 À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu, pensée intérieure, voix intime, proche du micro: "Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous."`
 
-## NARRATEUR — voix : Charon (9 répliques)
-
-**S2E04-001**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Trois semaines après le départ de Marco."`
-
-**S2E04-006**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce matin-là, une nouvelle stagiaire arrive à la Tour."`
-
-**S2E04-028**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent."`
-
-**S2E04-047**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Nadia prend son carnet. Elle choisit cinq personnes notées  à risque  par ARGUS."`
-
-**S2E04-068**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "À Francfort, au siège européen de Hegemon."`
-
-**S2E04-076**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom."`
-
-**S2E04-100**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Cette nuit-là, Lina Cheng reste seule avec ses graphiques."`
-
-**S2E04-102**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Et pour la première fois, c’est elle qui ferme l’ordinateur la première."`
-
-**S2E04-103**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  Le gardien du Gantt ."`
-
 ## DAICHI — voix : Algieba (9 répliques)
 
 **S2E04-019**  
@@ -196,25 +167,34 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-105**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone: "Je sais. Que dois-je faire de lui ?"`
 
-## SOFIA — voix : Zephyr (6 répliques)
+## NARRATEUR — voix : Charon (9 répliques)
 
-**S2E04-029**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Les gens n’osent plus faire de pause, Renne. Ils pensent qu’ARGUS compte."`
+**S2E04-001**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Trois semaines après le départ de Marco."`
 
-**S2E04-033**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, par-dessus son épaule: "Toi aussi ?"`
+**S2E04-006**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce matin-là, une nouvelle stagiaire arrive à la Tour."`
 
-**S2E04-036**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente."`
+**S2E04-028**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent."`
 
-**S2E04-042**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Regrouper les validations. Une seule demande par semaine au lieu de dix."`
+**S2E04-047**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Nadia prend son carnet. Elle choisit cinq personnes notées  à risque  par ARGUS."`
 
-**S2E04-046**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "On leur demande. En les écoutant, pas en les mesurant."`
+**S2E04-068**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "À Francfort, au siège européen de Hegemon."`
 
-**S2E04-095**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on attend le bon moment. Et on reste ensemble."`
+**S2E04-076**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom."`
+
+**S2E04-100**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Cette nuit-là, Lina Cheng reste seule avec ses graphiques."`
+
+**S2E04-102**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Et pour la première fois, c’est elle qui ferme l’ordinateur la première."`
+
+**S2E04-103**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  Le gardien du Gantt ."`
 
 ## KEVIN — voix : Puck (6 répliques)
 
@@ -236,19 +216,25 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-099**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."`
 
-## YUKI — voix : Leda (4 répliques)
+## SOFIA — voix : Zephyr (6 répliques)
 
-**S2E04-011**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Excellente question. Personne n’a la réponse."`
+**S2E04-029**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Les gens n’osent plus faire de pause, Renne. Ils pensent qu’ARGUS compte."`
 
-**S2E04-038**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Donc on n’est pas lents. On attend."`
+**S2E04-033**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, par-dessus son épaule: "Toi aussi ?"`
 
-**S2E04-044**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier."`
+**S2E04-036**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente."`
 
-**S2E04-096**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Ensemble. Même ceux qui ne sont plus là."`
+**S2E04-042**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Regrouper les validations. Une seule demande par semaine au lieu de dix."`
+
+**S2E04-046**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "On leur demande. En les écoutant, pas en les mesurant."`
+
+**S2E04-095**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on attend le bon moment. Et on reste ensemble."`
 
 ## MARCO — voix : Rasalgethi (4 répliques)
 
@@ -263,6 +249,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E04-075**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro, après son départ: "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"`
+
+## YUKI — voix : Leda (4 répliques)
+
+**S2E04-011**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Excellente question. Personne n’a la réponse."`
+
+**S2E04-038**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Donc on n’est pas lents. On attend."`
+
+**S2E04-044**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier."`
+
+**S2E04-096**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Ensemble. Même ceux qui ne sont plus là."`
 
 ## HÉLÈNE — voix : Kore (3 répliques)
 

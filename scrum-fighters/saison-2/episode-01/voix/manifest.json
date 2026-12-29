@@ -453,5 +453,83 @@
     "durationSeconds": 3.04,
     "durationMs": 3040,
     "sizeBytes": 145998
+  },
+  {
+    "id": "S2E01-038",
+    "order": 38,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "indignée",
+    "text": "Les points de complexité, ça ne se compare pas d’une équipe à l’autre ! Ils le savent, non ?",
+    "filename": "S2E01-038.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.66,
+    "durationMs": 4660,
+    "sizeBytes": 223758
+  },
+  {
+    "id": "S2E01-039",
+    "order": 39,
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "à voix basse, inquiet",
+    "text": "Ils n’ont pas seulement installé des écrans. Il y a des sondes sur le réseau. Partout.",
+    "filename": "S2E01-039.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 5.42,
+    "durationMs": 5420,
+    "sizeBytes": 260238
+  },
+  {
+    "id": "S2E01-040",
+    "order": 40,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "à voix basse",
+    "text": "Qui les a installées ?",
+    "filename": "S2E01-040.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.14,
+    "durationMs": 1140,
+    "sizeBytes": 54798
+  },
+  {
+    "id": "S2E01-041",
+    "order": 41,
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "inquiet",
+    "text": "Personne. Aucun ticket, aucune trace. Comme si elles avaient toujours été là.",
+    "filename": "S2E01-041.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.98,
+    "durationMs": 4980,
+    "sizeBytes": 239118
+  },
+  {
+    "id": "S2E01-042",
+    "order": 42,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "posé, ferme",
+    "text": "Garde ça pour toi. Pour l’instant. On ne se bat pas sans preuves.",
+    "filename": "S2E01-042.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.08,
+    "durationMs": 4080,
+    "sizeBytes": 195918
+  },
+  {
+    "id": "S2E01-043",
+    "order": 43,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "voix off, narrée, suspense",
+    "text": "Et à dix heures…",
+    "filename": "S2E01-043.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.88,
+    "durationMs": 1880,
+    "sizeBytes": 90318
   }
 ]
