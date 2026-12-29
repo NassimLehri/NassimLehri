@@ -14,7 +14,7 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 ## Fiches des personnages
 
 - `ref-fiche-00_REF_DAICHI.png`
-- `ref-fiche-00_REF_GERARD_DECHU.png`
+- `ref-fiche-00_REF_GERARD_DECHU.png` (chemise blanche au col ouvert, sans cravate ni badge)
 - `ref-fiche-00_REF_GERARD_HEGEMON.png`
 - `ref-fiche-00_REF_Helene_Vasseur.png`
 - `ref-fiche-00_REF_Jo.png`
