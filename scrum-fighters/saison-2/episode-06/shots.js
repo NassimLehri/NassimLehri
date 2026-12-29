@@ -52,19 +52,19 @@ window.SHOTS = [
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.03, .8], text: 'Moi ? Je suis « à accompagner » !', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.' }] },
   { img: '11', desc: 'Kevin et Nadia collent des affiches dans l’ascenseur et près de la machine à café', cam: 'panR', mood: 'comedy', min: 9, fx: { sfx: [{ t: .6, type: 'clunk', amp: .4 }, { t: 1.6, type: 'clunk', amp: .4 }, { t: 2.6, type: 'whoosh', amp: .4 }] }, lines: [
-    { k: 'say', who: 'NADIA', side: 'l', text: 'On invite aussi Phénix ? Ceux qui trichent ?', at: 1.0 },
-    { k: 'say', who: 'KEVIN', side: 'r', text: 'Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.' }] },
+    { k: 'say', who: 'NADIA', side: 'l', pos: [.54, .8], text: 'On invite aussi Phénix ? Ceux qui trichent ?', at: 1.0 },
+    { k: 'say', who: 'KEVIN', side: 'r', pos: [.03, .75], text: 'Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.' }] },
   { img: '11b', desc: 'Plus tard, Daichi seul dans l’ascenseur devant une affiche ; il la décolle, la plie et la met dans sa poche', cam: 'push', mood: 'villain', min: 7, fx: { glint: [{ t: .6, x: .5, y: .4 }] }, lines: [
     { k: 'think', who: 'DAICHI', side: 'l', text: 'Un forum ouvert. Sur le toit. Tu n’as jamais su faire autrement, Ren.', at: 1.0 }] },
 
   // ---------------- ACTE 3 : LA CLÉ ----------------
   { img: '12', desc: 'La nuit, la salle serveurs ; Lina tend une carte d’accès à Jo', cam: 'push', mood: 'night', min: 9, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SALLE SERVEURS — LA NUIT' }], scan: { a: .2 }, glint: [{ t: 1.2, x: .45, y: .55 }] }, lines: [
-    { k: 'say', who: 'LINA', side: 'l', text: 'Mes codes d’administratrice. Les journaux d’ARGUS. Tout ce que les RH ont exporté.', at: 1.6 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Pourquoi vous faites ça ? Vous allez perdre votre poste.' }] },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.03, .8], text: 'Mes codes d’administratrice. Les journaux d’ARGUS. Tout ce que les RH ont exporté.', at: 1.6 },
+    { k: 'say', who: 'JO', side: 'r', pos: [.54, .8], text: 'Pourquoi vous faites ça ? Vous allez perdre votre poste.' }] },
   { img: '13', desc: 'Gros plan Lina, le regard droit', cam: 'push', mood: 'hope', min: 10, fx: { glow: { u: .5, v: .45, r: .35, col: '90,255,160', flick: .2, a: .15 } }, lines: [
-    { k: 'say', who: 'LINA', side: 'l', text: 'J’ai créé ARGUS pour soigner les gens. Ils s’en servent pour choisir qui jeter.', at: 1.0 },
-    { k: 'say', who: 'LINA', side: 'l', text: 'Une stagiaire de vingt ans m’a rappelé ce que veut dire écouter. J’avais oublié.' }] },
-  { img: '14', desc: 'Jo devant les journaux qui défilent', cam: 'push', mood: 'hero', min: 10, fx: { scan: { a: .3 }, sfx: [{ t: 0.4, type: 'beep', amp: 0.5 }, { t: 0.8, type: 'beep', amp: 0.5 }], posterLabels: [['EXPORT RH – VALIDÉ PAR : D. MORI', 0.5, 0.65]] }, lines: [
+    { k: 'say', who: 'LINA', side: 'l', pos: [.03, .8], text: 'J’ai créé ARGUS pour soigner les gens. Ils s’en servent pour choisir qui jeter.', at: 1.0 },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.03, .8], text: 'Une stagiaire de vingt ans m’a rappelé ce que veut dire écouter. J’avais oublié.' }] },
+  { img: '14', desc: 'Jo devant les journaux qui défilent', cam: 'push', mood: 'hero', min: 10, fx: { scan: { a: .3 }, sfx: [{ t: 0.4, type: 'beep', amp: 0.5 }, { t: 0.8, type: 'beep', amp: 0.5 }], posterLabels: [['EXPORT RH – VALIDÉ PAR : D. MORI', 0.78, 0.92]] }, lines: [
     { k: 'say', who: 'JO', side: 'l', text: 'Les exports RH, avec les dates… et la signature de Daichi Mori.', at: 1.8 },
     { k: 'say', who: 'JO', side: 'l', text: 'Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte.' }] },
   { img: '14b', desc: 'Le lendemain, la machine à café ; Nadia aborde Lina', cam: 'panR', mood: 'comedy', min: 11, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'LE LENDEMAIN' }] }, lines: [
@@ -74,18 +74,18 @@ window.SHOTS = [
     { k: 'say', who: 'LINA', side: 'r', text: '… Admettons.', em: 'l’ombre d’un sourire' }] },
 
   // ---------------- ACTE 4 : LE TÉMOIGNAGE ----------------
-  { img: '15', desc: 'Le sous-sol des archives ; Gérard écrit à la main sous l’ampoule', cam: 'push', mood: 'soft', min: 8, fx: { gauge: { t: 1.0, from: 0.04, to: 0.1, ...G, ...GER }, glow: { u: .5, v: .2, r: .25, col: '255,230,160', flick: .2, a: .3 } }, lines: [
+  { img: '15', desc: 'Le sous-sol des archives ; Gérard écrit à la main sous l’ampoule', cam: 'push', mood: 'soft', min: 8, fx: { gauge: { t: 1.0, from: 0.04, to: 0.1, ...G, ...GER }, glow: { u: .705, v: .22, r: .25, col: '255,230,160', flick: .2, a: .3 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Aux archives, Gérard écrit. À la main. Douze pages.', at: 2.2 }] },
   { img: '16', desc: 'Gros plan sur la lettre', cam: 'down', mood: 'soft', min: 8, fx: { posterLabels: [['TÉMOIGNAGE – GÉRARD BASTION – PROJET MONOLITHE', 0.5, 0.15]] }, lines: [
-    { k: 'think', who: 'GÉRARD', side: 'l', text: 'Pour la première fois de ma vie, j’écris un document qui ne protège que les autres.', at: 1.8 }] },
-  { img: '17', desc: 'Gérard tend l’enveloppe à Sofia, dans le couloir', cam: 'push', mood: 'doubt', min: 10, fx: { gauge: { t: 5.0, from: 0.1, to: 0.15, ...G, ...GER } }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Mademoiselle… C’est pour vous. Vous m’avez détesté à juste titre.', at: 1.0 },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Je vous déteste encore un peu.', em: 'froide, puis plus douce' },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Mais merci.' }] },
+    { k: 'think', who: 'GÉRARD', side: 'l', pos: [.52, .78], text: 'Pour la première fois de ma vie, j’écris un document qui ne protège que les autres.', at: 1.8 }] },
+  { img: '17', desc: 'Gérard tend l’enveloppe à Sofia, dans le couloir', cam: 'push', mood: 'doubt', min: 10, fx: { gauge: { t: 5.0, from: 0.1, to: 0.15, ...G, x: 620, ...GER } }, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.01, .8], text: 'Mademoiselle… C’est pour vous. Vous m’avez détesté à juste titre.', at: 1.0 },
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .025], text: 'Je vous déteste encore un peu.', em: 'froide, puis plus douce' },
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .025], text: 'Mais merci.' }] },
   { img: '17b', desc: 'Sofia lit la lettre, Ren à côté d’elle', cam: 'push', mood: 'soft', min: 10, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté ».', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Il lui a fallu du courage pour écrire ça.' },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Je sais. C’est bien ce qui m’énerve.' }] },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.03, .75], text: 'Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté ».', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .82], text: 'Il lui a fallu du courage pour écrire ça.' },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.03, .82], text: 'Je sais. C’est bien ce qui m’énerve.' }] },
 
   // ---------------- ACTE 5 : LE FORUM OUVERT ----------------
   { img: '18', desc: 'Le toit la nuit, des guirlandes lumineuses, des dizaines d’employés qui arrivent et s’assoient en cercle', cam: 'pull', mood: 'hope', min: 9, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: '22 H — SUR LE TOIT' }], glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, sfx: [{ t: 0.3, type: 'murmur', amp: 0.6 }] }, lines: [
