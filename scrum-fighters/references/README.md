@@ -59,3 +59,5 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 - `ref-decor-33_Monsieur_H_mur_ecrans.png`
 - `ref-decor-34_Flashback_N_B_Okabe_verse.png`
 - `ref-decor-40_Tableau_Kanban.png`
+
+- `ref-planche-personnages.jpg` : **tous les personnages de la saison 2 en un seul fichier** (16 vignettes, dont les deux développeurs, Okabe et Ren et Daichi jeunes). À joindre seule, ou avec la planche des décors de l’épisode (`saison-2/episode-06/references/s2e06-ref-planche-decors.jpg`). Générée par `saison-2/tools/planches_minimales.py`.
