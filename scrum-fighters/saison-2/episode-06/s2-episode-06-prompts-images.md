@@ -4,7 +4,7 @@ Script : `script-episode-06.md` (54 plans, 102 répliques, environ 11 minutes). 
 
 **Nouveau figurant** : le chef de l'équipe Phénix (plans 21 et 26), un homme d'une quarantaine d'années, carrure large, cheveux noirs courts, chemise blanche aux manches retroussées. Garde le même visage d'un plan à l'autre.
 
-**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `s2e06-ref-…`. Chaque prompt commence par une ligne `S2E06 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
+**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `ref-…` (noms communs à tous les épisodes). Chaque prompt commence par une ligne `S2E06 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
 
 **Il y a 50 images à générer.** 4 plans réutilisent une image existante ou n'en demandent pas (voir plus bas).
 
@@ -39,7 +39,7 @@ Script : `script-episode-06.md` (54 plans, 102 répliques, environ 11 minutes). 
 | # | Plan | À joindre |
 |---|---|---|
 | 01 | Le hall au matin ; Marco pousse la porte, une valise à la main | fiche Marco S2 ; décor `episode-01/images/18_Hall_marbre_badge_Ren.png` |
-| 02 | L'équipe en plein daily devant le tableau Kanban, tous se retournent | fiches Ren, Sofia, Yuki, Jo, Kevin CDI, Nadia ; décor s2e06-ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe) |
+| 02 | L'équipe en plein daily devant le tableau Kanban, tous se retournent | fiches Ren, Sofia, Yuki, Jo, Kevin CDI, Nadia ; décor ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe) |
 | 03 | Gros plan Marco, honteux, le regard bas | fiche Marco S2 |
 | 04 | Yuki se jette dans ses bras ; Sofia sourit derrière | fiches Yuki, Marco S2, Sofia |
 | 05 | Marco pose un dossier sur la table (vierge) | fiche Marco S2 (mains, manches bleu clair) |
@@ -47,7 +47,7 @@ Script : `script-episode-06.md` (54 plans, 102 répliques, environ 11 minutes). 
 | 06b | Plus tard, Marco et Ren seuls devant la machine à café | fiches Marco S2, Ren ; décor `episode-02/images/08_Machine_a_cafe_Gerard_chuchote.png` |
 | 07 | Ren regarde l'écran de classement par la vitre | fiche Ren ; image `saison-2/episode-01/images/09_Classement_ecran.png` (le même écran) |
 | 08 | Carton titre « L'ALLIANCE » | *réutilisée : épisode 1, image 01 (la Tour)* |
-| 09 | Le bureau de Ren ; une grande affiche à la main (vierge) | fiches Ren, Kevin CDI ; décor s2e06-ref-decor-S2E03_07_Bureau_Ren.png (le bureau de Ren, sans Daichi) |
+| 09 | Le bureau de Ren ; une grande affiche à la main (vierge) | fiches Ren, Kevin CDI ; décor ref-decor-S2E03_07_Bureau_Ren.png (le bureau de Ren, sans Daichi) |
 | 10 | Kevin, paniqué, les mains en l'air | fiche Kevin CDI |
 | 11 | Kevin et Nadia collent des affiches dans l'ascenseur et près de la machine à café | fiches Kevin CDI, Nadia ; décor `episode-01/images/14_Ascenseur_Ren_Gerard.png` |
 | 11b | Daichi seul dans l'ascenseur devant une affiche ; il la décolle, la plie et la met dans sa poche | fiche Daichi ; décor `episode-01/images/14_Ascenseur_Ren_Gerard.png` |
@@ -101,7 +101,7 @@ Script : `script-episode-06.md` (54 plans, 102 répliques, environ 11 minutes). 
 ▶ S2E06 · image 01 · fichier 01_Marco_hall_valise.png · à joindre : fiche Marco S2 ; décor episode-01/images/18_Hall_marbre_badge_Ren.png
 Wide shot of the same marble lobby (see attached hall) in the morning, Marco (see reference, in his fifties, silver hair, full grey beard, black waistcoat over a light-blue shirt, dark trousers) pushing open the glass entrance door with one hand, rolling a small suitcase with the other, hesitant, morning sunlight behind him, every person in the background has a real drawn face, no blank faceless heads, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
-▶ S2E06 · image 02 · fichier 02_Daily_tous_se_retournent.png · à joindre : fiches Ren, Sofia, Yuki, Jo, Kevin CDI, Nadia ; décor s2e06-ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe)
+▶ S2E06 · image 02 · fichier 02_Daily_tous_se_retournent.png · à joindre : fiches Ren, Sofia, Yuki, Jo, Kevin CDI, Nadia ; décor ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe)
 Medium-wide shot of Ren Takeda (see reference, navy blazer open over a grey collared button-up shirt, no tie, dark navy trousers, never a t-shirt), Sofia (see reference, brown hair in a ponytail, white collared shirt under a long-sleeved beige knit cardigan, never a sleeveless vest, dark trousers), Yuki (see reference, black bob with fringe, green hoodie, headphones around her neck, dark jeans and sneakers, never a skirt or shorts), Jo (see reference, messy black hair, stubble, black hoodie, dark jeans), Kevin (see reference, brown hair, round glasses, light-blue collared shirt, dark trousers, employee badge on a lanyard) and Nadia (see reference, curly dark hair in a messy bun with a pencil stuck in it, mustard-yellow hoodie, dark jeans, intern badge on a lanyard, spiral notebook) standing in a half circle in front of a Kanban board of sticky notes, all turning their heads at once toward the camera in surprise, morning light, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
 ▶ S2E06 · image 03 · fichier 03_Marco_honteux.png · à joindre : fiche Marco S2
@@ -124,7 +124,7 @@ Medium shot of Ren Takeda (see reference, navy blazer open over a grey collared 
 
 === ACTE 2 : L'INVITATION ===
 
-▶ S2E06 · image 09 · fichier 09_Ren_affiche_bureau.png · à joindre : fiches Ren, Kevin CDI ; décor s2e06-ref-decor-S2E03_07_Bureau_Ren.png (le bureau de Ren, sans Daichi)
+▶ S2E06 · image 09 · fichier 09_Ren_affiche_bureau.png · à joindre : fiches Ren, Kevin CDI ; décor ref-decor-S2E03_07_Bureau_Ren.png (le bureau de Ren, sans Daichi)
 Medium shot in a small office, Ren Takeda (see reference, navy blazer open over a grey collared button-up shirt, no tie, dark navy trousers, never a t-shirt) holding up a large blank hand-drawn poster with a doodle of a rooftop and a circle of stick figures, smiling, Kevin (see reference, brown hair, round glasses, light-blue collared shirt, dark trousers, employee badge on a lanyard) sitting in front of the desk, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
 ▶ S2E06 · image 10 · fichier 10_Kevin_panique_mains.png · à joindre : fiche Kevin CDI

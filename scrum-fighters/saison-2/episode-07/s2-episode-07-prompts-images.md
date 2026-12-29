@@ -6,7 +6,7 @@ Script : `script-episode-07.md` (58 plans, 106 répliques, environ 11 minutes). 
 
 **Grand plan à dix personnages (2)** : si Gemini en oublie, génère deux moitiés (Ren et cinq personnes, puis Ren et quatre autres) et je les assemble.
 
-**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `s2e07-ref-…`. Chaque prompt commence par une ligne `S2E07 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
+**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `ref-…` (noms communs à tous les épisodes). Chaque prompt commence par une ligne `S2E07 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
 
 **Il y a 55 images à générer.** 3 plans réutilisent une image existante ou n'en demandent pas (voir plus bas).
 
@@ -81,7 +81,7 @@ Script : `script-episode-07.md` (58 plans, 106 répliques, environ 11 minutes). 
 | 36 | L'équipe éclate de joie dans la salle blanche | fiches Yuki, Marco S2, Jo, Kevin CDI, Nadia, Sofia, Lina Cheng |
 | 36b | Ren revient vers Monsieur H., seul devant la baie vitrée | fiches Ren, `00_REF_MONSIEUR_H_VISAGE.png` ; même décor que 04 |
 | 37 | La Tour Monolithe au printemps, les fenêtres ouvertes | image `saison-2/episode-01/images/01_La_Tour_en_ete_ciel.png` (la même tour) |
-| 38 | Une revue de sprint ; des clients au premier rang | fiche Sofia ; décor s2e07-ref-decor-S1E03_22_Salle_de_revue.png (garde la salle, pas les personnages) |
+| 38 | Une revue de sprint ; des clients au premier rang | fiche Sofia ; décor ref-decor-S1E03_22_Salle_de_revue.png (garde la salle, pas les personnages) |
 | 39 | Kevin anime une rétro avec une autre équipe, Nadia à côté (tableau vierge) | fiches Kevin CDI, Nadia |
 | 40 | Lina, assise en cercle avec des employés ; le boîtier d'ARGUS débranché au mur | fiche Lina Cheng |
 | 41 | Marco devant un groupe de jeunes développeurs, un post-it à la main | fiche Marco S2 |
@@ -235,7 +235,7 @@ Medium shot of Ren Takeda (see reference, navy blazer open over a grey collared 
 ▶ S2E07 · image 37 · fichier 37_Tour_printemps.png · à joindre : image saison-2/episode-01/images/01_La_Tour_en_ete_ciel.png (la même tour)
 Wide shot of the same glass skyscraper as the attached image in spring, many windows open, blossoming cherry trees and people chatting on the plaza at its foot, a bright blue sky, peaceful renewal, every person in the background has a real drawn face, no blank faceless heads, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
-▶ S2E07 · image 38 · fichier 38_Revue_clients_premier_rang.png · à joindre : fiche Sofia ; décor s2e07-ref-decor-S1E03_22_Salle_de_revue.png (garde la salle, pas les personnages)
+▶ S2E07 · image 38 · fichier 38_Revue_clients_premier_rang.png · à joindre : fiche Sofia ; décor ref-decor-S1E03_22_Salle_de_revue.png (garde la salle, pas les personnages)
 Medium-wide shot of a sprint review room, Sofia (see reference, brown hair in a ponytail, white collared shirt under a long-sleeved beige knit cardigan, never a sleeveless vest, dark trousers) presenting in front of a screen, and in the front row several clients with real faces, including a woman in her fifties with short grey hair and reading glasses taking notes, relaxed friendly atmosphere, every person in the background has a real drawn face, no blank faceless heads, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
 ▶ S2E07 · image 39 · fichier 39_Kevin_retro_kaizen.png · à joindre : fiches Kevin CDI, Nadia

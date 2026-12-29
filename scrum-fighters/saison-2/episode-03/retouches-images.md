@@ -4,11 +4,11 @@ Les 57 images de l'épisode sont reçues et rangées. 52 sont bonnes. Cinq image
 
 **Lot 1 terminé : les 5 retouches sont faites et validées (02, 12, 20, 22, 23). Toutes les images de l'épisode sont prêtes.**
 
-Pour chaque retouche, ouvre l'image dans Gemini avec les pièces indiquées (les fiches sont jointes sous les noms `s2e03-ref-…`), puis commence par : « Garde exactement cette image (même cadrage, même décor, mêmes personnages). Change seulement ce qui suit. »
+Pour chaque retouche, ouvre l'image dans Gemini avec les pièces indiquées (les fiches sont jointes sous les noms `ref-…` (noms communs à tous les épisodes)), puis commence par : « Garde exactement cette image (même cadrage, même décor, mêmes personnages). Change seulement ce qui suit. »
 
 ---
 
-▶ S2E03 · image 02 · fichier 02_Manager_hurle_flashback.png · à joindre : l'image 02, s2e03-ref-fiche-00_REF_REN_DAICHI_JEUNES.png
+▶ S2E03 · image 02 · fichier 02_Manager_hurle_flashback.png · à joindre : l'image 02, ref-fiche-00_REF_REN_DAICHI_JEUNES.png
 
 Problème : le jeune Daichi est dessiné en femme (carré noir, cardigan) et la veste du jeune Ren est restée bleu marine alors que tout le flashback est en noir et blanc.
 
@@ -38,7 +38,7 @@ Keep exactly this image (same framing, same stressed developer, same sticky note
 
 ---
 
-▶ S2E03 · image 22 · fichier 22_Sofia_nouveaux_PO.png · à joindre : l'image 22, s2e03-ref-fiche-00_REF_Ren_Takeda.png, s2e03-ref-fiche-00_REF_Yuki.png (pour montrer à qui ils ne doivent PAS ressembler)
+▶ S2E03 · image 22 · fichier 22_Sofia_nouveaux_PO.png · à joindre : l'image 22, ref-fiche-00_REF_Ren_Takeda.png, ref-fiche-00_REF_Yuki.png (pour montrer à qui ils ne doivent PAS ressembler)
 
 Problème : deux des quatre nouveaux PO ressemblent à Ren (cheveux noirs en pointes, veste bleu marine) et à Yuki (carré noir à frange, pull vert). On croirait voir l'équipe.
 
@@ -48,7 +48,7 @@ Keep exactly this image (same framing, same meeting room, same Sofia, same roadm
 
 ---
 
-▶ S2E03 · image 23 · fichier 23_Sofia_double_diamant.png · à joindre : l'image 22 retouchée (les quatre nouveaux PO), s2e03-ref-fiche-00_REF_Sofia.png
+▶ S2E03 · image 23 · fichier 23_Sofia_double_diamant.png · à joindre : l'image 22 retouchée (les quatre nouveaux PO), ref-fiche-00_REF_Sofia.png
 
 Problème : Gemini a dessiné l'équipe (Marco, Ren, Yuki, Jo) au lieu des quatre nouveaux PO. À régénérer entièrement.
 

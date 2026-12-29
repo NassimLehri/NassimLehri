@@ -4,7 +4,7 @@ Script : `script-episode-03.md` (57 plans, 110 répliques, environ 11 minutes). 
 
 **Fiche à joindre pour le flashback (plans 2 à 6)** : `saison-2/references/00_REF_REN_DAICHI_JEUNES.png`. Commence ces cinq prompts par « Image en noir et blanc ».
 
-**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `s2e03-ref-…`. Chaque prompt commence par une ligne `S2E03 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
+**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `ref-…` (noms communs à tous les épisodes). Chaque prompt commence par une ligne `S2E03 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
 
 **Il y a 53 images à générer.** 4 plans réutilisent une image existante ou n'en demandent pas (voir plus bas).
 

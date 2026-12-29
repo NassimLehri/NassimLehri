@@ -1,6 +1,6 @@
 # Scrum Fighters, saison 2, épisode 2 : « L'indice » : prompts des illustrations
 
-**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `s2e02-ref-…`. Chaque prompt commence par une ligne `S2E02 · image NN · à joindre : …` qui donne la saison, l'épisode, le numéro de l'image et les références à joindre.
+**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `ref-…` (noms communs à tous les épisodes). Chaque prompt commence par une ligne `S2E02 · image NN · à joindre : …` qui donne la saison, l'épisode, le numéro de l'image et les références à joindre.
 
 Script : `script-episode-02.md` (57 plans, 117 répliques, environ 11 minutes). Jauge de Ren : 88 % au départ, 78 % à la fin. Première apparition de la jauge « confiance de l'équipe ».
 

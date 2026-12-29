@@ -4,7 +4,7 @@ Script : `script-episode-04.md` (55 plans, 106 répliques, environ 11 minutes). 
 
 **Nouvelle fiche** : `saison-2/references/00_REF_NADIA.png` (première apparition de Nadia).
 
-**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `s2e04-ref-…`. Chaque prompt commence par une ligne `S2E04 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
+**Images de référence** : elles sont toutes jointes au message, dans des fichiers nommés `ref-…` (noms communs à tous les épisodes). Chaque prompt commence par une ligne `S2E04 · image NN · fichier …` qui donne la saison, l'épisode, le numéro de l'image, le nom à lui donner et les références à joindre.
 
 **Il y a 52 images à générer.** 3 plans réutilisent une image existante ou n'en demandent pas (voir plus bas).
 
