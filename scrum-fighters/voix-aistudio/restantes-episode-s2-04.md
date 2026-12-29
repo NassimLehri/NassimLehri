@@ -138,35 +138,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-101**  
 À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu, pensée intérieure, voix intime, proche du micro: "Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous."`
 
-## DAICHI — voix : Algieba (9 répliques)
-
-**S2E04-019**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "Évidemment."`
-
-**S2E04-072**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Alors, Marco ? Ce nouveau bureau ?"`
-
-**S2E04-074**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Vous avez accès à tout, maintenant. Profitez-en."`
-
-**S2E04-080**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, à travers la porte: "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça."`
-
-**S2E04-082**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…"`
-
-**S2E04-083**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "…vers d’autres horizons."`
-
-**S2E04-086**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Les données parlent pour elles, mademoiselle."`
-
-**S2E04-090**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi."`
-
-**S2E04-105**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone: "Je sais. Que dois-je faire de lui ?"`
-
 ## NARRATEUR — voix : Charon (9 répliques)
 
 **S2E04-001**  
@@ -195,6 +166,35 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E04-103**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  Le gardien du Gantt ."`
+
+## DAICHI — voix : Algieba (9 répliques)
+
+**S2E04-019**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "Évidemment."`
+
+**S2E04-072**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Alors, Marco ? Ce nouveau bureau ?"`
+
+**S2E04-074**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Vous avez accès à tout, maintenant. Profitez-en."`
+
+**S2E04-080**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, à travers la porte: "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça."`
+
+**S2E04-082**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…"`
+
+**S2E04-083**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "…vers d’autres horizons."`
+
+**S2E04-086**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Les données parlent pour elles, mademoiselle."`
+
+**S2E04-090**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi."`
+
+**S2E04-105**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone: "Je sais. Que dois-je faire de lui ?"`
 
 ## SOFIA — voix : Zephyr (6 répliques)
 
@@ -236,20 +236,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-099**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."`
 
-## MARCO — voix : Rasalgethi (4 répliques)
-
-**S2E04-070**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Trois semaines. Personne ne m’a appelé par mon prénom."`
-
-**S2E04-071**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Le daily doit commencer, là-bas. Qui teste, maintenant ?"`
-
-**S2E04-073**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Grand. Très grand."`
-
-**S2E04-075**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro, après son départ: "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"`
-
 ## YUKI — voix : Leda (4 répliques)
 
 **S2E04-011**  
@@ -263,6 +249,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E04-096**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Ensemble. Même ceux qui ne sont plus là."`
+
+## MARCO — voix : Rasalgethi (4 répliques)
+
+**S2E04-070**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Trois semaines. Personne ne m’a appelé par mon prénom."`
+
+**S2E04-071**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Le daily doit commencer, là-bas. Qui teste, maintenant ?"`
+
+**S2E04-073**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Grand. Très grand."`
+
+**S2E04-075**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro, après son départ: "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"`
 
 ## HÉLÈNE — voix : Kore (3 répliques)
 
@@ -283,15 +283,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-106**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Ce qu’on fait des outils usés, monsieur Mori. En public."`
 
-## EMPLOYÉ — voix : Achird (1 répliques)
-
-**S2E04-049**  
-À coller : `Say in French from France, acting as: employé résigné, voix lasse, las: "Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer."`
-
 ## EMPLOYÉ HEGEMON — voix : Enceladus (1 répliques)
 
 **S2E04-069**  
 À coller : `Say in French from France, acting as: employé de siège poli et pressé, voix neutre, en passant: "Bonjour, RTE Global."`
+
+## EMPLOYÉ — voix : Achird (1 répliques)
+
+**S2E04-049**  
+À coller : `Say in French from France, acting as: employé résigné, voix lasse, las: "Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer."`
 
 ## GÉRARD — voix : Algenib (5 répliques)
 

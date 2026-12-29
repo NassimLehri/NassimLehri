@@ -1,4 +1,4 @@
-# Saison 2, épisode 4 : scènes à deux voix pour AI Studio (51 scènes, 139 répliques à faire)
+# Saison 2, épisode 4 : scènes à deux voix pour AI Studio (51 scènes, 136 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -20,6 +20,8 @@ et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren 
 
 ## Scène 1 — plans 1 — Multi-speaker
 
+*La salle serveurs, la nuit ; Jo devant un écran de trafic inconnu*
+
 | Nom | Voix |
 |---|---|
 | Narrateur | Charon |
@@ -35,7 +37,7 @@ et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren 
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Jo) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La salle serveurs, la nuit ; Jo devant un écran de trafic inconnu. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Jo) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -47,6 +49,8 @@ Jo: Ces sondes ne mesurent pas le réseau. Elles mesurent les gens.
 Répliques : S2E04-001, S2E04-002
 
 ## Scène 2 — plans 2, 3, 4 — Multi-speaker
+
+*Gros plan sur l’écran de Jo / Jo, lampe torche à la main, suit un câble jusqu’à un boîtier noir à l’hexagone, au plafond / Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans*
 
 | Nom | Voix |
 |---|---|
@@ -69,7 +73,7 @@ Répliques : S2E04-001, S2E04-002
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Jo) en chuchotant ; réplique 2 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 3 (Jo) en chuchotant ; réplique 4 (Nadia) enjouée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gros plan sur l’écran de Jo / Jo, lampe torche à la main, suit un câble jusqu’à un boîtier noir à l’hexagone, au plafond / Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Jo) en chuchotant ; réplique 2 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 3 (Jo) en chuchotant ; réplique 4 (Nadia) enjouée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -84,6 +88,8 @@ Répliques : S2E04-003, S2E04-004, S2E04-005, S2E04-007
 
 ## Scène 3 — plans 4 — Single-speaker
 
+*Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans*
+
 | Nom | Voix |
 |---|---|
 | Narrateur | Charon |
@@ -95,7 +101,7 @@ Répliques : S2E04-003, S2E04-004, S2E04-005, S2E04-007
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -106,6 +112,8 @@ Narrateur: Ce matin-là, une nouvelle stagiaire arrive à la Tour.
 Répliques : S2E04-006
 
 ## Scène 4 — plans 4, 5 — Multi-speaker
+
+*Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans / Kevin, rouge et fier, devant Jo qui sourit en coin*
 
 | Nom | Voix |
 |---|---|
@@ -122,7 +130,7 @@ Répliques : S2E04-006
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Nadia) enjouée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le hall le matin ; Nadia arrive, badge de stagiaire, chignon avec un crayon planté dedans / Kevin, rouge et fier, devant Jo qui sourit en coin. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Nadia) enjouée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -134,6 +142,8 @@ Kevin: Moi ? On m’a confié une stagiaire ? À moi ?
 Répliques : S2E04-007, S2E04-008
 
 ## Scène 5 — plans 5 — Multi-speaker
+
+*Kevin, rouge et fier, devant Jo qui sourit en coin*
 
 | Nom | Voix |
 |---|---|
@@ -150,7 +160,7 @@ Répliques : S2E04-007, S2E04-008
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin, rouge et fier, devant Jo qui sourit en coin. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -162,6 +172,8 @@ Jo: Bienvenue au club des étiquettes, petit.
 Répliques : S2E04-008, S2E04-009
 
 ## Scène 6 — plans 5, 6 — Multi-speaker
+
+*Kevin, rouge et fier, devant Jo qui sourit en coin / Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle*
 
 | Nom | Voix |
 |---|---|
@@ -178,7 +190,7 @@ Répliques : S2E04-008, S2E04-009
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin, rouge et fier, devant Jo qui sourit en coin / Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -190,6 +202,8 @@ Nadia: Pourquoi tout le monde regarde cet écran au lieu de se parler ?
 Répliques : S2E04-009, S2E04-010
 
 ## Scène 7 — plans 6 — Multi-speaker
+
+*Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle*
 
 | Nom | Voix |
 |---|---|
@@ -206,7 +220,7 @@ Répliques : S2E04-009, S2E04-010
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -218,6 +232,8 @@ Yuki: Excellente question. Personne n’a la réponse.
 Répliques : S2E04-010, S2E04-011
 
 ## Scène 8 — plans 6, 7, 8 — Multi-speaker
+
+*Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle / Salle du Codir ; Lina Cheng devant l’écran ; Hélène, Daichi, Gérard et Ren autour de la table / L’écran : une carte de chaleur des étages de la Tour*
 
 | Nom | Voix |
 |---|---|
@@ -240,7 +256,7 @@ Répliques : S2E04-010, S2E04-011
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, le nez levé vers l’écran de classement ; Yuki à côté d’elle / Salle du Codir ; Lina Cheng devant l’écran ; Hélène, Daichi, Gérard et Ren autour de la table / L’écran : une carte de chaleur des étages de la Tour. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -254,6 +270,8 @@ Lina: Rythme de frappe, heures de connexion, ton des messages. ARGUS voit la fat
 Répliques : S2E04-011, S2E04-012, S2E04-013, S2E04-014
 
 ## Scène 9 — plans 9 — Single-speaker
+
+*Gros plan Ren*
 
 | Nom | Voix |
 |---|---|
@@ -269,7 +287,7 @@ Répliques : S2E04-011, S2E04-012, S2E04-013, S2E04-014
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gros plan Ren. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 2 (Ren) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -281,6 +299,8 @@ Ren: Alors pourquoi j’ai froid dans le dos ?
 Répliques : S2E04-015, S2E04-016
 
 ## Scène 10 — plans 10 — Multi-speaker
+
+*Hélène se penche en avant ; Daichi sourit*
 
 | Nom | Voix |
 |---|---|
@@ -297,7 +317,7 @@ Répliques : S2E04-015, S2E04-016
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Hélène se penche en avant ; Daichi sourit. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -309,6 +329,8 @@ Lina: Les ressources humaines. Uniquement pour protéger les employés.
 Répliques : S2E04-017, S2E04-018
 
 ## Scène 11 — plans 10 — Multi-speaker
+
+*Hélène se penche en avant ; Daichi sourit*
 
 | Nom | Voix |
 |---|---|
@@ -325,7 +347,7 @@ Répliques : S2E04-017, S2E04-018
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 2 (Daichi) sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Hélène se penche en avant ; Daichi sourit. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 2 (Daichi) sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -336,35 +358,9 @@ Daichi: Évidemment.
 
 Répliques : S2E04-018, S2E04-019
 
-## Scène 12 — plans 10, 11 — Multi-speaker
+## Scène 12 — plans 11 — Single-speaker
 
-| Nom | Voix |
-|---|---|
-| Daichi | Algieba |
-| Helene | Kore |
-
-**Bloc 1 — Daichi** (Algieba) — Style : *sourire*  
-`Évidemment.`
-
-**Bloc 2 — Helene** (Kore) — Style : *naturel*  
-`Vous avez froid dans le dos, vous aussi ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Jeu : réplique 1 (Daichi) sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Daichi: Évidemment.
-Helene: Vous avez froid dans le dos, vous aussi ?
-```
-</details>
-
-Répliques : S2E04-019, S2E04-021
-
-## Scène 13 — plans 11 — Single-speaker
+*Gérard prend des notes, mal à l’aise*
 
 | Nom | Voix |
 |---|---|
@@ -377,7 +373,7 @@ Répliques : S2E04-019, S2E04-021
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gérard prend des notes, mal à l’aise. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Gerard) pensée intérieure, voix intime, proche du micro. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -387,7 +383,9 @@ Gerard: Pour protéger.  J’ai dit cette phrase cent fois. Je n’y ai jamais c
 
 Répliques : S2E04-020
 
-## Scène 14 — plans 11 — Multi-speaker
+## Scène 13 — plans 12 — Multi-speaker
+
+*Le couloir après la réunion ; Hélène marche à côté de Ren*
 
 | Nom | Voix |
 |---|---|
@@ -410,7 +408,7 @@ Répliques : S2E04-020
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le couloir après la réunion ; Hélène marche à côté de Ren. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -423,7 +421,9 @@ Ren: Alors regardez bien. On aura besoin d’un témoin.
 
 Répliques : S2E04-021, S2E04-022, S2E04-023, S2E04-024
 
-## Scène 15 — plans 13 — Single-speaker
+## Scène 14 — plans 14 — Single-speaker
+
+*L’écran de Kevin, une fenêtre d’alerte*
 
 | Nom | Voix |
 |---|---|
@@ -436,7 +436,7 @@ Répliques : S2E04-021, S2E04-022, S2E04-023, S2E04-024
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’écran de Kevin, une fenêtre d’alerte. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -446,7 +446,9 @@ Kevin: Engagement faible  ? J’ai fait des heures supplémentaires toute la sem
 
 Répliques : S2E04-025
 
-## Scène 16 — plans 13, 14 — Multi-speaker
+## Scène 15 — plans 14, 15 — Multi-speaker
+
+*L’écran de Kevin, une fenêtre d’alerte / L’écran de Nadia, une autre alerte*
 
 | Nom | Voix |
 |---|---|
@@ -463,7 +465,7 @@ Répliques : S2E04-025
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’écran de Kevin, une fenêtre d’alerte / L’écran de Nadia, une autre alerte. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -474,7 +476,9 @@ Nadia: Risque de départ ? Je suis arrivée il y a trois jours !
 
 Répliques : S2E04-025, S2E04-026
 
-## Scène 17 — plans 14 — Multi-speaker
+## Scène 16 — plans 15 — Multi-speaker
+
+*L’écran de Nadia, une autre alerte*
 
 | Nom | Voix |
 |---|---|
@@ -491,7 +495,7 @@ Répliques : S2E04-025, S2E04-026
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 2 (Jo) pince-sans-rire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’écran de Nadia, une autre alerte. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 2 (Jo) pince-sans-rire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -502,7 +506,9 @@ Jo: Justement. T’as pas encore eu le temps de t’attacher.
 
 Répliques : S2E04-026, S2E04-027
 
-## Scène 18 — plans 15 — Single-speaker
+## Scène 17 — plans 16 — Single-speaker
+
+*L’open space ; des fenêtres rouges s’ouvrent sur plusieurs écrans, les gens se lèvent, inquiets*
 
 | Nom | Voix |
 |---|---|
@@ -515,7 +521,7 @@ Répliques : S2E04-026, S2E04-027
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’open space ; des fenêtres rouges s’ouvrent sur plusieurs écrans, les gens se lèvent, inquiets. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -525,7 +531,9 @@ Narrateur: En une semaine, deux cents alertes. Personne ne sait ce qu’elles d�
 
 Répliques : S2E04-028
 
-## Scène 19 — plans 16 — Multi-speaker
+## Scène 18 — plans 17, 18 — Multi-speaker
+
+*Sofia rejoint Ren près de la fenêtre / L’écran de Ren, une alerte à son nom*
 
 | Nom | Voix |
 |---|---|
@@ -554,7 +562,7 @@ Répliques : S2E04-028
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 3 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 4 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 5 (Sofia) par-dessus son épaule ; réplique 6 (Ren) un demi-sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Sofia rejoint Ren près de la fenêtre / L’écran de Ren, une alerte à son nom. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 3 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 4 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 5 (Sofia) par-dessus son épaule ; réplique 6 (Ren) un demi-sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -569,7 +577,9 @@ Ren: Moi surtout. J’ai un passé chargé.
 
 Répliques : S2E04-029, S2E04-030, S2E04-031, S2E04-032, S2E04-033, S2E04-034
 
-## Scène 20 — plans 16, 17 — Multi-speaker
+## Scène 19 — plans 18, 19 — Multi-speaker
+
+*L’écran de Ren, une alerte à son nom / La salle de rétro ; Kevin ouvre son carnet devant l’équipe*
 
 | Nom | Voix |
 |---|---|
@@ -586,7 +596,7 @@ Répliques : S2E04-029, S2E04-030, S2E04-031, S2E04-032, S2E04-033, S2E04-034
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Ren) un demi-sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’écran de Ren, une alerte à son nom / La salle de rétro ; Kevin ouvre son carnet devant l’équipe. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Ren) un demi-sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -597,7 +607,9 @@ Kevin: Vous vous souvenez de la développeuse qui attendait une signature ? J’
 
 Répliques : S2E04-034, S2E04-035
 
-## Scène 21 — plans 17, 18 — Multi-speaker
+## Scène 20 — plans 19, 20 — Multi-speaker
+
+*La salle de rétro ; Kevin ouvre son carnet devant l’équipe / Sofia dessine au tableau des cases et des flèches*
 
 | Nom | Voix |
 |---|---|
@@ -617,7 +629,7 @@ Répliques : S2E04-034, S2E04-035
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La salle de rétro ; Kevin ouvre son carnet devant l’équipe / Sofia dessine au tableau des cases et des flèches. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -629,7 +641,9 @@ Kevin: Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, s
 
 Répliques : S2E04-035, S2E04-036, S2E04-037
 
-## Scène 22 — plans 18, 19 — Multi-speaker
+## Scène 21 — plans 20, 21 — Multi-speaker
+
+*Sofia dessine au tableau des cases et des flèches / Yuki, bras croisés, et Ren devant le tableau*
 
 | Nom | Voix |
 |---|---|
@@ -646,7 +660,7 @@ Répliques : S2E04-035, S2E04-036, S2E04-037
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Sofia dessine au tableau des cases et des flèches / Yuki, bras croisés, et Ren devant le tableau. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -657,7 +671,9 @@ Yuki: Donc on n’est pas lents. On attend.
 
 Répliques : S2E04-037, S2E04-038
 
-## Scène 23 — plans 19 — Multi-speaker
+## Scène 22 — plans 21 — Multi-speaker
+
+*Yuki, bras croisés, et Ren devant le tableau*
 
 | Nom | Voix |
 |---|---|
@@ -674,7 +690,7 @@ Répliques : S2E04-037, S2E04-038
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki, bras croisés, et Ren devant le tableau. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -685,7 +701,9 @@ Ren: Et ARGUS mesure les gens, alors que le problème, c’est le flux.
 
 Répliques : S2E04-038, S2E04-039
 
-## Scène 24 — plans 19, 20 — Multi-speaker
+## Scène 23 — plans 21, 22 — Multi-speaker
+
+*Yuki, bras croisés, et Ren devant le tableau / Jo, adossé au mur, sombre*
 
 | Nom | Voix |
 |---|---|
@@ -698,26 +716,54 @@ Répliques : S2E04-038, S2E04-039
 **Bloc 2 — Jo** (Umbriel) — Style : *naturel*  
 `Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.`
 
-**Bloc 3 — Ren** (Orus) — Style : *naturel*  
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki, bras croisés, et Ren devant le tableau / Jo, adossé au mur, sombre. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Ren: Et ARGUS mesure les gens, alors que le problème, c’est le flux.
+Jo: Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.
+```
+</details>
+
+Répliques : S2E04-039, S2E04-040
+
+## Scène 24 — plans 22, 23 — Multi-speaker
+
+*Jo, adossé au mur, sombre / Toute l’équipe devant la carte, Ren au centre*
+
+| Nom | Voix |
+|---|---|
+| Jo | Umbriel |
+| Ren | Orus |
+
+**Bloc 1 — Jo** (Umbriel) — Style : *naturel*  
+`Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.`
+
+**Bloc 2 — Ren** (Orus) — Style : *naturel*  
 `Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Jo, adossé au mur, sombre / Toute l’équipe devant la carte, Ren au centre. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Ren: Et ARGUS mesure les gens, alors que le problème, c’est le flux.
 Jo: Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.
 Ren: Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?
 ```
 </details>
 
-Répliques : S2E04-039, S2E04-040, S2E04-041
+Répliques : S2E04-040, S2E04-041
 
-## Scène 25 — plans 20 — Multi-speaker
+## Scène 25 — plans 23 — Multi-speaker
+
+*Toute l’équipe devant la carte, Ren au centre*
 
 | Nom | Voix |
 |---|---|
@@ -734,7 +780,7 @@ Répliques : S2E04-039, S2E04-040, S2E04-041
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe devant la carte, Ren au centre. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -745,7 +791,9 @@ Sofia: Regrouper les validations. Une seule demande par semaine au lieu de dix.
 
 Répliques : S2E04-041, S2E04-042
 
-## Scène 26 — plans 20 — Multi-speaker
+## Scène 26 — plans 23 — Multi-speaker
+
+*Toute l’équipe devant la carte, Ren au centre*
 
 | Nom | Voix |
 |---|---|
@@ -762,7 +810,7 @@ Répliques : S2E04-041, S2E04-042
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe devant la carte, Ren au centre. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -773,7 +821,9 @@ Kevin: Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite.
 
 Répliques : S2E04-042, S2E04-043
 
-## Scène 27 — plans 20 — Multi-speaker
+## Scène 27 — plans 23 — Multi-speaker
+
+*Toute l’équipe devant la carte, Ren au centre*
 
 | Nom | Voix |
 |---|---|
@@ -790,7 +840,7 @@ Répliques : S2E04-042, S2E04-043
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe devant la carte, Ren au centre. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -801,7 +851,9 @@ Yuki: On essaie un sprint. Et on mesure le délai client, pas les frappes au cla
 
 Répliques : S2E04-043, S2E04-044
 
-## Scène 28 — plans 20, 21 — Multi-speaker
+## Scène 28 — plans 23, 24 — Multi-speaker
+
+*Toute l’équipe devant la carte, Ren au centre / Nadia et Sofia à la machine à café*
 
 | Nom | Voix |
 |---|---|
@@ -818,7 +870,7 @@ Répliques : S2E04-043, S2E04-044
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe devant la carte, Ren au centre / Nadia et Sofia à la machine à café. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -829,7 +881,9 @@ Nadia: Sofia, comment on sait ce que les gens ressentent, vraiment ?
 
 Répliques : S2E04-044, S2E04-045
 
-## Scène 29 — plans 21 — Multi-speaker
+## Scène 29 — plans 24, 25 — Multi-speaker
+
+*Nadia et Sofia à la machine à café / La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée*
 
 | Nom | Voix |
 |---|---|
@@ -842,50 +896,28 @@ Répliques : S2E04-044, S2E04-045
 **Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
 `On leur demande. En les écoutant, pas en les mesurant.`
 
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Nadia: Sofia, comment on sait ce que les gens ressentent, vraiment ?
-Sofia: On leur demande. En les écoutant, pas en les mesurant.
-```
-</details>
-
-Répliques : S2E04-045, S2E04-046
-
-## Scène 30 — plans 21, 22 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Sofia | Zephyr |
-| Nadia | Laomedeia |
-
-**Bloc 1 — Sofia** (Zephyr) — Style : *naturel*  
-`On leur demande. En les écoutant, pas en les mesurant.`
-
-**Bloc 2 — Nadia** (Laomedeia) — Style : *naturel*  
+**Bloc 3 — Nadia** (Laomedeia) — Style : *naturel*  
 `Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia et Sofia à la machine à café / La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
+Nadia: Sofia, comment on sait ce que les gens ressentent, vraiment ?
 Sofia: On leur demande. En les écoutant, pas en les mesurant.
 Nadia: Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?
 ```
 </details>
 
-Répliques : S2E04-046, S2E04-048
+Répliques : S2E04-045, S2E04-046, S2E04-048
 
-## Scène 31 — plans 22 — Single-speaker
+## Scène 30 — plans 25 — Single-speaker
+
+*La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée*
 
 | Nom | Voix |
 |---|---|
@@ -898,7 +930,7 @@ Répliques : S2E04-046, S2E04-048
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -908,7 +940,9 @@ Narrateur: Nadia prend son carnet. Elle choisit cinq personnes notées  à risqu
 
 Répliques : S2E04-047
 
-## Scène 32 — plans 22, 23 — Multi-speaker
+## Scène 31 — plans 25, 26, 27 — Multi-speaker
+
+*La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée / Un autre employé, la cravate desserrée, répond à Nadia / Trois visages d’employés en médaillons, des citations s’affichent*
 
 | Nom | Voix |
 |---|---|
@@ -934,7 +968,7 @@ Répliques : S2E04-047
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Employe : employé résigné, voix lasse. Jeu : réplique 2 (Employe) las ; réplique 4 (Nadia) pensée intérieure, voix intime, proche du micro ; réplique 5 (Nadia) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La cafétéria ; Nadia, carnet ouvert, face à une employée fatiguée / Un autre employé, la cravate desserrée, répond à Nadia / Trois visages d’employés en médaillons, des citations s’affichent. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Employe : employé résigné, voix lasse. Jeu : réplique 2 (Employe) las ; réplique 4 (Nadia) pensée intérieure, voix intime, proche du micro ; réplique 5 (Nadia) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -948,7 +982,9 @@ Nadia: C’est d’attendre. Et d’être regardés.
 
 Répliques : S2E04-048, S2E04-049, S2E04-050, S2E04-051, S2E04-052
 
-## Scène 33 — plans 24, 25 — Multi-speaker
+## Scène 32 — plans 28, 29 — Multi-speaker
+
+*Le couloir ; Nadia tend son carnet à Lina Cheng / Gros plan Lina, seule, le carnet de Nadia entre les mains*
 
 | Nom | Voix |
 |---|---|
@@ -974,7 +1010,7 @@ Répliques : S2E04-048, S2E04-049, S2E04-050, S2E04-051, S2E04-052
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jeu : réplique 2 (Lina) froide ; réplique 4 (Lina) pensée intérieure, voix intime, proche du micro ; réplique 5 (Lina) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le couloir ; Nadia tend son carnet à Lina Cheng / Gros plan Lina, seule, le carnet de Nadia entre les mains. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jeu : réplique 2 (Lina) froide ; réplique 4 (Lina) pensée intérieure, voix intime, proche du micro ; réplique 5 (Lina) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -988,7 +1024,9 @@ Lina: Moi non plus, je ne le sais pas vraiment.
 
 Répliques : S2E04-053, S2E04-054, S2E04-055, S2E04-056, S2E04-057
 
-## Scène 34 — plans 26, 27, 28, 29, 30 — Multi-speaker
+## Scène 33 — plans 30, 31, 32, 33, 34 — Multi-speaker
+
+*La nuit, la salle serveurs ; Jo découvre un export d’ARGUS / Gros plan sur la liste / Jo, son contrat de travail sur le bureau, une clause surlignée / L’aube ; Ren entre dans la salle serveurs avec deux cafés / Ren s’assoit à côté de Jo, face à l’écran*
 
 | Nom | Voix |
 |---|---|
@@ -1029,7 +1067,7 @@ Répliques : S2E04-053, S2E04-054, S2E04-055, S2E04-056, S2E04-057
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 2 (Jo) en chuchotant ; réplique 3 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 4 (Jo) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La nuit, la salle serveurs ; Jo découvre un export d’ARGUS / Gros plan sur la liste / Jo, son contrat de travail sur le bureau, une clause surlignée / L’aube ; Ren entre dans la salle serveurs avec deux cafés / Ren s’assoit à côté de Jo, face à l’écran. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 2 (Jo) en chuchotant ; réplique 3 (Jo) pensée intérieure, voix intime, proche du micro ; réplique 4 (Jo) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1048,7 +1086,9 @@ Ren: Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul.
 
 Répliques : S2E04-058, S2E04-059, S2E04-060, S2E04-061, S2E04-062, S2E04-063, S2E04-064, S2E04-065, S2E04-066, S2E04-067
 
-## Scène 35 — plans 30, 31 — Multi-speaker
+## Scène 34 — plans 34, 35 — Multi-speaker
+
+*Ren s’assoit à côté de Jo, face à l’écran / Le siège européen de Hegemon, un plateau blanc et vide ; Marco seul à un immense bureau*
 
 | Nom | Voix |
 |---|---|
@@ -1065,7 +1105,7 @@ Répliques : S2E04-058, S2E04-059, S2E04-060, S2E04-061, S2E04-062, S2E04-063, S
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. EmployeHegemon : employé de siège poli et pressé, voix neutre. Jeu : réplique 2 (EmployeHegemon) en passant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Ren s’assoit à côté de Jo, face à l’écran / Le siège européen de Hegemon, un plateau blanc et vide ; Marco seul à un immense bureau. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. EmployeHegemon : employé de siège poli et pressé, voix neutre. Jeu : réplique 2 (EmployeHegemon) en passant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1076,102 +1116,81 @@ EmployeHegemon: Bonjour, RTE Global.
 
 Répliques : S2E04-067, S2E04-069
 
-## Scène 36 — plans 31 — Single-speaker
+## Scène 35 — plans 35, 36, 37 — Multi-speaker
+
+*Le siège européen de Hegemon, un plateau blanc et vide ; Marco seul à un immense bureau / Marco regarde une photo de l’équipe sur son téléphone / Daichi entre dans le bureau de Marco, les mains dans les poches*
 
 | Nom | Voix |
 |---|---|
 | Narrateur | Charon |
+| Marco | Rasalgethi |
 
 **Bloc 1 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
 `À Francfort, au siège européen de Hegemon.`
 
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Narrateur: À Francfort, au siège européen de Hegemon.
-```
-</details>
-
-Répliques : S2E04-068
-
-## Scène 37 — plans 31, 32 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| EmployeHegemon | Enceladus |
-| Daichi | Algieba |
-
-**Bloc 1 — EmployeHegemon** (Enceladus) — Style : *en passant*  
-`Bonjour, RTE Global.`
-
-**Bloc 2 — Daichi** (Algieba) — Style : *naturel*  
-`Alors, Marco ? Ce nouveau bureau ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. EmployeHegemon : employé de siège poli et pressé, voix neutre. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (EmployeHegemon) en passant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-EmployeHegemon: Bonjour, RTE Global.
-Daichi: Alors, Marco ? Ce nouveau bureau ?
-```
-</details>
-
-Répliques : S2E04-069, S2E04-072
-
-## Scène 38 — plans 31, 32 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Daichi | Algieba |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
+**Bloc 2 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
 `Trois semaines. Personne ne m’a appelé par mon prénom.`
 
-**Bloc 2 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
+**Bloc 3 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro*  
 `Le daily doit commencer, là-bas. Qui teste, maintenant ?`
 
-**Bloc 3 — Daichi** (Algieba) — Style : *naturel*  
-`Alors, Marco ? Ce nouveau bureau ?`
-
-**Bloc 4 — Marco** (Rasalgethi) — Style : *naturel*  
-`Grand. Très grand.`
-
-**Bloc 5 — Daichi** (Algieba) — Style : *naturel*  
-`Vous avez accès à tout, maintenant. Profitez-en.`
-
-**Bloc 6 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro, après son départ*  
+**Bloc 4 — Marco** (Rasalgethi) — Style : *pensée intérieure, voix intime, proche du micro, après son départ*  
 `Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (Marco) pensée intérieure, voix intime, proche du micro ; réplique 2 (Marco) pensée intérieure, voix intime, proche du micro ; réplique 6 (Marco) pensée intérieure, voix intime, proche du micro, après son départ. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le siège européen de Hegemon, un plateau blanc et vide ; Marco seul à un immense bureau / Marco regarde une photo de l’équipe sur son téléphone / Daichi entre dans le bureau de Marco, les mains dans les poches. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Marco) pensée intérieure, voix intime, proche du micro ; réplique 3 (Marco) pensée intérieure, voix intime, proche du micro ; réplique 4 (Marco) pensée intérieure, voix intime, proche du micro, après son départ. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
+Narrateur: À Francfort, au siège européen de Hegemon.
 Marco: Trois semaines. Personne ne m’a appelé par mon prénom.
 Marco: Le daily doit commencer, là-bas. Qui teste, maintenant ?
-Daichi: Alors, Marco ? Ce nouveau bureau ?
-Marco: Grand. Très grand.
-Daichi: Vous avez accès à tout, maintenant. Profitez-en.
 Marco: Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?
 ```
 </details>
 
-Répliques : S2E04-070, S2E04-071, S2E04-072, S2E04-073, S2E04-074, S2E04-075
+Répliques : S2E04-068, S2E04-070, S2E04-071, S2E04-075
 
-## Scène 39 — plans 33, 34, 35, 36 — Multi-speaker
+## Scène 36 — plans 37 — Multi-speaker
+
+*Daichi entre dans le bureau de Marco, les mains dans les poches*
+
+| Nom | Voix |
+|---|---|
+| Daichi | Algieba |
+| Marco | Rasalgethi |
+
+**Bloc 1 — Daichi** (Algieba) — Style : *naturel*  
+`Alors, Marco ? Ce nouveau bureau ?`
+
+**Bloc 2 — Marco** (Rasalgethi) — Style : *naturel*  
+`Grand. Très grand.`
+
+**Bloc 3 — Daichi** (Algieba) — Style : *naturel*  
+`Vous avez accès à tout, maintenant. Profitez-en.`
+
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi entre dans le bureau de Marco, les mains dans les poches. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Daichi: Alors, Marco ? Ce nouveau bureau ?
+Marco: Grand. Très grand.
+Daichi: Vous avez accès à tout, maintenant. Profitez-en.
+```
+</details>
+
+Répliques : S2E04-072, S2E04-073, S2E04-074
+
+## Scène 37 — plans 38, 39, 40 — Multi-speaker
+
+*Le soir, Gérard seul devant ARGUS dans son bureau vitré / Gros plan sur l’écran / Les mains de Gérard tremblent au-dessus du clavier*
 
 | Nom | Voix |
 |---|---|
@@ -1190,14 +1209,11 @@ Répliques : S2E04-070, S2E04-071, S2E04-072, S2E04-073, S2E04-074, S2E04-075
 **Bloc 4 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
 `C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.`
 
-**Bloc 5 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
-`Le troisième trimestre. Dans trois mois.  Il ne tiendra pas trois mois.  C’est moi qui disais ça de Takeda.`
-
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Gerard) en chuchotant ; réplique 3 (Gerard) pensée intérieure, voix intime, proche du micro ; réplique 4 (Gerard) pensée intérieure, voix intime, proche du micro ; réplique 5 (Gerard) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le soir, Gérard seul devant ARGUS dans son bureau vitré / Gros plan sur l’écran / Les mains de Gérard tremblent au-dessus du clavier. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Gerard) en chuchotant ; réplique 3 (Gerard) pensée intérieure, voix intime, proche du micro ; réplique 4 (Gerard) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1205,46 +1221,73 @@ Narrateur: Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il ch
 Gerard: Obsolescence… prévue.
 Gerard: J’ai servi le système trente ans. Et le système a déjà fixé ma date de péremption.
 Gerard: C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.
+```
+</details>
+
+Répliques : S2E04-076, S2E04-077, S2E04-078, S2E04-079
+
+## Scène 38 — plans 41, 42 — Multi-speaker
+
+*Daichi passe derrière la vitre, voit Gérard et sourit sans s’arrêter / Gérard seul dans l’ascenseur, son reflet dans les portes métalliques*
+
+| Nom | Voix |
+|---|---|
+| Daichi | Algieba |
+| Gerard | Algenib |
+
+**Bloc 1 — Daichi** (Algieba) — Style : *à travers la porte*  
+`Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.`
+
+**Bloc 2 — Gerard** (Algenib) — Style : *pensée intérieure, voix intime, proche du micro*  
+`Le troisième trimestre. Dans trois mois.  Il ne tiendra pas trois mois.  C’est moi qui disais ça de Takeda.`
+
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi passe derrière la vitre, voit Gérard et sourit sans s’arrêter / Gérard seul dans l’ascenseur, son reflet dans les portes métalliques. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Daichi) à travers la porte ; réplique 2 (Gerard) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Daichi: Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.
 Gerard: Le troisième trimestre. Dans trois mois.  Il ne tiendra pas trois mois.  C’est moi qui disais ça de Takeda.
 ```
 </details>
 
-Répliques : S2E04-076, S2E04-077, S2E04-078, S2E04-079, S2E04-081
+Répliques : S2E04-080, S2E04-081
 
-## Scène 40 — plans 36, 37, 38, 39 — Multi-speaker
+## Scène 39 — plans 43, 44, 45 — Multi-speaker
+
+*La grande salle de réunion, comble ; Daichi devant un écran / Nadia se lève au milieu de la salle, le carnet à la main / Daichi, sourire inchangé, le silence de la salle*
 
 | Nom | Voix |
 |---|---|
 | Daichi | Algieba |
 | Nadia | Laomedeia |
 
-**Bloc 1 — Daichi** (Algieba) — Style : *à travers la porte*  
-`Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.`
-
-**Bloc 2 — Daichi** (Algieba) — Style : *naturel*  
+**Bloc 1 — Daichi** (Algieba) — Style : *naturel*  
 `Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…`
 
-**Bloc 3 — Daichi** (Algieba) — Style : *sourire*  
+**Bloc 2 — Daichi** (Algieba) — Style : *sourire*  
 `…vers d’autres horizons.`
 
-**Bloc 4 — Nadia** (Laomedeia) — Style : *naturel*  
+**Bloc 3 — Nadia** (Laomedeia) — Style : *naturel*  
 `Excusez-moi, je suis stagiaire. J’ai une question naïve.`
 
-**Bloc 5 — Nadia** (Laomedeia) — Style : *naturel*  
+**Bloc 4 — Nadia** (Laomedeia) — Style : *naturel*  
 `Est-ce que quelqu’un a demandé aux personnes concernées ce qu’elles voulaient ?`
 
-**Bloc 6 — Daichi** (Algieba) — Style : *naturel*  
+**Bloc 5 — Daichi** (Algieba) — Style : *naturel*  
 `Les données parlent pour elles, mademoiselle.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Daichi) à travers la porte ; réplique 3 (Daichi) sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La grande salle de réunion, comble ; Daichi devant un écran / Nadia se lève au milieu de la salle, le carnet à la main / Daichi, sourire inchangé, le silence de la salle. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 2 (Daichi) sourire. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Daichi: Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.
 Daichi: Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…
 Daichi: …vers d’autres horizons.
 Nadia: Excusez-moi, je suis stagiaire. J’ai une question naïve.
@@ -1253,9 +1296,11 @@ Daichi: Les données parlent pour elles, mademoiselle.
 ```
 </details>
 
-Répliques : S2E04-080, S2E04-082, S2E04-083, S2E04-084, S2E04-085, S2E04-086
+Répliques : S2E04-082, S2E04-083, S2E04-084, S2E04-085, S2E04-086
 
-## Scène 41 — plans 39, 40 — Multi-speaker
+## Scène 40 — plans 45, 46 — Multi-speaker
+
+*Daichi, sourire inchangé, le silence de la salle / Ren se lève, la carte de la chaîne de valeur imprimée à la main*
 
 | Nom | Voix |
 |---|---|
@@ -1275,7 +1320,7 @@ Répliques : S2E04-080, S2E04-082, S2E04-083, S2E04-084, S2E04-085, S2E04-086
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi, sourire inchangé, le silence de la salle / Ren se lève, la carte de la chaîne de valeur imprimée à la main. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1287,7 +1332,9 @@ Ren: Ce n’est pas le stress des gens qu’il faut soigner. C’est votre chaî
 
 Répliques : S2E04-086, S2E04-087, S2E04-088
 
-## Scène 42 — plans 41, 42 — Multi-speaker
+## Scène 41 — plans 47, 48 — Multi-speaker
+
+*Lina, au bout de la rangée, regarde tour à tour Ren et Nadia / Daichi ferme son ordinateur*
 
 | Nom | Voix |
 |---|---|
@@ -1300,26 +1347,54 @@ Répliques : S2E04-086, S2E04-087, S2E04-088
 **Bloc 2 — Daichi** (Algieba) — Style : *naturel*  
 `Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.`
 
-**Bloc 3 — Lina** (Erinome) — Style : *naturel*  
+<details><summary>Ancienne interface (tout en un)</summary>
+
+Consignes :
+```
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Lina, au bout de la rangée, regarde tour à tour Ren et Nadia / Daichi ferme son ordinateur. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (Lina) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+```
+Texte :
+```
+Lina: Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.
+Daichi: Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.
+```
+</details>
+
+Répliques : S2E04-089, S2E04-090
+
+## Scène 42 — plans 48, 49 — Multi-speaker
+
+*Daichi ferme son ordinateur / Le couloir ; Lina rattrape Nadia*
+
+| Nom | Voix |
+|---|---|
+| Daichi | Algieba |
+| Lina | Erinome |
+
+**Bloc 1 — Daichi** (Algieba) — Style : *naturel*  
+`Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.`
+
+**Bloc 2 — Lina** (Erinome) — Style : *naturel*  
 `Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (Lina) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi ferme son ordinateur / Le couloir ; Lina rattrape Nadia. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Lina: Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.
 Daichi: Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.
 Lina: Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?
 ```
 </details>
 
-Répliques : S2E04-089, S2E04-090, S2E04-091
+Répliques : S2E04-090, S2E04-091
 
-## Scène 43 — plans 42 — Multi-speaker
+## Scène 43 — plans 49 — Multi-speaker
+
+*Le couloir ; Lina rattrape Nadia*
 
 | Nom | Voix |
 |---|---|
@@ -1339,7 +1414,7 @@ Répliques : S2E04-089, S2E04-090, S2E04-091
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 2 (Nadia) surprise ; réplique 3 (Lina) après un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le couloir ; Lina rattrape Nadia. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 2 (Nadia) surprise ; réplique 3 (Lina) après un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1351,7 +1426,9 @@ Lina: Pour moi.
 
 Répliques : S2E04-091, S2E04-092, S2E04-093
 
-## Scène 44 — plans 42, 43 — Multi-speaker
+## Scène 44 — plans 49, 50 — Multi-speaker
+
+*Le couloir ; Lina rattrape Nadia / Gros plan : la main de Jo lève la clé USB, la nuit sur le toit*
 
 | Nom | Voix |
 |---|---|
@@ -1368,7 +1445,7 @@ Répliques : S2E04-091, S2E04-092, S2E04-093
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Lina) après un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le couloir ; Lina rattrape Nadia / Gros plan : la main de Jo lève la clé USB, la nuit sur le toit. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Lina) après un temps. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1379,7 +1456,9 @@ Jo: J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.
 
 Répliques : S2E04-093, S2E04-094
 
-## Scène 45 — plans 43 — Multi-speaker
+## Scène 45 — plans 50, 51 — Multi-speaker
+
+*Gros plan : la main de Jo lève la clé USB, la nuit sur le toit / La nuit sur le toit ; Jo montre une clé USB à l’équipe*
 
 | Nom | Voix |
 |---|---|
@@ -1396,7 +1475,7 @@ Répliques : S2E04-093, S2E04-094
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gros plan : la main de Jo lève la clé USB, la nuit sur le toit / La nuit sur le toit ; Jo montre une clé USB à l’équipe. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1407,7 +1486,9 @@ Sofia: Alors on attend le bon moment. Et on reste ensemble.
 
 Répliques : S2E04-094, S2E04-095
 
-## Scène 46 — plans 43 — Multi-speaker
+## Scène 46 — plans 51 — Multi-speaker
+
+*La nuit sur le toit ; Jo montre une clé USB à l’équipe*
 
 | Nom | Voix |
 |---|---|
@@ -1424,7 +1505,7 @@ Répliques : S2E04-094, S2E04-095
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La nuit sur le toit ; Jo montre une clé USB à l’équipe. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1435,7 +1516,9 @@ Yuki: Ensemble. Même ceux qui ne sont plus là.
 
 Répliques : S2E04-095, S2E04-096
 
-## Scène 47 — plans 43 — Multi-speaker
+## Scène 47 — plans 51 — Multi-speaker
+
+*La nuit sur le toit ; Jo montre une clé USB à l’équipe*
 
 | Nom | Voix |
 |---|---|
@@ -1452,7 +1535,7 @@ Répliques : S2E04-095, S2E04-096
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La nuit sur le toit ; Jo montre une clé USB à l’équipe. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1463,7 +1546,9 @@ Ren: Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra
 
 Répliques : S2E04-096, S2E04-097
 
-## Scène 48 — plans 43, 44 — Multi-speaker
+## Scène 48 — plans 51, 52 — Multi-speaker
+
+*La nuit sur le toit ; Jo montre une clé USB à l’équipe / Kevin et Nadia, assis sur le muret*
 
 | Nom | Voix |
 |---|---|
@@ -1480,7 +1565,7 @@ Répliques : S2E04-096, S2E04-097
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La nuit sur le toit ; Jo montre une clé USB à l’équipe / Kevin et Nadia, assis sur le muret. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1491,7 +1576,9 @@ Nadia: Kevin… On est tous les deux sur la liste.
 
 Répliques : S2E04-097, S2E04-098
 
-## Scène 49 — plans 44 — Multi-speaker
+## Scène 49 — plans 52 — Multi-speaker
+
+*Kevin et Nadia, assis sur le muret*
 
 | Nom | Voix |
 |---|---|
@@ -1508,7 +1595,7 @@ Répliques : S2E04-097, S2E04-098
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin et Nadia, assis sur le muret. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1519,7 +1606,9 @@ Kevin: Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle.
 
 Répliques : S2E04-098, S2E04-099
 
-## Scène 50 — plans 45, 46, 47 — Multi-speaker
+## Scène 50 — plans 53, 54, 55 — Multi-speaker
+
+*Le bureau de Lina, la nuit ; sur l’écran, le stress de toute la Tour qui monte en flèche / Gros plan, la main de Lina qui referme son ordinateur*
 
 | Nom | Voix |
 |---|---|
@@ -1542,7 +1631,7 @@ Répliques : S2E04-098, S2E04-099
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Lina) pensée intérieure, voix intime, proche du micro ; réplique 3 (Narrateur) voix off, narrée, posée ; réplique 4 (Narrateur) voix off, narrée, posée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le bureau de Lina, la nuit ; sur l’écran, le stress de toute la Tour qui monte en flèche / Gros plan, la main de Lina qui referme son ordinateur. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Lina : scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Lina) pensée intérieure, voix intime, proche du micro ; réplique 3 (Narrateur) voix off, narrée, posée ; réplique 4 (Narrateur) voix off, narrée, posée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
@@ -1555,7 +1644,9 @@ Narrateur: Prochain épisode :  Le gardien du Gantt .
 
 Répliques : S2E04-100, S2E04-101, S2E04-102, S2E04-103
 
-## Scène 51 — plans 48 — Multi-speaker
+## Scène 51 — plans 56 — Multi-speaker
+
+*Post-générique au siège Hegemon ; Monsieur H. devant son mur d’écrans*
 
 | Nom | Voix |
 |---|---|
@@ -1575,7 +1666,7 @@ Répliques : S2E04-100, S2E04-101, S2E04-102, S2E04-103
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. MonsieurH : président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (MonsieurH) très calme ; réplique 2 (Daichi) voix off, narrée, posée, au téléphone. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Post-générique au siège Hegemon ; Monsieur H. devant son mur d’écrans. MonsieurH : président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Jeu : réplique 1 (MonsieurH) très calme ; réplique 2 (Daichi) voix off, narrée, posée, au téléphone. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```

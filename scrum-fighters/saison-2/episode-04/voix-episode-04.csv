@@ -1,107 +1,107 @@
 ﻿id;minutage;plan;personnage;type;réplique;intention
-S2E04-001;;1;NARRATEUR;voix off;Trois semaines après le départ de Marco.;
-S2E04-002;;1;JO;pensée;Ces sondes ne mesurent pas le réseau. Elles mesurent les gens.;
-S2E04-003;;2;JO;chuchotement;Même mes pauses café. Elles sont chronométrées.;
-S2E04-004;;3;JO;pensée;Fabriqué par Hegemon. Nom de code…;
-S2E04-005;;3;JO;chuchotement;ARGUS.;
-S2E04-006;;4;NARRATEUR;voix off;Ce matin-là, une nouvelle stagiaire arrive à la Tour.;
-S2E04-007;;4;NADIA;dialogue;Bonjour ! Je suis Nadia, la stagiaire ! On m’a dit de demander Kevin ?;enjouée
-S2E04-008;;5;KEVIN;dialogue;Moi ? On m’a confié une stagiaire ? À moi ?;
-S2E04-009;;5;JO;dialogue;Bienvenue au club des étiquettes, petit.;
-S2E04-010;;6;NADIA;dialogue;Pourquoi tout le monde regarde cet écran au lieu de se parler ?;
-S2E04-011;;6;YUKI;dialogue;Excellente question. Personne n’a la réponse.;
-S2E04-012;;7;LINA;dialogue;Je suis le docteur Lina Cheng. J’ai passé dix ans à soigner des burn-out.;
-S2E04-013;;7;LINA;dialogue;ARGUS les détecte avant qu’ils n’arrivent. C’est un bouclier.;
-S2E04-014;;8;LINA;dialogue;Rythme de frappe, heures de connexion, ton des messages. ARGUS voit la fatigue avant vous.;
-S2E04-015;;9;REN;pensée;Un bouclier anti-burn-out. Si on m’avait offert ça il y a douze ans…;
-S2E04-016;;9;REN;pensée;Alors pourquoi j’ai froid dans le dos ?;
-S2E04-017;;10;HÉLÈNE;dialogue;Et qui verra ces données, docteur ?;
-S2E04-018;;10;LINA;dialogue;Les ressources humaines. Uniquement pour protéger les employés.;
-S2E04-019;;10;DAICHI;dialogue;Évidemment.;sourire
-S2E04-020;;11;GÉRARD;pensée;« Pour protéger. » J’ai dit cette phrase cent fois. Je n’y ai jamais cru.;
-S2E04-021;;11b;HÉLÈNE;dialogue;Vous avez froid dans le dos, vous aussi ?;
-S2E04-022;;11b;REN;dialogue;Un outil qui mesure la peur finit toujours par la créer.;
-S2E04-023;;11b;HÉLÈNE;dialogue;Je n’ai plus le pouvoir de l’arrêter, Ren. Seulement celui de regarder.;
-S2E04-024;;11b;REN;dialogue;Alors regardez bien. On aura besoin d’un témoin.;
-S2E04-025;;13;KEVIN;dialogue;« Engagement faible » ? J’ai fait des heures supplémentaires toute la semaine !;
-S2E04-026;;14;NADIA;dialogue;Risque de départ ? Je suis arrivée il y a trois jours !;
-S2E04-027;;14;JO;dialogue;Justement. T’as pas encore eu le temps de t’attacher.;pince-sans-rire
-S2E04-028;;15;NARRATEUR;voix off;En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent.;
-S2E04-029;;16;SOFIA;dialogue;Les gens n’osent plus faire de pause, Ren. Ils pensent qu’ARGUS compte.;
-S2E04-030;;16;REN;dialogue;Il compte.;
-S2E04-031;;16b;REN;pensée;Stress critique. Pour une fois, il a raison.;
-S2E04-032;;16b;REN;pensée;Mais il ne sait pas pourquoi. Il ne sait jamais pourquoi.;
-S2E04-033;;16b;SOFIA;dialogue;Toi aussi ?;par-dessus son épaule
-S2E04-034;;16b;REN;dialogue;Moi surtout. J’ai un passé chargé.;un demi-sourire
-S2E04-035;;17;KEVIN;dialogue;Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne.;
-S2E04-036;;18;SOFIA;dialogue;Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente.;
-S2E04-037;;18;KEVIN;dialogue;Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon.;
-S2E04-038;;19;YUKI;dialogue;Donc on n’est pas lents. On attend.;
-S2E04-039;;19;REN;dialogue;Et ARGUS mesure les gens, alors que le problème, c’est le flux.;
-S2E04-040;;20;JO;dialogue;Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.;
-S2E04-041;;20b;REN;dialogue;Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?;
-S2E04-042;;20b;SOFIA;dialogue;Regrouper les validations. Une seule demande par semaine au lieu de dix.;
-S2E04-043;;20b;KEVIN;dialogue;Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite.;
-S2E04-044;;20b;YUKI;dialogue;On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier.;
-S2E04-045;;21;NADIA;dialogue;Sofia, comment on sait ce que les gens ressentent, vraiment ?;
-S2E04-046;;21;SOFIA;dialogue;On leur demande. En les écoutant, pas en les mesurant.;
-S2E04-047;;22;NARRATEUR;voix off;Nadia prend son carnet. Elle choisit cinq personnes notées « à risque » par ARGUS.;
-S2E04-048;;22;NADIA;dialogue;Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?;
-S2E04-049;;22b;EMPLOYÉ;dialogue;Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer.;las
-S2E04-050;;22b;NADIA;dialogue;Merci. Je peux noter vos mots exacts ?;
-S2E04-051;;23;NADIA;pensée;Cinq personnes. Cinq fois la même réponse. Ce n’est pas le travail qui les épuise.;
-S2E04-052;;23;NADIA;pensée;C’est d’attendre. Et d’être regardés.;
-S2E04-053;;24;NADIA;dialogue;Docteur Cheng ? J’ai parlé aux gens qu’ARGUS a classés. Ils ne disent pas ce que disent vos graphiques.;
-S2E04-054;;24;LINA;dialogue;Cinq entretiens contre dix mille points de données, mademoiselle ?;froide
-S2E04-055;;24;NADIA;dialogue;Oui. Mais eux, ils m’ont répondu.;
-S2E04-056;;25;LINA;pensée;« Ne pas savoir ce que deviennent mes données. »;
-S2E04-057;;25;LINA;pensée;Moi non plus, je ne le sais pas vraiment.;
-S2E04-058;;26;JO;pensée;Ce n’est pas un bouclier. C’est une liste.;
-S2E04-059;;27;JO;chuchotement;Kevin. Nadia. Ils choisissent qui licencier avec ça.;
-S2E04-060;;28;JO;pensée;Si je sors ces fichiers, je viole mon contrat. Douze ans de maison, et la porte.;
-S2E04-061;;28;JO;pensée;Si je ne dis rien, ce sont eux qui prennent la porte.;
-S2E04-062;;29;REN;dialogue;Tu n’as pas dormi.;
-S2E04-063;;29;JO;dialogue;Je suis admin de nuit, Ren. Je ne dors jamais.;
-S2E04-064;;29;JO;dialogue;Mais d’habitude, c’est parce que je surveille les serveurs. Pas parce que les serveurs surveillent les gens.;
-S2E04-065;;30;REN;dialogue;Ne fais rien seul. Cette fois, on décide ensemble.;
-S2E04-066;;30;JO;dialogue;Ensemble, on se fait virer à six au lieu d’un.;
-S2E04-067;;30;REN;dialogue;Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul.;
-S2E04-068;;31;NARRATEUR;voix off;À Francfort, au siège européen de Hegemon.;
-S2E04-069;;31;EMPLOYÉ HEGEMON;dialogue;Bonjour, RTE Global.;en passant
-S2E04-070;;31;MARCO;pensée;Trois semaines. Personne ne m’a appelé par mon prénom.;
-S2E04-071;;32;MARCO;pensée;Le daily doit commencer, là-bas. Qui teste, maintenant ?;
-S2E04-072;;32b;DAICHI;dialogue;Alors, Marco ? Ce nouveau bureau ?;
-S2E04-073;;32b;MARCO;dialogue;Grand. Très grand.;
-S2E04-074;;32b;DAICHI;dialogue;Vous avez accès à tout, maintenant. Profitez-en.;
-S2E04-075;;32b;MARCO;pensée;Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?;après son départ
-S2E04-076;;33;NARRATEUR;voix off;Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom.;
-S2E04-077;;34;GÉRARD;chuchotement;Obsolescence… prévue.;
-S2E04-078;;35;GÉRARD;pensée;J’ai servi le système trente ans. Et le système a déjà fixé ma date de péremption.;
-S2E04-079;;35;GÉRARD;pensée;C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.;
-S2E04-080;;36;DAICHI;dialogue;Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.;à travers la porte
-S2E04-081;;36b;GÉRARD;pensée;Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda.;
-S2E04-082;;37;DAICHI;dialogue;Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…;
-S2E04-083;;37;DAICHI;dialogue;…vers d’autres horizons.;sourire
-S2E04-084;;38;NADIA;dialogue;Excusez-moi, je suis stagiaire. J’ai une question naïve.;
-S2E04-085;;38;NADIA;dialogue;Est-ce que quelqu’un a demandé aux personnes concernées ce qu’elles voulaient ?;
-S2E04-086;;39;DAICHI;dialogue;Les données parlent pour elles, mademoiselle.;
-S2E04-087;;40;REN;dialogue;Les données disent aussi que nos équipes passent dix-neuf jours sur vingt et un à attendre des validations Hegemon.;
-S2E04-088;;40;REN;dialogue;Ce n’est pas le stress des gens qu’il faut soigner. C’est votre chaîne de validations.;
-S2E04-089;;41;LINA;pensée;Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.;
-S2E04-090;;42;DAICHI;dialogue;Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.;
-S2E04-091;;42b;LINA;dialogue;Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?;
-S2E04-092;;42b;NADIA;dialogue;Pour vous ?;surprise
-S2E04-093;;42b;LINA;dialogue;Pour moi.;après un temps
-S2E04-094;;43;JO;dialogue;J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.;
-S2E04-095;;43;SOFIA;dialogue;Alors on attend le bon moment. Et on reste ensemble.;
-S2E04-096;;43;YUKI;dialogue;Ensemble. Même ceux qui ne sont plus là.;
-S2E04-097;;43;REN;dialogue;Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps.;
-S2E04-098;;44;NADIA;dialogue;Kevin… On est tous les deux sur la liste.;
-S2E04-099;;44;KEVIN;dialogue;Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle.;
-S2E04-100;;45;NARRATEUR;voix off;Cette nuit-là, Lina Cheng reste seule avec ses graphiques.;
-S2E04-101;;45;LINA;pensée;Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous.;
-S2E04-102;;46;NARRATEUR;voix off;Et pour la première fois, c’est elle qui ferme l’ordinateur la première.;
-S2E04-103;;47;NARRATEUR;voix off;Prochain épisode : « Le gardien du Gantt ».;
-S2E04-104;;48;MONSIEUR H.;dialogue;Monsieur Bastion a consulté sa propre fiche.;très calme
-S2E04-105;;48;DAICHI;voix off;Je sais. Que dois-je faire de lui ?;au téléphone
-S2E04-106;;48;MONSIEUR H.;dialogue;Ce qu’on fait des outils usés, monsieur Mori. En public.;
+S2E04-001;0:01;1;NARRATEUR;voix off;"Trois semaines après le départ de Marco.";
+S2E04-002;0:06;1;JO;pensée;"Ces sondes ne mesurent pas le réseau. Elles mesurent les gens.";
+S2E04-003;0:17;2;JO;chuchotement;"Même mes pauses café. Elles sont chronométrées.";
+S2E04-004;0:25;3;JO;pensée;"Fabriqué par Hegemon. Nom de code…";
+S2E04-005;0:29;3;JO;chuchotement;"ARGUS.";
+S2E04-006;0:35;4;NARRATEUR;voix off;"Ce matin-là, une nouvelle stagiaire arrive à la Tour.";
+S2E04-007;0:40;4;NADIA;dialogue;"Bonjour ! Je suis Nadia, la stagiaire ! On m’a dit de demander Kevin ?";enjouée
+S2E04-008;0:50;5;KEVIN;dialogue;"Moi ? On m’a confié une stagiaire ? À moi ?";
+S2E04-009;0:55;5;JO;dialogue;"Bienvenue au club des étiquettes, petit.";
+S2E04-010;1:02;6;NADIA;dialogue;"Pourquoi tout le monde regarde cet écran au lieu de se parler ?";
+S2E04-011;1:09;6;YUKI;dialogue;"Excellente question. Personne n’a la réponse.";
+S2E04-012;1:17;7;LINA;dialogue;"Je suis le docteur Lina Cheng. J’ai passé dix ans à soigner des burn-out.";
+S2E04-013;1:24;7;LINA;dialogue;"ARGUS les détecte avant qu’ils n’arrivent. C’est un bouclier.";
+S2E04-014;1:33;8;LINA;dialogue;"Rythme de frappe, heures de connexion, ton des messages. ARGUS voit la fatigue avant vous.";
+S2E04-015;1:44;9;REN;pensée;"Un bouclier anti-burn-out. Si on m’avait offert ça il y a douze ans…";
+S2E04-016;1:51;9;REN;pensée;"Alors pourquoi j’ai froid dans le dos ?";
+S2E04-017;1:58;10;HÉLÈNE;dialogue;"Et qui verra ces données, docteur ?";
+S2E04-018;2:02;10;LINA;dialogue;"Les ressources humaines. Uniquement pour protéger les employés.";
+S2E04-019;2:09;10;DAICHI;dialogue;"Évidemment.";sourire
+S2E04-020;2:14;11;GÉRARD;pensée;"« Pour protéger. » J’ai dit cette phrase cent fois. Je n’y ai jamais cru.";
+S2E04-021;2:23;12;HÉLÈNE;dialogue;"Vous avez froid dans le dos, vous aussi ?";
+S2E04-022;2:28;12;REN;dialogue;"Un outil qui mesure la peur finit toujours par la créer.";
+S2E04-023;2:34;12;HÉLÈNE;dialogue;"Je n’ai plus le pouvoir de l’arrêter, Ren. Seulement celui de regarder.";
+S2E04-024;2:41;12;REN;dialogue;"Alors regardez bien. On aura besoin d’un témoin.";
+S2E04-025;2:58;14;KEVIN;dialogue;"« Engagement faible » ? J’ai fait des heures supplémentaires toute la semaine !";
+S2E04-026;3:09;15;NADIA;dialogue;"Risque de départ ? Je suis arrivée il y a trois jours !";
+S2E04-027;3:14;15;JO;dialogue;"Justement. T’as pas encore eu le temps de t’attacher.";pince-sans-rire
+S2E04-028;3:23;16;NARRATEUR;voix off;"En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent.";
+S2E04-029;3:34;17;SOFIA;dialogue;"Les gens n’osent plus faire de pause, Ren. Ils pensent qu’ARGUS compte.";
+S2E04-030;3:41;17;REN;dialogue;"Il compte.";
+S2E04-031;3:48;18;REN;pensée;"Stress critique. Pour une fois, il a raison.";
+S2E04-032;3:53;18;REN;pensée;"Mais il ne sait pas pourquoi. Il ne sait jamais pourquoi.";
+S2E04-033;3:59;18;SOFIA;dialogue;"Toi aussi ?";par-dessus son épaule
+S2E04-034;4:01;18;REN;dialogue;"Moi surtout. J’ai un passé chargé.";un demi-sourire
+S2E04-035;4:08;19;KEVIN;dialogue;"Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne.";
+S2E04-036;4:20;20;SOFIA;dialogue;"Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente.";
+S2E04-037;4:29;20;KEVIN;dialogue;"Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon.";
+S2E04-038;4:40;21;YUKI;dialogue;"Donc on n’est pas lents. On attend.";
+S2E04-039;4:45;21;REN;dialogue;"Et ARGUS mesure les gens, alors que le problème, c’est le flux.";
+S2E04-040;4:54;22;JO;dialogue;"Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.";
+S2E04-041;5:04;23;REN;dialogue;"Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?";
+S2E04-042;5:10;23;SOFIA;dialogue;"Regrouper les validations. Une seule demande par semaine au lieu de dix.";
+S2E04-043;5:17;23;KEVIN;dialogue;"Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite.";
+S2E04-044;5:24;23;YUKI;dialogue;"On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier.";
+S2E04-045;5:34;24;NADIA;dialogue;"Sofia, comment on sait ce que les gens ressentent, vraiment ?";
+S2E04-046;5:40;24;SOFIA;dialogue;"On leur demande. En les écoutant, pas en les mesurant.";
+S2E04-047;5:49;25;NARRATEUR;voix off;"Nadia prend son carnet. Elle choisit cinq personnes notées « à risque » par ARGUS.";
+S2E04-048;5:57;25;NADIA;dialogue;"Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?";
+S2E04-049;6:08;26;EMPLOYÉ;dialogue;"Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer.";las
+S2E04-050;6:17;26;NADIA;dialogue;"Merci. Je peux noter vos mots exacts ?";
+S2E04-051;6:25;27;NADIA;pensée;"Cinq personnes. Cinq fois la même réponse. Ce n’est pas le travail qui les épuise.";
+S2E04-052;6:33;27;NADIA;pensée;"C’est d’attendre. Et d’être regardés.";
+S2E04-053;6:40;28;NADIA;dialogue;"Docteur Cheng ? J’ai parlé aux gens qu’ARGUS a classés. Ils ne disent pas ce que disent vos graphiques.";
+S2E04-054;6:49;28;LINA;dialogue;"Cinq entretiens contre dix mille points de données, mademoiselle ?";froide
+S2E04-055;6:55;28;NADIA;dialogue;"Oui. Mais eux, ils m’ont répondu.";
+S2E04-056;7:02;29;LINA;pensée;"« Ne pas savoir ce que deviennent mes données. »";
+S2E04-057;7:07;29;LINA;pensée;"Moi non plus, je ne le sais pas vraiment.";
+S2E04-058;7:15;30;JO;pensée;"Ce n’est pas un bouclier. C’est une liste.";
+S2E04-059;7:24;31;JO;chuchotement;"Kevin. Nadia. Ils choisissent qui licencier avec ça.";
+S2E04-060;7:33;32;JO;pensée;"Si je sors ces fichiers, je viole mon contrat. Douze ans de maison, et la porte.";
+S2E04-061;7:40;32;JO;pensée;"Si je ne dis rien, ce sont eux qui prennent la porte.";
+S2E04-062;7:49;33;REN;dialogue;"Tu n’as pas dormi.";
+S2E04-063;7:52;33;JO;dialogue;"Je suis admin de nuit, Ren. Je ne dors jamais.";
+S2E04-064;7:57;33;JO;dialogue;"Mais d’habitude, c’est parce que je surveille les serveurs. Pas parce que les serveurs surveillent les gens.";
+S2E04-065;8:08;34;REN;dialogue;"Ne fais rien seul. Cette fois, on décide ensemble.";
+S2E04-066;8:14;34;JO;dialogue;"Ensemble, on se fait virer à six au lieu d’un.";
+S2E04-067;8:19;34;REN;dialogue;"Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul.";
+S2E04-068;8:28;35;NARRATEUR;voix off;"À Francfort, au siège européen de Hegemon.";
+S2E04-069;8:33;35;EMPLOYÉ HEGEMON;dialogue;"Bonjour, RTE Global.";en passant
+S2E04-070;8:36;35;MARCO;pensée;"Trois semaines. Personne ne m’a appelé par mon prénom.";
+S2E04-071;8:45;36;MARCO;pensée;"Le daily doit commencer, là-bas. Qui teste, maintenant ?";
+S2E04-072;8:53;37;DAICHI;dialogue;"Alors, Marco ? Ce nouveau bureau ?";
+S2E04-073;8:57;37;MARCO;dialogue;"Grand. Très grand.";
+S2E04-074;9:00;37;DAICHI;dialogue;"Vous avez accès à tout, maintenant. Profitez-en.";
+S2E04-075;9:06;37;MARCO;pensée;"Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?";après son départ
+S2E04-076;9:14;38;NARRATEUR;voix off;"Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom.";
+S2E04-077;9:27;39;GÉRARD;chuchotement;"Obsolescence… prévue.";
+S2E04-078;9:34;40;GÉRARD;pensée;"J’ai servi le système trente ans. Et le système a déjà fixé ma date de péremption.";
+S2E04-079;9:41;40;GÉRARD;pensée;"C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.";
+S2E04-080;9:50;41;DAICHI;dialogue;"Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.";à travers la porte
+S2E04-081;9:59;42;GÉRARD;pensée;"Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda.";
+S2E04-082;10:11;43;DAICHI;dialogue;"Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…";
+S2E04-083;10:19;43;DAICHI;dialogue;"…vers d’autres horizons.";sourire
+S2E04-084;10:25;44;NADIA;dialogue;"Excusez-moi, je suis stagiaire. J’ai une question naïve.";
+S2E04-085;10:31;44;NADIA;dialogue;"Est-ce que quelqu’un a demandé aux personnes concernées ce qu’elles voulaient ?";
+S2E04-086;10:41;45;DAICHI;dialogue;"Les données parlent pour elles, mademoiselle.";
+S2E04-087;10:48;46;REN;dialogue;"Les données disent aussi que nos équipes passent dix-neuf jours sur vingt et un à attendre des validations Hegemon.";
+S2E04-088;10:57;46;REN;dialogue;"Ce n’est pas le stress des gens qu’il faut soigner. C’est votre chaîne de validations.";
+S2E04-089;11:08;47;LINA;pensée;"Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.";
+S2E04-090;11:17;48;DAICHI;dialogue;"Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.";
+S2E04-091;11:27;49;LINA;dialogue;"Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?";
+S2E04-092;11:34;49;NADIA;dialogue;"Pour vous ?";surprise
+S2E04-093;11:36;49;LINA;dialogue;"Pour moi.";après un temps
+S2E04-094;11:41;50;JO;dialogue;"J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.";
+S2E04-095;11:51;51;SOFIA;dialogue;"Alors on attend le bon moment. Et on reste ensemble.";
+S2E04-096;11:56;51;YUKI;dialogue;"Ensemble. Même ceux qui ne sont plus là.";
+S2E04-097;12:01;51;REN;dialogue;"Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps.";
+S2E04-098;12:12;52;NADIA;dialogue;"Kevin… On est tous les deux sur la liste.";
+S2E04-099;12:17;52;KEVIN;dialogue;"Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle.";
+S2E04-100;12:27;53;NARRATEUR;voix off;"Cette nuit-là, Lina Cheng reste seule avec ses graphiques.";
+S2E04-101;12:33;53;LINA;pensée;"Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous.";
+S2E04-102;12:42;54;NARRATEUR;voix off;"Et pour la première fois, c’est elle qui ferme l’ordinateur la première.";
+S2E04-103;12:53;55;NARRATEUR;voix off;"Prochain épisode : « Le gardien du Gantt ».";
+S2E04-104;13:02;56;MONSIEUR H.;dialogue;"Monsieur Bastion a consulté sa propre fiche.";très calme
+S2E04-105;13:07;56;DAICHI;voix off;"Je sais. Que dois-je faire de lui ?";au téléphone
+S2E04-106;13:12;56;MONSIEUR H.;dialogue;"Ce qu’on fait des outils usés, monsieur Mori. En public.";

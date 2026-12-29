@@ -174,9 +174,10 @@ window.SHOTS = [
     { k: 'say', who: 'LINA', side: 'l', text: 'Pour moi.', em: 'après un temps' }] },
 
   // ---------------- ACTE 10 : LA NUIT ----------------
-  { img: '43', desc: 'La nuit sur le toit ; Jo montre une clé USB à l’équipe', cam: 'pull', mood: 'night', min: 13, fx: { gauge: { t: 1.0, from: 0.65, to: 0.75, ...G, ...TEAM }, glint: [{ t: .8, x: .5, y: .45 }] }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.', at: 1.0 },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Alors on attend le bon moment. Et on reste ensemble.' },
+  { img: '43c', desc: 'Gros plan : la main de Jo lève la clé USB, la nuit sur le toit', cam: 'push', mood: 'night', min: 6, fx: { glint: [{ t: .6, x: .33, y: .6 }], heartbeat: [1.2, 5], sfx: [{ t: .3, type: 'whoosh', amp: .3 }] }, lines: [
+    { k: 'say', who: 'JO', side: 'l', text: 'J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.', at: 1.0 }] },
+  { img: '43', desc: 'La nuit sur le toit ; Jo montre une clé USB à l’équipe', cam: 'pull', mood: 'night', min: 11, fx: { gauge: { t: 1.0, from: 0.65, to: 0.75, ...G, ...TEAM }, glint: [{ t: .8, x: .5, y: .45 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'r', text: 'Alors on attend le bon moment. Et on reste ensemble.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Ensemble. Même ceux qui ne sont plus là.' },
     { k: 'say', who: 'REN', side: 'r', text: 'Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps.' }] },
   { img: '44', desc: 'Kevin et Nadia, assis sur le muret', cam: 'push', mood: 'soft', min: 9, fx: { sfx: [{ t: .6, type: 'whoosh', amp: .2 }], sunbeams: { u: .1, v: .1, ang: .6, col: '255,215,160', a: .5 } }, lines: [

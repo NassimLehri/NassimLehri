@@ -117,16 +117,6 @@
  },
  {
   "ids": [
-   "S2E04-019",
-   "S2E04-021"
-  ],
-  "texts": [
-   "Évidemment.",
-   "Vous avez froid dans le dos, vous aussi ?"
-  ]
- },
- {
-  "ids": [
    "S2E04-020"
   ],
   "texts": [
@@ -246,11 +236,19 @@
  {
   "ids": [
    "S2E04-039",
+   "S2E04-040"
+  ],
+  "texts": [
+   "Et ARGUS mesure les gens, alors que le problème, c’est le flux.",
+   "Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente."
+  ]
+ },
+ {
+  "ids": [
    "S2E04-040",
    "S2E04-041"
   ],
   "texts": [
-   "Et ARGUS mesure les gens, alors que le problème, c’est le flux.",
    "Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.",
    "Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?"
   ]
@@ -298,19 +296,11 @@
  {
   "ids": [
    "S2E04-045",
-   "S2E04-046"
-  ],
-  "texts": [
-   "Sofia, comment on sait ce que les gens ressentent, vraiment ?",
-   "On leur demande. En les écoutant, pas en les mesurant."
-  ]
- },
- {
-  "ids": [
    "S2E04-046",
    "S2E04-048"
   ],
   "texts": [
+   "Sofia, comment on sait ce que les gens ressentent, vraiment ?",
    "On leur demande. En les écoutant, pas en les mesurant.",
    "Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?"
   ]
@@ -393,38 +383,28 @@
  },
  {
   "ids": [
-   "S2E04-068"
-  ],
-  "texts": [
-   "À Francfort, au siège européen de Hegemon."
-  ]
- },
- {
-  "ids": [
-   "S2E04-069",
-   "S2E04-072"
-  ],
-  "texts": [
-   "Bonjour, RTE Global.",
-   "Alors, Marco ? Ce nouveau bureau ?"
-  ]
- },
- {
-  "ids": [
+   "S2E04-068",
    "S2E04-070",
    "S2E04-071",
-   "S2E04-072",
-   "S2E04-073",
-   "S2E04-074",
    "S2E04-075"
   ],
   "texts": [
+   "À Francfort, au siège européen de Hegemon.",
    "Trois semaines. Personne ne m’a appelé par mon prénom.",
    "Le daily doit commencer, là-bas. Qui teste, maintenant ?",
+   "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-072",
+   "S2E04-073",
+   "S2E04-074"
+  ],
+  "texts": [
    "Alors, Marco ? Ce nouveau bureau ?",
    "Grand. Très grand.",
-   "Vous avez accès à tout, maintenant. Profitez-en.",
-   "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"
+   "Vous avez accès à tout, maintenant. Profitez-en."
   ]
  },
  {
@@ -432,20 +412,27 @@
    "S2E04-076",
    "S2E04-077",
    "S2E04-078",
-   "S2E04-079",
-   "S2E04-081"
+   "S2E04-079"
   ],
   "texts": [
    "Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom.",
    "Obsolescence… prévue.",
    "J’ai servi le système trente ans. Et le système a déjà fixé ma date de péremption.",
-   "C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.",
-   "Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda."
+   "C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés."
   ]
  },
  {
   "ids": [
    "S2E04-080",
+   "S2E04-081"
+  ],
+  "texts": [
+   "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.",
+   "Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda."
+  ]
+ },
+ {
+  "ids": [
    "S2E04-082",
    "S2E04-083",
    "S2E04-084",
@@ -453,7 +440,6 @@
    "S2E04-086"
   ],
   "texts": [
-   "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.",
    "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…",
    "…vers d’autres horizons.",
    "Excusez-moi, je suis stagiaire. J’ai une question naïve.",
@@ -476,11 +462,19 @@
  {
   "ids": [
    "S2E04-089",
+   "S2E04-090"
+  ],
+  "texts": [
+   "Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.",
+   "Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi."
+  ]
+ },
+ {
+  "ids": [
    "S2E04-090",
    "S2E04-091"
   ],
   "texts": [
-   "Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.",
    "Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.",
    "Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?"
   ]
