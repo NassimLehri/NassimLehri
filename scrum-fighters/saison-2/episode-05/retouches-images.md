@@ -25,11 +25,9 @@ Validées telles quelles : 09, 10, 11, 12, 13, 13b, 14, 15, 16, 17 (Yuki en jean
 
 Validées telles quelles : 17 (renvoyée), 18, 19, 20b, 21, 22, 23, 25, 26.
 
-▶ S2E05 · image 20 · fichier 20_Devs_se_retournent.png · à joindre : s2e05-ref-image-20_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
-Garde exactement l'open space du soir, les deux développeurs qui se retournent en chuchotant (mêmes visages, mêmes vêtements, même pose) et tous les figurants. Seule correction : l'homme qui passe au premier plan à droite avec son carton est Gérard déchu de la fiche jointe : cheveux GRIS en bataille (pas bruns), lunettes rectangulaires, barbe de trois jours grise, costume noir froissé, chemise blanche au col ouvert, sans cravate ni insigne. Même pose, même carton, même place dans l'image. Aucun texte dans l'image.
+✅ Image 20 : reçue, vérifiée et installée le 29 décembre.
 
-▶ S2E05 · image 24 · fichier 24_Gerard_sanglote.png · à joindre : s2e05-ref-image-24_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
-Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et son visage en sanglots. Seule correction : sous la veste noire trempée, Gérard porte une chemise BLANCHE au col ouvert, sans cravate (comme dans la fiche jointe et les plans voisins), et non une chemise noire. Aucun texte dans l'image.
+✅ Image 24 : reçue, vérifiée et installée le 29 décembre.
 
 ## Lot 4 (images 27 à 35, reçues le 29 décembre)
 

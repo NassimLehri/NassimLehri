@@ -1,4 +1,4 @@
-# S2E05 : images à refaire (12 restantes), prompts prêts pour ChatGPT ou Gemini
+# S2E05 : images à refaire (10 restantes), prompts prêts pour ChatGPT ou Gemini
 
 2 fichiers au plus par prompt : l'image à retoucher et la planche unique `s2e05-ref-planche.jpg` (personnages et décors). Une nouvelle conversation par image, un seul prompt à la fois.
 
@@ -7,15 +7,13 @@
 - **Gérard au comité (images 01 à 07)** : costume noir, chemise noire, cravate bordeaux, insigne hexagonal, sans gants.
 - **Gérard déchu (images 18 et suivantes)** : costume noir froissé, chemise blanche au col ouvert, sans cravate, sans insigne, sans manteau, sans gilet.
 
-## A. Retouches d'images existantes (7 restantes)
+## A. Retouches d'images existantes (5 restantes)
 
 ✅ Image 31 : retouche reçue et installée le 29 décembre (petite bavure bleue du tableau effacée).
 
-▶ S2E05 · image 24 · fichier 24_Gerard_sanglote.png · à joindre : s2e05-ref-image-24_a_retoucher.png, s2e05-ref-planche.jpg
-La première image jointe est celle à retoucher. Sur la planche de référence jointe, utilise uniquement la vignette : GÉRARD DÉCHU. Ignore les autres vignettes ; la planche ne sert que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende. Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et son visage en sanglots. Seule correction : sous la veste noire trempée, Gérard porte une chemise BLANCHE au col ouvert, sans cravate (comme sur la vignette), et non une chemise noire. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
+✅ Image 24 : reçue, vérifiée et installée le 29 décembre.
 
-▶ S2E05 · image 20 · fichier 20_Devs_se_retournent.png · à joindre : s2e05-ref-image-20_a_retoucher.png, s2e05-ref-planche.jpg
-La première image jointe est celle à retoucher. Sur la planche de référence jointe, utilise uniquement la vignette : GÉRARD DÉCHU. Ignore les autres vignettes ; la planche ne sert que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende. Garde exactement l'open space du soir, les deux développeurs qui se retournent en chuchotant (mêmes visages, mêmes vêtements, même pose) et tous les figurants. Seule correction : l'homme qui passe au premier plan à droite avec son carton est Gérard déchu de la vignette GÉRARD DÉCHU : cheveux GRIS en bataille (pas bruns), lunettes rectangulaires, barbe de trois jours grise, costume noir froissé, chemise blanche au col ouvert, sans cravate ni insigne. Même pose, même carton, même place dans l'image. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
+✅ Image 20 : reçue, vérifiée et installée le 29 décembre.
 
 ▶ S2E05 · image 06 · fichier 06_Badge_detache.png · à joindre : s2e05-ref-image-06_a_retoucher.png
 Garde exactement ce cadrage (gros plan sur le revers du costume noir, la cravate bordeaux, l'insigne hexagonal, la main de Gérard qui retient sa veste). Seule correction : la main qui détache l'insigne ne porte PAS de gant (les gants noirs sont réservés à un autre personnage). Remplace-la par une main nue d'agent de sécurité, la manche d'un uniforme bleu marine avec un liseré clair au poignet. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
