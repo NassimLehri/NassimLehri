@@ -31,3 +31,5 @@ Vidéo refaite : 13 min 02 (782,5 s), 1920×1080, 391 Mo, 81 plans, 94 voix Gemi
 
 ## Image 70 corrigée (29 décembre)
 Yuki est en jean : image retouchée installée **et calques régénérés** (`images/layers/70_fg.png`, `70_bg.jpg`, sinon l'ancienne image reste affichée). Vérifié par instantanés à 11:33 et 11:41. Troisième rendu 1080p lancé ensuite.
+
+Troisième rendu 1080p vérifié (29 décembre) : 13:02, 1920x1080, −16,2 LUFS, LRA 11,7 ; 20 images contrôlées, Yuki en jean à 11:33 et 11:41, effets présents. Version à publier.
