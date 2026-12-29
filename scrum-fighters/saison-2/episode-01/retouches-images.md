@@ -184,6 +184,8 @@ Keep this exact image (same office, same people, same poses, same clothes, same 
 
 ## Lot 5 : tenue de Yuki (jean, pas de jupe ni de short)
 
+Chaque retouche n'a que 2 fichiers : l'image à retoucher (jointe seule, en pleine taille, pour que Gemini la garde fidèlement) et la fiche de Yuki. Pour aller plus vite, fais les 4 dans la même conversation Gemini : joins la fiche avec la première, puis seulement l'image à retoucher pour les trois suivantes, en ajoutant « même correction, d'après la fiche de Yuki déjà jointe ».
+
 ▶ S2E01 · image 07c · fichier 07c_Toit_equipe_inquiete.png · à joindre : s2e01-ref-image-07c_a_retoucher.png, ref-fiche-00_REF_Yuki.png
 Garde exactement cette image (même toit, même coucher de soleil, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki, assise à gauche les genoux repliés, porte un short et a les jambes nues. Habille-la d'un jean foncé jusqu'aux chevilles avec ses baskets, comme sur sa fiche : plus aucune jambe nue. Ne change rien d'autre. Aucun texte dans l'image.
 
