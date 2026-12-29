@@ -31,4 +31,14 @@ Garde exactement l'open space du soir, les deux développeurs qui se retournent 
 ▶ S2E05 · image 24 · fichier 24_Gerard_sanglote.png · à joindre : s2e05-ref-image-24_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
 Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et son visage en sanglots. Seule correction : sous la veste noire trempée, Gérard porte une chemise BLANCHE au col ouvert, sans cravate (comme dans la fiche jointe et les plans voisins), et non une chemise noire. Aucun texte dans l'image.
 
+## Lot 4 (images 27 à 35, reçues le 29 décembre)
+
+Validées telles quelles : 27, 28, 29, 30, 30b, 32, 33, 34.
+
+▶ S2E05 · image 31 · fichier 31_Aube_Ren_Gerard_Kanban.png · à joindre : s2e05-ref-image-31_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
+Garde exactement l'open space vide à l'aube, le tableau Kanban, Ren (même visage, même pose, blazer marine, chemise grise) et Gérard (même visage, même pose). Seule correction : Gérard déchu ne porte PAS de cravate : retire la cravate noire, col de chemise blanche ouvert, comme dans la fiche jointe. Aucun texte dans l'image.
+
+▶ S2E05 · image 35 · fichier 35_Sofia_furieuse.png · à joindre : s2e05-ref-image-35_a_retoucher.png, s2e05-ref-decors-35.jpg (la salle de rétro de l'image 34)
+Garde exactement Sofia (même visage en colère et en larmes, même pose penchée, la main frappée sur la table, cardigan beige, chemise blanche). Corrige le décor : c'est la même salle que la planche jointe, image 34 (table grise claire, murs beiges, tableau blanc), et non une table en bois avec des post-its au mur. Retire les quatre figurants assis : la scène ne réunit que l'équipe ; à la place, on devine au bord du cadre l'épaule d'un membre de l'équipe (sweat vert de Yuki ou noir de Jo). La légende sous la vignette sert seulement à l'identifier : ne dessine aucun texte. Aucun texte dans l'image.
+
 Reste à générer dans le lot 1 : **05** (Gérard figé, seul debout, toute la salle tournée vers lui).
