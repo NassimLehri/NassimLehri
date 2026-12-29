@@ -1,0 +1,54 @@
+# Images de référence communes (toutes saisons, tous épisodes)
+
+Un seul nom par image, réutilisé d'un épisode à l'autre, sans saison ni épisode. Les prompts (« à joindre : … ») citent ces noms. Seules les images à retoucher gardent l'épisode (`s2e04-ref-image-21_a_retoucher.png`) et ne sont pas rangées ici.
+
+Gemini accepte 10 fichiers au plus par message.
+
+## Fiches des personnages
+
+- `ref-fiche-00_REF_DAICHI.png`
+- `ref-fiche-00_REF_GERARD_DECHU.png`
+- `ref-fiche-00_REF_GERARD_HEGEMON.png`
+- `ref-fiche-00_REF_Helene_Vasseur.png`
+- `ref-fiche-00_REF_Jo.png`
+- `ref-fiche-00_REF_KEVIN_CDI.png`
+- `ref-fiche-00_REF_LINA_CHENG.png`
+- `ref-fiche-00_REF_MARCO_HEGEMON.png`
+- `ref-fiche-00_REF_MARCO_S2.png`
+- `ref-fiche-00_REF_MONSIEUR_H.png`
+- `ref-fiche-00_REF_MONSIEUR_H_VISAGE.png`
+- `ref-fiche-00_REF_NADIA.png`
+- `ref-fiche-00_REF_OKABE.png`
+- `ref-fiche-00_REF_REN_DAICHI_JEUNES.png`
+- `ref-fiche-00_REF_Ren_Takeda.png`
+- `ref-fiche-00_REF_Sofia.png`
+- `ref-fiche-00_REF_Yuki.png`
+
+## Décors
+
+- `ref-decor-00_Siege_Hegemon_nuit.png`
+- `ref-decor-01_La_Tour_en_ete_ciel.png`
+- `ref-decor-02a_Daily.png`
+- `ref-decor-05_Helene_annonce_rachat.png`
+- `ref-decor-07_Bureau_Ren.png`
+- `ref-decor-07c_Toit_equipe_inquiete.png`
+- `ref-decor-08_Machine_a_cafe_Gerard_chuchote.png`
+- `ref-decor-09_Classement_ecran.png`
+- `ref-decor-10_Jo_terminal_nuit.png`
+- `ref-decor-14_Ascenseur_Ren_Gerard.png`
+- `ref-decor-16_Bureau_Helene_Ren.png`
+- `ref-decor-16c_Gerard_seul_bureau.png`
+- `ref-decor-17_Open_space_regarde_ecran.png`
+- `ref-decor-17b_Retrospective.png`
+- `ref-decor-18_Deux_devs_chuchotent.png`
+- `ref-decor-18_Hall_marbre_badge_Ren.png`
+- `ref-decor-19_Yuki_hesite_nuit.png`
+- `ref-decor-20_Cafeteria_pique_Gerard.png`
+- `ref-decor-22_Salle_de_revue.png`
+- `ref-decor-28_Daichi_tend_la_main.png`
+- `ref-decor-29_Toit_nuit_pluie_Ren_a.png`
+- `ref-decor-30_Jo_apparait_sous_un_auvent.png`
+- `ref-decor-31d_Ren_toit_nuit.png`
+- `ref-decor-33_Monsieur_H_mur_ecrans.png`
+- `ref-decor-34_Flashback_N_B_Okabe_verse.png`
+- `ref-decor-40_Tableau_Kanban.png`

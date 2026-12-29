@@ -73,7 +73,7 @@ Script : `script-episode-05.md` (54 plans, 105 répliques, environ 11 minutes). 
 | 29 | Gros plan Ren, stupéfait | fiche Ren |
 | 30 | Ren regarde le dossier, puis Gérard | fiches Ren, Gérard déchu ; même décor que 27 |
 | 30b | Gérard remet ses lunettes et regarde Ren en face | fiche Gérard déchu ; même décor que 27 |
-| 31 | À l'aube, l'open space vide ; Ren amène Gérard devant le tableau Kanban | fiches Ren, Gérard déchu ; décor ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe, image 40 de l'épisode 3) |
+| 31 | À l'aube, l'open space vide ; Ren amène Gérard devant le tableau Kanban | fiches Ren, Gérard déchu ; décor ref-decor-40_Tableau_Kanban.png (le tableau Kanban de l'équipe, image 40 de l'épisode 3) |
 | 32 | Gros plan sur le tableau : une carte rouge, bloquée, dans une colonne (vierge) | rien |
 | 33 | Gérard effleure la carte rouge, un drôle de sourire | fiche Gérard déchu |
 | 34 | La salle de rétro ; toute l'équipe face à Ren | fiches Ren, Sofia, Jo, Yuki, Kevin CDI, Nadia ; décor `saison-2/episode-01/images/17b_Retrospective.png` |
@@ -210,7 +210,7 @@ Medium close-up of Gérard Bastion (see reference, fallen: same black suit wrink
 
 === ACTE 7 : LE TABLEAU QUI DIT LA VÉRITÉ ===
 
-▶ S2E05 · image 31 · fichier 31_Aube_Ren_Gerard_Kanban.png · à joindre : fiches Ren, Gérard déchu ; décor ref-decor-S2E03_40_Tableau_Kanban.png (le tableau Kanban de l'équipe, image 40 de l'épisode 3)
+▶ S2E05 · image 31 · fichier 31_Aube_Ren_Gerard_Kanban.png · à joindre : fiches Ren, Gérard déchu ; décor ref-decor-40_Tableau_Kanban.png (le tableau Kanban de l'équipe, image 40 de l'épisode 3)
 Medium-wide shot of the empty open-plan office at dawn, Ren Takeda (see reference, navy blazer open over a grey collared button-up shirt, no tie, dark navy trousers, never a t-shirt) leading Gérard Bastion (see reference, fallen: same black suit wrinkled and too big, no tie, open collar, no badge, grey stubble, dark circles, glasses) to the team's Kanban board of sticky notes in columns, pale pink dawn light through the windows, 1990s Japanese shonen anime style, clean confident bold ink lines, angular faces, sharp almond-shaped eyes, strong jawlines, flat cel shading with a single hard shadow tone, vivid but grounded colors, dramatic cinematic lighting, hand-drawn cel animation look, subtle film grain, anatomically correct hands with five fingers, no text, no letters, no watermark --ar 16:9
 
 ▶ S2E05 · image 32 · fichier 32_Kanban_carte_rouge.png · à joindre : rien
