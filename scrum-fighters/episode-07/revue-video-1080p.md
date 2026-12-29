@@ -21,3 +21,10 @@ Vidéo : `scrum-fighters-episode-07-1080p.mp4` (non versionnée), 13 min 02, 192
 3. Plan 55 : « BAM ! » remonté (y 0,58), au-dessus de la jauge.
 4. Jauges : libellé et pourcentage cernés de noir (moteur `montage.js`), lisibles sur le bois.
 Vidéo 1080p refaite après ces correctifs.
+
+## Revue du second rendu (29 décembre)
+Vidéo refaite : 13 min 02 (782,5 s), 1920×1080, 391 Mo, 81 plans, 94 voix Gemini.
+- Les 4 correctifs sont visibles dans la vidéo : tableau du plan 6, « CLAC ! » à droite au plan 40, « BAM ! » au-dessus de la jauge au plan 55, jauges cernées de noir.
+- Niveaux inchangés : −16,2 LUFS intégré, plage 11,7 LU.
+- Planche de 16 images réparties sur l'épisode : bulles dans le cadre, effets présents (éclair, vitesse, onomatopées, ondes, jauges, étiquettes d'écran).
+- Point restant (image, non bloquant pour les Shorts) : plan 72 (image 70, le toit au coucher du soleil, vers 11:40), Yuki est en short, jambes nues, alors qu'elle est toujours en jean. Retouche à prévoir si tu veux la corriger avant publication.

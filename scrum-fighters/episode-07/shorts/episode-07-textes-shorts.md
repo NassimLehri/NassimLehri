@@ -1,6 +1,6 @@
 # Shorts de l'épisode 7 : titres et descriptions à copier
 
-Chaque Short : format vertical 1080x1920, de 25 à 45 secondes. Les vidéos seront découpées dans `scrum-fighters-episode-07-1080p.mp4` après son rendu (`tools/shorts.py`). Les couvertures sont déjà prêtes.
+Chaque Short : format vertical 1080x1920, de 25 à 45 secondes. Vidéos découpées le 29 décembre dans `scrum-fighters-episode-07-1080p.mp4` (`tools/shorts.py`) : 01 = 28,8 s, 02 = 40,1 s, 03 = 28,3 s, 04 = 45,7 s. Les couvertures sont déjà prêtes.
 Dans YouTube Studio, mets dans « Vidéo associée » l'épisode 7 complet (une fois publié ; avant, l'épisode 6).
 Couverture : `episode-07-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie de l'épisode.
