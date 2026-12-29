@@ -144,17 +144,17 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'L’aider ? Ren, il t’a détruit ! Il t’a fait craquer devant toute l’entreprise !', at: 1.0 },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Utilise ce qu’il sait, d’accord. Mais ne me demande pas de le plaindre.' }] },
   { img: '36', desc: 'Jo, bras croisés ; Yuki le regarde, inquiète', cam: 'panL', mood: 'drama', min: 8, fx: { heartbeat: [.4, 3.5], darken: .1 }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Moi, je dis : on prend ses preuves et on le laisse sous la pluie. Chacun son tour.', at: 1.0 },
+    { k: 'say', who: 'JO', side: 'l', pos: [.03, .78], text: 'Moi, je dis : on prend ses preuves et on le laisse sous la pluie. Chacun son tour.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'r', text: 'Jo…' }] },
-  { img: '37', desc: 'Ren, calme, debout face à eux', cam: 'up', mood: 'hero', min: 11, fx: { glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Si je l’utilise comme une arme, je deviens Daichi. Un système qui se sert des gens, puis qui les jette.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'l', text: 'Je ne vous demande pas de lui pardonner. Je vous demande de ne pas devenir ce qui nous a fait mal.' }] },
+  { img: '37', desc: 'Ren, calme, debout face à eux', cam: 'pull', mood: 'hero', min: 11, fx: { glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .76], text: 'Si je l’utilise comme une arme, je deviens Daichi. Un système qui se sert des gens, puis qui les jette.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .76], text: 'Je ne vous demande pas de lui pardonner. Je vous demande de ne pas devenir ce qui nous a fait mal.' }] },
   { img: '37b', desc: 'Yuki prend la parole, la voix hésitante ; Jo détourne les yeux', cam: 'push', mood: 'doubt', min: 9, fx: { heartbeat: [.3, 3] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Moi, j’ai triché il y a deux mois. Vous m’avez laissé une chance. Pourquoi pas lui ?', at: 1.0 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Toi, tu ne m’as jamais fait passer trois nuits blanches pour un Gantt.' }] },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.03, .78], text: 'Moi, j’ai triché il y a deux mois. Vous m’avez laissé une chance. Pourquoi pas lui ?', at: 1.0 },
+    { k: 'say', who: 'JO', side: 'r', pos: [.52, .78], text: 'Toi, tu ne m’as jamais fait passer trois nuits blanches pour un Gantt.' }] },
   { img: '38', desc: 'Nadia et Kevin, côte à côte', cam: 'push', mood: 'soft', min: 10, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
-    { k: 'say', who: 'NADIA', side: 'l', text: 'Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul.', at: 1.0 },
-    { k: 'say', who: 'KEVIN', side: 'r', text: 'Moi, je le connais. Il m’a fait couper la vidéo du PI Planning. Et on m’a pardonné, moi aussi.' }] },
+    { k: 'say', who: 'NADIA', side: 'r', pos: [.52, .78], text: 'Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul.', at: 1.0 },
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.03, .78], text: 'Moi, je le connais. Il m’a fait couper la vidéo du PI Planning. Et on m’a pardonné, moi aussi.' }] },
   { img: '39', desc: 'Sofia sort de la salle', cam: 'pull', mood: 'drama', min: 9, fx: { gauge: { t: 1.0, from: 0.85, to: 0.7, ...G, ...TEAM }, sfx: [{ t: 0.4, type: 'clunk', amp: 0.5 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu nous demandes beaucoup, Ren.', at: 1.0, em: 'sans se retourner' },
     { k: 'think', who: 'REN', side: 'r', text: 'Elle a raison. Je leur demande beaucoup.' }] },
