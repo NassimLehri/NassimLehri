@@ -35,8 +35,7 @@ Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et s
 
 Validées telles quelles : 27, 28, 29, 30, 30b, 32, 33, 34.
 
-▶ S2E05 · image 31 · fichier 31_Aube_Ren_Gerard_Kanban.png · à joindre : s2e05-ref-image-31_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
-Garde exactement l'open space vide à l'aube, le tableau Kanban, Ren (même visage, même pose, blazer marine, chemise grise) et Gérard (même visage, même pose). Seule correction : Gérard déchu ne porte PAS de cravate : retire la cravate noire, col de chemise blanche ouvert, comme dans la fiche jointe. Aucun texte dans l'image.
+✅ Image 31 : retouche reçue et installée le 29 décembre (petite bavure bleue du tableau effacée).
 
 ▶ S2E05 · image 35 · fichier 35_Sofia_furieuse.png · à joindre : s2e05-ref-image-35_a_retoucher.png, s2e05-ref-decors-34.jpg (la salle de rétro de l'image 34)
 Garde exactement Sofia (même visage en colère et en larmes, même pose penchée, la main frappée sur la table, cardigan beige, chemise blanche). Corrige le décor : c'est la même salle que la planche jointe, image 34 (table grise claire, murs beiges, tableau blanc), et non une table en bois avec des post-its au mur. Retire les quatre figurants assis : la scène ne réunit que l'équipe ; à la place, on devine au bord du cadre l'épaule d'un membre de l'équipe (sweat vert de Yuki ou noir de Jo). La légende sous la vignette sert seulement à l'identifier : ne dessine aucun texte. Aucun texte dans l'image.

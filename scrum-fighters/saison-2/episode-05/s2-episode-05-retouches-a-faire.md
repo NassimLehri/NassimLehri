@@ -1,4 +1,4 @@
-# S2E05 : images à refaire (13), prompts prêts pour ChatGPT ou Gemini
+# S2E05 : images à refaire (12 restantes), prompts prêts pour ChatGPT ou Gemini
 
 2 fichiers au plus par prompt : l'image à retoucher et la planche unique `s2e05-ref-planche.jpg` (personnages et décors). Une nouvelle conversation par image, un seul prompt à la fois.
 
@@ -7,10 +7,9 @@
 - **Gérard au comité (images 01 à 07)** : costume noir, chemise noire, cravate bordeaux, insigne hexagonal, sans gants.
 - **Gérard déchu (images 18 et suivantes)** : costume noir froissé, chemise blanche au col ouvert, sans cravate, sans insigne, sans manteau, sans gilet.
 
-## A. Retouches d'images existantes (8)
+## A. Retouches d'images existantes (7 restantes)
 
-▶ S2E05 · image 31 · fichier 31_Aube_Ren_Gerard_Kanban.png · à joindre : s2e05-ref-image-31_a_retoucher.png, s2e05-ref-planche.jpg
-La première image jointe est celle à retoucher. Sur la planche de référence jointe, utilise uniquement la vignette : GÉRARD DÉCHU. Ignore les autres vignettes ; la planche ne sert que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende. Garde exactement l'open space vide à l'aube, le tableau Kanban, Ren (même visage, même pose, blazer marine, chemise grise) et Gérard (même visage, même pose). Seule correction : Gérard déchu ne porte PAS de cravate : retire la cravate noire, col de chemise blanche ouvert, comme sur la vignette. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
+✅ Image 31 : retouche reçue et installée le 29 décembre (petite bavure bleue du tableau effacée).
 
 ▶ S2E05 · image 24 · fichier 24_Gerard_sanglote.png · à joindre : s2e05-ref-image-24_a_retoucher.png, s2e05-ref-planche.jpg
 La première image jointe est celle à retoucher. Sur la planche de référence jointe, utilise uniquement la vignette : GÉRARD DÉCHU. Ignore les autres vignettes ; la planche ne sert que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende. Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et son visage en sanglots. Seule correction : sous la veste noire trempée, Gérard porte une chemise BLANCHE au col ouvert, sans cravate (comme sur la vignette), et non une chemise noire. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
