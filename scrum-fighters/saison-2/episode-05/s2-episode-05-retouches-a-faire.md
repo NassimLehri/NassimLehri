@@ -15,7 +15,7 @@
 
 ✅ Image 20 : reçue, vérifiée et installée le 29 décembre.
 
-✅ Image 06 : reçue le 29 décembre (manche corrigée), gant noir recoloré en main nue au montage, installée.
+✅ Image 06 : reçue le 29 décembre (manche corrigée) ; gant noir redessiné en main nue (peau, poignet lisse, ongle, rides), installée.
 
 ▶ S2E05 · image 07 · fichier 07_Ren_fond_salle_ferme.png · à joindre : s2e05-ref-image-07_a_retoucher.png, s2e05-ref-planche.jpg
 La première image jointe est celle à retoucher. Sur la planche de référence jointe, utilise uniquement les vignettes : REN et DÉCOR : SALLE DU COMITÉ. Ignore les autres vignettes ; la planche ne sert que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende. Garde exactement Ren (même visage fermé, même pose, blazer marine ouvert sur chemise grise à col, pantalon marine). Corrige le fond : il se tient au fond de la salle du comité de la vignette DÉCOR : SALLE DU COMITÉ (boiseries brunes, grande table, paroi vitrée, plafond à dalles), les cadres assis sont tournés vers l'avant de la salle, où se trouve Gérard hors champ, et non plus en réunion entre eux ; pas d'autre salle de réunion derrière une vitre. Tous les figurants ont un visage dessiné (yeux, nez, bouche), même au loin. La légende sous la vignette sert seulement à l'identifier : ne dessine aucun texte. Aucun texte dans l'image. Mains : cinq doigts par main, bien attachées au bon bras, gestes naturels. Image au format paysage 16:9.
