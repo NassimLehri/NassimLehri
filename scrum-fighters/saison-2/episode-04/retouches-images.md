@@ -38,3 +38,23 @@ Garde exactement cette image. Seule correction : le col de chemise de Gérard es
 
 ▶ S2E04 · image 36b · fichier 36b_Gerard_ascenseur_reflet.png · à joindre : s2e04-ref-image-36b_a_retoucher.png, s2e04-ref-fiche-00_REF_GERARD_HEGEMON.png
 Garde exactement cette image (ascenseur, pose, reflet). Seule correction : Gérard porte une chemise blanche ; remplace-la par une chemise noire (cravate bordeaux inchangée), comme sur sa fiche Hegemon, et pareil sur son reflet dans les portes. Ne change rien d'autre. Aucun texte dans l'image.
+
+Lot 4 (la grande salle : on garde l'auditorium des images 38, 39, 41 et 42)
+
+▶ S2E04 · image 36 (2e essai) · fichier 36_Daichi_passe_Gerard.png · à joindre : s2e04-ref-image-36_a_retoucher.png, s2e04-ref-fiche-00_REF_GERARD_HEGEMON.png
+Garde exactement cette image (Daichi, sa pose, le bureau, la nuit). Seule correction, sur Gérard assis au premier plan : le col visible à son cou est blanc. Il doit porter une chemise NOIRE et une cravate bordeaux, comme sur sa fiche Hegemon : le col qui dépasse de la veste est noir, et on aperçoit le nœud de cravate bordeaux. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E04 · image 37 · fichier 37_Grande_salle_Daichi_ecran.png · à joindre : s2e04-ref-image-37_a_retoucher.png, s2e04-ref-image-42_decor_auditorium.png, s2e04-ref-image-38_decor_auditorium.png, s2e04-ref-fiche-00_REF_DAICHI.png
+Garde la composition de l'image 37 (vue de l'arrière de la salle comble ; au premier rang de dos : Ren, Nadia avec son crayon dans le chignon, Lina en blazer blanc ; Daichi au pupitre, un grand écran vierge derrière lui avec l'hexagone). Correction : la salle doit être l'auditorium des images jointes 42 et 38 : boiseries brunes, fauteuils rembourrés, une scène en bois avec pupitre, un balcon, un rideau sombre. Tous les figurants ont un visage dessiné quand on les voit de profil. Aucun texte dans l'image.
+
+▶ S2E04 · image 38 · fichier 38_Nadia_se_leve_carnet.png · à joindre : s2e04-ref-image-38_a_retoucher.png, s2e04-ref-fiche-00_REF_Ren_Takeda.png
+Garde exactement cette image (Nadia debout, le carnet levé, la salle, les figurants). Seule correction : Ren, assis à droite, porte un t-shirt blanc. Remplace-le par sa chemise grise à col, boutonnée, sans cravate, sous le blazer marine, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E04 · image 39 · fichier 39_Daichi_sourire_silence.png · à joindre : s2e04-ref-image-39_a_retoucher.png, s2e04-ref-fiche-00_REF_DAICHI.png
+Garde exactement cette image (Daichi au pupitre, son sourire, l'auditorium, le balcon). Seule correction : beaucoup de spectateurs dans les rangs du milieu et du fond, ainsi qu'au balcon, n'ont pas de visage. Dessine un visage à chacun (yeux, nez, bouche), l'air figé et silencieux, regardant vers la scène. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E04 · image 40 · fichier 40_Ren_carte_chaine_valeur.png · à joindre : s2e04-ref-image-40_a_retoucher.png, s2e04-ref-image-38_decor_auditorium.png, s2e04-ref-fiche-00_REF_Ren_Takeda.png
+Garde Ren exactement tel quel (pose, feuille de la chaîne de valeur levée, expression, tenue) et les figurants du premier plan. Correction : le décor doit être l'auditorium de l'image 38 jointe : boiseries brunes, rangées de fauteuils rembourrés bruns, lumière chaude tamisée, au lieu du plafond de salle de réunion. Ren est debout entre deux rangées de fauteuils, les spectateurs assis se retournent vers lui ; tous ont un visage dessiné. Aucun texte dans l'image.
+
+▶ S2E04 · image 43 · fichier 43_Toit_Jo_cle_USB_equipe.png · à joindre : s2e04-ref-image-43c_Jo_cle.png, s2e04-ref-decor-31d_Ren_toit_nuit.png, s2e04-ref-fiche-00_REF_Jo.png, s2e04-ref-fiche-00_REF_Ren_Takeda.png, s2e04-ref-fiche-00_REF_Sofia.png, s2e04-ref-fiche-00_REF_Yuki.png, s2e04-ref-fiche-00_REF_KEVIN_CDI.png, s2e04-ref-fiche-00_REF_NADIA.png
+Style anime shōnen des années 90, format 16:9. La nuit sur le toit de l'immeuble (décor joint : garde-corps, ville illuminée). Plan large : Jo (comme sur l'image jointe 43c : sweat noir, barbe de trois jours) tient une clé USB levée entre deux doigts. Autour de lui en demi-cercle, éclairés par la ville : Ren (blazer marine, chemise grise), Sofia (gilet beige, chemise blanche, queue de cheval), Yuki (carré noir, sweat vert, casque autour du cou), Kevin (lunettes rondes, chemise bleu clair, veste sombre), Nadia (sweat moutarde, chignon bouclé avec un crayon). Tous fixent la clé, graves et attentifs. Chacun exactement comme sur sa fiche, sans doublon. Aucun texte dans l'image.
