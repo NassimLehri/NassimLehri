@@ -199,3 +199,5 @@ Garde exactement cette image (même open space, même tableau blanc, mêmes six 
 Garde exactement cette image (même auditorium vide, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki (sweat vert, casque autour du cou) porte une jupe plissée. Habille-la d'un jean foncé et de baskets, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
 
 Après retouche, la 02a et la 17b remplacent aussi les décors communs `ref-decor-02a_Daily.png` et `ref-decor-17b_Retrospective.png` (je m'en charge à l'installation).
+
+**Lot 5 terminé** : 02a, 07c, 17b et 31c retouchés, Yuki en jean partout ; les décors communs `ref-decor-02a_Daily.png`, `ref-decor-07c_Toit_equipe_inquiete.png` et `ref-decor-17b_Retrospective.png` sont mis à jour.
