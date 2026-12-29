@@ -28,3 +28,6 @@ Vidéo refaite : 13 min 02 (782,5 s), 1920×1080, 391 Mo, 81 plans, 94 voix Gemi
 - Niveaux inchangés : −16,2 LUFS intégré, plage 11,7 LU.
 - Planche de 16 images réparties sur l'épisode : bulles dans le cadre, effets présents (éclair, vitesse, onomatopées, ondes, jauges, étiquettes d'écran).
 - Point restant (image, non bloquant pour les Shorts) : plan 72 (image 70, le toit au coucher du soleil, vers 11:40), Yuki est en short, jambes nues, alors qu'elle est toujours en jean. Retouche à prévoir si tu veux la corriger avant publication.
+
+## Image 70 corrigée (29 décembre)
+Yuki est en jean : image retouchée installée **et calques régénérés** (`images/layers/70_fg.png`, `70_bg.jpg`, sinon l'ancienne image reste affichée). Vérifié par instantanés à 11:33 et 11:41. Troisième rendu 1080p lancé ensuite.
