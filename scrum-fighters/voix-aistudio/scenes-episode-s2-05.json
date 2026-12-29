@@ -1,0 +1,520 @@
+[
+ {
+  "ids": [
+   "S2E05-001"
+  ],
+  "texts": [
+   "Lundi. Comité de transformation. Gérard présente son plan."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-002",
+   "S2E05-003",
+   "S2E05-004",
+   "S2E05-005",
+   "S2E05-006",
+   "S2E05-007",
+   "S2E05-008"
+  ],
+  "texts": [
+   "Phase un, phase deux, phase trois. Tout est planifié jusqu’en décembre. Chaque jalon a un responsable.",
+   "Un Gantt, Gérard ? En pleine transformation agile ?",
+   "C’est… un outil de pilotage. Il a fait ses preuves.",
+   "Il a fait ses preuves en mille neuf cent quatre-vingt-quinze.",
+   "ARGUS vous classe obsolète depuis trois mois. Je voulais vous laisser une chance de me prouver le contraire.",
+   "Vous venez de me prouver qu’il a raison.",
+   "À partir d’aujourd’hui, votre équipe passe sous mon autorité. Votre bureau est réattribué. Votre titre aussi."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-009",
+   "S2E05-010",
+   "S2E05-011"
+  ],
+  "texts": [
+   "Le badge noir à l’hexagone. Il l’avait porté comme une couronne.",
+   "Il y a un an, c’est moi qu’on humiliait dans une salle comme celle-ci. J’aurais cru que ça me ferait plaisir.",
+   "Ça ne me fait rien. J’ai juste froid."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-012",
+   "S2E05-013",
+   "S2E05-014"
+  ],
+  "texts": [
+   "Je l’ai suspendu il y a un an. Je devrais me sentir vengée.",
+   "Moi aussi.",
+   "Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-015",
+   "S2E05-016",
+   "S2E05-017",
+   "S2E05-018"
+  ],
+  "texts": [
+   "Sofia. Monsieur H. veut une nouvelle fonctionnalité pour le salon de Francfort : un tableau de bord en 3D. Pour la vitrine.",
+   "Vous la livrez dans trois semaines. Tout le reste attendra.",
+   "Je vais d’abord vérifier si les clients en ont besoin.",
+   "Ce n’était pas une question, Sofia."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-018",
+   "S2E05-020"
+  ],
+  "texts": [
+   "Ce n’était pas une question, Sofia.",
+   "Personne ne parle de 3D. Pas un seul client."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-019"
+  ],
+  "texts": [
+   "Cette nuit-là, Sofia ouvre trois cents tickets du support. Un par un."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-020",
+   "S2E05-021"
+  ],
+  "texts": [
+   "Personne ne parle de 3D. Pas un seul client.",
+   "Par contre, cent douze tickets parlent de l’export. Ils n’arrivent pas à sortir leurs données."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-021",
+   "S2E05-022"
+  ],
+  "texts": [
+   "Par contre, cent douze tickets parlent de l’export. Ils n’arrivent pas à sortir leurs données.",
+   "Un arbre d’opportunités. En haut, ce qu’on veut : que les clients restent. Dessous, ce dont ils ont besoin. Et seulement en bas, les solutions."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-022",
+   "S2E05-023"
+  ],
+  "texts": [
+   "Un arbre d’opportunités. En haut, ce qu’on veut : que les clients restent. Dessous, ce dont ils ont besoin. Et seulement en bas, les solutions.",
+   "Le tableau 3D n’est accroché à aucune branche."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-024",
+   "S2E05-025",
+   "S2E05-026"
+  ],
+  "texts": [
+   "Madame Lemoine, la semaine dernière : « Je ne veux pas un plus joli tableau. Je veux mes chiffres dans mon tableur. »",
+   "Voilà. Ça, c’est la voix du client. Pas un indice. Pas un salon.",
+   "Trois appels de plus. Trois fois l’export. Personne ne veut de 3D."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-026",
+   "S2E05-027"
+  ],
+  "texts": [
+   "Trois appels de plus. Trois fois l’export. Personne ne veut de 3D.",
+   "Un client m’a dit : « Je ne vais pas au salon de Francfort. Moi, je vais au bureau. »"
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-027",
+   "S2E05-028"
+  ],
+  "texts": [
+   "Un client m’a dit : « Je ne vais pas au salon de Francfort. Moi, je vais au bureau. »",
+   "Non."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-028",
+   "S2E05-029",
+   "S2E05-030",
+   "S2E05-031",
+   "S2E05-032",
+   "S2E05-033",
+   "S2E05-034"
+  ],
+  "texts": [
+   "Non.",
+   "Pardon ?",
+   "Non. Nous ne ferons pas le tableau 3D. Trois cents tickets. Cent douze demandes d’export. Zéro demande de 3D.",
+   "Hegemon paie votre salaire, Sofia.",
+   "Les clients paient celui de Hegemon.",
+   "Je livre l’export en deux semaines. Si vous voulez une vitrine, montrez au salon des clients qui restent.",
+   "Vous avez dit non à Hegemon. Notez bien ce jour, Sofia."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-034",
+   "S2E05-036"
+  ],
+  "texts": [
+   "Vous avez dit non à Hegemon. Notez bien ce jour, Sofia.",
+   "Première PO de l’histoire à dire non à quatre cents entreprises."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-035"
+  ],
+  "texts": [
+   "Mes mains tremblent. Mais je l’ai dit."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-036",
+   "S2E05-037"
+  ],
+  "texts": [
+   "Première PO de l’histoire à dire non à quatre cents entreprises.",
+   "Marco aurait adoré voir ça."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-038",
+   "S2E05-039"
+  ],
+  "texts": [
+   "Le soir même, Gérard vide son bureau. Il n’y a presque rien dedans.",
+   "Trente ans de carrière. Un carton. Et un Gantt encadré."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-040",
+   "S2E05-041"
+  ],
+  "texts": [
+   "C’est lui qui faisait pleurer les stagiaires ?",
+   "Laisse. Il ne fait plus peur à personne."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-041",
+   "S2E05-042"
+  ],
+  "texts": [
+   "Laisse. Il ne fait plus peur à personne.",
+   "Monsieur Bastion… Vous voulez que je vous aide à porter ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-042",
+   "S2E05-043",
+   "S2E05-044"
+  ],
+  "texts": [
+   "Monsieur Bastion… Vous voulez que je vous aide à porter ?",
+   "Pourquoi tu ferais ça, petit ? Après ce que je t’ai fait faire ?",
+   "Parce que personne ne l’a fait pour moi, au début."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-045"
+  ],
+  "texts": [
+   "Cette nuit-là, il pleut sur la Tour. Comme la nuit où Ren avait tout perdu."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-046",
+   "S2E05-047",
+   "S2E05-048",
+   "S2E05-049",
+   "S2E05-050",
+   "S2E05-051",
+   "S2E05-052",
+   "S2E05-053"
+  ],
+  "texts": [
+   "Gérard.",
+   "Takeda. Vous venez admirer la vue ? Elle est belle, d’en bas.",
+   "Tenez. De l’eau.",
+   "De l’eau…",
+   "Vous me rendez mon verre d’eau. Vous savez ce que c’est, l’humiliation, Takeda ? Moi, je le sais depuis ce matin.",
+   "Je l’ai fait subir à tant de gens…",
+   "Je sais. Je n’ai pas oublié.",
+   "Mais ce soir, vous êtes juste un homme sous la pluie. Et personne ne devrait rester seul sous la pluie."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-054"
+  ],
+  "texts": [
+   "Au-dessus de Gérard, une jauge réapparaît. Trois pour cent."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-055",
+   "S2E05-056",
+   "S2E05-057",
+   "S2E05-058",
+   "S2E05-059",
+   "S2E05-060",
+   "S2E05-061",
+   "S2E05-062",
+   "S2E05-063",
+   "S2E05-064"
+  ],
+  "texts": [
+   "Vous voulez savoir pourquoi ils m’ont fait revenir ? Ce n’était pas pour ma « connaissance du terrain ».",
+   "C’était pour avoir un coupable tout trouvé le jour où tout s’effondrerait.",
+   "Le Projet Monolithe. Prouver avec l’indice et ARGUS que la Tour est improductive.",
+   "Puis la vendre en morceaux. Les bureaux à un fonds, les clients à un concurrent. Et les gens… à personne.",
+   "Le classement. ARGUS. Le plan d’accompagnement. Tout servait à fabriquer des preuves.",
+   "Des chiffres qui accusent. Et un ancien tyran pour signer le rapport.",
+   "Si Gérard témoigne, Hegemon tombe. Il suffit de l’utiliser.",
+   "Comme ils l’ont utilisé, lui.",
+   "Alors ? Vous allez vous servir de moi ? Je l’aurais fait, à votre place.",
+   "Je sais. C’est pour ça que je ne le ferai pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-064",
+   "S2E05-065",
+   "S2E05-066",
+   "S2E05-067",
+   "S2E05-068",
+   "S2E05-069",
+   "S2E05-070",
+   "S2E05-071"
+  ],
+  "texts": [
+   "Je sais. C’est pour ça que je ne le ferai pas.",
+   "… Je ne comprends pas.",
+   "Je sais aussi.",
+   "Pourquoi vous m’amenez ici ?",
+   "Pour vous montrer ce que votre Gantt ne vous a jamais dit.",
+   "Votre Gantt racontait un plan. Ce tableau raconte ce qui se passe. Cette carte rouge est bloquée depuis hier : tout le monde le voit.",
+   "Dans mon Gantt, on ne voyait les retards qu’à la fin. Quand il était trop tard pour avoir honte.",
+   "Un tableau qui dit la vérité à tout le monde en même temps… C’est terrifiant."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-071",
+   "S2E05-072",
+   "S2E05-073"
+  ],
+  "texts": [
+   "Un tableau qui dit la vérité à tout le monde en même temps… C’est terrifiant.",
+   "Au début. Après, c’est reposant.",
+   "Gérard m’a tout raconté. Le Projet Monolithe. Et je vais l’aider."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-073",
+   "S2E05-074",
+   "S2E05-075"
+  ],
+  "texts": [
+   "Gérard m’a tout raconté. Le Projet Monolithe. Et je vais l’aider.",
+   "L’aider ? Ren, il t’a détruit ! Il t’a fait craquer devant toute l’entreprise !",
+   "Utilise ce qu’il sait, d’accord. Mais ne me demande pas de le plaindre."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-075",
+   "S2E05-076"
+  ],
+  "texts": [
+   "Utilise ce qu’il sait, d’accord. Mais ne me demande pas de le plaindre.",
+   "Moi, je dis : on prend ses preuves et on le laisse sous la pluie. Chacun son tour."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-076",
+   "S2E05-077"
+  ],
+  "texts": [
+   "Moi, je dis : on prend ses preuves et on le laisse sous la pluie. Chacun son tour.",
+   "Jo…"
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-077",
+   "S2E05-078",
+   "S2E05-079",
+   "S2E05-080"
+  ],
+  "texts": [
+   "Jo…",
+   "Si je l’utilise comme une arme, je deviens Daichi. Un système qui se sert des gens, puis qui les jette.",
+   "Je ne vous demande pas de lui pardonner. Je vous demande de ne pas devenir ce qui nous a fait mal.",
+   "Moi, j’ai triché il y a deux mois. Vous m’avez laissé une chance. Pourquoi pas lui ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-080",
+   "S2E05-081"
+  ],
+  "texts": [
+   "Moi, j’ai triché il y a deux mois. Vous m’avez laissé une chance. Pourquoi pas lui ?",
+   "Toi, tu ne m’as jamais fait passer trois nuits blanches pour un Gantt."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-081",
+   "S2E05-082"
+  ],
+  "texts": [
+   "Toi, tu ne m’as jamais fait passer trois nuits blanches pour un Gantt.",
+   "Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-082",
+   "S2E05-083"
+  ],
+  "texts": [
+   "Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul.",
+   "Moi, je le connais. Il m’a fait couper la vidéo du PI Planning. Et on m’a pardonné, moi aussi."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-083",
+   "S2E05-084"
+  ],
+  "texts": [
+   "Moi, je le connais. Il m’a fait couper la vidéo du PI Planning. Et on m’a pardonné, moi aussi.",
+   "Tu nous demandes beaucoup, Ren."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-084",
+   "S2E05-087",
+   "S2E05-088"
+  ],
+  "texts": [
+   "Tu nous demandes beaucoup, Ren.",
+   "Quatre-vingts clients l’ont utilisé dès le premier jour.",
+   "Et plus un seul ticket sur l’export depuis."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-085",
+   "S2E05-086"
+  ],
+  "texts": [
+   "Elle a raison. Je leur demande beaucoup.",
+   "Deux semaines plus tard, l’export en un clic est en ligne."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-088",
+   "S2E05-089",
+   "S2E05-090",
+   "S2E05-091"
+  ],
+  "texts": [
+   "Et plus un seul ticket sur l’export depuis.",
+   "Je n’ai toujours pas pardonné à Gérard. Mais je fais confiance à Ren.",
+   "Oui, Monsieur. Le tableau 3D ne sera pas prêt pour Francfort.",
+   "Non. Elle a dit non. Et les clients lui donnent raison."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-091",
+   "S2E05-092",
+   "S2E05-095"
+  ],
+  "texts": [
+   "Non. Elle a dit non. Et les clients lui donnent raison.",
+   "Tu leur as appris à dire non, Ren. C’est plus dangereux que tout le reste.",
+   "On m’a dit que vous aviez déménagé."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-093",
+   "S2E05-094"
+  ],
+  "texts": [
+   "Gérard a été relégué aux archives, au sous-sol. Ce soir-là, il fait une chose étrange.",
+   "Trois colonnes. Ce que j’ai fait. Ce que je peux réparer. Ce que je n’oserai jamais dire."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-095",
+   "S2E05-096"
+  ],
+  "texts": [
+   "On m’a dit que vous aviez déménagé.",
+   "Au sous-sol. Avec les dossiers dont personne ne veut. On se comprend, eux et moi."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-097",
+   "S2E05-098",
+   "S2E05-099",
+   "S2E05-100",
+   "S2E05-101",
+   "S2E05-102"
+  ],
+  "texts": [
+   "La jauge de Gérard remonte d’un point. Un seul.",
+   "Au même moment, à Francfort.",
+   "« Accès à tout. » Projet Monolithe. Calendrier de cession par lots.",
+   "Ils vont vendre la Tour. Et l’équipe avec.",
+   "Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test.",
+   "Prochain épisode : « L’alliance »."
+  ]
+ },
+ {
+  "ids": [
+   "S2E05-103",
+   "S2E05-104",
+   "S2E05-105"
+  ],
+  "texts": [
+   "Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous.",
+   "Et ?",
+   "Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux."
+  ]
+ }
+]

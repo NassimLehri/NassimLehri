@@ -1,0 +1,640 @@
+[
+ {
+  "ids": [
+   "S2E07-001",
+   "S2E07-002"
+  ],
+  "texts": [
+   "Vendredi. Huit heures cinquante. La tour noire de Hegemon.",
+   "Dix personnes traversent le parvis. Ensemble."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-003",
+   "S2E07-004"
+  ],
+  "texts": [
+   "La dernière fois que je suis entré ici, j’avais un costume trop serré.",
+   "Cette fois, t’as des amis trop bruyants."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-004",
+   "S2E07-005"
+  ],
+  "texts": [
+   "Cette fois, t’as des amis trop bruyants.",
+   "Si ça tourne mal, on fait quoi ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-005",
+   "S2E07-006"
+  ],
+  "texts": [
+   "Si ça tourne mal, on fait quoi ?",
+   "On reste ensemble. C’est tout le plan."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-006",
+   "S2E07-008"
+  ],
+  "texts": [
+   "On reste ensemble. C’est tout le plan.",
+   "Vous avez peur, Ren ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-007"
+  ],
+  "texts": [
+   "Je suis déjà monté dans cet ascenseur. Seul. Pour vendre ce qui me restait."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-008",
+   "S2E07-009"
+  ],
+  "texts": [
+   "Vous avez peur, Ren ?",
+   "Oui. Mais cette fois, je ne la porte pas seul."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-010"
+  ],
+  "texts": [
+   "Une salle immense. Blanche. Vide. Et un homme de dos."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-011",
+   "S2E07-012",
+   "S2E07-013",
+   "S2E07-014",
+   "S2E07-015",
+   "S2E07-016",
+   "S2E07-017"
+  ],
+  "texts": [
+   "Je vous avais demandé de venir seul, monsieur Takeda.",
+   "Je sais. Je vous ai répondu.",
+   "Daichi est là. Il ne me regarde pas.",
+   "Vous avez fait tomber mon indice. Retourné ma directrice du bien-être. Repris mon testeur. Et même mon ancien directeur.",
+   "Je n’ai pas l’habitude qu’on me prenne des choses.",
+   "Alors je vous fais une offre. Vendez-moi votre méthode, monsieur Takeda.",
+   "Je la déploierai dans quatre cents entreprises. Votre nom sur chaque bureau. Vous serez riche. Et célèbre."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-017",
+   "S2E07-018"
+  ],
+  "texts": [
+   "Je la déploierai dans quatre cents entreprises. Votre nom sur chaque bureau. Vous serez riche. Et célèbre.",
+   "Quatre cents entreprises…"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-018",
+   "S2E07-019"
+  ],
+  "texts": [
+   "Quatre cents entreprises…",
+   "Il ne veut pas la méthode. Il veut la mettre en cage."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-019",
+   "S2E07-020",
+   "S2E07-021"
+  ],
+  "texts": [
+   "Il ne veut pas la méthode. Il veut la mettre en cage.",
+   "Ce n’est pas une méthode.",
+   "Ce sont des gens qui se font confiance. Ça ne se vend pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-021",
+   "S2E07-022",
+   "S2E07-023"
+  ],
+  "texts": [
+   "Ce sont des gens qui se font confiance. Ça ne se vend pas.",
+   "Tout se vend, monsieur Takeda. Je l’ai prouvé quatre cents fois.",
+   "Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-023",
+   "S2E07-024"
+  ],
+  "texts": [
+   "Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire.",
+   "Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-024",
+   "S2E07-025"
+  ],
+  "texts": [
+   "Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas.",
+   "Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-025",
+   "S2E07-026"
+  ],
+  "texts": [
+   "Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas.",
+   "Mon laboratoire, c’est ARGUS. Je le débranche."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-026",
+   "S2E07-027",
+   "S2E07-028"
+  ],
+  "texts": [
+   "Mon laboratoire, c’est ARGUS. Je le débranche.",
+   "Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique.",
+   "Ça ne s’achète pas. Ça se fait. Tous les jours."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-028",
+   "S2E07-030"
+  ],
+  "texts": [
+   "Ça ne s’achète pas. Ça se fait. Tous les jours.",
+   "Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-029"
+  ],
+  "texts": [
+   "Très touchant. Mais mes chiffres disent que votre Tour est improductive."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-030",
+   "S2E07-032"
+  ],
+  "texts": [
+   "Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls.",
+   "Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-031"
+  ],
+  "texts": [
+   "Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-033",
+   "S2E07-034"
+  ],
+  "texts": [
+   "ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements.",
+   "Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-034",
+   "S2E07-035",
+   "S2E07-036"
+  ],
+  "texts": [
+   "Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout.",
+   "Et voici la chaîne de valeur de la Tour. Deux jours de travail, dix-neuf jours d’attente. Toute l’attente vient d’ici.",
+   "La Tour n’est pas improductive. Elle attend vos signatures."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-036",
+   "S2E07-037",
+   "S2E07-038"
+  ],
+  "texts": [
+   "La Tour n’est pas improductive. Elle attend vos signatures.",
+   "Je suis Gérard Bastion. On m’a fait revenir pour servir de coupable le jour de la vente. J’ai tout écrit. Douze pages.",
+   "Je n’ai pas été un homme bien. Mais aujourd’hui, je dis la vérité."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-038",
+   "S2E07-039"
+  ],
+  "texts": [
+   "Je n’ai pas été un homme bien. Mais aujourd’hui, je dis la vérité.",
+   "Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-039",
+   "S2E07-040"
+  ],
+  "texts": [
+   "Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge.",
+   "Monsieur le Président… Est-ce exact ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-041",
+   "S2E07-042"
+  ],
+  "texts": [
+   "Alors, pour la première fois, Monsieur H. se retourne.",
+   "Pas de monstre. Pas de masque. Un vieil homme fatigué, avec une moustache blanche."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-043",
+   "S2E07-044"
+  ],
+  "texts": [
+   "C’est… juste un monsieur.",
+   "Ils le sont presque toujours."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-044",
+   "S2E07-045",
+   "S2E07-046",
+   "S2E07-047",
+   "S2E07-048"
+  ],
+  "texts": [
+   "Ils le sont presque toujours.",
+   "Il y a trente ans, j’ai fondé une petite entreprise. Avec mon meilleur ami.",
+   "Un matin, il est parti avec nos clients, notre argent et la moitié de l’équipe. Je n’avais rien vu venir.",
+   "Depuis, je mesure tout. Chaque heure, chaque frappe, chaque sourire. Pour ne plus jamais avoir à faire confiance.",
+   "Quatre cents entreprises… et je n’ai jamais dormi tranquille."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-049",
+   "S2E07-050",
+   "S2E07-051"
+  ],
+  "texts": [
+   "Trente ans que j’obéis à des hommes qui avaient encore plus peur que moi.",
+   "Ce n’est pas le contrôle qui le fait tenir. C’est la peur.",
+   "Comme Gérard. Comme moi, il y a douze ans."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-052",
+   "S2E07-053",
+   "S2E07-054"
+  ],
+  "texts": [
+   "Buvez un peu d’eau.",
+   "Ça nous a aidés, nous aussi. Tous, à un moment.",
+   "… Merci."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-054",
+   "S2E07-056",
+   "S2E07-057",
+   "S2E07-058",
+   "S2E07-059",
+   "S2E07-060",
+   "S2E07-061",
+   "S2E07-062"
+  ],
+  "texts": [
+   "… Merci.",
+   "Monsieur le Président. Mesdames et messieurs du conseil.",
+   "C’est moi qui ai validé les exports. Le plan d’accompagnement, c’était moi. Je l’assume.",
+   "Je démissionne. Avec effet immédiat.",
+   "Vous aussi, monsieur Mori ? Je vous ai tout donné.",
+   "Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.",
+   "Tu m’as demandé qui me porterait le jour où je tomberais.",
+   "Je suis tombé, Ren. Ce matin. Devant tout le monde."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-055"
+  ],
+  "texts": [
+   "Il retire son gant. Sa main tremble. C’est une main ordinaire."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-062",
+   "S2E07-063",
+   "S2E07-064",
+   "S2E07-065"
+  ],
+  "texts": [
+   "Je suis tombé, Ren. Ce matin. Devant tout le monde.",
+   "Alors je te porte. Comme tu l’as fait pour moi.",
+   "Quatre cents entreprises. Tu veux vraiment les aider ?",
+   "Pas toutes en même temps. Une équipe à la fois. Avec elles, pas à leur place."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-066"
+  ],
+  "texts": [
+   "Pour la première fois en douze ans, les deux auras ne s’affrontent pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-067",
+   "S2E07-068",
+   "S2E07-069",
+   "S2E07-070"
+  ],
+  "texts": [
+   "Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction.",
+   "Pas à sa direction.",
+   "À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire.",
+   "Et chaque équipe choisira sa façon de travailler."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-070",
+   "S2E07-071"
+  ],
+  "texts": [
+   "Et chaque équipe choisira sa façon de travailler.",
+   "Une coopérative ?! On est… propriétaires ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-071",
+   "S2E07-072"
+  ],
+  "texts": [
+   "Une coopérative ?! On est… propriétaires ?",
+   "Trente ans de métier. Et me voilà patron. Avec cent quarante autres."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-072",
+   "S2E07-073"
+  ],
+  "texts": [
+   "Trente ans de métier. Et me voilà patron. Avec cent quarante autres.",
+   "Monsieur Takeda… Si l’une de mes entreprises vous appelait. Une seule."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-073",
+   "S2E07-074",
+   "S2E07-075",
+   "S2E07-076"
+  ],
+  "texts": [
+   "Monsieur Takeda… Si l’une de mes entreprises vous appelait. Une seule.",
+   "On viendrait. Et on commencerait par écouter.",
+   "Écouter… J’ai oublié comment on fait.",
+   "Ça revient. Il suffit parfois d’un verre d’eau."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-077",
+   "S2E07-078",
+   "S2E07-079"
+  ],
+  "texts": [
+   "Six mois plus tard.",
+   "Les clients assistent aux revues de sprint. Ils ont même une chaise à leur nom.",
+   "Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-079",
+   "S2E07-080"
+  ],
+  "texts": [
+   "Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?",
+   "Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-080",
+   "S2E07-081"
+  ],
+  "texts": [
+   "Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen.",
+   "Et c’est l’équipe qui la choisit. Pas un indice."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-081",
+   "S2E07-082",
+   "S2E07-083"
+  ],
+  "texts": [
+   "Et c’est l’équipe qui la choisit. Pas un indice.",
+   "ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent.",
+   "Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-083",
+   "S2E07-084"
+  ],
+  "texts": [
+   "Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie.",
+   "Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-084",
+   "S2E07-085"
+  ],
+  "texts": [
+   "Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux.",
+   "Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-085",
+   "S2E07-086"
+  ],
+  "texts": [
+   "Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend.",
+   "Qui est pour retirer les écrans de classement ? … À l’unanimité."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-086",
+   "S2E07-088"
+  ],
+  "texts": [
+   "Qui est pour retirer les écrans de classement ? … À l’unanimité.",
+   "Leçon numéro un : un Gantt ne vous dira jamais la vérité. Vos équipes, si. Si vous les écoutez."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-087"
+  ],
+  "texts": [
+   "Gérard enseigne, maintenant. Dans une école de management."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-088",
+   "S2E07-089"
+  ],
+  "texts": [
+   "Leçon numéro un : un Gantt ne vous dira jamais la vérité. Vos équipes, si. Si vous les écoutez.",
+   "Une entreprise de Lyon nous appelle. Ils veulent un indice de vélocité."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-089",
+   "S2E07-090",
+   "S2E07-091"
+  ],
+  "texts": [
+   "Une entreprise de Lyon nous appelle. Ils veulent un indice de vélocité.",
+   "Alors on commencera par leur demander pourquoi.",
+   "Toujours le romantique de nous deux."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-091",
+   "S2E07-092"
+  ],
+  "texts": [
+   "Toujours le romantique de nous deux.",
+   "Elle a survécu à Hegemon. Comme moi."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-092",
+   "S2E07-095"
+  ],
+  "texts": [
+   "Elle a survécu à Hegemon. Comme moi.",
+   "Monsieur Takeda… L’équipe de Nadia m’a demandé de devenir son Scrum Master."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-093",
+   "S2E07-094"
+  ],
+  "texts": [
+   "Il était arrivé seul, sous la pluie.",
+   "Ce matin, ils sont sept sur le toit. Et aucun d’eux n’est seul."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-095",
+   "S2E07-096",
+   "S2E07-097"
+  ],
+  "texts": [
+   "Monsieur Takeda… L’équipe de Nadia m’a demandé de devenir son Scrum Master.",
+   "Et tu as répondu quoi ?",
+   "Que j’étais « à accompagner ». Et que j’acceptais."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-097",
+   "S2E07-098"
+  ],
+  "texts": [
+   "Que j’étais « à accompagner ». Et que j’acceptais.",
+   "Tu restes, alors ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-098",
+   "S2E07-099",
+   "S2E07-100",
+   "S2E07-101",
+   "S2E07-102"
+  ],
+  "texts": [
+   "Tu restes, alors ?",
+   "Tant qu’on aura besoin de quelqu’un pour les cafés.",
+   "Alors tu restes longtemps.",
+   "Un Scrum Master réussit quand on n’a plus besoin de lui.",
+   "Une équipe réussit quand elle n’a plus peur."
+  ]
+ },
+ {
+  "ids": [
+   "S2E07-103",
+   "S2E07-104",
+   "S2E07-105",
+   "S2E07-106"
+  ],
+  "texts": [
+   "Scrum Fighters. Fin de la saison 2.",
+   "Tokyo.",
+   "Mon élève a grandi.",
+   "Il est temps qu’il rencontre les autres."
+  ]
+ }
+]

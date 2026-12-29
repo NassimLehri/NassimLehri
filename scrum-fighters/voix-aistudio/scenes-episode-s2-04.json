@@ -1,0 +1,586 @@
+[
+ {
+  "ids": [
+   "S2E04-001",
+   "S2E04-002"
+  ],
+  "texts": [
+   "Trois semaines après le départ de Marco.",
+   "Ces sondes ne mesurent pas le réseau. Elles mesurent les gens."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-003",
+   "S2E04-004",
+   "S2E04-005",
+   "S2E04-007"
+  ],
+  "texts": [
+   "Même mes pauses café. Elles sont chronométrées.",
+   "Fabriqué par Hegemon. Nom de code…",
+   "ARGUS.",
+   "Bonjour ! Je suis Nadia, la stagiaire ! On m’a dit de demander Kevin ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-006"
+  ],
+  "texts": [
+   "Ce matin-là, une nouvelle stagiaire arrive à la Tour."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-007",
+   "S2E04-008"
+  ],
+  "texts": [
+   "Bonjour ! Je suis Nadia, la stagiaire ! On m’a dit de demander Kevin ?",
+   "Moi ? On m’a confié une stagiaire ? À moi ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-008",
+   "S2E04-009"
+  ],
+  "texts": [
+   "Moi ? On m’a confié une stagiaire ? À moi ?",
+   "Bienvenue au club des étiquettes, petit."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-009",
+   "S2E04-010"
+  ],
+  "texts": [
+   "Bienvenue au club des étiquettes, petit.",
+   "Pourquoi tout le monde regarde cet écran au lieu de se parler ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-010",
+   "S2E04-011"
+  ],
+  "texts": [
+   "Pourquoi tout le monde regarde cet écran au lieu de se parler ?",
+   "Excellente question. Personne n’a la réponse."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-011",
+   "S2E04-012",
+   "S2E04-013",
+   "S2E04-014"
+  ],
+  "texts": [
+   "Excellente question. Personne n’a la réponse.",
+   "Je suis le docteur Lina Cheng. J’ai passé dix ans à soigner des burn-out.",
+   "ARGUS les détecte avant qu’ils n’arrivent. C’est un bouclier.",
+   "Rythme de frappe, heures de connexion, ton des messages. ARGUS voit la fatigue avant vous."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-015",
+   "S2E04-016"
+  ],
+  "texts": [
+   "Un bouclier anti-burn-out. Si on m’avait offert ça il y a douze ans…",
+   "Alors pourquoi j’ai froid dans le dos ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-017",
+   "S2E04-018"
+  ],
+  "texts": [
+   "Et qui verra ces données, docteur ?",
+   "Les ressources humaines. Uniquement pour protéger les employés."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-018",
+   "S2E04-019"
+  ],
+  "texts": [
+   "Les ressources humaines. Uniquement pour protéger les employés.",
+   "Évidemment."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-019",
+   "S2E04-021"
+  ],
+  "texts": [
+   "Évidemment.",
+   "Vous avez froid dans le dos, vous aussi ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-020"
+  ],
+  "texts": [
+   "« Pour protéger. » J’ai dit cette phrase cent fois. Je n’y ai jamais cru."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-021",
+   "S2E04-022",
+   "S2E04-023",
+   "S2E04-024"
+  ],
+  "texts": [
+   "Vous avez froid dans le dos, vous aussi ?",
+   "Un outil qui mesure la peur finit toujours par la créer.",
+   "Je n’ai plus le pouvoir de l’arrêter, Ren. Seulement celui de regarder.",
+   "Alors regardez bien. On aura besoin d’un témoin."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-025"
+  ],
+  "texts": [
+   "« Engagement faible » ? J’ai fait des heures supplémentaires toute la semaine !"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-025",
+   "S2E04-026"
+  ],
+  "texts": [
+   "« Engagement faible » ? J’ai fait des heures supplémentaires toute la semaine !",
+   "Risque de départ ? Je suis arrivée il y a trois jours !"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-026",
+   "S2E04-027"
+  ],
+  "texts": [
+   "Risque de départ ? Je suis arrivée il y a trois jours !",
+   "Justement. T’as pas encore eu le temps de t’attacher."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-028"
+  ],
+  "texts": [
+   "En une semaine, deux cents alertes. Personne ne sait ce qu’elles déclenchent."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-029",
+   "S2E04-030",
+   "S2E04-031",
+   "S2E04-032",
+   "S2E04-033",
+   "S2E04-034"
+  ],
+  "texts": [
+   "Les gens n’osent plus faire de pause, Ren. Ils pensent qu’ARGUS compte.",
+   "Il compte.",
+   "Stress critique. Pour une fois, il a raison.",
+   "Mais il ne sait pas pourquoi. Il ne sait jamais pourquoi.",
+   "Toi aussi ?",
+   "Moi surtout. J’ai un passé chargé."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-034",
+   "S2E04-035"
+  ],
+  "texts": [
+   "Moi surtout. J’ai un passé chargé.",
+   "Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-035",
+   "S2E04-036",
+   "S2E04-037"
+  ],
+  "texts": [
+   "Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne.",
+   "Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente.",
+   "Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-037",
+   "S2E04-038"
+  ],
+  "texts": [
+   "Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon.",
+   "Donc on n’est pas lents. On attend."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-038",
+   "S2E04-039"
+  ],
+  "texts": [
+   "Donc on n’est pas lents. On attend.",
+   "Et ARGUS mesure les gens, alors que le problème, c’est le flux."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-039",
+   "S2E04-040",
+   "S2E04-041"
+  ],
+  "texts": [
+   "Et ARGUS mesure les gens, alors que le problème, c’est le flux.",
+   "Leurs sondes voient chaque frappe. Mais pas une seule des dix-neuf journées d’attente.",
+   "Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-041",
+   "S2E04-042"
+  ],
+  "texts": [
+   "Qu’est-ce qu’on peut changer nous-mêmes, sans attendre Hegemon ?",
+   "Regrouper les validations. Une seule demande par semaine au lieu de dix."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-042",
+   "S2E04-043"
+  ],
+  "texts": [
+   "Regrouper les validations. Une seule demande par semaine au lieu de dix.",
+   "Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-043",
+   "S2E04-044"
+  ],
+  "texts": [
+   "Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite.",
+   "On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-044",
+   "S2E04-045"
+  ],
+  "texts": [
+   "On essaie un sprint. Et on mesure le délai client, pas les frappes au clavier.",
+   "Sofia, comment on sait ce que les gens ressentent, vraiment ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-045",
+   "S2E04-046"
+  ],
+  "texts": [
+   "Sofia, comment on sait ce que les gens ressentent, vraiment ?",
+   "On leur demande. En les écoutant, pas en les mesurant."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-046",
+   "S2E04-048"
+  ],
+  "texts": [
+   "On leur demande. En les écoutant, pas en les mesurant.",
+   "Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-047"
+  ],
+  "texts": [
+   "Nadia prend son carnet. Elle choisit cinq personnes notées « à risque » par ARGUS."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-048",
+   "S2E04-049",
+   "S2E04-050",
+   "S2E04-051",
+   "S2E04-052"
+  ],
+  "texts": [
+   "Je ne suis pas des RH. Je veux juste comprendre. Qu’est-ce qui vous fatigue le plus ?",
+   "Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer.",
+   "Merci. Je peux noter vos mots exacts ?",
+   "Cinq personnes. Cinq fois la même réponse. Ce n’est pas le travail qui les épuise.",
+   "C’est d’attendre. Et d’être regardés."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-053",
+   "S2E04-054",
+   "S2E04-055",
+   "S2E04-056",
+   "S2E04-057"
+  ],
+  "texts": [
+   "Docteur Cheng ? J’ai parlé aux gens qu’ARGUS a classés. Ils ne disent pas ce que disent vos graphiques.",
+   "Cinq entretiens contre dix mille points de données, mademoiselle ?",
+   "Oui. Mais eux, ils m’ont répondu.",
+   "« Ne pas savoir ce que deviennent mes données. »",
+   "Moi non plus, je ne le sais pas vraiment."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-058",
+   "S2E04-059",
+   "S2E04-060",
+   "S2E04-061",
+   "S2E04-062",
+   "S2E04-063",
+   "S2E04-064",
+   "S2E04-065",
+   "S2E04-066",
+   "S2E04-067"
+  ],
+  "texts": [
+   "Ce n’est pas un bouclier. C’est une liste.",
+   "Kevin. Nadia. Ils choisissent qui licencier avec ça.",
+   "Si je sors ces fichiers, je viole mon contrat. Douze ans de maison, et la porte.",
+   "Si je ne dis rien, ce sont eux qui prennent la porte.",
+   "Tu n’as pas dormi.",
+   "Je suis admin de nuit, Ren. Je ne dors jamais.",
+   "Mais d’habitude, c’est parce que je surveille les serveurs. Pas parce que les serveurs surveillent les gens.",
+   "Ne fais rien seul. Cette fois, on décide ensemble.",
+   "Ensemble, on se fait virer à six au lieu d’un.",
+   "Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-067",
+   "S2E04-069"
+  ],
+  "texts": [
+   "Alors on trouvera un moyen légal. Mais tu ne portes pas ça seul.",
+   "Bonjour, RTE Global."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-068"
+  ],
+  "texts": [
+   "À Francfort, au siège européen de Hegemon."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-069",
+   "S2E04-072"
+  ],
+  "texts": [
+   "Bonjour, RTE Global.",
+   "Alors, Marco ? Ce nouveau bureau ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-070",
+   "S2E04-071",
+   "S2E04-072",
+   "S2E04-073",
+   "S2E04-074",
+   "S2E04-075"
+  ],
+  "texts": [
+   "Trois semaines. Personne ne m’a appelé par mon prénom.",
+   "Le daily doit commencer, là-bas. Qui teste, maintenant ?",
+   "Alors, Marco ? Ce nouveau bureau ?",
+   "Grand. Très grand.",
+   "Vous avez accès à tout, maintenant. Profitez-en.",
+   "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-076",
+   "S2E04-077",
+   "S2E04-078",
+   "S2E04-079",
+   "S2E04-081"
+  ],
+  "texts": [
+   "Ce soir-là, Gérard fait une chose qu’il n’a jamais faite. Il cherche son propre nom.",
+   "Obsolescence… prévue.",
+   "J’ai servi le système trente ans. Et le système a déjà fixé ma date de péremption.",
+   "C’est donc ça qu’ils ont ressenti. Tous ceux que j’ai écrasés.",
+   "Le troisième trimestre. Dans trois mois. « Il ne tiendra pas trois mois. » C’est moi qui disais ça de Takeda."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-080",
+   "S2E04-082",
+   "S2E04-083",
+   "S2E04-084",
+   "S2E04-085",
+   "S2E04-086"
+  ],
+  "texts": [
+   "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça.",
+   "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…",
+   "…vers d’autres horizons.",
+   "Excusez-moi, je suis stagiaire. J’ai une question naïve.",
+   "Est-ce que quelqu’un a demandé aux personnes concernées ce qu’elles voulaient ?",
+   "Les données parlent pour elles, mademoiselle."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-086",
+   "S2E04-087",
+   "S2E04-088"
+  ],
+  "texts": [
+   "Les données parlent pour elles, mademoiselle.",
+   "Les données disent aussi que nos équipes passent dix-neuf jours sur vingt et un à attendre des validations Hegemon.",
+   "Ce n’est pas le stress des gens qu’il faut soigner. C’est votre chaîne de validations."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-089",
+   "S2E04-090",
+   "S2E04-091"
+  ],
+  "texts": [
+   "Dix-neuf jours d’attente. Ce n’était dans aucun de mes modèles.",
+   "Merci, Ren. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi.",
+   "Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-091",
+   "S2E04-092",
+   "S2E04-093"
+  ],
+  "texts": [
+   "Mademoiselle. Vos cinq entretiens… Vous pourriez en faire cinq de plus ?",
+   "Pour vous ?",
+   "Pour moi."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-093",
+   "S2E04-094"
+  ],
+  "texts": [
+   "Pour moi.",
+   "J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-094",
+   "S2E04-095"
+  ],
+  "texts": [
+   "J’ai les preuves. Mais je ne peux pas m’en servir sans tout perdre.",
+   "Alors on attend le bon moment. Et on reste ensemble."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-095",
+   "S2E04-096"
+  ],
+  "texts": [
+   "Alors on attend le bon moment. Et on reste ensemble.",
+   "Ensemble. Même ceux qui ne sont plus là."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-096",
+   "S2E04-097"
+  ],
+  "texts": [
+   "Ensemble. Même ceux qui ne sont plus là.",
+   "Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-097",
+   "S2E04-098"
+  ],
+  "texts": [
+   "Ils ont un œil qui voit tout. Nous, on a des gens qui se parlent. On verra lequel tient le plus longtemps.",
+   "Kevin… On est tous les deux sur la liste."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-098",
+   "S2E04-099"
+  ],
+  "texts": [
+   "Kevin… On est tous les deux sur la liste.",
+   "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-100",
+   "S2E04-101",
+   "S2E04-102",
+   "S2E04-103"
+  ],
+  "texts": [
+   "Cette nuit-là, Lina Cheng reste seule avec ses graphiques.",
+   "Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous.",
+   "Et pour la première fois, c’est elle qui ferme l’ordinateur la première.",
+   "Prochain épisode : « Le gardien du Gantt »."
+  ]
+ },
+ {
+  "ids": [
+   "S2E04-104",
+   "S2E04-105",
+   "S2E04-106"
+  ],
+  "texts": [
+   "Monsieur Bastion a consulté sa propre fiche.",
+   "Je sais. Que dois-je faire de lui ?",
+   "Ce qu’on fait des outils usés, monsieur Mori. En public."
+  ]
+ }
+]

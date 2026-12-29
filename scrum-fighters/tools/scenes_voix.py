@@ -73,7 +73,7 @@ def rows(ep_dir):
     for r in csv.DictReader(open(f[0], encoding='utf-8-sig'), delimiter=';'):
         if r['personnage'] == 'personnage' or not r['réplique'].strip():
             continue
-        out.append({'id': r['id'], 'plan': int(r['plan']), 'who': r['personnage'], 'type': r['type'],
+        out.append({'id': r['id'], 'plan': int(re.match(r'\d+', r['plan']).group()), 'who': r['personnage'], 'type': r['type'],
                     'text': r['réplique'], 'em': (r.get('intention') or '').strip(), 'todo': r['id'] not in done})
     return out
 

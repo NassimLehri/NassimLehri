@@ -257,22 +257,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E02-085**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, hésitant: "Alors on fait quoi ? On remet les vraies estimations ?"`
 
-## DÉV 1 — voix : Fenrir (2 répliques)
-
-**S2E02-011**  
-À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, surexcité: "Huitièmes ! Pour une histoire de connexion à treize points !"`
-
-**S2E02-101**  
-À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, paniqué: "Elle est folle. Ils vont contrôler tout le monde."`
-
-## DÉV 2 — voix : Enceladus (2 répliques)
-
-**S2E02-012**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, rigolard: "Personne ne vérifie. Phénix fait pareil."`
-
-**S2E02-102**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, livide: "Treize points pour une connexion… Ils vont voir."`
-
 ## HÉLÈNE — voix : Kore (2 répliques)
 
 **S2E02-022**  
@@ -288,6 +272,22 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E02-117**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme, implacable: "Retirez-leur leur testeur. Nous verrons combien de temps dure leur vérité."`
+
+## DÉV 1 — voix : Fenrir (2 répliques)
+
+**S2E02-011**  
+À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, surexcité: "Huitièmes ! Pour une histoire de connexion à treize points !"`
+
+**S2E02-101**  
+À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, paniqué: "Elle est folle. Ils vont contrôler tout le monde."`
+
+## DÉV 2 — voix : Enceladus (2 répliques)
+
+**S2E02-012**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, rigolard: "Personne ne vérifie. Phénix fait pareil."`
+
+**S2E02-102**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, livide: "Treize points pour une connexion… Ils vont voir."`
 
 ## GÉRARD — voix : Algenib (7 répliques)
 

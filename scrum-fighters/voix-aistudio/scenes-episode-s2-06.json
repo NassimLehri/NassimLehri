@@ -1,0 +1,598 @@
+[
+ {
+  "ids": [
+   "S2E06-001"
+  ],
+  "texts": [
+   "Un mardi matin, quelqu’un pousse la porte de la Tour. Avec une valise."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-002",
+   "S2E06-003"
+  ],
+  "texts": [
+   "Marco ?!",
+   "Tiens. Le RTE Global."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-003",
+   "S2E06-004",
+   "S2E06-005"
+  ],
+  "texts": [
+   "Tiens. Le RTE Global.",
+   "Le titre était beau. Le bureau aussi.",
+   "Mais là-bas, personne ne m’appelait par mon prénom."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-005",
+   "S2E06-006",
+   "S2E06-007",
+   "S2E06-008",
+   "S2E06-009"
+  ],
+  "texts": [
+   "Mais là-bas, personne ne m’appelait par mon prénom.",
+   "Marco. Marco, Marco, Marco. Voilà, ça fait quatre fois.",
+   "Ça me suffira pour l’année, petite.",
+   "Je n’ai pas seulement démissionné. J’ai rapporté ça.",
+   "La Tour sera vendue par lots dans soixante jours. Les équipes de test d’abord."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-009",
+   "S2E06-010"
+  ],
+  "texts": [
+   "La Tour sera vendue par lots dans soixante jours. Les équipes de test d’abord.",
+   "Gérard disait vrai. Et maintenant, on a deux témoins."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-010",
+   "S2E06-011"
+  ],
+  "texts": [
+   "Gérard disait vrai. Et maintenant, on a deux témoins.",
+   "Deux témoins, ça ne pèsera rien contre quatre cents entreprises."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-011",
+   "S2E06-012"
+  ],
+  "texts": [
+   "Deux témoins, ça ne pèsera rien contre quatre cents entreprises.",
+   "Tu ne me demandes pas pourquoi je suis parti ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-012",
+   "S2E06-013",
+   "S2E06-014",
+   "S2E06-015",
+   "S2E06-016",
+   "S2E06-017"
+  ],
+  "texts": [
+   "Tu ne me demandes pas pourquoi je suis parti ?",
+   "Je sais pourquoi. Vingt ans de « l’année prochaine, Marco ».",
+   "Et tu ne m’en veux pas ?",
+   "Je t’en voudrais si tu n’étais pas revenu.",
+   "Il a raison. Une seule équipe ne suffira jamais.",
+   "Il faut toute la Tour."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-018",
+   "S2E06-019",
+   "S2E06-020",
+   "S2E06-021",
+   "S2E06-022"
+  ],
+  "texts": [
+   "Un forum ouvert. Pas d’ordre du jour imposé. Chacun propose le sujet qui le brûle, et on avance avec ceux qui veulent.",
+   "Et qui va l’animer ?",
+   "Toi. Avec moi.",
+   "Moi ? Je suis « à accompagner » !",
+   "Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-022",
+   "S2E06-023"
+  ],
+  "texts": [
+   "Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.",
+   "On invite aussi Phénix ? Ceux qui trichent ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-023",
+   "S2E06-024"
+  ],
+  "texts": [
+   "On invite aussi Phénix ? Ceux qui trichent ?",
+   "Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-024",
+   "S2E06-026"
+  ],
+  "texts": [
+   "Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.",
+   "Mes codes d’administratrice. Les journaux d’ARGUS. Tout ce que les RH ont exporté."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-025"
+  ],
+  "texts": [
+   "Un forum ouvert. Sur le toit. Tu n’as jamais su faire autrement, Ren."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-026",
+   "S2E06-027",
+   "S2E06-028",
+   "S2E06-029"
+  ],
+  "texts": [
+   "Mes codes d’administratrice. Les journaux d’ARGUS. Tout ce que les RH ont exporté.",
+   "Pourquoi vous faites ça ? Vous allez perdre votre poste.",
+   "J’ai créé ARGUS pour soigner les gens. Ils s’en servent pour choisir qui jeter.",
+   "Une stagiaire de vingt ans m’a rappelé ce que veut dire écouter. J’avais oublié."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-029",
+   "S2E06-030",
+   "S2E06-031"
+  ],
+  "texts": [
+   "Une stagiaire de vingt ans m’a rappelé ce que veut dire écouter. J’avais oublié.",
+   "Les exports RH, avec les dates… et la signature de Daichi Mori.",
+   "Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-031",
+   "S2E06-032"
+  ],
+  "texts": [
+   "Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte.",
+   "Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-032",
+   "S2E06-033",
+   "S2E06-034",
+   "S2E06-035"
+  ],
+  "texts": [
+   "Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant.",
+   "Je ne suis d’aucun côté, Nadia. Je suis du côté des données honnêtes.",
+   "C’est un côté, ça. C’est même le nôtre.",
+   "… Admettons."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-036",
+   "S2E06-037"
+  ],
+  "texts": [
+   "Aux archives, Gérard écrit. À la main. Douze pages.",
+   "Pour la première fois de ma vie, j’écris un document qui ne protège que les autres."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-038",
+   "S2E06-039",
+   "S2E06-040",
+   "S2E06-041"
+  ],
+  "texts": [
+   "Mademoiselle… C’est pour vous. Vous m’avez détesté à juste titre.",
+   "Je vous déteste encore un peu.",
+   "Mais merci.",
+   "Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté »."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-041",
+   "S2E06-042",
+   "S2E06-043"
+  ],
+  "texts": [
+   "Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle « mes années de lâcheté ».",
+   "Il lui a fallu du courage pour écrire ça.",
+   "Je sais. C’est bien ce qui m’énerve."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-044",
+   "S2E06-045",
+   "S2E06-046"
+  ],
+  "texts": [
+   "Vingt-deux heures. Ils devaient être vingt. Ils sont cent quarante.",
+   "Bonsoir… Euh. Il n’y a qu’une règle, ce soir. Les personnes présentes sont les bonnes personnes.",
+   "Et si un groupe ne vous apprend rien, partez en rejoindre un autre. C’est la loi des deux pieds."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-046",
+   "S2E06-048"
+  ],
+  "texts": [
+   "Et si un groupe ne vous apprend rien, partez en rejoindre un autre. C’est la loi des deux pieds.",
+   "Oui, ARGUS mesure vos frappes. Non, ce n’est pas pour votre santé. Je suis désolée."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-047"
+  ],
+  "texts": [
+   "En dix minutes, le mur se couvre de sujets. Personne ne les a imposés."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-048",
+   "S2E06-049"
+  ],
+  "texts": [
+   "Oui, ARGUS mesure vos frappes. Non, ce n’est pas pour votre santé. Je suis désolée.",
+   "Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-049",
+   "S2E06-050",
+   "S2E06-051"
+  ],
+  "texts": [
+   "Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes.",
+   "Je dirige l’équipe Phénix. Première au classement.",
+   "Nos points sont faux. On a triplé toutes nos estimations. Et on n’en peut plus de mentir."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-051",
+   "S2E06-052"
+  ],
+  "texts": [
+   "Nos points sont faux. On a triplé toutes nos estimations. Et on n’en peut plus de mentir.",
+   "Nous aussi. Treize points pour une connexion. Pardon, Yuki."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-052",
+   "S2E06-053"
+  ],
+  "texts": [
+   "Nous aussi. Treize points pour une connexion. Pardon, Yuki.",
+   "Bienvenue au club."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-053",
+   "S2E06-054",
+   "S2E06-055"
+  ],
+  "texts": [
+   "Bienvenue au club.",
+   "Dans les usines Toyota, n’importe quel ouvrier peut tirer une corde et arrêter toute la chaîne s’il voit un défaut. Ça s’appelle l’andon.",
+   "Ce soir, le défaut, c’est l’indice. Et on est cent quarante à tenir la corde."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-055",
+   "S2E06-056",
+   "S2E06-057"
+  ],
+  "texts": [
+   "Ce soir, le défaut, c’est l’indice. Et on est cent quarante à tenir la corde.",
+   "Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure.",
+   "Ils peuvent réorganiser trois équipes. Pas vingt-trois."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-057",
+   "S2E06-059",
+   "S2E06-060"
+  ],
+  "texts": [
+   "Ils peuvent réorganiser trois équipes. Pas vingt-trois.",
+   "Je n’ai plus le pouvoir de décider grand-chose. Mais il me reste celui de signer.",
+   "Les vrais chiffres, je les transmettrai moi-même au conseil de Hegemon. Avec ma signature."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-058"
+  ],
+  "texts": [
+   "Vingt-trois équipes. Vingt-trois mains levées."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-060",
+   "S2E06-061",
+   "S2E06-062"
+  ],
+  "texts": [
+   "Les vrais chiffres, je les transmettrai moi-même au conseil de Hegemon. Avec ma signature.",
+   "Vous risquez votre poste.",
+   "Sur le papier, Ren. Seulement sur le papier."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-062",
+   "S2E06-063"
+  ],
+  "texts": [
+   "Sur le papier, Ren. Seulement sur le papier.",
+   "Mais sans points, comment on promet une date aux clients ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-063",
+   "S2E06-064"
+  ],
+  "texts": [
+   "Mais sans points, comment on promet une date aux clients ?",
+   "On compte ce qu’on termine chaque semaine. Nous, c’est entre huit et douze demandes."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-065",
+   "S2E06-066"
+  ],
+  "texts": [
+   "Il reste quarante demandes. Donc entre quatre et cinq semaines. Sans une seule estimation.",
+   "Le petit fait de la prévision par le débit. J’ai mis trente ans à comprendre ça."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-066",
+   "S2E06-067"
+  ],
+  "texts": [
+   "Le petit fait de la prévision par le débit. J’ai mis trente ans à comprendre ça.",
+   "Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-067",
+   "S2E06-068"
+  ],
+  "texts": [
+   "Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités.",
+   "Le moyen le moins cher de la tester ? Du papier, des ciseaux et un vrai client."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-069",
+   "S2E06-070"
+  ],
+  "texts": [
+   "Six heures du matin. Une cliente accepte de tester le prototype. Sur la terrasse d’un café.",
+   "Elle ne regarde pas les boutons. Elle cherche le bouton « Annuler »… et il n’existe pas."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-071",
+   "S2E06-072",
+   "S2E06-073"
+  ],
+  "texts": [
+   "Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code.",
+   "Trois… deux… un…",
+   "On tire la corde !"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-074"
+  ],
+  "texts": [
+   "En une seconde, l’indice s’effondre. Toutes les équipes reviennent à leurs vrais chiffres."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-075",
+   "S2E06-076"
+  ],
+  "texts": [
+   "On est vingtièmes ! Et on est honnêtes !",
+   "Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-076",
+   "S2E06-078"
+  ],
+  "texts": [
+   "Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois.",
+   "Tu as détruit l’indice. Six mois de travail."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-077"
+  ],
+  "texts": [
+   "Mon Gantt n’a jamais fait pleurer de joie un open space."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-078",
+   "S2E06-079",
+   "S2E06-080",
+   "S2E06-081",
+   "S2E06-082",
+   "S2E06-083",
+   "S2E06-084",
+   "S2E06-085",
+   "S2E06-086"
+  ],
+  "texts": [
+   "Tu as détruit l’indice. Six mois de travail.",
+   "Non. On a juste arrêté de chauffer le thermomètre.",
+   "Tu crois avoir gagné ? Monsieur H. peut fermer cette Tour d’un trait de stylo. Et tes cent quarante amis avec.",
+   "Arrête maintenant, Ren. Pour eux. Pour toi.",
+   "Je t’ai protégé jusqu’ici. Je ne pourrai plus.",
+   "Tu ne m’as jamais protégé, Daichi. Tu t’es protégé de moi.",
+   "Tu m’as porté jusqu’à l’ambulance. Je te dois la vie.",
+   "Mais toi, Daichi… Le jour où tu tomberas, qui te portera ?",
+   "Qui me portera… ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-087",
+   "S2E06-088"
+  ],
+  "texts": [
+   "Pour la première fois depuis douze ans, Daichi Mori n’a rien à répondre.",
+   "Il y a encore quelqu’un, derrière le système. Je l’ai vu."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-089"
+  ],
+  "texts": [
+   "« Je te tiens. Je ne te lâche pas. » C’est moi qui disais ça."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-090",
+   "S2E06-091",
+   "S2E06-092"
+  ],
+  "texts": [
+   "Une convocation au siège. Vendredi. Pour vous et pour moi.",
+   "Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer.",
+   "Venez seul, monsieur Takeda."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-092",
+   "S2E06-093",
+   "S2E06-094"
+  ],
+  "texts": [
+   "Venez seul, monsieur Takeda.",
+   "Non.",
+   "Je ne viens plus jamais seul."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-094",
+   "S2E06-096"
+  ],
+  "texts": [
+   "Je ne viens plus jamais seul.",
+   "On y va comment, au siège ? Avec les preuves, Lina, Gérard…"
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-095",
+   "S2E06-100"
+  ],
+  "texts": [
+   "Derrière la vitre, ils sont huit. Lina Cheng. Gérard Bastion. Et toute l’équipe.",
+   "Prochain épisode : « Le visage ». Le dernier épisode de la saison."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-096",
+   "S2E06-097"
+  ],
+  "texts": [
+   "On y va comment, au siège ? Avec les preuves, Lina, Gérard…",
+   "Et un thermomètre, au cas où."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-097",
+   "S2E06-098"
+  ],
+  "texts": [
+   "Et un thermomètre, au cas où.",
+   "Et un verre d’eau."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-098",
+   "S2E06-099"
+  ],
+  "texts": [
+   "Et un verre d’eau.",
+   "Toujours."
+  ]
+ },
+ {
+  "ids": [
+   "S2E06-101",
+   "S2E06-102"
+  ],
+  "texts": [
+   "Dix personnes… Ils viennent à dix.",
+   "Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois."
+  ]
+ }
+]
