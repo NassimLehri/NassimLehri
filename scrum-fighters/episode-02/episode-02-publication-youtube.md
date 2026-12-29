@@ -5,13 +5,13 @@ Fichiers :
 - Miniature : `miniature-episode-02.jpg` (1280x720)
 - Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-02-textes-shorts.md`)
 
-## Titre (à copier)
+## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
+
+Le manager qui détruit sans jamais attaquer | Scrum Fighters ép. 2
+
+## Ancien format (si tu préfères garder celui de l'épisode 1)
 
 SCRUM FIGHTERS – Épisode 2 : Le poison des rumeurs | Anime sur l'agilité en entreprise
-
-## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
-
-Le manager qui détruit sans jamais attaquer | SCRUM FIGHTERS – Épisode 2
 
 ## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
 
@@ -64,7 +64,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, rumeurs au travail, 
 
 ## Réglages dans YouTube Studio
 
-- Miniature : « Importer une miniature » → `miniature-episode-02.jpg`
+- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-02.jpg`
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

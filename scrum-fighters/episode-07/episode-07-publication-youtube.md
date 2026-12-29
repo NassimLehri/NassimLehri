@@ -5,13 +5,13 @@ Fichiers :
 - Miniature : `episode-07-miniature.jpg` (1280x720)
 - Shorts : dossier `shorts/` (4 vidéos verticales à rendre après l'épisode, 4 couvertures prêtes, `episode-07-textes-shorts.md`)
 
-## Titre (à copier)
+## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
+
+Le manager toxique craque devant le Codir | Scrum Fighters ép. 7 (final)
+
+## Ancien format (si tu préfères garder celui de l'épisode 1)
 
 SCRUM FIGHTERS – Épisode 7 : Le Sprint Ultime | Final de la saison 1
-
-## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
-
-Le manager toxique craque devant le Codir | SCRUM FIGHTERS – Épisode 7 (final)
 
 ## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
 
@@ -75,7 +75,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, équipe auto-organis
 
 ## Réglages dans YouTube Studio
 
-- Miniature : « Importer une miniature » → `episode-07-miniature.jpg`
+- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `episode-07-miniature.jpg`
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

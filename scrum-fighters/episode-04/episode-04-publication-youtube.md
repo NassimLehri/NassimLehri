@@ -5,13 +5,13 @@ Fichiers :
 - Miniature : `miniature-episode-04.jpg` (1280x720)
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-04-textes-shorts.md`)
 
-## Titre (à copier)
+## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
+
+Il craque devant toute l'entreprise… et c'était un piège | Scrum Fighters ép. 4
+
+## Ancien format (si tu préfères garder celui de l'épisode 1)
 
 SCRUM FIGHTERS – Épisode 4 : Le craquage | Anime sur l'agilité en entreprise
-
-## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
-
-Il craque devant toute l'entreprise… et c'était un piège | SCRUM FIGHTERS – Épisode 4
 
 ## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
 
@@ -67,7 +67,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, pi planning, burnout
 
 ## Réglages dans YouTube Studio
 
-- Miniature : « Importer une miniature » → `miniature-episode-04.jpg`
+- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-04.jpg`
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »
