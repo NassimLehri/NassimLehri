@@ -21,7 +21,7 @@ Garde exactement cette image (même cadrage, même salle, même équipe, mêmes 
 
 Lot 3
 
-▶ S2E04 · image 30 · fichier 30_Ren_assis_a_cote_de_Jo.png · à joindre : s2e04-ref-image-30_a_retoucher.png, s2e04-ref-fiche-00_REF_Ren_Takeda.png, s2e04-ref-image-29 (ton image 29, pour le décor)
+▶ S2E04 · image 30 · fichier 30_Ren_assis_a_cote_de_Jo.png · à joindre : s2e04-ref-image-30_a_retoucher.png, s2e04-ref-fiche-00_REF_Ren_Takeda.png, s2e04-ref-image-29_decor.png
 Garde exactement cette image (même cadrage, mêmes poses de Ren et Jo, même lumière d'aube). Corrections : 1) Ren porte un t-shirt gris : remplace-le par sa chemise grise à col, boutonnée, sans cravate, sous le blazer marine ouvert, comme sur sa fiche. 2) Le décor doit être la même salle serveurs que l'image 29 jointe (baies de serveurs, porte, même ambiance). Ne change rien d'autre. Aucun texte dans l'image.
 
 ▶ S2E04 · image 31 · fichier 31_Siege_Hegemon_Marco_seul.png · à joindre : s2e04-ref-image-31_a_retoucher.png, s2e04-ref-fiche-00_REF_MARCO_HEGEMON.png
