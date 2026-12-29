@@ -21,7 +21,7 @@
 
 ✅ Image 02 : reçue, vérifiée et installée le 29 décembre.
 
-✅ Image 35 : installée le 29 décembre (personnage sans visage au bord droit effacé).
+✅ Image 35 : installée le 29 décembre (nouvelle version, Yuki dessinée au bord droit).
 
 ✅ Image 38 : installée le 29 décembre (mot « INTERN » du badge effacé).
 
