@@ -67,11 +67,11 @@ window.SHOTS = [
   { img: '14', desc: 'Jo devant les journaux qui défilent', cam: 'push', mood: 'hero', min: 10, fx: { scan: { a: .3 }, sfx: [{ t: 0.4, type: 'beep', amp: 0.5 }, { t: 0.8, type: 'beep', amp: 0.5 }], posterLabels: [['EXPORT RH – VALIDÉ PAR : D. MORI', 0.78, 0.92]] }, lines: [
     { k: 'say', who: 'JO', side: 'l', text: 'Les exports RH, avec les dates… et la signature de Daichi Mori.', at: 1.8 },
     { k: 'say', who: 'JO', side: 'l', text: 'Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte.' }] },
-  { img: '14b', desc: 'Le lendemain, la machine à café ; Nadia aborde Lina', cam: 'panR', mood: 'comedy', min: 11, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'LE LENDEMAIN' }] }, lines: [
-    { k: 'say', who: 'NADIA', side: 'l', text: 'Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant.', at: 1.6 },
-    { k: 'say', who: 'LINA', side: 'r', text: 'Je ne suis d’aucun côté, Nadia. Je suis du côté des données honnêtes.' },
-    { k: 'say', who: 'NADIA', side: 'l', text: 'C’est un côté, ça. C’est même le nôtre.' },
-    { k: 'say', who: 'LINA', side: 'r', text: '… Admettons.', em: 'l’ombre d’un sourire' }] },
+  { img: '14b', desc: 'Le lendemain, la machine à café ; Nadia aborde Lina', cam: 'panR', mood: 'comedy', min: 11, fx: { labels: [{ t: 0.4, x: 0.84, y: 0.07, text: 'LE LENDEMAIN' }] }, lines: [
+    { k: 'say', who: 'NADIA', side: 'l', pos: [.03, .8], text: 'Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant.', at: 1.6 },
+    { k: 'say', who: 'LINA', side: 'r', pos: [.54, .8], text: 'Je ne suis d’aucun côté, Nadia. Je suis du côté des données honnêtes.' },
+    { k: 'say', who: 'NADIA', side: 'l', pos: [.03, .8], text: 'C’est un côté, ça. C’est même le nôtre.' },
+    { k: 'say', who: 'LINA', side: 'r', pos: [.54, .84], text: '… Admettons.', em: 'l’ombre d’un sourire' }] },
 
   // ---------------- ACTE 4 : LE TÉMOIGNAGE ----------------
   { img: '15', desc: 'Le sous-sol des archives ; Gérard écrit à la main sous l’ampoule', cam: 'push', mood: 'soft', min: 8, fx: { gauge: { t: 1.0, from: 0.04, to: 0.1, ...G, ...GER }, glow: { u: .705, v: .22, r: .25, col: '255,230,160', flick: .2, a: .3 } }, lines: [
@@ -91,25 +91,25 @@ window.SHOTS = [
   { img: '18', desc: 'Le toit la nuit, des guirlandes lumineuses, des dizaines d’employés qui arrivent et s’assoient en cercle', cam: 'pull', mood: 'hope', min: 9, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: '22 H — SUR LE TOIT' }], glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, sfx: [{ t: 0.3, type: 'murmur', amp: 0.6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Vingt-deux heures. Ils devaient être vingt. Ils sont cent quarante.', at: 1.6 }] },
   { img: '19', desc: 'Kevin au centre du cercle, un feutre à la main, qui tremble', cam: 'push', mood: 'tension', min: 10, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, heartbeat: [.3, 4] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Bonsoir… Euh. Il n’y a qu’une règle, ce soir. Les personnes présentes sont les bonnes personnes.', at: 1.0 },
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Et si un groupe ne vous apprend rien, partez en rejoindre un autre. C’est la loi des deux pieds.' }] },
-  { img: '20', desc: 'Un mur de feuilles couvert de sujets écrits à la main', cam: 'panR', mood: 'hope', min: 8, fx: { posterLabels: [['ARGUS ?', .22, .45], ['NOS VRAIS CHIFFRES', .5, .45], ['LES VALIDATIONS HEGEMON', .5, .6], ['PEUR D’ÊTRE RÉORGANISÉS', .78, .45]], glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.01, .77], text: 'Bonsoir… Euh. Il n’y a qu’une règle, ce soir. Les personnes présentes sont les bonnes personnes.', at: 1.0 },
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.01, .77], text: 'Et si un groupe ne vous apprend rien, partez en rejoindre un autre. C’est la loi des deux pieds.' }] },
+  { img: '20', desc: 'Un mur de feuilles couvert de sujets écrits à la main', cam: { z0: 1.05, x0: 0, y0: .5, z1: 1.05, x1: .5, y1: .5 }, mood: 'hope', min: 8, fx: { posterLabels: [['ARGUS ?', .09, .36], ['NOS VRAIS CHIFFRES', .28, .46], ['LES VALIDATIONS HEGEMON', .46, .37], ['PEUR D’ÊTRE RÉORGANISÉS', .64, .47]], glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'En dix minutes, le mur se couvre de sujets. Personne ne les a imposés.', at: 2.6 }] },
   { img: '20b', desc: 'Un petit groupe sous le panneau « ARGUS ? » ; Lina debout au milieu', cam: 'push', mood: 'soft', min: 9, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, sfx: [{ t: 5.0, type: 'applause', amp: 0.3 }] }, lines: [
-    { k: 'say', who: 'LINA', side: 'l', text: 'Oui, ARGUS mesure vos frappes. Non, ce n’est pas pour votre santé. Je suis désolée.', at: 1.0 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes.' }] },
-  { img: '21', desc: 'Un homme se lève dans le cercle : le chef de l’équipe Phénix', cam: 'up', mood: 'drama', min: 10, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, heartbeat: [4, 10] }, lines: [
-    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', text: 'Je dirige l’équipe Phénix. Première au classement.', at: 1.0 },
-    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', text: 'Nos points sont faux. On a triplé toutes nos estimations. Et on n’en peut plus de mentir.', em: 'la voix qui se casse' }] },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.01, .77], text: 'Oui, ARGUS mesure vos frappes. Non, ce n’est pas pour votre santé. Je suis désolée.', at: 1.0 },
+    { k: 'say', who: 'JO', side: 'r', pos: [.55, .8], text: 'Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes.' }] },
+  { img: '21', desc: 'Un homme se lève dans le cercle : le chef de l’équipe Phénix', cam: { z0: 1.1, x0: .5, y0: .1, z1: 1.02, x1: .5, y1: .3 }, mood: 'drama', min: 10, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, heartbeat: [4, 10] }, lines: [
+    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', pos: [.03, .8], text: 'Je dirige l’équipe Phénix. Première au classement.', at: 1.0 },
+    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', pos: [.03, .77], text: 'Nos points sont faux. On a triplé toutes nos estimations. Et on n’en peut plus de mentir.', em: 'la voix qui se casse' }] },
   { img: '22', desc: 'Silence ; Dév 2 se lève à son tour, Dév 1 à côté de lui', cam: 'push', mood: 'soft', min: 8, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
-    { k: 'say', who: 'DÉV 2', side: 'l', text: 'Nous aussi. Treize points pour une connexion. Pardon, Yuki.', at: 1.0 },
-    { k: 'say', who: 'YUKI', side: 'r', text: 'Bienvenue au club.', em: 'émue' }] },
-  { img: '23', desc: 'Marco, debout, sous les guirlandes', cam: 'up', mood: 'hero', min: 12, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, glow: { u: .5, v: .4, r: .35, col: '255,170,80', pulse: .6, a: .2 } }, lines: [
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Dans les usines Toyota, n’importe quel ouvrier peut tirer une corde et arrêter toute la chaîne s’il voit un défaut. Ça s’appelle l’andon.', at: 1.0 },
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Ce soir, le défaut, c’est l’indice. Et on est cent quarante à tenir la corde.' }] },
+    { k: 'say', who: 'DÉV 2', side: 'l', pos: [.03, .8], text: 'Nous aussi. Treize points pour une connexion. Pardon, Yuki.', at: 1.0 },
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .84], text: 'Bienvenue au club.', em: 'émue' }] },
+  { img: '23', desc: 'Marco, debout, sous les guirlandes', cam: { z0: 1.1, x0: .5, y0: 0, z1: 1.02, x1: .5, y1: .2 }, mood: 'hero', min: 12, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, glow: { u: .5, v: .4, r: .35, col: '255,170,80', pulse: .6, a: .2 } }, lines: [
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.03, .72], text: 'Dans les usines Toyota, n’importe quel ouvrier peut tirer une corde et arrêter toute la chaîne s’il voit un défaut. Ça s’appelle l’andon.', at: 1.0 },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.03, .78], text: 'Ce soir, le défaut, c’est l’indice. Et on est cent quarante à tenir la corde.' }] },
   { img: '24', desc: 'Sofia se lève à côté de Marco', cam: 'push', mood: 'hero', min: 10, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure.', at: 1.0 },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Ils peuvent réorganiser trois équipes. Pas vingt-trois.' }] },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.03, .78], text: 'Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure.', at: 1.0 },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.03, .8], text: 'Ils peuvent réorganiser trois équipes. Pas vingt-trois.' }] },
   { img: '25', desc: 'Des mains levées partout dans le cercle', cam: 'pull', mood: 'epic', min: 9, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, gauge: { t: 0.6, from: 0.8, to: 0.95, ...G, ...TEAM }, sfx: [{ t: 0.4, type: 'applause', amp: 0.6 }, { t: 0.4, type: 'fanfare', amp: 0.5 }], speed: .15 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Vingt-trois équipes. Vingt-trois mains levées.', at: 1.4 }] },
   { img: '25b', desc: 'Hélène arrive sur le toit, en manteau ; le cercle s’écarte pour elle', cam: 'push', mood: 'hero', min: 13, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 }, gauge: { t: 1.0, from: 0.62, to: 0.8, ...G, ...REN } }, lines: [
