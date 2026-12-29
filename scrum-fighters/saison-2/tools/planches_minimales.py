@@ -53,9 +53,12 @@ Chaque prompt dit lesquels joindre (ChatGPT accepte 3 fichiers, Gemini 10). Quel
 Une nouvelle conversation par image. Aucun texte dans les images : je l'ajoute au montage. Les plans 08, 32, 36 et 44 n'ont pas besoin d'image.
 
 '''
-seen=[]
+import glob
+seen=[]; FAIT=[k for k in M if glob.glob(E+f'images/{k}_*')]
+t+=f"✅ **Déjà installées ({len(FAIT)})** : {', '.join(FAIT) or 'aucune'}. **Restent {len(M)-len(FAIT)} images**, ci-dessous.\n\n"
 for m in re.finditer(r'^▶ S2E06 · image (\S+) · fichier (\S+) · .*\n(.+)',o,re.M):
     k,f,p=m.groups(); pers,dec,img,x=M[k]; seen.append(k)
+    if k in FAIT: continue
     p=p.split(' --ar 16:9')[0]
     p=re.sub(r' \(see attached \w+\)','',p).replace('from the attached image','(see reference)')
     j=[];i=[]

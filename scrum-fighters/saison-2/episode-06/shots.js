@@ -19,38 +19,38 @@ window.SHOTS = [
   { img: '01', desc: 'Le hall de la Tour au matin ; Marco pousse la porte, une valise à la main, dans son vieux gilet noir', cam: 'push', mood: 'soft', min: 8, fx: { sunbeams: { u: .5, v: 0, ang: .3, col: '255,240,210', a: .3 }, sfx: [{ t: 0.6, type: 'clunk', amp: 0.3 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Un mardi matin, quelqu’un pousse la porte de la Tour. Avec une valise.', at: 1.0 }] },
   { img: '02', desc: 'L’équipe en plein daily devant le tableau Kanban, tous se retournent', cam: 'pull', mood: 'comedy', min: 8, fx: { impact: [{ t: .6, text: '!!', x: .5, y: .25, size: 110, sfx: 'bam', shake: 6 }] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Marco ?!', at: 1.0 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Tiens. Le RTE Global.', em: 'pince-sans-rire' }] },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.14, .84], text: 'Marco ?!', at: 1.0 },
+    { k: 'say', who: 'JO', side: 'r', pos: [.03, .84], text: 'Tiens. Le RTE Global.', em: 'pince-sans-rire' }] },
   { img: '03', desc: 'Gros plan Marco, honteux, le regard bas', cam: 'push', mood: 'soft', min: 9, fx: { darken: .15, heartbeat: [.5, 3] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Le titre était beau. Le bureau aussi.', at: 1.0 },
     { k: 'say', who: 'MARCO', side: 'l', text: 'Mais là-bas, personne ne m’appelait par mon prénom.' }] },
   { img: '04', desc: 'Yuki se jette dans ses bras ; Sofia sourit derrière', cam: 'pull', mood: 'hope', min: 9, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,235,200', a: .3 } }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Marco. Marco, Marco, Marco. Voilà, ça fait quatre fois.', at: 1.0 },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Ça me suffira pour l’année, petite.', em: 'un rire ému' }] },
-  { img: '05', desc: 'Marco pose un dossier sur la table', cam: 'push', mood: 'tension', min: 10, fx: { sfx: [{ t: 1.0, type: 'sting', amp: 0.6 }], glint: [{ t: .8, x: .5, y: .5 }], posterLabels: [['PROJET MONOLITHE – CALENDRIER DE CESSION', 0.5, 0.55]] }, lines: [
+    { k: 'say', who: 'MARCO', side: 'r', pos: [.54, .84], text: 'Ça me suffira pour l’année, petite.', em: 'un rire ému' }] },
+  { img: '05', desc: 'Marco pose un dossier sur la table', cam: 'push', mood: 'tension', min: 10, fx: { sfx: [{ t: 1.0, type: 'sting', amp: 0.6 }], glint: [{ t: .8, x: .5, y: .5 }], posterLabels: [['PROJET MONOLITHE – CALENDRIER DE CESSION', 0.44, 0.7]] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Je n’ai pas seulement démissionné. J’ai rapporté ça.', at: 1.8 },
     { k: 'say', who: 'MARCO', side: 'l', text: 'La Tour sera vendue par lots dans soixante jours. Les équipes de test d’abord.' }] },
-  { img: '06', desc: 'Ren et l’équipe penchés sur le dossier', cam: 'down', mood: 'analysis', min: 9, fx: { scan: { a: .25 }, sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Gérard disait vrai. Et maintenant, on a deux témoins.', at: 1.0 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Deux témoins, ça ne pèsera rien contre quatre cents entreprises.' }] },
+  { img: '06', desc: 'Ren et l’équipe penchés sur le dossier', cam: { z0: 1.0, x0: .5, y0: .3, z1: 1.07, x1: .5, y1: .3 }, mood: 'analysis', min: 9, fx: { scan: { a: .25 }, sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .8], text: 'Gérard disait vrai. Et maintenant, on a deux témoins.', at: 1.0 },
+    { k: 'say', who: 'JO', side: 'r', pos: [.54, .8], text: 'Deux témoins, ça ne pèsera rien contre quatre cents entreprises.' }] },
   { img: '06b', desc: 'Plus tard, Marco et Ren seuls devant la machine à café', cam: 'panR', mood: 'soft', min: 11, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 }, sfx: [{ t: .8, type: 'clunk', amp: .3 }] }, lines: [
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Tu ne me demandes pas pourquoi je suis parti ?', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Je sais pourquoi. Vingt ans de « l’année prochaine, Marco ».' },
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Et tu ne m’en veux pas ?' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Je t’en voudrais si tu n’étais pas revenu.' }] },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.03, .8], text: 'Tu ne me demandes pas pourquoi je suis parti ?', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Je sais pourquoi. Vingt ans de « l’année prochaine, Marco ».' },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.03, .8], text: 'Et tu ne m’en veux pas ?' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Je t’en voudrais si tu n’étais pas revenu.' }] },
   { img: '07', desc: 'Ren regarde l’écran de classement par la vitre', cam: 'push', mood: 'hero', min: 8, fx: { gauge: { t: 1.0, from: 0.7, to: 0.8, ...G, ...TEAM }, glow: { u: .6, v: .3, r: .3, col: '140,200,255', flick: .2, a: .2 } }, lines: [
-    { k: 'think', who: 'REN', side: 'l', text: 'Il a raison. Une seule équipe ne suffira jamais.', at: 2.4 },
-    { k: 'think', who: 'REN', side: 'l', text: 'Il faut toute la Tour.' }] },
+    { k: 'think', who: 'REN', side: 'l', pos: [.55, .04], text: 'Il a raison. Une seule équipe ne suffira jamais.', at: 2.4 },
+    { k: 'think', who: 'REN', side: 'l', pos: [.55, .04], text: 'Il faut toute la Tour.' }] },
   { img: '08', desc: 'Carton titre « L’ALLIANCE » sur la Tour', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'SAISON 2 — ÉPISODE 6 — L’ALLIANCE' } } },
 
   // ---------------- ACTE 2 : L’INVITATION ----------------
-  { img: '09', desc: 'Le bureau de Ren ; une grande affiche à la main', cam: 'push', mood: 'hope', min: 12, fx: { posterLabels: [['FORUM OUVERT – CE SOIR, 22 H – SUR LE TOIT – TOUT LE MONDE EST INVITÉ', 0.5, 0.75]] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Un forum ouvert. Pas d’ordre du jour imposé. Chacun propose le sujet qui le brûle, et on avance avec ceux qui veulent.', at: 1.8 },
-    { k: 'say', who: 'KEVIN', side: 'r', text: 'Et qui va l’animer ?' },
-    { k: 'say', who: 'REN', side: 'l', text: 'Toi. Avec moi.' }] },
-  { img: '10', desc: 'Kevin, paniqué, les mains en l’air', cam: 'push', mood: 'comedy', min: 8, fx: { impact: [{ t: .5, text: 'MOI ?!', x: .5, y: .3, size: 110, rot: .08, sfx: 'bam', shake: 8 }] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Moi ? Je suis « à accompagner » !', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.' }] },
+  { img: '09', desc: 'Le bureau de Ren ; une grande affiche à la main', cam: 'push', mood: 'hope', min: 12, fx: { posterLabels: [['FORUM OUVERT – CE SOIR, 22 H', 0.74, 0.12], ['SUR LE TOIT – TOUT LE MONDE EST INVITÉ', 0.74, 0.19]] }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .76], text: 'Un forum ouvert. Pas d’ordre du jour imposé. Chacun propose le sujet qui le brûle, et on avance avec ceux qui veulent.', at: 1.8 },
+    { k: 'say', who: 'KEVIN', side: 'r', pos: [.54, .82], text: 'Et qui va l’animer ?' },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .8], text: 'Toi. Avec moi.' }] },
+  { img: '10', desc: 'Kevin, paniqué, les mains en l’air', cam: 'push', mood: 'comedy', min: 8, fx: { impact: [{ t: .5, text: 'MOI ?!', x: .82, y: .17, size: 110, rot: .08, sfx: 'bam', shake: 8 }] }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.03, .8], text: 'Moi ? Je suis « à accompagner » !', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Justement. Personne ne te prendra pour un chef. C’est exactement ce qu’il faut.' }] },
   { img: '11', desc: 'Kevin et Nadia collent des affiches dans l’ascenseur et près de la machine à café', cam: 'panR', mood: 'comedy', min: 9, fx: { sfx: [{ t: .6, type: 'clunk', amp: .4 }, { t: 1.6, type: 'clunk', amp: .4 }, { t: 2.6, type: 'whoosh', amp: .4 }] }, lines: [
     { k: 'say', who: 'NADIA', side: 'l', text: 'On invite aussi Phénix ? Ceux qui trichent ?', at: 1.0 },
     { k: 'say', who: 'KEVIN', side: 'r', text: 'Surtout eux. Monsieur Takeda dit que les tricheurs sont souvent juste des gens qui ont peur.' }] },

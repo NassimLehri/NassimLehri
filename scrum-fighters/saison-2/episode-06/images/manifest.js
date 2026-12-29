@@ -1,2 +1,2 @@
-window.IMAGES = {"08": "08_La_Tour_en_ete.png", "32": "32_Classement_ecran.png", "36a": "36a_VS_Ren_fond_vert.png", "36b": "36b_VS_Daichi_fond_vert.png"};
+window.IMAGES = {"01": "01_Marco_hall_valise.png", "02": "02_Daily_tous_se_retournent.png", "03": "03_Marco_honteux.png", "04": "04_Yuki_bras_Marco.png", "05": "05_Marco_pose_dossier.png", "06": "06_Equipe_penchee_dossier.png", "06b": "06b_Machine_cafe_Marco_Ren.png", "07": "07_Ren_vitre_classement.png", "08": "08_La_Tour_en_ete.png", "09": "09_Ren_affiche_bureau.png", "10": "10_Kevin_panique_mains.png", "32": "32_Classement_ecran.png", "36a": "36a_VS_Ren_fond_vert.png", "36b": "36b_VS_Daichi_fond_vert.png"};
 window.CUTS = {"36a": "cut/36a.png", "36b": "cut/36b.png"};
