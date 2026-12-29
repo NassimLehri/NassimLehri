@@ -181,3 +181,11 @@ Keep this exact image (same office, same people, same poses, same clothes, same 
 ```
 
 **Lot 4 terminé** : 20b et 18b retouchés, tous les figurants ont un visage. Toutes les images de l'épisode (54 plans) sont définitives.
+
+## Lot 5 : tenue de Yuki (jean, pas de jupe ni de short)
+
+▶ S2E01 · image 07c · fichier 07c_Toit_equipe_inquiete.png · à joindre : s2e01-ref-image-07c_a_retoucher.png, s2e01-ref-fiche-00_REF_Yuki.png
+Garde exactement cette image (même toit, même coucher de soleil, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki, assise à gauche les genoux repliés, porte un short et a les jambes nues. Habille-la d'un jean foncé jusqu'aux chevilles avec ses baskets, comme sur sa fiche : plus aucune jambe nue. Ne change rien d'autre. Aucun texte dans l'image.
+
+▶ S2E01 · image 17b · fichier 17b_Retrospective.png · à joindre : s2e01-ref-image-17b_a_retoucher.png, s2e01-ref-fiche-00_REF_Yuki.png
+Garde exactement cette image (même salle, même table, mêmes personnages, mêmes poses, même cadrage). Seule correction : Yuki, assise à gauche, porte une jupe courte et a les jambes nues. Habille-la d'un jean foncé et de baskets, comme sur sa fiche. Ne change rien d'autre. Aucun texte dans l'image.
