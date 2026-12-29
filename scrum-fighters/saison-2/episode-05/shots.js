@@ -140,7 +140,7 @@ window.SHOTS = [
   // ---------------- ACTE 8 : LA DISPUTE ----------------
   { img: '34', desc: 'La salle de rétro ; toute l’équipe face à Ren', cam: 'pull', mood: 'tension', min: 7, fx: { heartbeat: [.3, 4] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Gérard m’a tout raconté. Le Projet Monolithe. Et je vais l’aider.', at: 1.0 }] },
-  { img: '35', desc: 'Sofia se lève, furieuse', cam: 'push', mood: 'drama', min: 10, fx: { impact: [{ t: .6, text: 'BAM !', x: .7, y: .65, size: 90, sfx: 'bam', shake: 10 }] }, lines: [
+  { img: '35', desc: 'Sofia se lève, furieuse', cam: { z0: 1.03, x0: 1, y0: .45, z1: 1.09, x1: 1, y1: .4 }, mood: 'drama', min: 10, fx: { impact: [{ t: .6, text: 'BAM !', x: .7, y: .65, size: 90, sfx: 'bam', shake: 10 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'L’aider ? Ren, il t’a détruit ! Il t’a fait craquer devant toute l’entreprise !', at: 1.0 },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Utilise ce qu’il sait, d’accord. Mais ne me demande pas de le plaindre.' }] },
   { img: '36', desc: 'Jo, bras croisés ; Yuki le regarde, inquiète', cam: 'panL', mood: 'drama', min: 8, fx: { heartbeat: [.4, 3.5], darken: .1 }, lines: [
