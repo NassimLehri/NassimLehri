@@ -21,4 +21,14 @@ Garde exactement Ren (même visage fermé, même pose, blazer marine ouvert sur 
 
 Validées telles quelles : 09, 10, 11, 12, 13, 13b, 14, 15, 16, 17 (Yuki en jean, tenues conformes). Petits défauts tolérés : figurants flous sans visage au fond de 10, 14 et 15 ; quelques lettres sur les badges de Nadia (11, 17), illisibles à l'écran.
 
+## Lot 3 (images 18 à 26, reçues le 29 décembre)
+
+Validées telles quelles : 17 (renvoyée), 18, 19, 20b, 21, 22, 23, 25, 26.
+
+▶ S2E05 · image 20 · fichier 20_Devs_se_retournent.png · à joindre : s2e05-ref-image-20_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
+Garde exactement l'open space du soir, les deux développeurs qui se retournent en chuchotant (mêmes visages, mêmes vêtements, même pose) et tous les figurants. Seule correction : l'homme qui passe au premier plan à droite avec son carton est Gérard déchu de la fiche jointe : cheveux GRIS en bataille (pas bruns), lunettes rectangulaires, barbe de trois jours grise, costume noir froissé, chemise blanche au col ouvert, sans cravate ni insigne. Même pose, même carton, même place dans l'image. Aucun texte dans l'image.
+
+▶ S2E05 · image 24 · fichier 24_Gerard_sanglote.png · à joindre : s2e05-ref-image-24_a_retoucher.png, ref-fiche-00_REF_GERARD_DECHU.png
+Garde exactement le cadrage, la pluie, le muret, le gobelet entre ses mains et son visage en sanglots. Seule correction : sous la veste noire trempée, Gérard porte une chemise BLANCHE au col ouvert, sans cravate (comme dans la fiche jointe et les plans voisins), et non une chemise noire. Aucun texte dans l'image.
+
 Reste à générer dans le lot 1 : **05** (Gérard figé, seul debout, toute la salle tournée vers lui).
