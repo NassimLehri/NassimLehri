@@ -17,4 +17,8 @@ Garde exactement ce cadrage (gros plan sur le revers du costume noir, la cravate
 ▶ S2E05 · image 07 · fichier 07_Ren_fond_salle_ferme.png · à joindre : s2e05-ref-image-07_a_retoucher.png, s2e05-ref-decors-07.jpg (la salle du comité de l'image 01), ref-fiche-00_REF_Ren_Takeda.png
 Garde exactement Ren (même visage fermé, même pose, blazer marine ouvert sur chemise grise à col, pantalon marine). Corrige le fond : il se tient au fond de la salle du comité de la planche jointe (boiseries brunes, grande table, paroi vitrée, plafond à dalles), les cadres assis sont tournés vers l'avant de la salle, où se trouve Gérard hors champ, et non plus en réunion entre eux ; pas d'autre salle de réunion derrière une vitre. Tous les figurants ont un visage dessiné (yeux, nez, bouche), même au loin. La légende sous la vignette sert seulement à l'identifier : ne dessine aucun texte. Aucun texte dans l'image.
 
-Reste à générer dans cette série : **05** (Gérard figé, seul debout, toute la salle tournée vers lui).
+## Lot 2 (images 09 à 17, reçues le 29 décembre)
+
+Validées telles quelles : 09, 10, 11, 12, 13, 13b, 14, 15, 16, 17 (Yuki en jean, tenues conformes). Petits défauts tolérés : figurants flous sans visage au fond de 10, 14 et 15 ; quelques lettres sur les badges de Nadia (11, 17), illisibles à l'écran.
+
+Reste à générer dans le lot 1 : **05** (Gérard figé, seul debout, toute la salle tournée vers lui).
