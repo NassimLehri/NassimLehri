@@ -9,6 +9,19 @@ Fichiers :
 
 SCRUM FIGHTERS – Épisode 3 : L'usure | Anime sur l'agilité en entreprise
 
+## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
+
+Surveillé heure par heure par son manager | SCRUM FIGHTERS – Épisode 3
+
+## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
+
+Reporting horaire, réunions fantômes, messages à 22 h… Tu as déjà vécu ça ? Et Marco, tu l'aurais acceptée, cette promotion ?
+▶️ Toute la saison dans l'ordre : playlist « Scrum Fighters – Saison 1 ». 🔔 Abonne-toi pour ne pas rater l'épisode 4.
+
+## Lien depuis les Shorts
+
+Les 4 Shorts de cet épisode s'ouvrent sur leur réplique la plus forte et finissent sur « ÉPISODE 3 COMPLET SUR LA CHAÎNE ». Dans YouTube Studio, mets cette vidéo en « Vidéo associée » de chacun d'eux dès qu'elle est en ligne (avant : le dernier épisode publié), et pense à mettre à jour les Shorts déjà publiés de l'épisode précédent pour qu'ils pointent aussi vers leur épisode.
+
 ## Description (à copier en entier)
 
 Une réunion fixée à 8h… et le manager arrive à 8h25. Un reporting heure par heure devant tout l'étage. Un badge désactivé le jour J. Une demande envoyée à 23h47… qui n'a jamais existé.
@@ -58,4 +71,4 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, burnout, épuisement
 - Contenu modifié ou synthétique : « Oui »
 - Catégorie : Divertissement (ou Film et animation)
 - Langue de la vidéo : Français
-- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 2 » (ou la playlist)
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 » (les nouveaux spectateurs commencent à l'épisode 1) ; dès que l'épisode 4 est en ligne, remplace la playlist par cette vidéo

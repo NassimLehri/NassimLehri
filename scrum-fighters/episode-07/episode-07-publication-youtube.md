@@ -9,6 +9,19 @@ Fichiers :
 
 SCRUM FIGHTERS – Épisode 7 : Le Sprint Ultime | Final de la saison 1
 
+## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
+
+Le manager toxique craque devant le Codir | SCRUM FIGHTERS – Épisode 7 (final)
+
+## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
+
+Fin de la saison 1 ! Quel moment t'a le plus marqué ? Et qu'attends-tu de la saison 2, « L'Empire Hegemon » ?
+▶️ Toute la saison dans l'ordre : playlist « Scrum Fighters – Saison 1 ». 🔔 Abonne-toi pour ne pas rater la saison 2.
+
+## Lien depuis les Shorts
+
+Les 4 Shorts de cet épisode s'ouvrent sur leur réplique la plus forte et finissent sur « ÉPISODE 7 COMPLET SUR LA CHAÎNE ». Dans YouTube Studio, mets cette vidéo en « Vidéo associée » de chacun d'eux dès qu'elle est en ligne (avant : le dernier épisode publié), et pense à mettre à jour les Shorts déjà publiés de l'épisode précédent pour qu'ils pointent aussi vers leur épisode.
+
 ## Description (à copier en entier)
 
 Gérard a effacé le produit. Le Codir est dans dix heures. En pleine nuit, sous la pluie, toute l'équipe revient à la Tour Monolithe.
@@ -68,4 +81,4 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, équipe auto-organis
 - Contenu modifié ou synthétique : « Oui »
 - Catégorie : Divertissement (ou Film et animation)
 - Langue de la vidéo : Français
-- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 »
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 » (les nouveaux spectateurs commencent à l'épisode 1) ; dès que la saison 2 est en ligne, remplace la playlist par cette vidéo

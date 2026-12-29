@@ -4,21 +4,27 @@ Chaque Short : format vertical 1080x1920, de 20 à 40 secondes. Dans YouTube Stu
 Couverture : `episode-05-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie (mer. 20, ven. 22, dim. 24, mar. 26 janvier).
 
+**Accroche et lien vers l'épisode (d'après les statistiques de la chaîne)**
+- Chaque Short s'ouvre sur sa réplique la plus forte (2 à 7 s), puis reprend la scène depuis le début ; le titre YouTube est cette réplique entre guillemets.
+- Les 4 dernières secondes affichent « ÉPISODE 5 COMPLET SUR LA CHAÎNE ».
+- **Obligatoire** : dans YouTube Studio, champ « Vidéo associée » → l'épisode 5 complet (avant sa sortie : le dernier épisode publié). C'est le lien cliquable sous le Short.
+- Juste après l'envoi, commente et épingle : « ▶️ L'épisode 5 complet est sur la chaîne (vidéo associée juste au-dessus). Tu aurais réagi comment ? »
+
 ## episode-05-short-01-frein-a-main.mp4
-Titre : « Ce n'est pas sans raison. » Le jour où le médecin pose le mot #burnout #travail
-Description : « Votre corps a tiré le frein à main. » — « S'arrêter, ce n'est pas perdre. C'est refuser de se faire détruire. » Épisode 5 complet sur la chaîne. #ScrumFighters #anime #épuisementprofessionnel #santémentale
+Titre : « S'arrêter, ce n'est pas perdre. » #burnout #travail
+Description : « Votre corps a tiré le frein à main. » — « S'arrêter, ce n'est pas perdre. C'est refuser de se faire détruire. » ▶️ Épisode 5 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #épuisementprofessionnel #santémentale
 
 ## episode-05-short-02-pas-maintenant.mp4
-Titre : Il avait de quoi détruire son manager. Il a dit non. #anime #travail
-Description : Une clé USB. Les logs, les mails supprimés, tout. « Avec ça, je le détruis. Demain matin. Et après ? Je deviens quoi ? » Épisode 5 complet sur la chaîne. #ScrumFighters #anime #scrummaster #managementtoxique
+Titre : « Avec ça, je le détruis. Demain matin. » #anime #travail
+Description : Une clé USB. Les logs, les mails supprimés, tout. « Avec ça, je le détruis. Demain matin. Et après ? Je deviens quoi ? » ▶️ Épisode 5 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #scrummaster #managementtoxique
 
 ## episode-05-short-03-moi-je-decide.mp4
 Titre : « Le client demande. Moi, je décide. » #agile #manager
-Description : Le Scrum Master est parti. Le manager dicte les priorités à la PO… et elle comprend enfin ce qu'elle a perdu. Épisode 5 complet sur la chaîne. #ScrumFighters #anime #productowner #managementtoxique
+Description : Le Scrum Master est parti. Le manager dicte les priorités à la PO… et elle comprend enfin ce qu'elle a perdu. ▶️ Épisode 5 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #productowner #managementtoxique
 
 ## episode-05-short-04-sois-l-eau.mp4
 Titre : « La colère te rend prévisible. Le calme te rend imprenable. » #anime #motivation
-Description : L'eau ne frappe pas le rocher. Mais au bout de mille ans, c'est le rocher qui a cédé. Sois l'eau. Épisode 5 complet sur la chaîne. #ScrumFighters #anime #résilience #scrummaster
+Description : L'eau ne frappe pas le rocher. Mais au bout de mille ans, c'est le rocher qui a cédé. Sois l'eau. ▶️ Épisode 5 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #résilience #scrummaster
 
 ## Instagram (Reels) : mêmes vidéos, légendes à copier
 

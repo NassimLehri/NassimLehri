@@ -4,21 +4,27 @@ Chaque Short : format vertical 1080x1920, moins de 60 secondes. Dans YouTube Stu
 Couverture : `episode-02-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie (mer. 30, ven. 1er, dim. 3, mar. 5).
 
+**Accroche et lien vers l'épisode (d'après les statistiques de la chaîne)**
+- Chaque Short s'ouvre sur sa réplique la plus forte (2 à 7 s), puis reprend la scène depuis le début ; le titre YouTube est cette réplique entre guillemets.
+- Les 4 dernières secondes affichent « ÉPISODE 2 COMPLET SUR LA CHAÎNE ».
+- **Obligatoire** : dans YouTube Studio, champ « Vidéo associée » → l'épisode 2 complet (avant sa sortie : le dernier épisode publié). C'est le lien cliquable sous le Short.
+- Juste après l'envoi, commente et épingle : « ▶️ L'épisode 2 complet est sur la chaîne (vidéo associée juste au-dessus). Tu aurais réagi comment ? »
+
 ## episode-02-short-01-rumeur.mp4
-Titre : Comment naît une rumeur au bureau (en 30 secondes) #travail #manager
-Description : Un sourire, une main sur l'épaule, trois mots à la machine à café… et tout l'étage y croit. Épisode 2 complet sur la chaîne. #ScrumFighters #anime #rumeurs #managementtoxique
+Titre : « Une équipe entière a démissionné à cause de lui. » #anime #travail
+Description : Un sourire, une main sur l'épaule, trois mots à la machine à café… et tout l'étage y croit. ▶️ Épisode 2 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #rumeurs #managementtoxique
 
 ## episode-02-short-02-trop-junior.mp4
-Titre : « Il te trouve trop junior pour être PO » #scrum #productowner
-Description : Diviser pour mieux régner : Gérard s'occupe de Sofia. Épisode 2 complet sur la chaîne. #ScrumFighters #anime #agile #manipulation
+Titre : « Ren te trouve trop junior pour être PO. » #scrum #productowner
+Description : Diviser pour mieux régner : Gérard s'occupe de Sofia. ▶️ Épisode 2 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #agile #manipulation
 
 ## episode-02-short-03-daily-glacial.mp4
-Titre : Le Daily le plus glacial de l'histoire du Scrum #scrum #agile
-Description : « Qu'est-ce qui vous bloque ? » — « Toi, peut-être ? » Épisode 2 complet sur la chaîne. #ScrumFighters #anime #dailyscrum #scrummaster
+Titre : « Qu'est-ce qui vous bloque ? » « Toi, peut-être ? » #scrum #agile
+Description : « Qu'est-ce qui vous bloque ? » — « Toi, peut-être ? » ▶️ Épisode 2 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #dailyscrum #scrummaster
 
 ## episode-02-short-04-point-de-rupture.mp4
-Titre : Épuiser. Isoler. Déstabiliser. Le plan du manager toxique #anime #travail
-Description : « On ne bat pas un idéaliste en l'attaquant. On le laisse s'user. » Épisode 2 complet sur la chaîne. #ScrumFighters #anime #managementtoxique #SAFe
+Titre : « On ne bat pas un idéaliste en l'attaquant. » #anime #travail
+Description : « On ne bat pas un idéaliste en l'attaquant. On le laisse s'user. » ▶️ Épisode 2 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #managementtoxique #SAFe
 
 ## Instagram (Reels) : mêmes vidéos, légendes à copier
 

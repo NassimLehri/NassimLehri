@@ -9,6 +9,19 @@ Fichiers :
 
 SCRUM FIGHTERS – Épisode 2 : Le poison des rumeurs | Anime sur l'agilité en entreprise
 
+## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
+
+Le manager qui détruit sans jamais attaquer | SCRUM FIGHTERS – Épisode 2
+
+## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
+
+Une rumeur a déjà circulé sur toi au bureau ? Gérard n'attaque jamais en face… À ton avis, Ren doit-il riposter ou encaisser ?
+▶️ Toute la saison dans l'ordre : playlist « Scrum Fighters – Saison 1 ». 🔔 Abonne-toi pour ne pas rater l'épisode 3.
+
+## Lien depuis les Shorts
+
+Les 4 Shorts de cet épisode s'ouvrent sur leur réplique la plus forte et finissent sur « ÉPISODE 2 COMPLET SUR LA CHAÎNE ». Dans YouTube Studio, mets cette vidéo en « Vidéo associée » de chacun d'eux dès qu'elle est en ligne (avant : le dernier épisode publié), et pense à mettre à jour les Shorts déjà publiés de l'épisode précédent pour qu'ils pointent aussi vers leur épisode.
+
 ## Description (à copier en entier)
 
 Une semaine après le comité de direction, l'équipe pilote de Ren démarre enfin… et Gérard Bastion change de tactique. Pas d'attaque frontale : un sourire, une main sur l'épaule, quelques mots chuchotés à la machine à café. Et la rumeur fait le reste.
@@ -57,6 +70,6 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, rumeurs au travail, 
 - Contenu modifié ou synthétique : « Oui »
 - Catégorie : Divertissement (ou Film et animation)
 - Langue de la vidéo : Français
-- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 1 » (ou la playlist)
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 » (les nouveaux spectateurs commencent à l'épisode 1) ; dès que l'épisode 3 est en ligne, remplace la playlist par cette vidéo
 - Visibilité : « Programmer » → mardi 29 décembre 2026, 17:00
 - Pense à mettre à jour l'écran de fin de l'épisode 1 avec un lien vers l'épisode 2 dès qu'il est en ligne.

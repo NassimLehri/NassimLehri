@@ -4,21 +4,27 @@ Chaque Short : format vertical 1080x1920, de 25 à 45 secondes. Dans YouTube Stu
 Couverture : `episode-06-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie (mer. 27, ven. 29, dim. 31 janvier, mar. 2 février).
 
+**Accroche et lien vers l'épisode (d'après les statistiques de la chaîne)**
+- Chaque Short s'ouvre sur sa réplique la plus forte (2 à 7 s), puis reprend la scène depuis le début ; le titre YouTube est cette réplique entre guillemets.
+- Les 4 dernières secondes affichent « ÉPISODE 6 COMPLET SUR LA CHAÎNE ».
+- **Obligatoire** : dans YouTube Studio, champ « Vidéo associée » → l'épisode 6 complet (avant sa sortie : le dernier épisode publié). C'est le lien cliquable sous le Short.
+- Juste après l'envoi, commente et épingle : « ▶️ L'épisode 6 complet est sur la chaîne (vidéo associée juste au-dessus). Tu aurais réagi comment ? »
+
 ## episode-06-short-01-jamais-demande.mp4
-Titre : « Je ne vous ai jamais demandé ça. » Il avait gardé le mail. #travail #manager
-Description : Le manager nie en pleine réunion. Le Scrum Master tourne simplement son écran : « Votre mail de mardi, 14 h 02. » Épisode 6 complet sur la chaîne. #ScrumFighters #anime #scrummaster #managementtoxique
+Titre : « Votre mail de mardi, 14 h 02. » Il avait gardé la preuve. #travail #manager
+Description : Le manager nie en pleine réunion. Le Scrum Master tourne simplement son écran : « Votre mail de mardi, 14 h 02. » ▶️ Épisode 6 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #scrummaster #managementtoxique
 
 ## episode-06-short-02-coach-du-bonheur.mp4
-Titre : Son manager se moque de son burn-out devant tout le monde. Sa réponse. #anime #travail
-Description : « Pas trop dure, la reprise ? » Quelques rires gênés. Il inspire sur quatre temps… et cette fois, c'est le manager qu'on regarde. Épisode 6 complet sur la chaîne. #ScrumFighters #anime #burnout #managementtoxique
+Titre : « Je… plaisantais. » « Je sais. » #anime #travail
+Description : « Pas trop dure, la reprise ? » Quelques rires gênés. Il inspire sur quatre temps… et cette fois, c'est le manager qu'on regarde. ▶️ Épisode 6 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #burnout #managementtoxique
 
 ## episode-06-short-03-excuses.mp4
-Titre : Un Scrum Master qui commence par s'excuser. #agile #équipe
-Description : Il a toutes les preuves. Mais avant de les montrer : « Je vous dois des excuses. » Épisode 6 complet sur la chaîne. #ScrumFighters #anime #scrummaster #leadership
+Titre : « J'ai hurlé devant tout le monde. Je suis désolé. » #agile #équipe
+Description : Il a toutes les preuves. Mais avant de les montrer : « Je vous dois des excuses. » ▶️ Épisode 6 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #scrummaster #leadership
 
 ## episode-06-short-04-pas-de-vengeance.mp4
-Titre : « Si on fait ça par vengeance, on devient comme lui. » #anime #équipe
-Description : Pas un conseil de guerre. Une rétro. « Tu sais combien de sauveurs j'ai vus passer, petit ? T'es le premier qui s'excuse. » Épisode 6 complet sur la chaîne. #ScrumFighters #anime #agile #rétrospective
+Titre : « T'es le premier qui s'excuse. » #anime #équipe
+Description : Pas un conseil de guerre. Une rétro. « Tu sais combien de sauveurs j'ai vus passer, petit ? T'es le premier qui s'excuse. » ▶️ Épisode 6 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #agile #rétrospective
 
 ## Instagram (Reels) : mêmes vidéos, légendes à copier
 

@@ -5,6 +5,8 @@ Dans YouTube Studio, mets dans « Vidéo associée » l'épisode 7 complet (une 
 Couverture : `episode-07-miniature-short-0N.jpg` (sur l'appli YouTube, au moment de l'envoi du Short).
 Rythme conseillé : un Short tous les deux jours après la sortie de l'épisode.
 
+Au découpage (`tools/shorts.py`, champs h0|h1) : l'accroche est la réplique du titre.
+
 | Short | Plans du montage | Moment |
 |---|---|---|
 | 01 | 6 à 7 | « On est là. Dis-nous quoi faire. — Non. Pas cette fois. » |
@@ -12,21 +14,27 @@ Rythme conseillé : un Short tous les deux jours après la sortie de l'épisode.
 | 03 | 48 à 49 | Jo au pupitre : « Le "incident majeur", il a un nom d'utilisateur. » |
 | 04 | 55 à 59 | Le cri de Gérard, puis Ren pose un verre d'eau. |
 
+**Accroche et lien vers l'épisode (d'après les statistiques de la chaîne)**
+- Chaque Short s'ouvre sur sa réplique la plus forte (2 à 7 s), puis reprend la scène depuis le début ; le titre YouTube est cette réplique entre guillemets.
+- Les 4 dernières secondes affichent « ÉPISODE 7 COMPLET SUR LA CHAÎNE ».
+- **Obligatoire** : dans YouTube Studio, champ « Vidéo associée » → l'épisode 7 complet (avant sa sortie : le dernier épisode publié). C'est le lien cliquable sous le Short.
+- Juste après l'envoi, commente et épingle : « ▶️ L'épisode 7 complet est sur la chaîne (vidéo associée juste au-dessus). Tu aurais réagi comment ? »
+
 ## episode-07-short-01-pas-cette-fois.mp4
-Titre : Son équipe lui demande quoi faire. Il refuse. #agile #équipe
-Description : « On est là. Dis-nous quoi faire. » « Non. Pas cette fois. C'est votre produit. » Le jour où un Scrum Master arrête de tout porter seul. Épisode 7 complet sur la chaîne. #ScrumFighters #anime #scrummaster #autoorganisation
+Titre : « Dis-nous quoi faire. » « Non. Pas cette fois. » #agile #équipe
+Description : « On est là. Dis-nous quoi faire. » « Non. Pas cette fois. C'est votre produit. » Le jour où un Scrum Master arrête de tout porter seul. ▶️ Épisode 7 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #scrummaster #autoorganisation
 
 ## episode-07-short-02-comme-si-javais-5-ans.mp4
-Titre : 3 h du matin, elle bloque sur un bug. Une seule question change tout. #dev #travail
-Description : « Explique-moi le bug comme si j'avais cinq ans. » Il ne code pas une ligne. Il l'aide juste à penser à voix haute. Épisode 7 complet sur la chaîne. #ScrumFighters #anime #développeur #scrummaster
+Titre : « Explique-moi le bug comme si j'avais cinq ans. » #dev #travail
+Description : « Explique-moi le bug comme si j'avais cinq ans. » Il ne code pas une ligne. Il l'aide juste à penser à voix haute. ▶️ Épisode 7 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #développeur #scrummaster
 
 ## episode-07-short-03-nom-utilisateur.mp4
 Titre : « L'incident majeur », il a un nom d'utilisateur. #travail #manager
-Description : Le manager annonce un incident devant le Codir. L'admin de nuit, lui, a gardé les journaux. « Jeudi, 23 h 04. Depuis ce compte-là. » Épisode 7 complet sur la chaîne. #ScrumFighters #anime #managementtoxique #devops
+Description : Le manager annonce un incident devant le Codir. L'admin de nuit, lui, a gardé les journaux. « Jeudi, 23 h 04. Depuis ce compte-là. » ▶️ Épisode 7 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #managementtoxique #devops
 
 ## episode-07-short-04-un-verre-d-eau.mp4
-Titre : Son manager craque devant tout le Codir. Sa réponse : un verre d'eau. #anime #travail
-Description : « Ces gens-là ne sont RIEN sans un chef ! » Le même cri, la même salle que son propre craquage. Ren s'approche : « Buvez un peu d'eau, Gérard. Ça m'a aidé, la dernière fois. » Épisode 7 complet sur la chaîne. #ScrumFighters #anime #burnout #leadership
+Titre : « Ces gens-là ne sont RIEN sans un chef ! » #anime #travail
+Description : « Ces gens-là ne sont RIEN sans un chef ! » Le même cri, la même salle que son propre craquage. Ren s'approche : « Buvez un peu d'eau, Gérard. Ça m'a aidé, la dernière fois. » ▶️ Épisode 7 complet : touche « vidéo associée » sous le Short. 🔔 Abonne-toi pour la suite. #ScrumFighters #anime #burnout #leadership
 
 ## Instagram (Reels) : mêmes vidéos, légendes à copier
 

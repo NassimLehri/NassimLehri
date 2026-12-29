@@ -9,6 +9,19 @@ Fichiers :
 
 SCRUM FIGHTERS – Épisode 6 : Le retour | Anime sur l'agilité en entreprise
 
+## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
+
+Son manager se moque de son burn-out. Il revient, calme. | SCRUM FIGHTERS – Épisode 6
+
+## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
+
+Ren commence par s'excuser devant son équipe. Force ou faiblesse ? Dis-le en commentaire.
+▶️ Toute la saison dans l'ordre : playlist « Scrum Fighters – Saison 1 ». 🔔 Abonne-toi pour ne pas rater l'épisode 7.
+
+## Lien depuis les Shorts
+
+Les 4 Shorts de cet épisode s'ouvrent sur leur réplique la plus forte et finissent sur « ÉPISODE 6 COMPLET SUR LA CHAÎNE ». Dans YouTube Studio, mets cette vidéo en « Vidéo associée » de chacun d'eux dès qu'elle est en ligne (avant : le dernier épisode publié), et pense à mettre à jour les Shorts déjà publiés de l'épisode précédent pour qu'ils pointent aussi vers leur épisode.
+
 ## Description (à copier en entier)
 
 La vidéo complète du PI Planning révèle ce que Gérard a fait couper. Ren pourrait tout balancer. Il choisit autre chose : revenir, calme, et laisser Gérard se montrer tel qu'il est.
@@ -66,4 +79,4 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, rétrospective, rét
 - Contenu modifié ou synthétique : « Oui »
 - Catégorie : Divertissement (ou Film et animation)
 - Langue de la vidéo : Français
-- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 5 » (ou la playlist)
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 » (les nouveaux spectateurs commencent à l'épisode 1) ; dès que l'épisode 7 est en ligne, remplace la playlist par cette vidéo

@@ -9,6 +9,19 @@ Fichiers :
 
 SCRUM FIGHTERS – Épisode 4 : Le craquage | Anime sur l'agilité en entreprise
 
+## Titre conseillé (plus court, centré sur la tension ; le titre ci-dessus reste possible)
+
+Il craque devant toute l'entreprise… et c'était un piège | SCRUM FIGHTERS – Épisode 4
+
+## Commentaire épinglé (à publier et épingler juste après la mise en ligne)
+
+Tu aurais tenu, toi, face à Gérard sur l'estrade ? Et Kevin, il aurait dû refuser de couper la vidéo ?
+▶️ Toute la saison dans l'ordre : playlist « Scrum Fighters – Saison 1 ». 🔔 Abonne-toi pour ne pas rater l'épisode 5.
+
+## Lien depuis les Shorts
+
+Les 4 Shorts de cet épisode s'ouvrent sur leur réplique la plus forte et finissent sur « ÉPISODE 4 COMPLET SUR LA CHAÎNE ». Dans YouTube Studio, mets cette vidéo en « Vidéo associée » de chacun d'eux dès qu'elle est en ligne (avant : le dernier épisode publié), et pense à mettre à jour les Shorts déjà publiés de l'épisode précédent pour qu'ils pointent aussi vers leur épisode.
+
 ## Description (à copier en entier)
 
 Trois nuits sans dormir. Un PI Planning devant 120 personnes. Une caméra placée « pour la vidéo de com ». Et un manager qui chuchote exactement ce qu'il faut pour faire exploser Ren… au bon moment.
@@ -60,4 +73,4 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, pi planning, burnout
 - Contenu modifié ou synthétique : « Oui »
 - Catégorie : Divertissement (ou Film et animation)
 - Langue de la vidéo : Français
-- Écran de fin (20 dernières secondes) : « S'abonner » + « Vidéo : Épisode 3 » (ou la playlist)
+- Écran de fin (20 dernières secondes) : « S'abonner » + « Playlist : Scrum Fighters – Saison 1 » (les nouveaux spectateurs commencent à l'épisode 1) ; dès que l'épisode 5 est en ligne, remplace la playlist par cette vidéo
