@@ -2,7 +2,7 @@
 détourage des images sur fond vert (fichiers contenant « fond_vert »).
 Usage : python3 prepare_images.py <dossier_episode>
 """
-import glob, json, os, sys
+import glob, json, os, re, sys
 import numpy as np
 from PIL import Image
 
@@ -13,7 +13,7 @@ os.makedirs(cut_dir, exist_ok=True)
 images, cuts = {}, {}
 for f in sorted(glob.glob(os.path.join(img_dir, '*.png')) + glob.glob(os.path.join(img_dir, '*.jpg'))):
     name = os.path.basename(f)
-    pid = name.split('_')[0].split('.')[0]
+    pid = re.sub(r'^s\d+e\d+-', '', name, flags=re.I).split('_')[0].split('.')[0]
     images[pid] = name
     if 'fond_vert' in name.lower():
         out = os.path.join(cut_dir, pid + '.png')
