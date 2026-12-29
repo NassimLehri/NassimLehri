@@ -21,7 +21,7 @@ window.SHOTS = [
   { img: '05', desc: 'Jo remonte du sous-sol avec trois cafés', cam: 'push', mood: 'comedy', min: 6, fx: { glow: { u: .5, v: .45, r: .35, col: '255,225,180', pulse: .3, a: .2 }, sfx: [{ t: .5, type: 'whoosh', amp: .4 }, { t: 1.4, type: 'clunk', amp: .5 }] }, lines: [
     { k: 'say', who: 'JO', side: 'r', text: 'Trois cafés. Le quatrième, c’est pour moi. Je l’ai déjà bu.', at: 1.0 }] },
   { img: '06', desc: 'Ren seul devant le tableau blanc, une phrase écrite', cam: 'push', mood: 'hero', min: 9, fx: { sfx: [{ t: .6, type: 'riser', amp: .4 }],
-    rain: .15, board: { t: 1.0, u0: .2, v0: .38, u1: .47, v1: .62, size: 28, text: 'Cette nuit, personne ne se bat seul.' } }, lines: [
+    rain: .15, board: { t: 1.0, u0: .19, v0: .36, u1: .52, v1: .64, size: 28, text: 'Cette nuit, personne ne se bat seul.' } }, lines: [
     { k: 'think', who: 'REN', text: 'La dernière fois, j’ai voulu tout porter seul. J’ai perdu.', at: 3.6 }] },
   { img: '07', desc: 'L’équipe entre, essoufflée', cam: 'pull', mood: 'tension', min: 9, fx: { speed: .3, sfx: [{ t: .3, type: 'whoosh', amp: .6 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'On est là. Dis-nous quoi faire.', at: .8, em: 'essoufflée' },
@@ -143,7 +143,7 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Le Train SAFe reprendra la main dès lundi. Sous ma responsabilité.', at: .8 },
     { k: 'narr', who: 'NARRATEUR', text: 'Les têtes hochent. Comme toujours.' }] },
   { img: '39', desc: 'La porte s’ouvre : l’équipe entre côte à côte', cam: 'pull', mood: 'epic', min: 7, fx: {
-    sfx: [{ t: .4, type: 'clunk', amp: .9 }], impact: [{ t: .5, text: 'CLAC !', x: .5, y: .18, size: 80, sfx: 'whoosh', shake: 8 }] }, lines: [
+    sfx: [{ t: .4, type: 'clunk', amp: .9 }], impact: [{ t: .5, text: 'CLAC !', x: .74, y: .3, size: 80, sfx: 'whoosh', shake: 8 }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Désolés pour le retard. On remettait le produit en ligne.', at: 2.0 }] },
   { img: '40', desc: 'Gérard se retourne, ombre puis sourire', cam: 'push', mood: 'villain', min: 9, fx: { darken: .2, glint: [{ t: 1.6, x: .52, y: .34 }], sfx: [{ t: 1.6, type: 'sting', amp: .6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Une ombre passe sur son visage. Une seconde. Puis le sourire revient.', at: .8 },
@@ -187,7 +187,7 @@ window.SHOTS = [
   { img: '52', desc: 'Aura gris acier chaotique, le Gantt-cape se déchire', cam: 'up', mood: 'dark', min: 6, fx: {
     impact: [{ t: .4, text: 'RUPTURE', x: .5, y: .14, size: 110, sfx: 'thunder', shake: 12, flash: .2, grad: ['#ffffff', '#c8d0da', '#5a6470'] }], sfx: [{ t: 1.6, type: 'crunch' }] } },
   { img: '53', desc: 'BAM : Gérard frappe le pupitre et hurle', cam: 'push', mood: 'drama', min: 9, fx: {
-    impact: [{ t: .4, text: 'BAM !', x: .3, y: .8, size: 130, shake: 18, flash: .2 }], gauge: { t: 4.4, from: .3, to: .05, ...G, ...GER } }, lines: [
+    impact: [{ t: .4, text: 'BAM !', x: .3, y: .58, size: 130, shake: 18, flash: .2 }], gauge: { t: 4.4, from: .3, to: .05, ...G, ...GER } }, lines: [
     { k: 'say', who: 'GÉRARD', side: 'l', y: 40, text: 'ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !', at: .9, em: 'hurlant' },
     { k: 'say', who: 'GÉRARD', side: 'l', y: 40, text: 'Ces gens-là ne sont RIEN sans un chef !', em: 'hurlant' }] },
   { img: '54', desc: 'Tout le Codir sursaute', cam: 'push', mood: 'silence', min: 5, fx: { speed: .3, sfx: [{ t: .2, type: 'murmur', amp: .6 }] } },

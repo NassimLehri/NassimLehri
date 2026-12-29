@@ -290,9 +290,9 @@ function scouterHUD(T, lt, sc, tf) {
   c.restore();
 }
 function gauge(x, y, fill, a, warn, col = '#2ee86b', label = 'RÉSISTANCE DE REN') {
-  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.fillText(label, x, y - 40);
+  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.strokeStyle = '#000'; c.lineWidth = 6; c.strokeText(label, x, y - 40); c.fillText(label, x, y - 40);
   for (let i = 0; i < 10; i++) { const on = i < Math.round(fill * 10); c.fillStyle = on ? (warn ? '#ffb02e' : col) : '#222'; c.strokeStyle = '#000'; c.lineWidth = 3; c.fillRect(x + i * 52, y - 18, 46, 36); c.strokeRect(x + i * 52, y - 18, 46, 36); }
-  c.font = '48px Bangers'; c.fillStyle = col; c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
+  c.font = '48px Bangers'; c.fillStyle = col; c.strokeStyle = '#000'; c.lineWidth = 7; c.strokeText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
 }
 
 // ---------- rendu d'un plan ----------
