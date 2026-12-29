@@ -6,7 +6,7 @@ L'épisode passe de 34 à 54 plans et de 57 à 116 répliques. La durée estimé
 - **00** (prologue) reprend l'image 72 de l'épisode 7 de la saison 1, la tour noire de Hegemon.
 - Le plan **Hélène reprend** réutilise l'image 05 avec un autre cadrage.
 
-Mêmes règles que pour `prompts-images.md` :
+Mêmes règles que pour `s2-episode-01-prompts-images.md` :
 - **Aucun texte dans les images.** J'ajoute à l'animation le dossier « 100 jours », le message de H. et les étiquettes.
 - **Des visages dessinés pour tous les figurants**, jamais de têtes vides.
 - Nomme chaque fichier avec son numéro, par exemple `07c_Toit_equipe_inquiete.png`. Seul ce qui est avant le premier « _ » compte.

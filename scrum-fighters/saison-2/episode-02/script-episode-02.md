@@ -284,5 +284,5 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 
 - **57 plans**, dont 4 sans nouvelle image : carton titre (8), écran VS (17), fond noir (55), post-générique (56, image 33 de l'épisode 1).
 - **117 répliques** : Ren 25, Yuki 18, Sofia 14, Daichi 14, Marco 10, narrateur 9, Gérard 7, Jo 7, Kevin 5, Dév 1 et Dév 2 4, Hélène 2, Monsieur H. 2. Même longueur de texte que l'épisode 1 (environ 6 000 caractères), donc environ 11 minutes avec de vraies voix.
-- **Images à générer** : 49 (voir `prompts-images.md`). Plusieurs décors de l'épisode 1 servent de référence : open space avec l'écran de classement, toit, bureau d'Hélène, salle de rétro, salle serveurs, bureau vitré de Gérard.
+- **Images à générer** : 49 (voir `s2-episode-02-prompts-images.md`). Plusieurs décors de l'épisode 1 servent de référence : open space avec l'écran de classement, toit, bureau d'Hélène, salle de rétro, salle serveurs, bureau vitré de Gérard.
 - **Moments pour les Shorts** : le thermomètre (plans 32 à 36), le tableau Kanban et le no estimate (plans 41 à 43b), « On aurait eu peur ensemble » (plans 27 à 31 et 39), l'aveu de Yuki en revue (plans 47 à 49), « Magnifique. Et totalement inutile. » (plans 51 et 52).
