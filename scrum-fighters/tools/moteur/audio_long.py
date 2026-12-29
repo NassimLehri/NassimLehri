@@ -155,10 +155,17 @@ def s_murmur(a):
         s += smooth(n, 40) * 6 * (0.5 + 0.5 * np.sin(2 * np.pi * (3 + rng.random() * 3) * t + k)) * np.sin(2 * np.pi * f0 * t) * .3
     return s * env(len(t), .4, .8) * .5 * a
 
+def s_applause(a):
+    d = 4.0; t = ta(d); s = np.zeros(len(t))
+    for k in range(260):  # mains qui claquent, densité qui monte puis retombe
+        t0 = rng.random() * (d - .1); n = int(SR * .025); c = noise(.025) * np.exp(-np.arange(n) / SR * 160)
+        i = int(t0 * SR); s[i:i + n] += (c - smooth(c, 3)) * (.4 + rng.random() * .6)
+    return s * env(len(t), .5, 1.6) * .5 * a
+
 def s_gong(a):
     t = ta(3.0); return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * g for f, d, g in ((110, 1.1, 1), (164, 1.6, .6), (231, 2.2, .45), (297, 3, .3), (412, 4, .2))) * (1 - np.exp(-t * 300)) * .55 * a
 SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint, gong=s_gong,
-           crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur)
+           crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur, applause=s_applause)
 for e in data['events']:
     add(sfx, e['t'], SFX[e['type']](e.get('amp', 1)))
 
