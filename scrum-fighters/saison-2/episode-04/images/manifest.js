@@ -1,2 +1,2 @@
-window.IMAGES = {"12": "12_La_Tour_en_ete.png", "48": "48_Monsieur_H_mur_ecrans.png"};
+window.IMAGES = {"01": "01_Jo_salle_serveurs_trafic.png", "02": "02_Ecran_Jo_courbes.png", "03": "03_Jo_torche_boitier_plafond.png", "04": "04_Nadia_arrive_hall.png", "05": "05_Kevin_fier_Jo_sourit.png", "06": "06_Nadia_ecran_classement_Yuki.png", "07": "07_Codir_Lina_presente.png", "08": "08_Carte_chaleur_etages.png", "09": "09_Gros_plan_Ren_froid.png", "10": "10_Helene_penche_Daichi_sourit.png", "12": "12_La_Tour_en_ete.png", "48": "48_Monsieur_H_mur_ecrans.png"};
 window.CUTS = {};
