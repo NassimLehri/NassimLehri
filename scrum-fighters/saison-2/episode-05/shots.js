@@ -160,10 +160,10 @@ window.SHOTS = [
     { k: 'think', who: 'REN', side: 'r', text: 'Elle a raison. Je leur demande beaucoup.' }] },
 
   // ---------------- ACTE 9 : L’EXPORT ----------------
-  { img: '40', desc: 'Deux semaines plus tard ; l’équipe devant un écran de suivi', cam: 'push', mood: 'hope', min: 11, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'DEUX SEMAINES PLUS TARD' }], sfx: [{ t: 0.5, type: 'fanfare', amp: 0.5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Deux semaines plus tard, l’export en un clic est en ligne.', at: 1.8 },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Quatre-vingts clients l’ont utilisé dès le premier jour.' },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Et plus un seul ticket sur l’export depuis.', em: 'un vrai sourire' }] },
+  { img: '40', desc: 'Deux semaines plus tard ; l’équipe devant un écran de suivi', cam: 'push', mood: 'hope', min: 11, fx: { labels: [{ t: 0.4, x: 0.1, y: 0.07, text: 'DEUX SEMAINES PLUS TARD' }], sfx: [{ t: 0.5, type: 'fanfare', amp: 0.5 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.38, .04], text: 'Deux semaines plus tard, l’export en un clic est en ligne.', at: 1.8 },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.03, .8], text: 'Quatre-vingts clients l’ont utilisé dès le premier jour.' },
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.16, .82], text: 'Et plus un seul ticket sur l’export depuis.', em: 'un vrai sourire' }] },
   { img: '41', desc: 'Sofia croise le regard de Ren à travers l’open space ; un petit signe de tête', cam: 'pull', mood: 'soft', min: 7, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: 1.2, type: 'glint', amp: .3 }] }, lines: [
     { k: 'think', who: 'SOFIA', side: 'l', text: 'Je n’ai toujours pas pardonné à Gérard. Mais je fais confiance à Ren.', at: 1.0 }] },
   { img: '41b', desc: 'Daichi au téléphone, dans son bureau vitré, les chiffres de l’export à l’écran', cam: 'push', mood: 'villain', min: 11, fx: { heartbeat: [7, 11] }, lines: [
