@@ -26,3 +26,9 @@ ImageDraw.Draw(m).polygon(q([(604,262),(738,232),(792,448),(646,482)]),fill=255)
 # 22 : recadrage (Sofia semblait debout dans un trou de la table) ; à lancer une seule fois après installation
 import sys
 if '22' in sys.argv: p='images/22_Victor_se_penche.png'; Image.open(p).crop((165,22,1191,599)).resize((1344,756),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.5,60,2)).save(p)
+# 33 : profondeur de champ (la foule avait des visages à moitié vides) ; une seule fois après installation
+if '33' in sys.argv:
+    p='images/33_Manteau_rouge_de_dos.png'; im=Image.open(p); m=Image.new('L',im.size); d=ImageDraw.Draw(m)
+    d.polygon([(785,240),(1344,0),(1344,756),(1225,756),(1130,600),(785,560)],fill=255)
+    d.polygon([(0,190),(60,190),(95,225),(215,225),(250,500),(225,756),(0,756)],fill=255)
+    im=Image.composite(im.filter(ImageFilter.GaussianBlur(4.5)),im,m.filter(ImageFilter.GaussianBlur(14))); im.save(p)
