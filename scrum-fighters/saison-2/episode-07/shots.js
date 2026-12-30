@@ -106,19 +106,19 @@ window.SHOTS = [
   { img: '27', desc: 'Ren traverse la salle blanche et pose un verre d’eau devant lui', cam: { z0: 1.12, x0: .45, y0: .6, z1: 1.0, x1: .5, y1: .5 }, mood: 'soft', min: 9, fx: { ripples: { u: .496, v: .84, r: 34, flat: .35, per: 1.1, col: '200,230,255', a: .4, w: 2 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', pos: [.03, .04], text: 'Buvez un peu d’eau.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'l', pos: [.03, .04], text: 'Ça nous a aidés, nous aussi. Tous, à un moment.' }] },
-  { img: '28', desc: 'Gros plan : Monsieur H. retire son gant et prend le verre ; sa main nue tremble', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.2, x1: 0.5, y1: 0.5 }, mood: 'soft', min: 9, fx: { ripples: { u: .5, v: .5, r: 80, flat: .35, per: 1.1, col: '200,230,255', a: .5, w: 2 } }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: '… Merci.', at: 1.0, em: 'presque inaudible' },
-    { k: 'narr', who: 'NARRATEUR', text: 'Il retire son gant. Sa main tremble. C’est une main ordinaire.' }] },
+  { img: '28', desc: 'Gros plan : Monsieur H. retire son gant et prend le verre ; sa main nue tremble', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.14, x1: .45, y1: .7 }, mood: 'soft', min: 9, fx: { heartbeat: [2.5, 8], ripples: { u: .526, v: .39, r: 60, flat: .35, per: 1.1, col: '200,230,255', a: .5, w: 2 } }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', pos: [.54, .03], text: '… Merci.', at: 1.0, em: 'presque inaudible' },
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Il retire son gant. Sa main tremble. C’est une main ordinaire.' }] },
 
   // ---------------- ACTE 5 : LE CHOIX DE DAICHI ----------------
-  { img: '29', desc: 'Daichi quitte le mur et s’avance au centre', cam: 'pull', mood: 'tension', min: 11, fx: { glow: { u: .5, v: .45, r: .3, col: '255,60,60', pulse: .8, a: .2 }, sfx: [{ t: .4, type: 'whoosh', amp: .5 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Monsieur le Président. Mesdames et messieurs du conseil.', at: 1.0 },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'C’est moi qui ai validé les exports. Le plan d’accompagnement, c’était moi. Je l’assume.' }] },
+  { img: '29', desc: 'Daichi quitte le mur et s’avance au centre', cam: { z0: 1.1, x0: .35, y0: .6, z1: 1.0, x1: .5, y1: .5 }, mood: 'tension', min: 11, fx: { glow: { u: .3, v: .5, r: .25, col: '255,60,60', pulse: .8, a: .2 }, sfx: [{ t: .4, type: 'whoosh', amp: .5 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .03], text: 'Monsieur le Président. Mesdames et messieurs du conseil.', at: 1.0 },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .03], text: 'C’est moi qui ai validé les exports. Le plan d’accompagnement, c’était moi. Je l’assume.' }] },
   { img: '30', desc: 'Gros plan : Daichi détache son épinglette hexagonale et la pose à côté du verre d’eau', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .4, y1: .85 }, mood: 'sting', min: 7, fx: { glint: [{ t: .8, x: .43, y: .84 }], impact: [{ t: 1.6, text: 'TIC', x: .56, y: .9, size: 60, sfx: 'clunk', shake: 3 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.54, .03], text: 'Je démissionne. Avec effet immédiat.', at: 1.0 }] },
-  { img: '30b', desc: 'Monsieur H., le verre à la main, regarde Daichi', cam: 'push', mood: 'doubt', min: 9, fx: { ripples: { u: .5, v: .6, r: 120, flat: .3, per: 2.0, col: '200,230,255', a: .3 } }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Vous aussi, monsieur Mori ? Je vous ai tout donné.', at: 1.0 },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.' }] },
+  { img: '30b', desc: 'Monsieur H., le verre à la main, regarde Daichi', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .55, y1: .3 }, mood: 'doubt', min: 9, fx: { sfx: [{ t: .3, type: 'whoosh', amp: .25 }], ripples: { u: .347, v: .8, r: 34, flat: .25, per: 2.0, col: '200,230,255', a: .3 } }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.02, .04], text: 'Vous aussi, monsieur Mori ? Je vous ai tout donné.', at: 1.0 },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .04], text: 'Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.' }] },
   { img: '31', desc: 'Ren et Daichi face à face, comme à l’épisode 1', cam: 'push', mood: 'tension', min: 10, fx: { heartbeat: [.3, 5] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'r', text: 'Tu m’as demandé qui me porterait le jour où je tomberais.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'r', text: 'Je suis tombé, Ren. Ce matin. Devant tout le monde.' }] },

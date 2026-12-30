@@ -1,51 +1,10 @@
-# S2E07 « Le visage » : les 15 images restantes (prompts courts)
+# S2E07 « Le visage » : les 12 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 28
-**S2E07 · image 28 · fichier `28_Main_nue_verre.png` · à joindre : s2e07-ref-image-27.png**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : très gros plan de la main nue et ridée d'un vieil homme, qui tremble en prenant le verre d'eau. À côté, posé à plat sur la table blanche, son gant de cuir noir, vide et intact. L'eau ondule. Lumière blanche et douce.
-
-Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 27 jointe.
-
-On ne voit que la main nue, la manche noire, le verre et le gant posé. Aucun visage. Mains naturelles à cinq doigts. Aucun texte dans l'image.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 29
-**S2E07 · image 29 · fichier `29_Daichi_avance_centre.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Daichi marche vers le centre de la pièce, la tête haute, le regard décidé. Face à lui, projetés sur un mur, les membres d'un conseil dans des fenêtres de visioconférence. Plan moyen large.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.
-
-Daichi porte une petite épinglette hexagonale argentée au revers. Il est seul dans la salle. Aucun nom ni bouton sur les fenêtres vidéo. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 30b
-**S2E07 · image 30b · fichier `30b_Monsieur_H_verre_regarde_Daichi.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Monsieur H., assis, tient le verre d'eau dans sa main nue et lève les yeux vers quelqu'un hors champ, surpris et blessé. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- MONSIEUR H. (VISAGE) : environ 70 ans, cheveux plaqués gris foncé uniformes, fine moustache blanche et sourcils blancs, lunettes rondes, costume trois-pièces noir, chemise blanche, cravate noire.
-
-Il est seul. Ses deux mains sont nues, sans gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 31
 **S2E07 · image 31 · fichier `31_Ren_Daichi_face_a_face.png` · à joindre : s2e07-ref-planche-unique.jpg**
