@@ -49,40 +49,40 @@ window.SHOTS = [
   { img: '11', desc: 'Ren s’avance seul de quelques pas, une aura bleue très calme', cam: { z0: 1.08, x0: .5, y0: .05, z1: 1.02, x1: .5, y1: .2 }, mood: 'hero', min: 9, fx: { glow: { u: .5, v: .45, r: .4, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', pos: [.01, .05], text: 'Ce n’est pas une méthode.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'l', pos: [.01, .05], text: 'Ce sont des gens qui se font confiance. Ça ne se vend pas.' }] },
-  { img: '12', desc: 'Monsieur H., immobile', cam: 'push', mood: 'villain', min: 6, fx: { darken: .2, glint: [{ t: .8, x: .48, y: .3 }, { t: .8, x: .54, y: .3 }], sfx: [{ t: .8, type: 'sting', amp: .6 }] }, lines: [
+  { img: '12', desc: 'Monsieur H., immobile', cam: 'push', mood: 'villain', min: 6, fx: { darken: .2, glint: [{ t: .8, x: .515, y: .59 }], sfx: [{ t: .8, type: 'sting', amp: .6 }] }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Tout se vend, monsieur Takeda. Je l’ai prouvé quatre cents fois.', at: 1.0 }] },
-  { img: '12b', desc: 'Monsieur H. tourne légèrement la tête vers le groupe, sans montrer son visage', cam: 'push', mood: 'comedy', min: 14, fx: { glint: [{ t: .6, x: .55, y: .35 }] }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire.', at: 1.0 },
+  { img: '12b', desc: 'Monsieur H. tourne légèrement la tête vers le groupe, sans montrer son visage', cam: { z0: 1.02, x0: .5, y0: .2, z1: 1.1, x1: .6, y1: .02 }, mood: 'comedy', min: 14, fx: { glint: [{ t: .6, x: .57, y: .23 }, { t: .6, x: .6, y: .22 }] }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', pos: [.02, .04], text: 'Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas.' },
     { k: 'say', who: 'JO', side: 'l', text: 'Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas.' },
     { k: 'say', who: 'LINA', side: 'l', text: 'Mon laboratoire, c’est ARGUS. Je le débranche.' }] },
-  { img: '13', desc: 'Sofia rejoint Ren, à sa hauteur', cam: 'up', mood: 'hero', min: 10, fx: { glow: { u: .5, v: .45, r: .35, col: '90,220,140', pulse: .6, a: .2 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique.', at: 1.0 },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Ça ne s’achète pas. Ça se fait. Tous les jours.' }] },
+  { img: '13', desc: 'Sofia rejoint Ren, à sa hauteur', cam: { z0: 1.08, x0: .5, y0: .05, z1: 1.02, x1: .5, y1: .2 }, mood: 'hero', min: 10, fx: { glow: { u: .5, v: .45, r: .35, col: '90,220,140', pulse: .6, a: .2 } }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique.', at: 1.0 },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Ça ne s’achète pas. Ça se fait. Tous les jours.' }] },
 
   // ---------------- ACTE 3 : LES PREUVES ----------------
   { img: '14', desc: 'Hélène fait un pas en avant', cam: 'push', mood: 'hero', min: 9, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 }, sfx: [{ t: .4, type: 'whoosh', amp: .4 }] }, lines: [
     { k: 'off', who: 'MONSIEUR H.', text: 'Très touchant. Mais mes chiffres disent que votre Tour est improductive.', at: 1.0 },
-    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls.' }] },
+    { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.01, .04], text: 'Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls.' }] },
   { img: '15', desc: 'Jo ouvre son ordinateur, Kevin branche un projecteur ; le mur blanc s’allume de douze visages en visio', cam: 'pull', mood: 'epic', min: 10, fx: { scan: { a: .3 }, sfx: [{ t: 0.5, type: 'beep', amp: 0.5 }, { t: 1.0, type: 'beep', amp: 0.5 }, { t: 1.5, type: 'riser', amp: 0.5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct.', at: 1.0 },
-    { k: 'say', who: 'LINA', side: 'l', text: 'Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS.' }] },
-  { img: '16', desc: 'Les preuves projetées', cam: 'push', mood: 'analysis', min: 11, fx: { posterLabels: [['PROJET MONOLITHE', .3, .42], ['EXPORT RH — VALIDÉ PAR : D. MORI', .7, .52], ['INDICE DE STRESS : +60 % DEPUIS LE RACHAT', .5, .66]], scan: { a: .25 } }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.36, .88], text: 'Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct.', at: 1.0 },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.54, .78], text: 'Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS.' }] },
+  { img: '16', desc: 'Les preuves projetées', cam: 'push', mood: 'analysis', min: 11, fx: { posterLabels: [['PROJET MONOLITHE', .22, .44], ['EXPORT RH — VALIDÉ PAR : D. MORI', .76, .4], ['INDICE DE STRESS : +60 % DEPUIS LE RACHAT', .25, .64]], scan: { a: .25 } }, lines: [
     { k: 'say', who: 'LINA', side: 'l', text: 'ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements.', at: 2.4 },
     { k: 'say', who: 'JO', side: 'r', text: 'Les journaux sont là. Dates, heures, signatures. Je suis admin de nuit : je garde tout.' }] },
-  { img: '17', desc: 'Kevin devant la carte de la chaîne de valeur projetée', cam: 'push', mood: 'analysis', min: 10, fx: { posterLabels: [['TRAVAIL : 2 JOURS', .3, .35], ['ATTENTE : 19 JOURS', .7, .35]] }, lines: [
+  { img: '17', desc: 'Kevin devant la carte de la chaîne de valeur projetée', cam: 'push', mood: 'analysis', min: 10, fx: { posterLabels: [['TRAVAIL : 2 JOURS', .2, .45], ['ATTENTE : 19 JOURS', .3, .62]] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Et voici la chaîne de valeur de la Tour. Deux jours de travail, dix-neuf jours d’attente. Toute l’attente vient d’ici.', at: 1.8 },
     { k: 'say', who: 'KEVIN', side: 'l', text: 'La Tour n’est pas improductive. Elle attend vos signatures.' }] },
-  { img: '18', desc: 'Gérard s’avance, déchu mais droit', cam: 'up', mood: 'hope', min: 11, fx: { gauge: { t: 1.0, from: 0.15, to: 0.3, ...G, ...GER } }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Je suis Gérard Bastion. On m’a fait revenir pour servir de coupable le jour de la vente. J’ai tout écrit. Douze pages.', at: 2.2 },
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Je n’ai pas été un homme bien. Mais aujourd’hui, je dis la vérité.' }] },
-  { img: '19', desc: 'Marco pose un badge noir à l’hexagone sur la table', cam: 'push', mood: 'hero', min: 7, fx: { impact: [{ t: .8, text: 'CLAC', x: .6, y: .35, size: 80, sfx: 'clunk', shake: 5 }] }, lines: [
+  { img: '18', desc: 'Gérard s’avance, déchu mais droit', cam: { z0: 1.08, x0: .5, y0: .2, z1: 1.02, x1: .5, y1: .3 }, mood: 'hope', min: 11, fx: { gauge: { t: 1.0, from: 0.15, to: 0.3, ...G, x: 540, ...GER } }, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.005, .03], text: 'Je suis Gérard Bastion. On m’a fait revenir pour servir de coupable le jour de la vente. J’ai tout écrit. Douze pages.', at: 2.2 },
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.005, .03], text: 'Je n’ai pas été un homme bien. Mais aujourd’hui, je dis la vérité.' }] },
+  { img: '19', desc: 'Marco pose un badge noir à l’hexagone sur la table', cam: 'push', mood: 'hero', min: 7, fx: { impact: [{ t: .8, text: 'CLAC', x: .22, y: .55, size: 80, sfx: 'clunk', shake: 5 }] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'Et le calendrier de cession, c’est moi qui devais le signer. Je vous le rends. Avec le badge.', at: 1.0 }] },
   { img: '20', desc: 'Sur le mur, un membre du conseil se penche vers sa caméra', cam: 'push', mood: 'tension', min: 6, fx: { scan: { a: .3 }, heartbeat: [1, 6] }, lines: [
-    { k: 'say', who: 'MEMBRE DU CONSEIL', side: 'l', text: 'Monsieur le Président… Est-ce exact ?', at: 1.0 }] },
+    { k: 'say', who: 'MEMBRE DU CONSEIL', side: 'l', pos: [.03, .82], text: 'Monsieur le Président… Est-ce exact ?', at: 1.0 }] },
 
   // ---------------- ACTE 4 : LE VISAGE ----------------
-  { img: '21', desc: 'Silence ; Monsieur H. commence à se retourner, lentement, à contre-jour', cam: { z0: 1.05, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.5, y1: 0.5 }, mood: 'silence', min: 7, fx: { heartbeat: [.3, 7], tunnel: { t: .3, end: 7, max: .3 }, sfx: [{ t: 0.3, type: 'riser', amp: 0.6 }] }, lines: [
+  { img: '21', desc: 'Silence ; Monsieur H. commence à se retourner, lentement, à contre-jour', cam: { z0: 1.05, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.6, y1: 0.35 }, mood: 'silence', min: 7, fx: { darken: .18, glow: { u: .2, v: .25, r: .5, col: '255,250,235', pulse: .3, a: .25 }, glint: [{ t: 4.2, x: .57, y: .24 }], heartbeat: [.3, 7], tunnel: { t: .3, end: 7, max: .3 }, sfx: [{ t: 0.3, type: 'riser', amp: 0.6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Alors, pour la première fois, Monsieur H. se retourne.', at: 1.6 }] },
   { img: '22', desc: 'Gros plan : un visage rond et fatigué, une fine moustache blanche, des lunettes enfin transparentes', cam: 'push', mood: 'sting', min: 8, fx: { impact: [{ t: .2, text: '…', x: .5, y: .2, size: 60, sfx: 'gong', shake: 4, flash: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Pas de monstre. Pas de masque. Un vieil homme fatigué, avec une moustache blanche.', at: 1.8 }] },
