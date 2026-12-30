@@ -248,12 +248,12 @@ window.SHOTS = [
     glint: [{ t: .5, x: .58, y: .35 }], tunnel: { t: .3, end: 10, max: .25 } }, lines: [
     { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .78], text: 'L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.', at: .8, em: 'poli, glacial' },
     { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .78], text: 'Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.', em: 'calme, définitif' }] },
-  { img: '53', desc: 'L’équipe figée devant l’écran', cam: { z0: 1.12, x0: .5, y0: .4, z1: 1.0, x1: .5, y1: .5 }, mood: 'drama', min: 8, fx: { glow: { u: .45, v: .2, r: .5, col: '255,60,60', pulse: .7, a: .25 },
+  { img: '53', desc: 'L’équipe figée devant l’écran', cam: { z0: 1.2, x0: .85, y0: .4, z1: 1.0, x1: .5, y1: .5 }, mood: 'drama', min: 8, fx: { glow: { u: .93, v: .35, r: .45, col: '255,60,60', pulse: .7, a: .25 },
     heartbeat: [.3, 5], gauge: { t: 1.0, from: .84, to: .78, ...G, x: 40, y: 660, ...REN } }, lines: [
     { k: 'think', who: 'REN', pos: [.28, .055], text: 'Il ne s’est même pas fâché. Il savait déjà comment ça finirait.', at: 2.6, em: 'ébranlé' }] },
 
   // ---------------- ACTE 9 : L'OFFRE ----------------
-  { img: '54', desc: 'Le soir, Marco seul, son téléphone allumé', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .4 }, mood: 'night', min: 10, fx: { glow: { u: .62, v: .74, r: .2, col: '110,170,255', flick: .3, a: .35 }, glint: [{ t: 1.0, x: .62, y: .73 }],
+  { img: '54', desc: 'Le soir, Marco seul, son téléphone allumé', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .4 }, mood: 'night', min: 10, fx: { glow: { u: .64, v: .76, r: .2, col: '110,170,255', flick: .3, a: .35 }, glint: [{ t: 1.0, x: .64, y: .7 }],
     board: { t: 1.2, u0: .03, v0: .08, u1: .33, v1: .27, size: 22, text: 'Proposition : RTE Global — Hegemon Europe     De : Daichi Mori' },
     sfx: [{ t: 1.0, type: 'beep', amp: .6 }], heartbeat: [4, 10] }, lines: [
     { k: 'narr', pos: [.01, .86], who: 'NARRATEUR', text: 'Le soir même.', at: .6 },
