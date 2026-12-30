@@ -111,31 +111,31 @@ window.SHOTS = [
     glow: { u: .655, v: .65, r: .15, col: '160,200,255', flick: .2, a: .35 }, labels: [{ t: .4, x: .06, y: .08, text: '22H14' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Ce soir-là, Yuki reste tard. Encore.', at: 1.2 },
     { k: 'think', who: 'YUKI', pos: [.02, .8], text: 'Trois points… cinq. Cinq… huit.', em: 'hésitante, puis décidée' }] },
-  { img: '22', desc: 'Gros plan sur l’écran de Yuki : les estimations changent', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .55, y1: .5 }, mood: 'tension', min: 8, fx: {
+  { img: '22', desc: 'Gros plan sur l’écran de Yuki : les estimations changent', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .52, y1: .2 }, mood: 'tension', min: 8, fx: { glow: { u: .5, v: .36, r: .35, col: '170,215,255', flick: .15, a: .25 },
     heartbeat: [.5, 8], sfx: [{ t: 1.2, type: 'beep', amp: .4 }, { t: 2.4, type: 'beep', amp: .4 }, { t: 3.6, type: 'beep', amp: .4 }],
-    labels: [{ t: 1.2, x: .52, y: .34, text: '3 → 5' }, { t: 2.4, x: .52, y: .46, text: '5 → 8' }, { t: 3.6, x: .52, y: .58, text: '8 → 13' }] }, lines: [
-    { k: 'whisper', who: 'YUKI', pos: [.06, .1], text: 'Ce n’est pas mentir. C’est… de la marge.', at: 4.4, em: 'elle se convainc' }] },
-  { img: '23', desc: 'La salle serveurs, Jo devant les journaux des sondes', cam: 'push', mood: 'night', min: 7, fx: {
-    scan: { a: .35 }, glow: { u: .5, v: .5, r: .35, col: '120,255,170', flick: .3, a: .3 } }, lines: [
-    { k: 'think', who: 'JO', text: 'Les sondes enregistrent chaque clic. Même à vingt-deux heures.', at: 1.0, em: 'méfiant' }] },
+    labels: [{ t: 1.2, x: .56, y: .19, text: '3 → 5' }, { t: 2.4, x: .56, y: .31, text: '5 → 8' }, { t: 3.6, x: .56, y: .43, text: '8 → 13' }] }, lines: [
+    { k: 'whisper', who: 'YUKI', pos: [.02, .06], text: 'Ce n’est pas mentir. C’est… de la marge.', at: 4.4, em: 'elle se convainc' }] },
+  { img: '23', desc: 'La salle serveurs, Jo devant les journaux des sondes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .52, y1: .35 }, mood: 'night', min: 7, fx: { sfx: [{ t: .8, type: 'beep', amp: .35 }],
+    scan: { a: .35 }, glow: { u: .33, v: .5, r: .35, col: '120,255,170', flick: .3, a: .3 } }, lines: [
+    { k: 'think', who: 'JO', pos: [.54, .82], text: 'Les sondes enregistrent chaque clic. Même à vingt-deux heures.', at: 1.0, em: 'méfiant' }] },
   { img: '02', desc: 'Le lendemain : l’équipe pilote remonte au classement', cam: 'pull', mood: 'comedy', min: 8, fx: {
     glow: { u: .5, v: .5, r: .45, col: '140,255,180', flick: .2, a: .2 }, sfx: [{ t: .3, type: 'fanfare', amp: .4 }],
     labels: [{ t: .2, x: .06, y: .08, text: 'LE LENDEMAIN MATIN' }], posterLabels: RANK(19, 81) }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'On remonte ! Dix-neuvièmes ! Comment c’est possible ?', at: 1.4, em: 'ravi' },
     { k: 'say', who: 'MARCO', side: 'r', text: 'On a livré la même chose que la semaine dernière. Exactement la même.', em: 'sourcils froncés' }] },
-  { img: '25', desc: 'Yuki, sourire forcé ; Sofia la regarde en plissant les yeux', cam: 'push', mood: 'tension', min: 8, fx: { sfx: [{ t: 1.2, type: 'sting', amp: .4 }] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'On a peut-être… mieux estimé, cette fois.', at: .8, em: 'sourire forcé, gênée' },
-    { k: 'think', who: 'SOFIA', text: 'Mieux estimé ? On n’a fait aucune séance d’estimation.', em: 'soupçonneuse' }] },
-  { img: '26', desc: 'Sofia à son bureau ouvre l’historique du backlog', cam: 'push', mood: 'drama', min: 10, fx: {
-    board: { t: .8, u0: .55, v0: .3, u1: .9, v1: .5, size: 22, text: 'Modifié par : Yuki — 22 h 14 — 14 histoires' },
-    heartbeat: [2.5, 10], gauge: { t: 5.0, from: 1, to: .7, ...G, ...TEAM }, sfx: [{ t: 2.2, type: 'sting', amp: .7 }] }, lines: [
-    { k: 'think', who: 'SOFIA', text: 'Quatorze histoires. Toutes modifiées. Hier soir.', at: 2.4, em: 'choquée' },
-    { k: 'whisper', who: 'SOFIA', pos: [.06, .1], text: 'Yuki… Non.', em: 'blessée' }] },
+  { img: '25', desc: 'Yuki, sourire forcé ; Sofia la regarde en plissant les yeux', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .55, y1: .3 }, mood: 'tension', min: 8, fx: { sunbeams: { u: .2, v: 0, ang: .5, col: '255,245,215', a: .22 }, glint: [{ t: 1.2, x: .34, y: .44 }], sfx: [{ t: 1.2, type: 'sting', amp: .4 }] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .8], text: 'On a peut-être… mieux estimé, cette fois.', at: .8, em: 'sourire forcé, gênée' },
+    { k: 'think', who: 'SOFIA', pos: [.54, .8], text: 'Mieux estimé ? On n’a fait aucune séance d’estimation.', em: 'soupçonneuse' }] },
+  { img: '26', desc: 'Sofia à son bureau ouvre l’historique du backlog', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .45, y1: .4 }, mood: 'drama', min: 10, fx: {
+    labels: [{ t: .8, x: .02, y: .05, text: 'HISTORIQUE : 14 HISTOIRES MODIFIÉES PAR YUKI, 22 H 14' }], glow: { u: .6, v: .7, r: .3, col: '170,215,255', flick: .15, a: .22 },
+    heartbeat: [2.5, 10], gauge: { t: 5.0, from: 1, to: .7, ...G, x: 40, y: 660, ...TEAM }, sfx: [{ t: 2.2, type: 'sting', amp: .7 }] }, lines: [
+    { k: 'think', who: 'SOFIA', pos: [.55, .8], text: 'Quatorze histoires. Toutes modifiées. Hier soir.', at: 2.4, em: 'choquée' },
+    { k: 'whisper', who: 'SOFIA', pos: [.72, .78], text: 'Yuki… Non.', em: 'blessée' }] },
 
   // ---------------- ACTE 5 : LA TRAHISON ----------------
-  { img: '27', desc: 'Petite salle vitrée : Sofia face à Yuki, l’ordinateur entre elles', cam: 'push', mood: 'drama', min: 8, fx: { speed: .15 }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu as doublé toutes les estimations. Sans rien dire à personne.', at: .8, em: 'en colère, la voix qui tremble' },
-    { k: 'say', who: 'YUKI', side: 'r', text: 'Pour nous sauver ! Tu préfères qu’on soit séparés ?', em: 'sur la défensive' }] },
+  { img: '27', desc: 'Petite salle vitrée : Sofia face à Yuki, l’ordinateur entre elles', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .3 }, mood: 'drama', min: 8, fx: { speed: .15, sfx: [{ t: .1, type: 'clunk', amp: .5 }], heartbeat: [.5, 5] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Tu as doublé toutes les estimations. Sans rien dire à personne.', at: .8, em: 'en colère, la voix qui tremble' },
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Pour nous sauver ! Tu préfères qu’on soit séparés ?', em: 'sur la défensive' }] },
   { img: '28', desc: 'Gros plan Sofia, blessée', cam: 'push', mood: 'drama', min: 9, fx: { tunnel: { t: .3, end: 3.5, max: .3 }, heartbeat: [.4, 3.5] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.', at: .8, em: 'blessée, ferme' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.', em: 'les larmes aux yeux' }] },

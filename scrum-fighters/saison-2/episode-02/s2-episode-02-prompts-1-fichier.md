@@ -1,4 +1,4 @@
-# S2E02 « L'indice » : les 31 images restantes (prompts courts)
+# S2E02 « L'indice » : les 26 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
@@ -6,77 +6,8 @@
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
 
-## Image 22
-**S2E02 · image 22 · fichier `22_Ecran_de_Yuki.png` · à joindre : rien**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : gros plan d'un écran d'ordinateur dans le noir : une liste de lignes grises vides, avec une case vide au bout de chaque ligne. En bas, deux mains fines sur le clavier, manches de sweat vert. Lumière bleutée.
-
-Aucun visage. Exactement deux mains. Aucun chiffre sur l'écran. Mains naturelles à cinq doigts. Aucun texte dans l'image.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 23
-**S2E02 · image 23 · fichier `23_Jo_journaux_sondes.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle serveurs sombre (vignette SALLE SERVEURS de la planche), Jo, penché vers son écran, fronce les sourcils, inquiet de ce qu'il découvre. Reflet vert sur son visage. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-
-Jo est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 25
-**S2E02 · image 25 · fichier `25_Yuki_sourire_force.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour. Yuki, à gauche, fait un sourire forcé et se gratte la nuque. Sofia, à droite, la regarde en plissant les yeux, pleine de doutes. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Seulement deux personnes au premier plan. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 26
-**S2E02 · image 26 · fichier `26_Sofia_historique.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour. Sofia, assise à son bureau, fixe son ordinateur portable, une main devant la bouche, choquée. La lumière de l'écran éclaire son visage. Plan rapproché, de trois quarts.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Sofia est seule au premier plan. On voit l'ordinateur de dos, sans logo. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 27
-**S2E02 · image 27 · fichier `27_Sofia_face_a_Yuki.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une petite salle de réunion aux murs de verre, Sofia (à gauche) et Yuki (à droite) sont debout face à face, de chaque côté d'une table où est posé un ordinateur portable ouvert. Sofia est en colère, Yuki sur la défensive. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Seulement deux personnes. Aucun logo sur l'ordinateur. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
 ## Image 28
-**S2E02 · image 28 · fichier `28_Sofia_blessee.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
+**S2E02 · image 28 · fichier `28_Sofia_blessee.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -92,7 +23,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 29
-**S2E02 · image 29 · fichier `29_Yuki_crie_larmes.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
+**S2E02 · image 29 · fichier `29_Yuki_crie_larmes.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -108,7 +39,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 30
-**S2E02 · image 30 · fichier `30_Ren_ouvre_porte.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
+**S2E02 · image 30 · fichier `30_Ren_ouvre_porte.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -125,7 +56,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 31
-**S2E02 · image 31 · fichier `31_Sofia_passe_devant_Ren.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
+**S2E02 · image 31 · fichier `31_Sofia_passe_devant_Ren.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
