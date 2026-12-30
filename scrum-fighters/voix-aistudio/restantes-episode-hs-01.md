@@ -1,4 +1,4 @@
-# Hors-série 1 : répliques restantes pour AI Studio (60 sur 60)
+# Hors-série 1 : répliques restantes pour AI Studio (61 sur 61)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -62,7 +62,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS01-045**  
 À coller : `Say in French from France, acting as: jeune femme de 23 ans, voix vive, curieuse et enthousiaste, pensée intérieure, voix intime, proche du micro: "Je dirai oui. À tout. À tout le monde. Comme ça, ce ne sera plus jamais ma faute."`
 
-## ROSA — voix : Vindemiatrix (12 répliques)
+## ROSA — voix : Vindemiatrix (13 répliques)
 
 **HS01-016**  
 À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité: "Vous voulez vraiment me suivre toute la journée ?"`
@@ -89,7 +89,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité, elle rit: "Ça marche même sans piles !"`
 
 **HS01-053**  
-À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité, voix off, narrée: "Le grand barbu l’a codé tout seul. La nuit, en cachette."`
+À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité, voix off, narrée: "Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette."`
 
 **HS01-054**  
 À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité, voix off, narrée: "Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là."`
@@ -98,6 +98,9 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité: "Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus."`
 
 **HS01-056**  
+À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité: "Il m’a confié votre carton. Pour vous, si un jour je vous croisais."`
+
+**HS01-057**  
 À coller : `Say in French from France, acting as: infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité, tendre: "Vous n’étiez pas trop jeune. Ils étaient trop sourds."`
 
 ## NARRATEUR — voix : Charon (10 répliques)
@@ -106,7 +109,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Scrum Fighters. Hors-série. Trop junior."`
 
 **HS01-006**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Sept ans plus tôt. À l’autre bout de la ville."`
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Huit ans plus tôt. À l’autre bout de la ville."`
 
 **HS01-015**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Cinq heures et demie du matin. Rosa, trente ans de métier."`
@@ -115,7 +118,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Cette nuit-là, Sofia ne dessine pas soixante écrans. Elle en dessine un."`
 
 **HS01-038**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle."`
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle."`
 
 **HS01-039**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "On garde les soixante fonctions."`
@@ -129,7 +132,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS01-047**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Dix exigences. Cent. Quatre cents."`
 
-**HS01-060**  
+**HS01-061**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "À tous ceux à qui l’on a dit  trop junior . Regardez mieux. Vous aviez peut-être raison."`
 
 ## SOFIA — voix : Zephyr (9 répliques)
@@ -150,15 +153,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, voix off, narrée: "Alors, quand on m’a répété ces deux mots, je n’ai même pas vérifié. Ils me faisaient trop peur."`
 
 **HS01-051**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Je n’ai jamais su. Je n’ai jamais osé regarder."`
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, à voix basse: "Je n’ai jamais su. Je n’ai jamais osé regarder."`
 
 **HS01-052**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro: "Ce manteau…"`
 
-**HS01-057**  
+**HS01-058**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, voix off, narrée: "Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…"`
 
-**HS01-059**  
+**HS01-060**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "On insiste. Et on emmène quelqu’un avec soi."`
 
 ## VICTOR — voix : Sadaltager (8 répliques)
@@ -187,14 +190,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS01-043**  
 À coller : `Say in French from France, acting as: directeur de 45 ans, voix de vendeur, chaleureuse et souriante, condescendante, il ne crie jamais: "Tu aurais dû insister."`
 
-## NOUVELLE PO — voix : Callirrhoe (2 répliques)
-
-**HS01-002**  
-À coller : `Say in French from France, acting as: jeune femme de 25 ans, voix claire, un peu timide, timide: "Et vous… vous avez toujours su dire non ?"`
-
-**HS01-050**  
-À coller : `Say in French from France, acting as: jeune femme de 25 ans, voix claire, un peu timide: "Et l’application des infirmières ?"`
-
 ## AMIR — voix : Schedar (2 répliques)
 
 **HS01-011**  
@@ -203,7 +198,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS01-030**  
 À coller : `Say in French from France, acting as: développeur de 35 ans, grand timide, voix grave, douce et basse: "Ça, je te le code en deux semaines. Même sans réseau."`
 
+## NOUVELLE PO — voix : Callirrhoe (2 répliques)
+
+**HS01-002**  
+À coller : `Say in French from France, acting as: jeune femme de 25 ans, voix claire, un peu timide, timide: "Et vous… vous avez toujours su dire non ?"`
+
+**HS01-050**  
+À coller : `Say in French from France, acting as: jeune femme de 25 ans, voix claire, un peu timide: "Et l’application des infirmières ?"`
+
 ## REN — voix : Orus (1 répliques)
 
-**HS01-058**  
+**HS01-059**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, souriant: "… on ne se tait pas ?"`

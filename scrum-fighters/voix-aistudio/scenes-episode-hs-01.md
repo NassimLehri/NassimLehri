@@ -1,4 +1,4 @@
-# Hors-série 1 : scènes à deux voix pour AI Studio (20 scènes, 60 répliques à faire)
+# Hors-série 1 : scènes à deux voix pour AI Studio (20 scènes, 61 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -69,7 +69,7 @@ Répliques : HS01-001, HS01-002, HS01-003, HS01-004
 `Scrum Fighters. Hors-série. Trop junior.`
 
 **Bloc 2 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
-`Sept ans plus tôt. À l’autre bout de la ville.`
+`Huit ans plus tôt. À l’autre bout de la ville.`
 
 **Bloc 3 — JeuneSofia** (Zephyr) — Style : *pensée intérieure, voix intime, proche du micro, essoufflée*  
 `Premier jour. Ne sois pas en retard. Ne sois pas en retard !`
@@ -83,7 +83,7 @@ Scène de dessin animé, jouée en français de France, comme un vrai doublage. 
 Texte :
 ```
 Narrateur: Scrum Fighters. Hors-série. Trop junior.
-Narrateur: Sept ans plus tôt. À l’autre bout de la ville.
+Narrateur: Huit ans plus tôt. À l’autre bout de la ville.
 JeuneSofia: Premier jour. Ne sois pas en retard. Ne sois pas en retard !
 ```
 </details>
@@ -483,7 +483,7 @@ Répliques : HS01-032, HS01-033, HS01-034, HS01-035, HS01-036, HS01-037
 | Narrateur | Charon |
 
 **Bloc 1 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
-`Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle.`
+`Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle.`
 
 **Bloc 2 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
 `On garde les soixante fonctions.`
@@ -499,7 +499,7 @@ Scène de dessin animé, jouée en français de France, comme un vrai doublage. 
 ```
 Texte :
 ```
-Narrateur: Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle.
+Narrateur: Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle.
 Narrateur: On garde les soixante fonctions.
 Narrateur: Six mois plus tard, l’application sort. Trois cents infirmières l’essaient. Elles l’abandonnent toutes.
 ```
@@ -587,9 +587,9 @@ Sofia: Alors, quand on m’a répété ces deux mots, je n’ai même pas vérif
 
 Répliques : HS01-046, HS01-047, HS01-048, HS01-049
 
-## Scène 17 — plans 32, 33 — Multi-speaker
+## Scène 17 — plans 32, 33, 34 — Multi-speaker
 
-*Retour dans la salle de formation / Le soir, un manteau rouge de dos*
+*Retour dans la salle de formation / Sofia baisse les yeux / Le soir, un manteau rouge de dos*
 
 | Nom | Voix |
 |---|---|
@@ -597,9 +597,9 @@ Répliques : HS01-046, HS01-047, HS01-048, HS01-049
 | Sofia | Zephyr |
 
 **Bloc 1 — NouvellePO** (Callirrhoe) — Style : *naturel*  
-`Et l’application des infirmières ?`
+`Et l’application des infirmières ?`
 
-**Bloc 2 — Sofia** (Zephyr) — Style : *naturel*  
+**Bloc 2 — Sofia** (Zephyr) — Style : *à voix basse*  
 `Je n’ai jamais su. Je n’ai jamais osé regarder.`
 
 **Bloc 3 — Sofia** (Zephyr) — Style : *pensée intérieure, voix intime, proche du micro*  
@@ -609,11 +609,11 @@ Répliques : HS01-046, HS01-047, HS01-048, HS01-049
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Retour dans la salle de formation / Le soir, un manteau rouge de dos. NouvellePO : jeune femme de 25 ans, voix claire, un peu timide. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 3 (Sofia) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Retour dans la salle de formation / Sofia baisse les yeux / Le soir, un manteau rouge de dos. NouvellePO : jeune femme de 25 ans, voix claire, un peu timide. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 2 (Sofia) à voix basse ; réplique 3 (Sofia) pensée intérieure, voix intime, proche du micro. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-NouvellePO: Et l’application des infirmières ?
+NouvellePO: Et l’application des infirmières ?
 Sofia: Je n’ai jamais su. Je n’ai jamais osé regarder.
 Sofia: Ce manteau…
 ```
@@ -621,7 +621,7 @@ Sofia: Ce manteau…
 
 Répliques : HS01-050, HS01-051, HS01-052
 
-## Scène 18 — plans 34, 35, 36 — Multi-speaker
+## Scène 18 — plans 35, 36, 37 — Multi-speaker
 
 *La main gantée sur le vrai bouton vert / Rosa et Sofia face à face, au couchant / La vieille tablette en carton sur la table*
 
@@ -631,7 +631,7 @@ Répliques : HS01-050, HS01-051, HS01-052
 | Sofia | Zephyr |
 
 **Bloc 1 — Rosa** (Vindemiatrix) — Style : *voix off, narrée, posée*  
-`Le grand barbu l’a codé tout seul. La nuit, en cachette.`
+`Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette.`
 
 **Bloc 2 — Rosa** (Vindemiatrix) — Style : *voix off, narrée, posée*  
 `Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.`
@@ -639,31 +639,35 @@ Répliques : HS01-050, HS01-051, HS01-052
 **Bloc 3 — Rosa** (Vindemiatrix) — Style : *naturel*  
 `Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.`
 
-**Bloc 4 — Rosa** (Vindemiatrix) — Style : *tendre*  
+**Bloc 4 — Rosa** (Vindemiatrix) — Style : *naturel*  
+`Il m’a confié votre carton. Pour vous, si un jour je vous croisais.`
+
+**Bloc 5 — Rosa** (Vindemiatrix) — Style : *tendre*  
 `Vous n’étiez pas trop jeune. Ils étaient trop sourds.`
 
-**Bloc 5 — Sofia** (Zephyr) — Style : *voix off, narrée, posée*  
+**Bloc 6 — Sofia** (Zephyr) — Style : *voix off, narrée, posée*  
 `Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La main gantée sur le vrai bouton vert / Rosa et Sofia face à face, au couchant / La vieille tablette en carton sur la table. Rosa : infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Rosa) voix off, narrée, posée ; réplique 2 (Rosa) voix off, narrée, posée ; réplique 4 (Rosa) tendre ; réplique 5 (Sofia) voix off, narrée, posée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La main gantée sur le vrai bouton vert / Rosa et Sofia face à face, au couchant / La vieille tablette en carton sur la table. Rosa : infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Rosa) voix off, narrée, posée ; réplique 2 (Rosa) voix off, narrée, posée ; réplique 5 (Rosa) tendre ; réplique 6 (Sofia) voix off, narrée, posée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Rosa: Le grand barbu l’a codé tout seul. La nuit, en cachette.
+Rosa: Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette.
 Rosa: Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.
 Rosa: Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.
+Rosa: Il m’a confié votre carton. Pour vous, si un jour je vous croisais.
 Rosa: Vous n’étiez pas trop jeune. Ils étaient trop sourds.
 Sofia: Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…
 ```
 </details>
 
-Répliques : HS01-053, HS01-054, HS01-055, HS01-056, HS01-057
+Répliques : HS01-053, HS01-054, HS01-055, HS01-056, HS01-057, HS01-058
 
-## Scène 19 — plans 37, 38 — Multi-speaker
+## Scène 19 — plans 38, 39 — Multi-speaker
 
 *Ren, un café à la main, sourit / Gros plan : Sofia radieuse ; la jauge à 100 %*
 
@@ -691,9 +695,9 @@ Sofia: On insiste. Et on emmène quelqu’un avec soi.
 ```
 </details>
 
-Répliques : HS01-058, HS01-059
+Répliques : HS01-059, HS01-060
 
-## Scène 20 — plans 39 — Single-speaker
+## Scène 20 — plans 40 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -714,4 +718,4 @@ Narrateur: À tous ceux à qui l’on a dit  trop junior . Regardez mieux. Vou
 ```
 </details>
 
-Répliques : HS01-060
+Répliques : HS01-061

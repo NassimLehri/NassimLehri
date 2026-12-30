@@ -2,7 +2,7 @@
 
 Épisode spécial sur le passé de Sofia, à publier **entre les saisons 1 et 2**. Il ne dévoile rien de la saison 2. Même format que les épisodes. Pour la synthèse vocale, « Ren » s'écrit « Renne ».
 
-- **Cadre** : six mois après la chute du Train, Sofia forme trois nouveaux PO (épilogue de la saison 1). Une élève lui pose une question, et l'histoire remonte sept ans en arrière.
+- **Cadre** : six mois après la chute du Train, Sofia forme trois nouveaux PO (épilogue de la saison 1). Une élève lui pose une question, et l'histoire remonte huit ans en arrière.
 - **Idée** : jeune PO, Sofia avait trouvé exactement ce qu'il fallait aux clientes. On ne l'a pas écoutée, puis on l'a rendue responsable de l'échec. Ce jour-là, elle a cessé de dire non. C'est pour cela qu'à l'épisode 1 elle porte quatre cents exigences, et que « trop junior » la détruit à l'épisode 2.
 - **Personnages** :
   - **Sofia à 23 ans** (JEUNE SOFIA) : cheveux détachés aux épaules, pull rayé bleu et blanc, jean, sac à dos. Vive, curieuse. **Ni gilet beige ni queue-de-cheval** : ils arrivent au plan 28, comme une armure.
@@ -39,7 +39,7 @@
 
 ### Plan 5 : une rue en pente, le matin ; la jeune Sofia court, son sac à dos ouvert
 - *Effets* : lignes de vitesse, feuilles, bruits de ville
-- **NARRATEUR** : Sept ans plus tôt. À l'autre bout de la ville.
+- **NARRATEUR** : Huit ans plus tôt. À l'autre bout de la ville.
 - **JEUNE SOFIA** (pensée) : Premier jour. Ne sois pas en retard. Ne sois pas en retard !
 
 ### Plan 6 : un petit bureau lumineux ; Victor l'accueille, les bras ouverts
@@ -136,7 +136,7 @@
 
 ### Plan 24 : autour de la table, chacun baisse les yeux ; Amir aussi
 - *Effets* : travelling lent, silence, horloge
-- **NARRATEUR** : Dans la salle, trois personnes savent qu'elle a raison. Aucune ne parle.
+- **NARRATEUR** : Dans la salle, quatre personnes savent qu'elle a raison. Aucune ne parle.
 
 ### Plan 25 : la tablette en carton, dans une corbeille à papier
 - *Effets* : bruit sourd, la couleur s'éteint
@@ -177,6 +177,7 @@
 ### Plan 32 : retour au présent, la salle de formation (S1 épisode 7, image 65)
 - *Effets* : soleil, la couleur revient
 - **NOUVELLE PO** (dialogue) : Et l'application des infirmières ?
+- *(gros plan de Sofia, les yeux baissés : image 03)*
 - **SOFIA** (dialogue) : Je n'ai jamais su. Je n'ai jamais osé regarder.
 
 ### Plan 33 : le soir, un trottoir ; une infirmière au manteau rouge, de dos, sort d'un immeuble
@@ -186,12 +187,13 @@
 ### Plan 34 : gros plan : une main gantée appuie sur un gros bouton vert, sur une vraie tablette
 - *Libellé* : « C'EST FAIT »
 - *Effets* : glint, onde verte, le son clair du plan 17
-- **ROSA** (voix off) : Le grand barbu l'a codé tout seul. La nuit, en cachette.
+- **ROSA** (voix off) : Le grand barbu avait repêché un carton dans une corbeille. Il l'a codé tout seul. La nuit, en cachette.
 - **ROSA** (voix off) : Il a dit que c'était l'idée d'une jeune femme. Et qu'il aurait dû parler, ce jour-là.
 
 ### Plan 35 : Rosa et Sofia face à face sur le trottoir, Sofia en larmes et souriante
 - *Effets* : rayons du couchant, poussières dorées
 - **ROSA** (dialogue) : Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.
+- **ROSA** (dialogue) : Il m'a confié votre carton. Pour vous, si un jour je vous croisais.
 - **ROSA** (dialogue) : Vous n'étiez pas trop jeune. Ils étaient trop sourds.
 
 ### Plan 36 : le lendemain ; la salle de formation vide ; la vieille tablette en carton est posée sur la table (nouvelle image)
@@ -218,13 +220,13 @@
 
 - **Le gilet et la queue-de-cheval** sont le grand secret visuel de l'épisode : ne jamais les montrer avant le plan 28.
 - **La couleur** : passé en lumière douce, légèrement délavée. Le vert du bouton est la seule couleur vive, du plan 17 au plan 34.
-- **La tablette en carton** : Rosa l'avait récupérée. Elle la rend à Sofia entre les plans 35 et 36.
+- **La tablette en carton** : Amir l'avait repêchée dans la corbeille et confiée à Rosa, qui la rend à Sofia au plan 35.
 - **Ren** : gros plan seulement, pour cadrer hors de la cafétéria. Aucun téléphone visible.
 - **À ajouter à la synthèse vocale** : JEUNE SOFIA (même voix que Sofia, plus vive), VICTOR, ROSA, AMIR, NOUVELLE PO.
 
 ## Récapitulatif
 
-- 39 plans, 60 répliques, environ 6 minutes.
+- 41 plans (carton de fin compris), 61 répliques, un peu moins de 7 minutes.
 - **31 images à générer**, plus les fiches de la jeune Sofia, de Victor, de Rosa et d'Amir. Les plans 1, 2, 30, 31, 32 et 37 reprennent des images de la saison 1 ; les plans 4 et 39 sont sur fond noir.
 - **Short possible** : plans 20 à 23, avec pour accroche « Tu es encore trop junior pour comprendre. »
 - Aucun rendu tant que toutes les voix ne sont pas en Gemini.

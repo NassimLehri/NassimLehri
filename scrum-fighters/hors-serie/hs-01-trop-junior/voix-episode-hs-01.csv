@@ -4,7 +4,7 @@ HS01-002;0:09;2;NOUVELLE PO;dialogue;"Et vous… vous avez toujours su dire non�
 HS01-003;0:16;3;SOFIA;dialogue;"Non. J’ai même passé des années à dire oui à tout.";
 HS01-004;0:22;3;SOFIA;dialogue;"Je vais vous raconter pourquoi.";
 HS01-005;0:30;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Trop junior.";
-HS01-006;0:37;5;NARRATEUR;voix off;"Sept ans plus tôt. À l’autre bout de la ville.";
+HS01-006;0:37;5;NARRATEUR;voix off;"Huit ans plus tôt. À l’autre bout de la ville.";
 HS01-007;0:42;5;JEUNE SOFIA;pensée;"Premier jour. Ne sois pas en retard. Ne sois pas en retard !";essoufflée
 HS01-008;0:51;6;VICTOR;dialogue;"Sofia ! Notre petite nouvelle ! Tu vas a-do-rer.";
 HS01-009;0:56;6;VICTOR;dialogue;"On fait une application pour les infirmières à domicile. Soixante fonctions !";
@@ -36,26 +36,27 @@ HS01-034;3:51;21;VICTOR;dialogue;"Du carton. On a promis soixante fonctions aux 
 HS01-035;4:00;22;JEUNE SOFIA;dialogue;"Mais j’ai passé dix jours avec elles. Elles ont dit…";
 HS01-036;4:05;22;VICTOR;dialogue;"Tu as beaucoup d’enthousiasme. Mais tu es encore trop junior pour comprendre.";doux et condescendant
 HS01-037;4:17;23;JEUNE SOFIA;pensée;"Trop junior.";brisée
-HS01-038;4:24;24;NARRATEUR;voix off;"Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle.";
+HS01-038;4:24;24;NARRATEUR;voix off;"Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle.";
 HS01-039;4:35;25;NARRATEUR;voix off;"On garde les soixante fonctions.";
 HS01-040;4:43;26;NARRATEUR;voix off;"Six mois plus tard, l’application sort. Trois cents infirmières l’essaient. Elles l’abandonnent toutes.";
-HS01-041;4:56;27;VICTOR;dialogue;"Je l’avais dit. Notre PO était trop junior.";faussement désolé
-HS01-042;5:01;27;JEUNE SOFIA;dialogue;"Mais… vous ne m’avez pas écoutée !";bouleversée
-HS01-043;5:06;27;VICTOR;dialogue;"Tu aurais dû insister.";
-HS01-044;5:12;28;JEUNE SOFIA;pensée;"Plus jamais on ne dira que je suis trop jeune.";dure
-HS01-045;5:17;28;JEUNE SOFIA;pensée;"Je dirai oui. À tout. À tout le monde. Comme ça, ce ne sera plus jamais ma faute.";
-HS01-046;5:28;29;NARRATEUR;voix off;"Quelques mois plus tard, une tour l’embauche. Elle y dira oui pendant six ans.";
-HS01-047;5:39;30;NARRATEUR;voix off;"Dix exigences. Cent. Quatre cents.";
-HS01-048;5:43;30;SOFIA;voix off;"Et puis un jour, un homme trempé m’a demandé ce que, moi, j’en pensais.";
-HS01-049;5:53;31;SOFIA;voix off;"Alors, quand on m’a répété ces deux mots, je n’ai même pas vérifié. Ils me faisaient trop peur.";
-HS01-050;6:04;32;NOUVELLE PO;dialogue;"Et l’application des infirmières ?";
-HS01-051;6:08;32;SOFIA;dialogue;"Je n’ai jamais su. Je n’ai jamais osé regarder.";
-HS01-052;6:18;33;SOFIA;pensée;"Ce manteau…";
-HS01-053;6:25;34;ROSA;voix off;"Le grand barbu l’a codé tout seul. La nuit, en cachette.";
-HS01-054;6:31;34;ROSA;voix off;"Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.";
-HS01-055;6:42;35;ROSA;dialogue;"Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.";
-HS01-056;6:49;35;ROSA;dialogue;"Vous n’étiez pas trop jeune. Ils étaient trop sourds.";tendre
-HS01-057;6:58;36;SOFIA;voix off;"Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…";
-HS01-058;7:07;37;REN;dialogue;"… on ne se tait pas ?";souriant
-HS01-059;7:13;38;SOFIA;dialogue;"On insiste. Et on emmène quelqu’un avec soi.";
-HS01-060;7:24;39;NARRATEUR;voix off;"À tous ceux à qui l’on a dit « trop junior ». Regardez mieux. Vous aviez peut-être raison.";
+HS01-041;4:55;27;VICTOR;dialogue;"Je l’avais dit. Notre PO était trop junior.";faussement désolé
+HS01-042;5:00;27;JEUNE SOFIA;dialogue;"Mais… vous ne m’avez pas écoutée !";bouleversée
+HS01-043;5:04;27;VICTOR;dialogue;"Tu aurais dû insister.";
+HS01-044;5:11;28;JEUNE SOFIA;pensée;"Plus jamais on ne dira que je suis trop jeune.";dure
+HS01-045;5:16;28;JEUNE SOFIA;pensée;"Je dirai oui. À tout. À tout le monde. Comme ça, ce ne sera plus jamais ma faute.";
+HS01-046;5:27;29;NARRATEUR;voix off;"Quelques mois plus tard, une tour l’embauche. Elle y dira oui pendant six ans.";
+HS01-047;5:38;30;NARRATEUR;voix off;"Dix exigences. Cent. Quatre cents.";
+HS01-048;5:42;30;SOFIA;voix off;"Et puis un jour, un homme trempé m’a demandé ce que, moi, j’en pensais.";
+HS01-049;5:52;31;SOFIA;voix off;"Alors, quand on m’a répété ces deux mots, je n’ai même pas vérifié. Ils me faisaient trop peur.";
+HS01-050;6:03;32;NOUVELLE PO;dialogue;"Et l’application des infirmières ?";
+HS01-051;6:09;33;SOFIA;dialogue;"Je n’ai jamais su. Je n’ai jamais osé regarder.";à voix basse
+HS01-052;6:19;34;SOFIA;pensée;"Ce manteau…";
+HS01-053;6:26;35;ROSA;voix off;"Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette.";
+HS01-054;6:35;35;ROSA;voix off;"Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.";
+HS01-055;6:46;36;ROSA;dialogue;"Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.";
+HS01-056;6:53;36;ROSA;dialogue;"Il m’a confié votre carton. Pour vous, si un jour je vous croisais.";
+HS01-057;6:59;36;ROSA;dialogue;"Vous n’étiez pas trop jeune. Ils étaient trop sourds.";tendre
+HS01-058;7:09;37;SOFIA;voix off;"Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…";
+HS01-059;7:18;38;REN;dialogue;"… on ne se tait pas ?";souriant
+HS01-060;7:24;39;SOFIA;dialogue;"On insiste. Et on emmène quelqu’un avec soi.";
+HS01-061;7:33;40;NARRATEUR;voix off;"À tous ceux à qui l’on a dit « trop junior ». Regardez mieux. Vous aviez peut-être raison.";

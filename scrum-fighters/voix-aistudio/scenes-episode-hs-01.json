@@ -21,7 +21,7 @@
   ],
   "texts": [
    "Scrum Fighters. Hors-série. Trop junior.",
-   "Sept ans plus tôt. À l’autre bout de la ville.",
+   "Huit ans plus tôt. À l’autre bout de la ville.",
    "Premier jour. Ne sois pas en retard. Ne sois pas en retard !"
   ]
  },
@@ -170,7 +170,7 @@
    "HS01-040"
   ],
   "texts": [
-   "Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle.",
+   "Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle.",
    "On garde les soixante fonctions.",
    "Six mois plus tard, l’application sort. Trois cents infirmières l’essaient. Elles l’abandonnent toutes."
   ]
@@ -212,7 +212,7 @@
    "HS01-052"
   ],
   "texts": [
-   "Et l’application des infirmières ?",
+   "Et l’application des infirmières ?",
    "Je n’ai jamais su. Je n’ai jamais osé regarder.",
    "Ce manteau…"
   ]
@@ -223,20 +223,22 @@
    "HS01-054",
    "HS01-055",
    "HS01-056",
-   "HS01-057"
+   "HS01-057",
+   "HS01-058"
   ],
   "texts": [
-   "Le grand barbu l’a codé tout seul. La nuit, en cachette.",
+   "Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette.",
    "Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.",
    "Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.",
+   "Il m’a confié votre carton. Pour vous, si un jour je vous croisais.",
    "Vous n’étiez pas trop jeune. Ils étaient trop sourds.",
    "Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…"
   ]
  },
  {
   "ids": [
-   "HS01-058",
-   "HS01-059"
+   "HS01-059",
+   "HS01-060"
   ],
   "texts": [
    "… on ne se tait pas ?",
@@ -245,7 +247,7 @@
  },
  {
   "ids": [
-   "HS01-060"
+   "HS01-061"
   ],
   "texts": [
    "À tous ceux à qui l’on a dit « trop junior ». Regardez mieux. Vous aviez peut-être raison."

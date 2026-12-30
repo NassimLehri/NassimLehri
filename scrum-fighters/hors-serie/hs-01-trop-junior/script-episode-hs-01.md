@@ -1,6 +1,6 @@
 # Scrum Fighters — Hors-série 1 : « Trop junior »
 
-Durée : 7:42 — 40 plans. Généré automatiquement depuis `shots.js`.
+Durée : 7:52 — 41 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (8.3 s) — illustration 01 — Sofia forme trois nouveaux PO
@@ -22,7 +22,7 @@ Durée : 7:42 — 40 plans. Généré automatiquement depuis `shots.js`.
 
 ### Plan 5 — 0:37 (13.2 s) — illustration 05 — La jeune Sofia court dans la rue en pente
 
-- **NARRATEUR** (récitatif) : Sept ans plus tôt. À l’autre bout de la ville.  `HS01-006`
+- **NARRATEUR** (récitatif) : Huit ans plus tôt. À l’autre bout de la ville.  `HS01-006`
 - **JEUNE SOFIA** (pensée, essoufflée) : Premier jour. Ne sois pas en retard. Ne sois pas en retard !  `HS01-007`
 
 ### Plan 6 — 0:50 (14.9 s) — illustration 06 — Victor accueille Sofia, les bras ouverts
@@ -109,76 +109,80 @@ Durée : 7:42 — 40 plans. Généré automatiquement depuis `shots.js`.
 
 - **JEUNE SOFIA** (pensée, brisée) : Trop junior.  `HS01-037`
 
-### Plan 24 — 4:22 (10.7 s) — illustration 24 — Autour de la table, chacun baisse les yeux
+### Plan 24 — 4:22 (10.8 s) — illustration 24 — Autour de la table, chacun baisse les yeux
 
-- **NARRATEUR** (récitatif) : Dans la salle, trois personnes savent qu’elle a raison. Aucune ne parle.  `HS01-038`
+- **NARRATEUR** (récitatif) : Dans la salle, quatre personnes savent qu’elle a raison. Aucune ne parle.  `HS01-038`
 
 ### Plan 25 — 4:33 (8.6 s) — illustration 25 — La tablette en carton dans la corbeille
 
 - **NARRATEUR** (récitatif) : On garde les soixante fonctions.  `HS01-039`
 
-### Plan 26 — 4:42 (13.6 s) — illustration 26 — Rosa abandonne sa tablette et s’en va
+### Plan 26 — 4:42 (12.2 s) — illustration 26 — Rosa abandonne sa tablette et s’en va
 
 - **NARRATEUR** (récitatif) : Six mois plus tard, l’application sort. Trois cents infirmières l’essaient. Elles l’abandonnent toutes.  `HS01-040`
 
-### Plan 27 — 4:55 (15.1 s) — illustration 27 — Victor désigne Sofia, tous la regardent
+### Plan 27 — 4:54 (15.1 s) — illustration 27 — Victor désigne Sofia, tous la regardent
 
 - **VICTOR** (dialogue, faussement désolé) : Je l’avais dit. Notre PO était trop junior.  `HS01-041`
 - **JEUNE SOFIA** (dialogue, bouleversée) : Mais… vous ne m’avez pas écoutée !  `HS01-042`
 - **VICTOR** (dialogue) : Tu aurais dû insister.  `HS01-043`
 
-### Plan 28 — 5:10 (16.7 s) — illustration 28 — Devant le miroir, Sofia enfile le gilet beige
+### Plan 28 — 5:09 (16.7 s) — illustration 28 — Devant le miroir, Sofia enfile le gilet beige
 
 - **JEUNE SOFIA** (pensée, dure) : Plus jamais on ne dira que je suis trop jeune.  `HS01-044`
 - **JEUNE SOFIA** (pensée) : Je dirai oui. À tout. À tout le monde. Comme ça, ce ne sera plus jamais ma faute.  `HS01-045`
 
-### Plan 29 — 5:27 (11.1 s) — illustration 29 — Sofia entre dans la Tour Monolithe
+### Plan 29 — 5:26 (11.1 s) — illustration 29 — Sofia entre dans la Tour Monolithe
 
 - **NARRATEUR** (récitatif) : Quelques mois plus tard, une tour l’embauche. Elle y dira oui pendant six ans.  `HS01-046`
 
-### Plan 30 — 5:38 (13.5 s) — illustration 30 — Sofia débordée derrière ses piles (saison 1)
+### Plan 30 — 5:37 (13.5 s) — illustration 30 — Sofia débordée derrière ses piles (saison 1)
 
 - **NARRATEUR** (récitatif) : Dix exigences. Cent. Quatre cents.  `HS01-047`
 - **SOFIA** (voix off) : Et puis un jour, un homme trempé m’a demandé ce que, moi, j’en pensais.  `HS01-048`
 
-### Plan 31 — 5:52 (11.4 s) — illustration 31 — Sofia blessée, fond rouge (saison 1)
+### Plan 31 — 5:50 (11.4 s) — illustration 31 — Sofia blessée, fond rouge (saison 1)
 
 - **SOFIA** (voix off) : Alors, quand on m’a répété ces deux mots, je n’ai même pas vérifié. Ils me faisaient trop peur.  `HS01-049`
 
-### Plan 32 — 6:03 (11.8 s) — illustration 01 — Retour dans la salle de formation
+### Plan 32 — 6:02 (6.6 s) — illustration 01 — Retour dans la salle de formation
 
-- **NOUVELLE PO** (dialogue) : Et l’application des infirmières ?  `HS01-050`
-- **SOFIA** (dialogue) : Je n’ai jamais su. Je n’ai jamais osé regarder.  `HS01-051`
+- **NOUVELLE PO** (dialogue) : Et l’application des infirmières ?  `HS01-050`
 
-### Plan 33 — 6:15 (9.2 s) — illustration 33 — Le soir, un manteau rouge de dos
+### Plan 33 — 6:08 (7.6 s) — illustration 03 — Sofia baisse les yeux
+
+- **SOFIA** (dialogue, à voix basse) : Je n’ai jamais su. Je n’ai jamais osé regarder.  `HS01-051`
+
+### Plan 34 — 6:16 (9.2 s) — illustration 33 — Le soir, un manteau rouge de dos
 
 - **SOFIA** (pensée) : Ce manteau…  `HS01-052`
 
-### Plan 34 — 6:24 (16.5 s) — illustration 34 — La main gantée sur le vrai bouton vert
+### Plan 35 — 6:25 (19.5 s) — illustration 34 — La main gantée sur le vrai bouton vert
 
-- **ROSA** (voix off) : Le grand barbu l’a codé tout seul. La nuit, en cachette.  `HS01-053`
+- **ROSA** (voix off) : Le grand barbu avait repêché un carton dans une corbeille. Il l’a codé tout seul. La nuit, en cachette.  `HS01-053`
 - **ROSA** (voix off) : Il a dit que c’était l’idée d’une jeune femme. Et qu’il aurait dû parler, ce jour-là.  `HS01-054`
 
-### Plan 35 — 6:40 (16.5 s) — illustration 35 — Rosa et Sofia face à face, au couchant
+### Plan 36 — 6:45 (23.0 s) — illustration 35 — Rosa et Sofia face à face, au couchant
 
 - **ROSA** (dialogue) : Huit mille infirmières. Et chaque soir, deux heures de sommeil en plus.  `HS01-055`
-- **ROSA** (dialogue, tendre) : Vous n’étiez pas trop jeune. Ils étaient trop sourds.  `HS01-056`
+- **ROSA** (dialogue) : Il m’a confié votre carton. Pour vous, si un jour je vous croisais.  `HS01-056`
+- **ROSA** (dialogue, tendre) : Vous n’étiez pas trop jeune. Ils étaient trop sourds.  `HS01-057`
 
-### Plan 36 — 6:57 (9.2 s) — illustration 36 — La vieille tablette en carton sur la table
+### Plan 37 — 7:08 (9.2 s) — illustration 36 — La vieille tablette en carton sur la table
 
-- **SOFIA** (voix off) : Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…  `HS01-057`
+- **SOFIA** (voix off) : Règle numéro deux. Quand vous savez, et qu’on ne vous écoute pas…  `HS01-058`
 
-### Plan 37 — 7:06 (5.7 s) — illustration 37 — Ren, un café à la main, sourit
+### Plan 38 — 7:17 (5.7 s) — illustration 37 — Ren, un café à la main, sourit
 
-- **REN** (dialogue, souriant) : … on ne se tait pas ?  `HS01-058`
+- **REN** (dialogue, souriant) : … on ne se tait pas ?  `HS01-059`
 
-### Plan 38 — 7:12 (10.9 s) — illustration 38 — Gros plan : Sofia radieuse ; la jauge à 100 %
+### Plan 39 — 7:23 (9.6 s) — illustration 38 — Gros plan : Sofia radieuse ; la jauge à 100 %
 
-- **SOFIA** (dialogue) : On insiste. Et on emmène quelqu’un avec soi.  `HS01-059`
+- **SOFIA** (dialogue) : On insiste. Et on emmène quelqu’un avec soi.  `HS01-060`
 
-### Plan 39 — 7:23 (11.8 s) — fond noir
+### Plan 40 — 7:32 (11.8 s) — fond noir
 
-- **NARRATEUR** (récitatif) : À tous ceux à qui l’on a dit « trop junior ». Regardez mieux. Vous aviez peut-être raison.  `HS01-060`
+- **NARRATEUR** (récitatif) : À tous ceux à qui l’on a dit « trop junior ». Regardez mieux. Vous aviez peut-être raison.  `HS01-061`
 
-### Plan 40 — 7:35 (7.6 s) — fond noir
+### Plan 41 — 7:44 (7.6 s) — fond noir
 
