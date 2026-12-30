@@ -126,24 +126,24 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', pos: [.56, .82], text: 'Alors je te porte. Comme tu l’as fait pour moi.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.005, .82], text: 'Quatre cents entreprises. Tu veux vraiment les aider ?' },
     { k: 'say', who: 'REN', side: 'r', pos: [.56, .82], text: 'Pas toutes en même temps. Une équipe à la fois. Avec elles, pas à leur place.' }] },
-  { img: '33', desc: 'Les deux auras, bleue et rouge, se rejoignent au-dessus d’eux au lieu de s’affronter', cam: 'up', mood: 'epic', min: 10, fx: { auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .5, v: .3, col: '#c08aff' }, src: [{ u: .38, v: .6, w: .1, h: .3, col: '#ff4a4a' }, { u: .62, v: .6, w: .1, h: .3, col: '#4ab8ff' }] }, sfx: [{ t: 6.5, type: 'fanfare', amp: 0.6 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Pour la première fois en douze ans, les deux auras ne s’affrontent pas.', at: 1.6 }] },
+  { img: '33', desc: 'Les deux auras, bleue et rouge, se rejoignent au-dessus d’eux au lieu de s’affronter', cam: { z0: 1.12, x0: .5, y0: .9, z1: 1.0, x1: .5, y1: .5 }, mood: 'epic', min: 10, fx: { auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .5, v: .2, col: '#c08aff' }, src: [{ u: .4, v: .62, w: .1, h: .3, col: '#4ab8ff' }, { u: .61, v: .62, w: .1, h: .3, col: '#ff4a4a' }] }, glint: [{ t: 6.6, x: .485, y: .73 }], sfx: [{ t: 6.5, type: 'fanfare', amp: 0.6 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Pour la première fois en douze ans, les deux auras ne s’affrontent pas.', at: 1.6 }] },
 
   // ---------------- ACTE 6 : LA TOUR ----------------
-  { img: '34', desc: 'Sur le mur, le membre du conseil, grave', cam: 'push', mood: 'tension', min: 10, fx: { scan: { a: .3 } }, lines: [
-    { k: 'say', who: 'MEMBRE DU CONSEIL', side: 'l', text: 'Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction.', at: 1.0 },
-    { k: 'say', who: 'HÉLÈNE', side: 'r', text: 'Pas à sa direction.' }] },
-  { img: '35', desc: 'Gros plan Hélène, droite, souriante', cam: 'up', mood: 'hope', min: 11, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,235,200', a: .3 } }, lines: [
-    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire.', at: 1.0 },
-    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Et chaque équipe choisira sa façon de travailler.' }] },
-  { img: '36', desc: 'L’équipe qui éclate de joie dans la salle blanche', cam: 'pull', mood: 'epic', min: 9, fx: { sfx: [{ t: 0.2, type: 'applause', amp: 0.8 }, { t: 0.2, type: 'fanfare', amp: 0.6 }], speed: .2 }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Une coopérative ?! On est… propriétaires ?', at: 1.0 },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Trente ans de métier. Et me voilà patron. Avec cent quarante autres.' }] },
-  { img: '36b', desc: 'Avant de partir, Ren revient vers Monsieur H., seul devant la baie vitrée, le verre d’eau à la main', cam: 'push', mood: 'soft', min: 13, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'l', text: 'Monsieur Takeda… Si l’une de mes entreprises vous appelait. Une seule.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'On viendrait. Et on commencerait par écouter.' },
-    { k: 'say', who: 'MONSIEUR H.', side: 'l', text: 'Écouter… J’ai oublié comment on fait.', em: 'l’ombre d’un sourire' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Ça revient. Il suffit parfois d’un verre d’eau.' }] },
+  { img: '34', desc: 'Sur le mur, le membre du conseil, grave', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .35 }, mood: 'tension', min: 10, fx: { scan: { a: .3 } }, lines: [
+    { k: 'say', who: 'MEMBRE DU CONSEIL', side: 'l', pos: [.02, .78], text: 'Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction.', at: 1.0 },
+    { k: 'say', who: 'HÉLÈNE', side: 'r', pos: [.54, .82], text: 'Pas à sa direction.' }] },
+  { img: '35', desc: 'Gros plan Hélène, droite, souriante', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.07, x1: .5, y1: .2 }, mood: 'hope', min: 11, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,235,200', a: .3 }, glint: [{ t: 1.2, x: .56, y: .33 }] }, lines: [
+    { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.02, .78], text: 'À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire.', at: 1.0 },
+    { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.02, .78], text: 'Et chaque équipe choisira sa façon de travailler.' }] },
+  { img: '36', desc: 'L’équipe qui éclate de joie dans la salle blanche', cam: { z0: 1.08, x0: .3, y0: .4, z1: 1.0, x1: .5, y1: .5 }, mood: 'epic', min: 9, fx: { sfx: [{ t: 0.2, type: 'applause', amp: 0.8 }, { t: 0.2, type: 'fanfare', amp: 0.6 }], speed: .2, sunbeams: { u: .1, v: 0, ang: -.5, col: '255,235,190', a: .35 } }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .03], text: 'Une coopérative ?! On est… propriétaires ?', at: 1.0 },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.02, .03], text: 'Trente ans de métier. Et me voilà patron. Avec cent quarante autres.' }] },
+  { img: '36b', desc: 'Avant de partir, Ren revient vers Monsieur H., seul devant la baie vitrée, le verre d’eau à la main', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .5, y1: .3 }, mood: 'soft', min: 13, fx: { sfx: [{ t: .3, type: 'whoosh', amp: .2 }], glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', pos: [.54, .8], text: 'Monsieur Takeda… Si l’une de mes entreprises vous appelait. Une seule.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .8], text: 'On viendrait. Et on commencerait par écouter.' },
+    { k: 'say', who: 'MONSIEUR H.', side: 'r', pos: [.54, .8], text: 'Écouter… J’ai oublié comment on fait.', em: 'l’ombre d’un sourire' },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .8], text: 'Ça revient. Il suffit parfois d’un verre d’eau.' }] },
 
   // ---------------- ACTE 7 : SIX MOIS PLUS TARD ----------------
   { img: '37', desc: 'La Tour Monolithe au printemps, sans écran de classement, les fenêtres ouvertes', cam: { z0: 1.12, x0: .5, y0: .9, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIX MOIS PLUS TARD' }], sunbeams: { u: .5, v: 0, ang: .3, col: '255,245,220', a: .3 } }, lines: [

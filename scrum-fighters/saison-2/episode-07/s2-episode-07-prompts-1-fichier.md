@@ -1,93 +1,10 @@
-# S2E07 « Le visage » : les 10 images restantes (prompts courts)
+# S2E07 « Le visage » : les 5 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 33
-**S2E07 · image 33 · fichier `33_Auras_se_rejoignent.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Daichi (à gauche) et Ren (à droite) se serrent la main au centre. L'aura de flammes rouge de Daichi et l'aura de flammes bleue de Ren montent au-dessus d'eux et s'enroulent en une seule spirale lumineuse, avec des étincelles. En petit au fond, six personnes regardent, émerveillées. Plan large épique.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- NADIA : peau brune, chignon bouclé avec un crayon planté dedans, sweat à capuche jaune moutarde, jean.
-
-Exactement huit personnes. Une seule poignée de main naturelle. Personne ne porte de gants. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 34
-**S2E07 · image 34 · fichier `34_Membre_conseil_grave.png` · à joindre : s2e07-ref-image-20.png**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : la même femme du conseil, dans la même fenêtre de visioconférence projetée : cheveux gris, collier de perles. Elle s'est adossée, l'air grave et décidé. Autour d'elle, les autres membres acquiescent dans leurs fenêtres. Plan rapproché.
-
-Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 20 jointe.
-
-Aucun nom ni bouton sur les fenêtres vidéo. Mains naturelles à cinq doigts. Aucun texte dans l'image.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 35
-**S2E07 · image 35 · fichier `35_Helene_souriante.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Hélène se tient droite, avec un sourire fier et radieux, les yeux brillants. Gros plan, lumière blanche.
-
-Personnages (vignettes de la planche) :
-- HÉLÈNE : carré auburn, tailleur-pantalon bleu marine, chemisier bleu clair. Pas de jupe.
-
-Hélène est seule. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 36
-**S2E07 · image 36 · fichier `36_Equipe_joie_salle_blanche.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), l'équipe éclate de joie : Yuki saute dans les bras de Marco, Jo soulève Kevin du sol, Nadia serre Sofia dans ses bras, Lina rit, la main devant la bouche. Lumière chaude, plan large.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- NADIA : peau brune, chignon bouclé avec un crayon planté dedans, sweat à capuche jaune moutarde, jean.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- LINA CHENG : carré noir court avec une mèche blanche, blazer blanc, col roulé gris, pantalon gris clair. Pas de lunettes.
-
-Exactement sept personnes. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 36b
-**S2E07 · image 36b · fichier `36b_Ren_revient_Monsieur_H.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Ren et Monsieur H. sont debout côte à côte devant la baie vitrée et regardent la ville. Le vieil homme tient le verre d'eau. Conversation calme, plan moyen, trois quarts face.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- MONSIEUR H. (VISAGE) : environ 70 ans, cheveux plaqués gris foncé uniformes, fine moustache blanche et sourcils blancs, lunettes rondes, costume trois-pièces noir, chemise blanche, cravate noire.
-
-Seulement deux personnes. Les deux mains de Monsieur H. sont nues, sans gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 45
 **S2E07 · image 45 · fichier `45_Toit_aube_sept_silhouettes.png` · à joindre : s2e07-ref-planche-unique.jpg + s2e07-ref-image-45_a_retoucher.png**
