@@ -1,25 +1,10 @@
-# S2E07 « Le visage » : les 12 images restantes (prompts courts)
+# S2E07 « Le visage » : les 11 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 31
-**S2E07 · image 31 · fichier `31_Ren_Daichi_face_a_face.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Daichi (à gauche) et Ren (à droite) se font face, debout. Le visage de Daichi est ouvert et humble, le regard de Ren est chaleureux. Plan moyen, de profil.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Rien au revers de Daichi. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 32
 **S2E07 · image 32 · fichier `32_Ren_tend_main_Daichi_sourit.png` · à joindre : s2e07-ref-planche-unique.jpg**

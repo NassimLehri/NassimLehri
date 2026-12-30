@@ -119,9 +119,9 @@ window.SHOTS = [
   { img: '30b', desc: 'Monsieur H., le verre à la main, regarde Daichi', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .55, y1: .3 }, mood: 'doubt', min: 9, fx: { sfx: [{ t: .3, type: 'whoosh', amp: .25 }], ripples: { u: .347, v: .8, r: 34, flat: .25, per: 2.0, col: '200,230,255', a: .3 } }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.02, .04], text: 'Vous aussi, monsieur Mori ? Je vous ai tout donné.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .04], text: 'Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.' }] },
-  { img: '31', desc: 'Ren et Daichi face à face, comme à l’épisode 1', cam: 'push', mood: 'tension', min: 10, fx: { heartbeat: [.3, 5] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Tu m’as demandé qui me porterait le jour où je tomberais.', at: 1.0 },
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Je suis tombé, Ren. Ce matin. Devant tout le monde.' }] },
+  { img: '31', desc: 'Ren et Daichi face à face, comme à l’épisode 1', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .3 }, mood: 'tension', min: 10, fx: { heartbeat: [.3, 5] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Tu m’as demandé qui me porterait le jour où je tomberais.', at: 1.0 },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Je suis tombé, Ren. Ce matin. Devant tout le monde.' }] },
   { img: '32', desc: 'Ren lui tend la main ; cette fois, le sourire de Daichi atteint ses yeux', cam: 'push', mood: 'hope', min: 13, fx: { sunbeams: { u: .5, v: 0, ang: .3, col: '255,240,210', a: .25 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Alors je te porte. Comme tu l’as fait pour moi.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'r', text: 'Quatre cents entreprises. Tu veux vraiment les aider ?' },
