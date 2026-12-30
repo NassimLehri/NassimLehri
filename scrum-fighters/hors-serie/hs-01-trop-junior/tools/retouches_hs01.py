@@ -32,3 +32,8 @@ if '33' in sys.argv:
     d.polygon([(785,240),(1344,0),(1344,756),(1225,756),(1130,600),(785,560)],fill=255)
     d.polygon([(0,190),(60,190),(95,225),(215,225),(250,500),(225,756),(0,756)],fill=255)
     im=Image.composite(im.filter(ImageFilter.GaussianBlur(4.5)),im,m.filter(ImageFilter.GaussianBlur(14))); im.save(p)
+# 35 : même profondeur de champ derrière Sofia ; une seule fois après installation
+if '35' in sys.argv:
+    p='images/35_Rosa_et_Sofia_face_a_face.png'; im=Image.open(p); m=Image.new('L',im.size); d=ImageDraw.Draw(m)
+    d.polygon([(1040,250),(1344,120),(1344,756),(1190,756),(1150,600),(1040,590)],fill=255)
+    im=Image.composite(im.filter(ImageFilter.GaussianBlur(4)),im,m.filter(ImageFilter.GaussianBlur(12))); im.save(p)
