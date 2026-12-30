@@ -83,34 +83,34 @@ window.SHOTS = [
     sfx: [{ t: .3, type: 'clunk', amp: .4 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Café noir, sans sucre. Certaines choses ne changent pas.', at: 1.0, em: 'chaleureux, complice' },
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Qu’est-ce que tu fais ici, Daichi ?', em: 'sur ses gardes' }] },
-  { img: '16', desc: 'Daichi sur le coin du bureau regarde la tasse d’Okabe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .62, y1: .4 }, mood: 'soft', min: 10, fx: {
-    glint: [{ t: 1.0, x: .7, y: .35 }], sunbeams: { u: .9, v: .1, ang: .9, col: '255,215,160', a: .3 } }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu as gardé la tasse d’Okabe.', at: 1.6, em: 'nostalgique' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Elle me rappelle d’où je viens.', em: 'posé' },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Moi aussi, je me souviens d’où on vient. C’est pour ça que je fais ce que je fais.', em: 'doucement, une ombre dans la voix' }] },
+  { img: '16', desc: 'Daichi sur le coin du bureau regarde la tasse d’Okabe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .47, y1: .5 }, mood: 'soft', min: 10, fx: {
+    glint: [{ t: 1.0, x: .47, y: .75 }], sunbeams: { u: .1, v: .1, ang: .6, col: '255,215,160', a: .3 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Tu as gardé la tasse d’Okabe.', at: 1.6, em: 'nostalgique' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Elle me rappelle d’où je viens.', em: 'posé' },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Moi aussi, je me souviens d’où on vient. C’est pour ça que je fais ce que je fais.', em: 'doucement, une ombre dans la voix' }] },
   { type: 'vs', left: '17a', right: '17b', labelL: 'REN TAKEDA', labelR: 'DAICHI MORI', top: 'LE MIROIR', mood: 'epic', min: 8, lines: [
     { k: 'off', who: 'REN', text: 'Ton indice pousse les équipes à mentir.', at: 2.2, y: 545, em: 'ferme' },
     { k: 'off', who: 'DAICHI', text: 'Mon indice montre qui joue le jeu. Les équipes mentent toutes seules, Ren.', y: 545, em: 'calme, souriant' },
     { k: 'off', who: 'DAICHI', text: 'Je ne fais que leur tendre un miroir.', y: 545, em: 'doux, implacable' }] },
-  { img: '18', desc: 'Daichi à la porte, il se retourne, sourire', cam: 'pull', mood: 'villain', min: 9, fx: {
-    glow: { u: .45, v: .45, r: .3, col: '255,70,70', pulse: .7, a: .22 } }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu es dernier. Je ne peux pas te protéger si tu restes dernier.', at: .8, em: 'faussement bienveillant' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Je ne t’ai jamais demandé de me protéger.', em: 'sec' },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Non. La dernière fois non plus.', em: 'très doucement, ça frappe juste' }] },
-  { img: '19', desc: 'Ren seul, la main serrée sur la tasse d’Okabe', cam: 'push', mood: 'doubt', min: 8, fx: {
-    heartbeat: [.3, 5], gauge: { t: 1.0, from: .88, to: .84, ...G, ...REN } }, lines: [
-    { k: 'think', who: 'REN', text: 'Il sait exactement où appuyer. Il l’a toujours su.', at: 2.6, em: 'troublé' }] },
-  { img: '20', desc: 'Le soir, Gérard au téléphone dans son bureau vitré', cam: 'panL', mood: 'night', min: 10, fx: {
+  { img: '18', desc: 'Daichi à la porte, il se retourne, sourire', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .56, y1: .15 }, mood: 'villain', min: 9, fx: { sfx: [{ t: .2, type: 'clunk', amp: .4 }],
+    glow: { u: .56, v: .35, r: .3, col: '255,70,70', pulse: .7, a: .22 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Tu es dernier. Je ne peux pas te protéger si tu restes dernier.', at: .8, em: 'faussement bienveillant' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Je ne t’ai jamais demandé de me protéger.', em: 'sec' },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Non. La dernière fois non plus.', em: 'très doucement, ça frappe juste' }] },
+  { img: '19', desc: 'Ren seul, la main serrée sur la tasse d’Okabe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .5 }, mood: 'doubt', min: 8, fx: { glow: { u: .3, v: .47, r: .25, col: '255,215,140', flick: .1, a: .3 },
+    heartbeat: [.3, 5], gauge: { t: 1.0, from: .88, to: .84, ...G, x: 40, y: 70, ...REN } }, lines: [
+    { k: 'think', who: 'REN', pos: [.54, .82], text: 'Il sait exactement où appuyer. Il l’a toujours su.', at: 2.6, em: 'troublé' }] },
+  { img: '20', desc: 'Le soir, Gérard au téléphone dans son bureau vitré', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .2 }, mood: 'night', min: 10, fx: { glint: [{ t: 1.0, x: .5, y: .3 }],
     rain: .15, labels: [{ t: .4, x: .06, y: .08, text: 'LE SOIR' }] }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Oui, monsieur Mori. L’équipe pilote est toujours dernière.', at: 1.0, em: 'obéissant, tendu' },
-    { k: 'say', who: 'GÉRARD', side: 'r', text: 'Takeda ? Non. Il ne se doute de rien.', em: 'empressé' },
-    { k: 'think', who: 'GÉRARD', text: 'Il y a un an, c’est moi qui donnais les ordres au téléphone.', em: 'il raccroche, le regard vide' }] },
+    { k: 'say', who: 'GÉRARD', side: 'r', pos: [.54, .8], text: 'Oui, monsieur Mori. L’équipe pilote est toujours dernière.', at: 1.0, em: 'obéissant, tendu' },
+    { k: 'say', who: 'GÉRARD', side: 'r', pos: [.54, .8], text: 'Takeda ? Non. Il ne se doute de rien.', em: 'empressé' },
+    { k: 'think', who: 'GÉRARD', pos: [.54, .8], text: 'Il y a un an, c’est moi qui donnais les ordres au téléphone.', em: 'il raccroche, le regard vide' }] },
 
   // ---------------- ACTE 4 : LA TRICHE ----------------
-  { img: '21', desc: 'La nuit, l’open space vide, Yuki seule devant son écran', cam: 'push', mood: 'night', min: 9, fx: {
-    glow: { u: .5, v: .55, r: .15, col: '160,200,255', flick: .2, a: .35 }, labels: [{ t: .4, x: .06, y: .08, text: '22H14' }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Ce soir-là, Yuki reste tard. Encore.', at: 1.2 },
-    { k: 'think', who: 'YUKI', text: 'Trois points… cinq. Cinq… huit.', em: 'hésitante, puis décidée' }] },
+  { img: '21', desc: 'La nuit, l’open space vide, Yuki seule devant son écran', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.35, x1: .62, y1: .7 }, mood: 'night', min: 9, fx: {
+    glow: { u: .655, v: .65, r: .15, col: '160,200,255', flick: .2, a: .35 }, labels: [{ t: .4, x: .06, y: .08, text: '22H14' }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Ce soir-là, Yuki reste tard. Encore.', at: 1.2 },
+    { k: 'think', who: 'YUKI', pos: [.02, .8], text: 'Trois points… cinq. Cinq… huit.', em: 'hésitante, puis décidée' }] },
   { img: '22', desc: 'Gros plan sur l’écran de Yuki : les estimations changent', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .55, y1: .5 }, mood: 'tension', min: 8, fx: {
     heartbeat: [.5, 8], sfx: [{ t: 1.2, type: 'beep', amp: .4 }, { t: 2.4, type: 'beep', amp: .4 }, { t: 3.6, type: 'beep', amp: .4 }],
     labels: [{ t: 1.2, x: .52, y: .34, text: '3 → 5' }, { t: 2.4, x: .52, y: .46, text: '5 → 8' }, { t: 3.6, x: .52, y: .58, text: '8 → 13' }] }, lines: [

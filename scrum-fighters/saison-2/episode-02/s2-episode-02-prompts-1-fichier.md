@@ -1,87 +1,10 @@
-# S2E02 « L'indice » : les 36 images restantes (prompts courts)
+# S2E02 « L'indice » : les 31 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
-
-## Image 16
-**S2E02 · image 16 · fichier `16_Daichi_regarde_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée. Daichi, à gauche, assis sur le coin du bureau, regarde avec nostalgie une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée, posée devant lui. Ren, à droite, assis, l'observe. Plan rapproché.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Une seule tasse. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 18
-**S2E02 · image 18 · fichier `18_Daichi_porte_sourire.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée. Daichi est à la porte ouverte, une main sur la poignée. Il se retourne vers nous avec un sourire triste. Plan moyen, la moitié de son visage dans l'ombre.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-
-Daichi est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 19
-**S2E02 · image 19 · fichier `19_Ren_serre_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée, dans la pénombre. Ren est assis seul, les yeux baissés, une main serrée autour de sa tasse, une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée. Une seule lampe allumée. Plan rapproché.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Ren est la seule personne de l'image. Une seule tasse. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 20
-**S2E02 · image 20 · fichier `20_Gerard_telephone_soir.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : le soir, dans son bureau vitré (vignette BUREAU DE GÉRARD de la planche), Gérard est debout près de la vitre, un téléphone à l'oreille, l'air soumis et honteux. Les lumières de la ville derrière lui. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- GÉRARD : cheveux gris coiffés en arrière, lunettes, rasé de près, costume noir, chemise noire, cravate bordeaux.
-
-Gérard est la seule personne de l'image. Mains nues, sans gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 21
-**S2E02 · image 21 · fichier `21_Yuki_seule_nuit.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : la nuit, dans l'open space vide (vignette OPEN SPACE de la planche), Yuki est seule à son bureau, éclairée par son écran. Toutes les autres chaises sont vides. Plan large, solitude.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Yuki est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 22
 **S2E02 · image 22 · fichier `22_Ecran_de_Yuki.png` · à joindre : rien**
