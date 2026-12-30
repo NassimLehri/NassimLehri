@@ -205,11 +205,11 @@ window.SHOTS = [
     posterLabels: [['À FAIRE', .25, .32], ['EN COURS (MAX 3)', .42, .32], ['EN TEST (MAX 2)', .6, .32], ['CHEZ LE CLIENT', .77, .32]] }, lines: [
     { k: 'say', who: 'JO', side: 'l', text: 'Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.', at: 1.0, em: 'méthodique' },
     { k: 'say', who: 'MARCO', side: 'r', text: '« Arrêter de commencer, commencer à finir. » Il m’a fallu trente ans pour comprendre cette phrase.', em: 'nostalgique, amusé' }] },
-  { img: '44', desc: 'La nuit, sur le toit, Sofia et Ren seuls', cam: 'pull', mood: 'soft', min: 10, fx: {
+  { img: '44', desc: 'La nuit, sur le toit, Sofia et Ren seuls', cam: { z0: 1.08, x0: .5, y0: .3, z1: 1.0, x1: .5, y1: .5 }, mood: 'soft', min: 10, fx: { glint: [{ t: 3, x: .82, y: .2 }], sfx: [{ t: .2, type: 'whoosh', amp: .2 }],
     sunbeams: { u: .8, v: 0, ang: .7, col: '190,210,255', a: .2 }, labels: [{ t: .4, x: .06, y: .08, text: 'LA NUIT — SUR LE TOIT' }] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai été dure avec elle.', at: 1.4, em: 'fatiguée' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Tu as été honnête. Demain, elle aura besoin que tu sois à côté d’elle.', em: 'doux' },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Je serai à côté d’elle.', em: 'un petit sourire' }] },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'J’ai été dure avec elle.', at: 1.4, em: 'fatiguée' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Tu as été honnête. Demain, elle aura besoin que tu sois à côté d’elle.', em: 'doux' },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Je serai à côté d’elle.', em: 'un petit sourire' }] },
 
   // ---------------- ACTE 8 : LA REVUE DE SPRINT ----------------
   { img: '45', desc: 'La grande salle de revue, comble ; Daichi et Gérard au premier rang', cam: 'pull', mood: 'tension', min: 8, fx: {
