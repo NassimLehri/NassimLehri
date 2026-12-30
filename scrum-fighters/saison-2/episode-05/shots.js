@@ -164,8 +164,8 @@ window.SHOTS = [
     { k: 'narr', who: 'NARRATEUR', pos: [.38, .04], text: 'Deux semaines plus tard, l’export en un clic est en ligne.', at: 1.8 },
     { k: 'say', who: 'YUKI', side: 'l', pos: [.03, .8], text: 'Quatre-vingts clients l’ont utilisé dès le premier jour.' },
     { k: 'say', who: 'SOFIA', side: 'r', pos: [.16, .82], text: 'Et plus un seul ticket sur l’export depuis.', em: 'un vrai sourire' }] },
-  { img: '41', desc: 'Sofia croise le regard de Ren à travers l’open space ; un petit signe de tête', cam: 'pull', mood: 'soft', min: 7, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: 1.2, type: 'glint', amp: .3 }] }, lines: [
-    { k: 'think', who: 'SOFIA', side: 'l', text: 'Je n’ai toujours pas pardonné à Gérard. Mais je fais confiance à Ren.', at: 1.0 }] },
+  { img: '41', desc: 'Sofia croise le regard de Ren à travers l’open space ; un petit signe de tête', cam: 'pull', mood: 'soft', min: 7, fx: { glow: { u: .84, v: .4, r: .25, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: 1.2, type: 'glint', amp: .3 }] }, lines: [
+    { k: 'think', who: 'SOFIA', side: 'l', pos: [.4, .05], text: 'Je n’ai toujours pas pardonné à Gérard. Mais je fais confiance à Ren.', at: 1.0 }] },
   { img: '41b', desc: 'Daichi au téléphone, dans son bureau vitré, les chiffres de l’export à l’écran', cam: 'push', mood: 'villain', min: 11, fx: { heartbeat: [7, 11] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Oui, Monsieur. Le tableau 3D ne sera pas prêt pour Francfort.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Non. Elle a dit non. Et les clients lui donnent raison.' },
@@ -180,16 +180,16 @@ window.SHOTS = [
     { k: 'say', who: 'GÉRARD', side: 'r', text: 'Au sous-sol. Avec les dossiers dont personne ne veut. On se comprend, eux et moi.' }] },
   { img: '42', desc: 'Gros plan sur la jauge de Gérard (3 → 4 %)', cam: { z0: 1.6, x0: 0.8, y0: 0.6, z1: 1.75, x1: 0.8, y1: 0.62 }, mood: 'hope', min: 7, fx: { gauge: { t: 1.0, from: 0.03, to: 0.04, ...G, ...GER } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'La jauge de Gérard remonte d’un point. Un seul.', at: 2.4 }] },
-  { img: '44', desc: 'Le siège de Francfort, la nuit ; Marco seul devant son écran', cam: 'push', mood: 'tension', min: 10, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'FRANCFORT — LA NUIT' }], scan: { a: .2 } }, lines: [
+  { img: '44', desc: 'Le siège de Francfort, la nuit ; Marco seul devant son écran', cam: 'push', mood: 'tension', min: 10, fx: { labels: [{ t: 0.4, x: 0.8, y: 0.92, text: 'FRANCFORT — LA NUIT' }], scan: { a: .2 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Au même moment, à Francfort.', at: 1.8 },
     { k: 'think', who: 'MARCO', side: 'l', text: '« Accès à tout. » Projet Monolithe. Calendrier de cession par lots.' }] },
   { img: '45', desc: 'Gros plan Marco, le visage éclairé par l’écran, horrifié', cam: 'push', mood: 'sting', min: 9, fx: { sfx: [{ t: 0.5, type: 'sting', amp: 0.7 }], heartbeat: [.5, 9], tunnel: { t: .3, end: 9, max: .3 } }, lines: [
     { k: 'whisper', who: 'MARCO', pos: [0.06, 0.1], text: 'Ils vont vendre la Tour. Et l’équipe avec.', at: 1.0 },
-    { k: 'think', who: 'MARCO', side: 'l', text: 'Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test.' }] },
+    { k: 'think', who: 'MARCO', side: 'l', pos: [.54, .78], text: 'Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test.' }] },
   { type: 'black', mood: 'silence', min: 6, fx: { nextEp: { t: .6, title: 'L’ALLIANCE' } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Prochain épisode : « L’alliance ».', at: 1.0 }] },
-  { img: '47', desc: 'Post-générique : la salle serveurs ; Lina Cheng frappe à la porte, Jo ouvre', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SALLE SERVEURS — CETTE NUIT' }], sfx: [{ t: 0.4, type: 'clunk', amp: 0.5 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
-    { k: 'say', who: 'LINA', side: 'l', text: 'Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous.', at: 1.6 },
-    { k: 'say', who: 'JO', side: 'r', text: 'Et ?', em: 'méfiant' },
-    { k: 'say', who: 'LINA', side: 'l', text: 'Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux.' }] },
+  { img: '47', desc: 'Post-générique : la salle serveurs ; Lina Cheng frappe à la porte, Jo ouvre', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.09, y: 0.93, text: 'SALLE SERVEURS — CETTE NUIT' }], sfx: [{ t: 0.4, type: 'clunk', amp: 0.5 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
+    { k: 'say', who: 'LINA', side: 'l', pos: [.54, .8], text: 'Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous.', at: 1.6 },
+    { k: 'say', who: 'JO', side: 'l', pos: [.03, .74], text: 'Et ?', em: 'méfiant' },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.54, .59], text: 'Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux.' }] },
 ];
