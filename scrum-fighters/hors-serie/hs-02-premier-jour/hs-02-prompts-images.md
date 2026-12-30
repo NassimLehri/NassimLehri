@@ -198,18 +198,16 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 17
-**HS02 · image 17 · fichier `17_Kevin_monte_son_film.png` · à joindre : hs-02-ref-planche-unique.jpg + ton image 10**
+**HS02 · image 17 · fichier `17_Kevin_monte_son_film.png` · à joindre : hs-02-ref-planche-unique.jpg**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : la nuit, dans le même petit studio, Kevin est assis à son bureau devant un ordinateur portable. Il rit de bonheur, le visage éclairé par l'écran, qui se reflète dans ses lunettes. Une tasse, des carnets, la caméra noire posée à côté de lui. Plan rapproché, de trois quarts face.
-
-La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : la même pièce. Ne recopie pas sa composition, dessine la nouvelle scène.
+Scène : la nuit, dans la petite chambre d'étudiant de Kevin, éclairée par une seule lampe de bureau. Vue de face, depuis l'autre côté du bureau : au premier plan, le dos d'un ordinateur portable ouvert. Derrière, Kevin est assis sur une chaise, penché vers l'écran, les DEUX MAINS posées sur le clavier. Il sourit de toutes ses dents, les yeux grands ouverts et brillants, le visage éclairé par la lueur bleutée de l'écran, qui se reflète dans ses lunettes. À côté de l'ordinateur, une caméra professionnelle noire et une tasse. Au fond, une fenêtre avec les lumières de la ville. Plan rapproché.
 
 Personnages (vignettes de la planche) :
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
 
-Kevin est seul. On ne voit pas le contenu de l'écran. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Kevin est seul. AUCUN téléphone sur l'image. Kevin n'est pas assis sur le lit. On ne voit pas le contenu de l'écran. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir. Format paysage 16:9.
 ```
 
@@ -297,7 +295,7 @@ La planche jointe donne les personnages et les décors. L'autre image jointe ser
 Personnages (vignettes de la planche) :
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
 
-Kevin est seul. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Kevin est assis par terre, pas sur le lit, et il ne rit pas : sa pose est totalement différente de l'image jointe. Kevin est seul. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir. Format paysage 16:9.
 ```
 
