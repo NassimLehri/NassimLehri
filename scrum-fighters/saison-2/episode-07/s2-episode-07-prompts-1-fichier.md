@@ -1,50 +1,8 @@
-# S2E07 « Le visage » : les 3 images restantes (prompts courts)
+# S2E07 « Le visage » : les 0 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 46
-**S2E07 · image 46 · fichier `46_Sofia_Ren_soleil_dos.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit, au lever du soleil, ciel doré (vignette TOIT À L'AUBE de la planche), Sofia (à gauche) et Ren (à droite) sont debout, vus de face, le soleil levant derrière eux. Sofia rit, Ren la regarde avec tendresse. Plan moyen, contour doré.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 49
-**S2E07 · image 49 · fichier `49_Okabe_jardin_tasses.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : à l'aube, dans un petit jardin japonais (pierres moussues, érable, brume dorée), Okabe est à genoux sur une véranda en bois. Il verse de l'eau d'une petite bouilloire en fonte dans l'une des deux tasses simples en céramique posées devant lui. Le geste est celui de la vignette GESTE D'OKABE de la planche, mais l'image est en couleurs douces. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- OKABE : très âgé, cheveux blancs attachés, barbiche blanche, veste japonaise bleu nuit sur kimono gris.
-
-Okabe est seul. Exactement deux tasses. Pas de noir et blanc. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 50
-**S2E07 · image 50 · fichier `50_Deux_tasses_place_vide.png` · à joindre : ton image 49 (la même véranda, les mêmes tasses)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : gros plan de deux tasses en céramique fumantes sur une table basse en bois, sur la même véranda japonaise à l'aube. L'une est posée devant un coussin vide. Brume du matin dans le jardin, attente silencieuse.
-
-Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 49 jointe.
-
-Personne sur l'image. Exactement deux tasses. Mains naturelles à cinq doigts. Aucun texte dans l'image.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 

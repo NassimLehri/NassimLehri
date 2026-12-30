@@ -184,19 +184,19 @@ window.SHOTS = [
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Monsieur Takeda… L’équipe de Nadia m’a demandé de devenir son Scrum Master.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Et tu as répondu quoi ?' },
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Que j’étais « à accompagner ». Et que j’acceptais.', em: 'un grand sourire' }] },
-  { img: '46', desc: 'Sofia et Ren, un peu à l’écart, le soleil dans le dos', cam: 'push', mood: 'soft', min: 10, fx: { sunbeams: { u: .5, v: .2, ang: .2, col: '255,210,140', a: .35 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu restes, alors ?', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Tant qu’on aura besoin de quelqu’un pour les cafés.' },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Alors tu restes longtemps.', em: 'elle rit' }] },
+  { img: '46', desc: 'Sofia et Ren, un peu à l’écart, le soleil dans le dos', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .48, y1: .3 }, mood: 'soft', min: 10, fx: { glint: [{ t: 1.0, x: .505, y: .36 }], heartbeat: [6, 9], sunbeams: { u: .505, v: .36, ang: .2, col: '255,210,140', a: .35 } }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .03], text: 'Tu restes, alors ?', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Tant qu’on aura besoin de quelqu’un pour les cafés.' },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .03], text: 'Alors tu restes longtemps.', em: 'elle rit' }] },
   { img: '46b', desc: 'Main dans la main face au soleil ; Sofia pose la tête sur l’épaule de Ren (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .54, y1: .3 }, mood: 'soft', min: 7, fx: { sunbeams: { u: .71, v: .33, ang: .2, col: '255,210,140', a: .4 }, glow: { u: .71, v: .36, r: .35, col: '255,220,160', pulse: .3, a: .2 }, glint: [{ t: 2.4, x: .71, y: .33 }], heartbeat: [.6, 5.5] } },
   { img: '47', desc: 'Gros plan Ren face au soleil ; sa jauge monte à 100 %', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.05, x1: .5, y1: .1 }, mood: 'hero', min: 11, fx: { gauge: { t: 1.0, from: 0.9, to: 1, ...G, x: 600, ...REN }, sunbeams: { u: .71, v: .33, ang: .2, col: '255,215,150', a: .4 }, glow: { u: .5, v: .45, r: .45, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
     { k: 'think', who: 'REN', side: 'l', pos: [.03, .8], text: 'Un Scrum Master réussit quand on n’a plus besoin de lui.', at: 2.4 },
     { k: 'think', who: 'REN', side: 'l', pos: [.03, .8], text: 'Une équipe réussit quand elle n’a plus peur.' }] },
   { type: 'black', mood: 'silence', min: 6, fx: { logo: .8 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Scrum Fighters. Fin de la saison 2.', at: 1.0 }] },
-  { img: '49', desc: 'Post-générique : Tokyo, un petit jardin japonais à l’aube ; Okabe, très âgé, verse de l’eau dans deux tasses', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'TOKYO' }], sunbeams: { u: .3, v: 0, ang: .4, col: '255,225,170', a: .3 }, ripples: { u: .5, v: .65, r: 50, flat: .35, per: 1.3, col: '220,230,255', a: .3, w: 2 } }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Tokyo.', at: 1.6 },
-    { k: 'say', who: 'OKABE', side: 'l', text: 'Mon élève a grandi.', em: 'très calme' },
-    { k: 'say', who: 'OKABE', side: 'l', text: 'Il est temps qu’il rencontre les autres.' }] },
-  { img: '50', desc: 'Les deux tasses fumantes sur une table basse, l’une devant une place vide', cam: 'push', mood: 'teaser', min: 9, fx: { subtitle: { t: 1.4, text: 'SAISON 3 — LES MAÎTRES' }, logo2: 7.0, fadeOut: 1.8 } },
+  { img: '49', desc: 'Post-générique : Tokyo, un petit jardin japonais à l’aube ; Okabe, très âgé, verse de l’eau dans deux tasses', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .55, y1: .45 }, mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.03, y: 0.87, text: 'TOKYO' }], sunbeams: { u: .3, v: 0, ang: .4, col: '255,225,170', a: .3 }, ripples: { u: .523, v: .81, r: 26, flat: .35, per: 1.3, col: '220,230,255', a: .3, w: 2 } }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Tokyo.', at: 1.6 },
+    { k: 'say', who: 'OKABE', side: 'l', pos: [.02, .03], text: 'Mon élève a grandi.', em: 'très calme' },
+    { k: 'say', who: 'OKABE', side: 'l', pos: [.02, .03], text: 'Il est temps qu’il rencontre les autres.' }] },
+  { img: '50', desc: 'Les deux tasses fumantes sur une table basse, l’une devant une place vide', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .48, y1: .85 }, mood: 'teaser', min: 9, fx: { sunbeams: { u: .3, v: 0, ang: .4, col: '255,225,170', a: .3 }, glint: [{ t: 1.2, x: .523, y: .81 }], subtitle: { y: 30, t: 1.4, text: 'SAISON 3 — LES MAÎTRES' }, logo2: 7.0, logo2y: 190, fadeOut: 1.8 } },
 ];
