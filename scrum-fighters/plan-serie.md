@@ -41,14 +41,14 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 - **Rythme** : un tous les quinze jours.
 - **Ne rien dévoiler** : la vague 1 ne doit rien révéler de la saison 2.
 - **Rangement** : `hors-serie/hs-NN-titre/`, et tous les fichiers préfixés par `hs-NN-` (à ne pas confondre avec `sN-`, réservé aux saisons).
-- **Scripts écrits** : `hors-serie/hs-01-trop-junior/hs-01-script.md`, `hors-serie/hs-02-premier-jour/hs-02-script.md`.
+- **Scripts écrits** : `hors-serie/hs-01-trop-junior/hs-01-script.md`, `hors-serie/hs-02-premier-jour/hs-02-script.md`, `hors-serie/hs-03-le-badge/hs-03-script.md`.
 
 ### Les dix épisodes
 
 | N° | Titre provisoire | Personnage | Idée | Lien avec la série |
 |---|---|---|---|---|
 | S1 | **Douze ans de nuits** | Jo | Pourquoi Jo ne travaille que la nuit : un incident de production il y a douze ans, une erreur dont on l'a rendu seul responsable, et la nuit choisie pour ne plus jamais être en réunion. | « Douze ans de nuits » (épisode 7) ; les « sept personnes avant Ren, en douze ans » (épisode 6) |
-| S2 | **Le badge** | Marco | Marco à 25 ans, idéaliste, puis trente ans de promesses non tenues : « l'année prochaine, le poste est à toi ». Comment il est devenu méfiant. | Le badge qu'il pose sur la table (épisodes 6 et 7) ; sa tentation en saison 2 |
+| S2 | **Le badge** | Marco | Marco à 22 ans, idéaliste, puis trente ans de promesses non tenues : « l'année prochaine, le poste est à toi ». Comment il est devenu méfiant. | Le badge qu'il pose sur la table (épisodes 6 et 7) ; sa tentation en saison 2 |
 | S3 | **Trop junior** | Sofia | Le premier poste de PO de Sofia, ailleurs, où on ne l'écoutait jamais. Pourquoi « trop junior » l'a tant blessée. | La rumeur de l'épisode 2 ; « un PO dit non » (épisode 7) |
 | S4 | **Le fuseau horaire** | Yuki | Yuki à l'école, la peur de décevoir et le perfectionnisme. Son premier bug en production, la nuit, toute seule. | « C'est moi qui vais tout faire rater » (épisode 7) |
 | S5 | **Premier jour** | Kevin | Le premier jour de stage de Kevin, Gérard qui le prend sous son aile, et le moment où on lui demande de couper la vidéo. | Les aveux de l'épisode 7 |

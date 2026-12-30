@@ -8,7 +8,7 @@
 - **Personnages** :
   - **Kevin** : au premier jour, il porte **la veste de costume grise de son père, trop grande**, sur sa chemise bleu clair. Gérard la lui fait enlever et retrousser ses manches (plan 9) : c'est sa tenue de toute la série. La veste revient au plan 30.
   - **Gérard**, version saison 1 : costume anthracite, chemise blanche, cravate bordeaux. Ici, il est **chaleureux**. C'est ce qui fait peur.
-  - **Marco**, **Yuki**, **Jo**, **Sofia** et **Ren**, tenues de la saison 1.
+  - **Marco**, **Yuki**, **Jo**, **Sofia** et **Ren**, tenues de la saison 1.  Marco a le gilet gris dans le passé (plans 12, 22, 23), puis le gilet noir et les cheveux argentés de la fin de la saison 1 (plans 37 et 41).
   - **L'homme au carton** (une scène) : le septième Scrum Master, celui d'avant Ren (« Sept personnes avant Ren, en douze ans », épisode 6).
   - **La mère de Kevin** et **une cliente** (voix seulement).
   - **Claire**, 52 ans, nouvelle collègue (épilogue).

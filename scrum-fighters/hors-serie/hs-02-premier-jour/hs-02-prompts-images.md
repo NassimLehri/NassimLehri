@@ -1,7 +1,7 @@
 # HS02 « Premier jour » : prompts des 29 images
 
 1. Ouvre une **nouvelle conversation** pour chaque image et colle un seul bloc.
-2. Joins **`hs-02-ref-planche-unique.jpg`** (les 7 personnages et les 5 décors dans un seul fichier).
+2. Joins **`hs-02-ref-planche-unique.jpg`** (les personnages et les décors dans un seul fichier).
 3. Quand c'est indiqué, joins aussi **une image que tu as déjà générée**. Jamais plus de 2 fichiers.
 4. **Suis l'ordre des numéros** : chaque image réutilisée vient toujours avant.
 
@@ -356,7 +356,7 @@ La planche jointe donne les personnages et les décors. L'autre image jointe ser
 Personnages (vignettes de la planche) :
 - SOFIA : 30 ans, cheveux bruns en queue de cheval, gilet beige à manches longues, chemise blanche à col, pantalon sombre. Pas de jupe.
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
-- MARCO : 50 ans, cheveux brun-gris courts, barbe courte, gilet de laine gris sans manches sur une chemise bleu clair aux manches retroussées, pantalon gris. JAMAIS de lunettes.
+- MARCO : vignette MARCO, FIN DE SAISON 1 : 52 ans, cheveux argentés courts, barbe grise courte, gilet NOIR sans manches boutonné sur une chemise bleu clair aux manches retroussées, pantalon sombre, sans cravate. JAMAIS de lunettes.
 
 Exactement trois personnes, toutes assises par terre. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
@@ -421,7 +421,7 @@ Personnages (vignettes de la planche) :
 - YUKI : 24 ans, cheveux noirs au carré avec une frange, sweat à capuche VERT foncé (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
 - SOFIA : 30 ans, cheveux bruns en queue de cheval, gilet beige à manches longues, chemise blanche à col, pantalon sombre. Pas de jupe.
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
-- MARCO : 50 ans, cheveux brun-gris courts, barbe courte, gilet de laine gris sans manches sur une chemise bleu clair aux manches retroussées, pantalon gris. JAMAIS de lunettes.
+- MARCO : vignette MARCO, FIN DE SAISON 1 : 52 ans, cheveux argentés courts, barbe grise courte, gilet NOIR sans manches boutonné sur une chemise bleu clair aux manches retroussées, pantalon sombre, sans cravate. JAMAIS de lunettes.
 - JO : 38 ans, cheveux noirs ébouriffés, barbe de trois jours, sweat à capuche noir ouvert sur un haut gris foncé, badge, pantalon noir.
 - REN : 32 ans, cheveux bleu nuit en bataille, veste de costume bleu marine ouverte sur une chemise GRISE À COL ouvert, sans cravate, pantalon bleu marine. Jamais de t-shirt.
 

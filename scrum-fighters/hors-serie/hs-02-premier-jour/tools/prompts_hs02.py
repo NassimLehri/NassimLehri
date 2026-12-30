@@ -3,12 +3,11 @@ import os,re
 from PIL import Image,ImageDraw,ImageFont
 H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'; S=H+'../../'; E1=S+'episode-01/images/00_REF_'
 F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',38)
-C=[('KEVIN',S+'references/ref-fiche-00_REF_KEVIN_CDI.png'),('GÉRARD',E1+'Gerard_Bastion.png'),('MARCO',E1+'Marco.png'),('SOFIA',E1+'Sofia.png'),
-('YUKI',E1+'Yuki.png'),('JO',E1+'Jo.png'),('REN',E1+'Ren_Takeda.png'),('DÉCOR : LA TOUR',S+'episode-01/images/01_Gratte_ciel_orage.png'),
+C=[('KEVIN',S+'references/ref-fiche-00_REF_KEVIN_CDI.png'),('GÉRARD',E1+'Gerard_Bastion.png'),('MARCO',E1+'Marco.png'),('SOFIA',E1+'Sofia.png'),('YUKI',E1+'Yuki.png'),('JO',E1+'Jo.png'),('REN',E1+'Ren_Takeda.png'),('MARCO, FIN DE SAISON 1',S+'references/ref-fiche-00_REF_MARCO_S2.png'),('DÉCOR : LA TOUR',S+'episode-01/images/01_Gratte_ciel_orage.png'),
 ('DÉCOR : LE HALL',S+'episode-01/images/18_Hall_marbre_badge_Ren.png'),('DÉCOR : OPEN SPACE',S+'episode-07/images/35_Kevin_seuil.png'),('DÉCOR : SALLE DE MONTAGE',S+'episode-04/images/32_Gerard_Kevin_montage.png'),('DÉCOR : SOUS-SOL',S+'references/ref-decor-10_Jo_terminal_nuit.png')]
-w,h,b=1000,563,54; s=Image.new('RGB',(4*(w+10)+10,3*(h+b+10)+10),'white'); d=ImageDraw.Draw(s)
+w,h,b=1000,563,54; s=Image.new('RGB',(5*(w+10)+10,3*(h+b+10)+10),'white'); d=ImageDraw.Draw(s)
 for i,(l,p) in enumerate(C):
-    x=10+i%4*(w+10); y=10+i//4*(h+b+10); s.paste(Image.open(p).convert('RGB').resize((w,h),Image.LANCZOS),(x,y)); d.text((x+(w-d.textlength(l,font=F))/2,y+h+5),l,fill='black',font=F)
+    x=10+i%5*(w+10); y=10+i//5*(h+b+10); s.paste(Image.open(p).convert('RGB').resize((w,h),Image.LANCZOS),(x,y)); d.text((x+(w-d.textlength(l,font=F))/2,y+h+5),l,fill='black',font=F)
 PL='hs-02-ref-planche-unique.jpg'; s.save(H+'references/'+PL,quality=88)
 K,G,Ma,So,Y,Jo,R='KEVIN','GÉRARD','MARCO','SOFIA','YUKI','JO','REN'
 P={K:"22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.",
@@ -23,6 +22,7 @@ CL="CLAIRE (pas sur la planche) : 52 ans, cheveux poivre et sel mi-longs, visage
 HC="Un homme de 40 ans (pas sur la planche) : cheveux châtains en désordre, joues creuses, cernes, chemise claire froissée, manteau brun sur le bras."
 CO="un cordon ROUGE VIF tressé"
 FV="Tous les figurants ont un vrai visage dessiné, différent de celui des personnages."; NR="Aucun rouge vif sur l'image."; ST="le petit studio de Kevin (un lit étroit, un bureau, une fenêtre, des étagères avec des appareils photo)"
+M7={Ma:"vignette MARCO, FIN DE SAISON 1 : 52 ans, cheveux argentés courts, barbe grise courte, gilet NOIR sans manches boutonné sur une chemise bleu clair aux manches retroussées, pantalon sombre, sans cravate. JAMAIS de lunettes."}
 # numéro, fichier, scène, personnages, image déjà générée, précisions, tenues remplacées, ambiance (p passé, r présent, v vision)
 M=[
 ('04','Kevin_au_pied_de_la_Tour',"un matin gris et venteux d'hiver, au pied de l'immense tour de verre noir (vignette LA TOUR, mais sans orage, sans éclair et sans pluie). Kevin, vu de trois quarts dos, tout petit au bas de l'image, lève la tête vers le sommet en tenant la bretelle de sa sacoche. Forte contre-plongée, la tour écrase l'image.",[K],0,"Kevin est seul. Aucun logo ni enseigne. "+NR,V,'p'),
@@ -48,18 +48,18 @@ M=[
 ('32','Kevin_face_au_cordon',f"une vision : Kevin est debout dans un vide entièrement noir, vu de trois quarts dos. Devant lui pend {CO}, venu de très haut, qui luit doucement. Il lève lentement la main vers lui, sans encore le toucher. Son visage, de profil, est éclairé de rouge. Plan moyen large, très contrasté.",[K],"16 (le même cordon rouge)","Kevin est seul. Rien d'autre que le noir et le cordon.",{},'v'),
 ('33','Main_tire_le_cordon',f"très gros plan : une main de jeune homme, manche de chemise bleu clair retroussée, se referme fermement sur {CO} et tire vers le bas. Le cordon tendu luit, des éclats de lumière jaillissent autour du poing. Fond noir.",[],"32 (le même cordon, la même manche)","Une seule main fermée, cinq doigts bien dessinés. Aucun visage.",{},'v'),
 ('36','Kevin_en_larmes_couloir',"dans un couloir clair de la tour, près d'une grande porte en bois fermée, Kevin est assis par terre contre le mur, les genoux repliés, ses lunettes à la main. Il pleure en silence, le regard au sol. Lumière de fin de matinée par une grande fenêtre. Plan moyen large, beaucoup de vide autour de lui.",[K],0,"Kevin est seul et ne porte PAS ses lunettes sur le nez : il les tient à la main, une seule paire. "+NR,{},'r'),
-('37','Sofia_et_Marco_assis_par_terre',"dans le même couloir, Sofia et Marco se sont assis par terre contre le mur, de chaque côté de Kevin : Sofia à gauche, Kevin au milieu, Marco à droite. Sofia pose doucement une main sur l'épaule de Kevin. Marco regarde devant lui, la tête un peu baissée, sincère. Kevin, les yeux rouges, a remis ses lunettes. Lumière plus chaude. Plan moyen, de face.",[So,K,Ma],"36 (le même couloir)","Exactement trois personnes, toutes assises par terre. "+NR,{},'r'),
+('37','Sofia_et_Marco_assis_par_terre',"dans le même couloir, Sofia et Marco se sont assis par terre contre le mur, de chaque côté de Kevin : Sofia à gauche, Kevin au milieu, Marco à droite. Sofia pose doucement une main sur l'épaule de Kevin. Marco regarde devant lui, la tête un peu baissée, sincère. Kevin, les yeux rouges, a remis ses lunettes. Lumière plus chaude. Plan moyen, de face.",[So,K,Ma],"36 (le même couloir)","Exactement trois personnes, toutes assises par terre. "+NR,M7,'r'),
 ('38','Jo_offre_le_cordon',f"dans l'open space (vignette OPEN SPACE), près d'un bureau, Jo tend à Kevin {CO} assez court, terminé par un gros nœud, posé dans sa main ouverte. Jo a un sourire en coin. Kevin le regarde, ému, les yeux encore un peu rouges. Plan rapproché, lumière chaude.",[Jo,K],"16 (la même couleur et le même tressage du cordon)","Exactement deux personnes. Le cordon fait la longueur d'un avant-bras. C'est le seul rouge vif.",{},'r'),
 ('39','Claire_sur_le_banc',"dans le même hall de marbre, le même banc et exactement le même cadrage que l'image jointe, mais par un beau matin d'été, plein de soleil. Une femme de 52 ans est assise seule au milieu du banc, une pochette contre elle, un sourire poli et inquiet. Quelques employés passent, un peu flous. Plan large de face, symétrique.",[],"05 (le même hall, le même banc, le même cadrage)","KEVIN n'est PAS sur l'image : la femme est à sa place. "+CL+" "+FV+" "+NR,{},'r'),
 ('40','Kevin_tend_la_main',"dans le même hall ensoleillé, devant le banc de marbre. Kevin, debout à gauche, se penche un peu et tend la main avec un grand sourire franc. Claire, à droite, se lève du banc, surprise et soulagée, et avance la main vers la sienne. Un rayon de soleil tombe sur eux. Plan moyen, de profil, même cadrage que l'image jointe.",[K],"07 (le même cadrage, la même pose : Kevin prend la place de l'homme de gauche, Claire celle du jeune homme)","Exactement deux personnes nettes. Ni Gérard ni veste grise. Les mains sont sur le point de se serrer, bien dessinées et séparées. "+CL+" "+NR,{},'r'),
-('41','Equipe_accueille_Claire',f"dans l'open space ensoleillé (vignette OPEN SPACE), l'équipe accueille Claire autour du bureau de Kevin. De gauche à droite : Yuki et Sofia souriantes, Claire au centre, touchée, Kevin qui lui montre {CO} court accroché à sa lampe de bureau, puis Marco, Jo, et Ren qui apporte deux tasses de café. Plan large chaleureux.",[Y,So,K,Ma,Jo,R],"40 (le visage et la tenue de Claire)","Exactement sept personnes, pas de figurants. Un seul cordon rouge, seul rouge vif de l'image. "+CL,{},'r'),
+('41','Equipe_accueille_Claire',f"dans l'open space ensoleillé (vignette OPEN SPACE), l'équipe accueille Claire autour du bureau de Kevin. De gauche à droite : Yuki et Sofia souriantes, Claire au centre, touchée, Kevin qui lui montre {CO} court accroché à sa lampe de bureau, puis Marco, Jo, et Ren qui apporte deux tasses de café. Plan large chaleureux.",[Y,So,K,Ma,Jo,R],"40 (le visage et la tenue de Claire)","Exactement sept personnes, pas de figurants. Un seul cordon rouge, seul rouge vif de l'image. "+CL,M7,'r'),
 ('42','Cordon_rouge_au_soleil',f"gros plan : {CO} court, terminé par un gros nœud, est accroché au bras d'une lampe de bureau et se balance dans un rayon de soleil. Derrière, très flou, un open space lumineux et des silhouettes qui rient. Poussières dorées.",[],"41 (le même cordon, la même lampe)","Personne de net sur l'image.",{},'r')]
 assert len(M)==29,len(M)
 nums=[m[0] for m in M]
 o=f"""# HS02 « Premier jour » : prompts des {len(M)} images
 
 1. Ouvre une **nouvelle conversation** pour chaque image et colle un seul bloc.
-2. Joins **`{PL}`** (les 7 personnages et les 5 décors dans un seul fichier).
+2. Joins **`{PL}`** (les personnages et les décors dans un seul fichier).
 3. Quand c'est indiqué, joins aussi **une image que tu as déjà générée**. Jamais plus de 2 fichiers.
 4. **Suis l'ordre des numéros** : chaque image réutilisée vient toujours avant.
 
