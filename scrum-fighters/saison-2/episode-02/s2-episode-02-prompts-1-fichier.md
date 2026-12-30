@@ -1,4 +1,4 @@
-# S2E02 « L'indice » : les 18 images restantes (prompts courts)
+# S2E02 « L'indice » : les 13 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour la retouche 32.
@@ -17,83 +17,6 @@ Personnages (vignettes de la planche) :
 - KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
 
 Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 37
-**S2E02 · image 37 · fichier `37_Yuki_tete_baissee.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres, gros plan de Yuki assise, la tête baissée, honteuse, les mains cachées dans ses manches vertes.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Yuki est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 38
-**S2E02 · image 38 · fichier `38_Marco_epaule_Yuki.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres. Marco, assis à gauche, pose une main sur l'épaule de Yuki, à droite, avec un regard de grand-père. Elle lève les yeux vers lui. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Seulement deux personnes. Une seule main sur l'épaule. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 39
-**S2E02 · image 39 · fichier `39_Sofia_se_radoucit.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres. Sofia, à droite, les bras croisés, se radoucit et regarde Yuki avec tendresse. Yuki, à gauche, assise, a les larmes aux yeux. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 40
-**S2E02 · image 40 · fichier `40_Jo_adosse_mur.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres. Jo est debout, adossé au mur, les bras croisés, le regard sérieux vers nous. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-
-Jo est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 41
-**S2E02 · image 41 · fichier `41_Equipe_penchee_table.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres. L'équipe, réunie autour de la table, se penche vers le centre comme pour préparer un plan, les visages décidés. Plan moyen large, légère plongée.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Exactement six personnes. Table vide. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 

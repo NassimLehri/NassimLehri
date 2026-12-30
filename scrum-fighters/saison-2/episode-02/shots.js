@@ -172,25 +172,25 @@ window.SHOTS = [
     glow: { u: .535, v: .37, r: .24, col: '255,60,60', pulse: .8, a: .35 }, sfx: [{ t: 1.0, type: 'gong', amp: .3 }] }, lines: [
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .77], text: 'Ça a un nom : la loi de Goodhart. Quand une mesure devient un objectif, elle cesse d’être une bonne mesure.', at: 1.4, em: 'posé, clair' },
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .77], text: 'Hegemon ne regarde plus les clients. Il regarde le thermomètre. Et toute la Tour le frotte.', em: 'grave' }] },
-  { img: '37', desc: 'Yuki, la tête baissée', cam: 'push', mood: 'soft', min: 8, fx: { darken: .15, heartbeat: [.6, 3] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Et moi, je l’ai frotté aussi.', at: 1.0, em: 'tout bas, honteuse' },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Je voulais juste qu’on reste ensemble.', em: 'la voix qui tremble' }] },
-  { img: '38', desc: 'Marco pose la main sur l’épaule de Yuki', cam: 'push', mood: 'soft', min: 10, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Tu sais combien de rapports verts j’ai signés sur des projets rouges, petite ? Pendant vingt ans.', at: .8, em: 'doux, un sourire amer' },
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Ça n’a jamais sauvé personne. Ça a juste repoussé le jour où tout explose.', em: 'sage' }] },
-  { img: '39', desc: 'Sofia, bras croisés, se radoucit', cam: 'push', mood: 'hope', min: 8, fx: {
-    gauge: { t: 1.0, from: .55, to: .8, ...G, ...TEAM }, sunbeams: { u: .85, v: 0, ang: .8, col: '255,225,170', a: .3 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble.', at: 1.8, em: 'adoucie, émue' },
-    { k: 'say', who: 'YUKI', side: 'l', text: '…Pardon.', em: 'tout bas' }] },
-  { img: '40', desc: 'Jo, adossé au mur, bras croisés', cam: 'push', mood: 'tension', min: 9, fx: {
-    glint: [{ t: 3.5, x: .8, y: .12 }] }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Et pour info : les sondes enregistrent tout. Chaque modification, avec l’heure et le nom.', at: .8, em: 'pince-sans-rire, sérieux' },
-    { k: 'say', who: 'JO', side: 'l', text: 'Si quelqu’un regarde un jour, ce n’est pas Phénix qu’ils choisiront de regarder. C’est nous.', em: 'grave' }] },
+  { img: '37', desc: 'Yuki, la tête baissée', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: 0.5, y1: 0.25 }, mood: 'soft', min: 8, fx: { darken: .15, heartbeat: [.6, 3] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .78], text: 'Et moi, je l’ai frotté aussi.', at: 1.0, em: 'tout bas, honteuse' },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .78], text: 'Je voulais juste qu’on reste ensemble.', em: 'la voix qui tremble' }] },
+  { img: '38', desc: 'Marco pose la main sur l’épaule de Yuki', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: 0.55, y1: 0.35 }, mood: 'soft', min: 10, fx: { sunbeams: { u: .1, v: 0, ang: .7, col: '255,235,200', a: .22 }, heartbeat: [1, 5], glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.02, .78], text: 'Tu sais combien de rapports verts j’ai signés sur des projets rouges, petite ? Pendant vingt ans.', at: .8, em: 'doux, un sourire amer' },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.02, .78], text: 'Ça n’a jamais sauvé personne. Ça a juste repoussé le jour où tout explose.', em: 'sage' }] },
+  { img: '39', desc: 'Sofia, bras croisés, se radoucit', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: 0.5, y1: 0 }, mood: 'hope', min: 8, fx: { glow: { u: .5, v: .4, r: .4, col: '255,225,180', pulse: .3, a: .2 },
+    gauge: { t: 1.0, from: .55, to: .8, ...G, x: 40, y: 70, ...TEAM }, sunbeams: { u: .85, v: 0, ang: .8, col: '255,225,170', a: .3 } }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .78], text: 'Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble.', at: 1.8, em: 'adoucie, émue' },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .78], text: '…Pardon.', em: 'tout bas' }] },
+  { img: '40', desc: 'Jo, adossé au mur, bras croisés', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: 0.65, y1: 0.2 }, mood: 'tension', min: 9, fx: { darken: .15, labels: [{ t: 2.2, x: .06, y: .08, text: 'JOURNAL DES SONDES : TOUT EST ENREGISTRÉ' }], sfx: [{ t: 2.2, type: 'beep', amp: .4 }],
+    glint: [{ t: 3.5, x: .27, y: .1 }] }, lines: [
+    { k: 'say', who: 'JO', side: 'l', pos: [.02, .78], text: 'Et pour info : les sondes enregistrent tout. Chaque modification, avec l’heure et le nom.', at: .8, em: 'pince-sans-rire, sérieux' },
+    { k: 'say', who: 'JO', side: 'l', pos: [.02, .78], text: 'Si quelqu’un regarde un jour, ce n’est pas Phénix qu’ils choisiront de regarder. C’est nous.', em: 'grave' }] },
 
   // ---------------- ACTE 7 : LE CHOIX ----------------
-  { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: 'down', mood: 'hope', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: .6, type: 'riser', amp: .4 }] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Alors on fait quoi ? On remet les vraies estimations ?', at: .8, em: 'hésitant' },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.', em: 'décidée' }] },
+  { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: { z0: 1.15, x0: .5, y0: .35, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: .6, type: 'riser', amp: .4 }] }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .78], text: 'Alors on fait quoi ? On remet les vraies estimations ?', at: .8, em: 'hésitant' },
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .78], text: 'Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.', em: 'décidée' }] },
   { img: '02', desc: 'Le classement repasse à 23', cam: 'push', mood: 'hope', min: 7, fx: {
     glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .2 }, sfx: [{ t: .5, type: 'beep', amp: .6 }], posterLabels: RANK(23, 58) }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'C’est fait. Vingt-troisièmes.', at: 1.2, em: 'soulagée, presque fière' },
