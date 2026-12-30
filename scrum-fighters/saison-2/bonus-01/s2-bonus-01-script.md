@@ -1,4 +1,4 @@
-# SCRUM FIGHTERS, saison 2, bonus : « La veille » (≈ 4 min 10)
+# SCRUM FIGHTERS, saison 2, bonus : « La veille » (≈ 4 min 40)
 
 Épisode bonus, à publier **après l'épisode 7** (il en dévoile la fin), entre les saisons 2 et 3. Même format que les épisodes. Pour la synthèse vocale, « Ren » s'écrit « Renne ».
 
@@ -149,7 +149,8 @@
 
 - **Plans 7, 10 et 12** : enseigne d'une vraie marque de supérette effacée, à droite.
 - **Plan 6** : assombrir le pantalon de Sofia, dessiné en jean.
-- **Plan 2** : Marco n'est pas sur l'image, d'où la réplique de Jo, hors champ. Cadrage serré à droite : Ren y est dessiné en t-shirt.
+- **Plan 2** : Marco n'est pas sur l'image, d'où la réplique de Jo, hors champ. Cadrage serré de Yuki à Lina : Ren y est dessiné en t-shirt, et Gérard, sans lunettes, ressemblerait à Marco.
+- **Plan 5** : Sofia et son reflet ne sourient plus.
 - **Plans 10 et 16** : Sofia souriait ; bouche fermée redessinée pour ses aveux.
 - **Plan 4** : assombrir un peu le ciel, plus clair que celui du plan 3.
 - **Plan 18** : sur le toit, la nuit, Ren n'a pas de sac ; il l'a posé en arrivant.
@@ -157,6 +158,6 @@
 
 ## Récapitulatif
 
-- 21 plans, 51 répliques, environ 4 min 10.
+- 21 plans, 51 répliques, environ 4 min 40.
 - Short possible : plans 4 à 6, avec pour accroche « On m'a proposé un poste. À Lyon. »
 - Aucun rendu tant que toutes les voix ne sont pas en Gemini. Elles passent après celles des épisodes.

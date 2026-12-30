@@ -48,3 +48,6 @@ def bouche(src, dst, box, c, hw, tilt):
     l[Y0:Y0 + h, X0:X0 + w] = cv2.resize(big, (w, h), interpolation=cv2.INTER_AREA) / 255.; wr(dst, a * (1 - l[..., None]) + np.array([38, 48, 84]) * l[..., None])
 bouche('07_Rue_lanternes.png', '10_Rue_Sofia_grave.png', (526, 268, 564, 289), (546, 279), 9, 1.0)
 bouche('15_Balustrade.png', '16_Balustrade_Sofia_grave.png', (470, 320, 522, 346), (498, 331), 12, .3)
+# 05 : Sofia ne sourit plus (elle ni son reflet) quand elle pense « Ne lui demande pas de rester »
+bouche('05_Sofia_reflet.png', '05_Sofia_reflet.png', (560, 322, 612, 347), (587, 337), 15, 1.2)
+bouche('05_Sofia_reflet.png', '05_Sofia_reflet.png', (930, 326, 984, 352), (955, 341), 15, -1.2)

@@ -1,0 +1,162 @@
+[
+ {
+  "ids": [
+   "S2B01-001",
+   "S2B01-002",
+   "S2B01-003"
+  ],
+  "texts": [
+   "Six mois après la chute de Monsieur H.",
+   "Un soir comme les autres. Ou presque.",
+   "Marco est parti à dix-huit heures pile. Le modèle à suivre."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-004",
+   "S2B01-005",
+   "S2B01-006"
+  ],
+  "texts": [
+   "Demain, sur le toit, au lever du soleil. Tout le monde vient ?",
+   "À demain, vous deux ! Ne rangez pas toute la nuit !",
+   "Ranger. Bien sûr."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-006",
+   "S2B01-007"
+  ],
+  "texts": [
+   "Ranger. Bien sûr.",
+   "Tu n’as rien dit de la soirée."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-007",
+   "S2B01-008",
+   "S2B01-009",
+   "S2B01-010",
+   "S2B01-011",
+   "S2B01-012",
+   "S2B01-013",
+   "S2B01-014",
+   "S2B01-015",
+   "S2B01-016"
+  ],
+  "texts": [
+   "Tu n’as rien dit de la soirée.",
+   "Je ne dis jamais grand-chose.",
+   "Non. D’habitude, tu écoutes. Ce soir, tu te taisais.",
+   "On m’a proposé un poste. À Lyon. Pour longtemps.",
+   "Ne lui demande pas de rester. Surtout, ne lui demande pas.",
+   "Et tu as répondu quoi ?",
+   "Rien. Je voulais d’abord en parler à quelqu’un.",
+   "Tu te souviens de mon premier mot pour toi ?",
+   "« Parfait. J’ai quatre cents exigences. »",
+   "« Toutes prioritaires. »"
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-017",
+   "S2B01-018",
+   "S2B01-019",
+   "S2B01-020",
+   "S2B01-021",
+   "S2B01-022",
+   "S2B01-023",
+   "S2B01-024",
+   "S2B01-025",
+   "S2B01-026"
+  ],
+  "texts": [
+   "J’en étais fière, en plus.",
+   "Et la nuit de la grande panne, tu en as gardé combien ?",
+   "Deux. La connexion et le paiement. Personne n’a réclamé le reste.",
+   "Et puis il y a eu la rumeur. Je ne t’ai même pas posé la question.",
+   "Tu avais peur.",
+   "Toi aussi. Et toi, tu demandais quand même.",
+   "Je ne l’ai jamais dit à personne. Moi aussi, j’ai failli partir.",
+   "Quand ?",
+   "Le soir où j’ai dit non à Hegemon. J’ai écrit ma lettre de démission.",
+   "Trois lignes. Ma meilleure user story."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-027",
+   "S2B01-028",
+   "S2B01-029",
+   "S2B01-031"
+  ],
+  "texts": [
+   "Pourquoi tu ne l’as pas envoyée ?",
+   "Le lendemain matin, il y avait un café sur mon bureau. Encore chaud.",
+   "Personne n’a jamais dit qui l’avait posé.",
+   "Jo dort, le matin."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-030",
+   "S2B01-032",
+   "S2B01-033",
+   "S2B01-034",
+   "S2B01-035",
+   "S2B01-036",
+   "S2B01-037",
+   "S2B01-038"
+  ],
+  "texts": [
+   "Sûrement Jo.",
+   "Tu portes trop de choses à la fois. Une équipe, dix entreprises, et maintenant Lyon.",
+   "Tu veux me fixer une limite de travail en cours ?",
+   "Une seule chose. Celle qui compte.",
+   "Il te faut combien de temps, pour décider ?",
+   "Je ne fais pas d’estimation.",
+   "J’aurais dû m’y attendre.",
+   "Et si je me trompe ?"
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-038",
+   "S2B01-039",
+   "S2B01-040",
+   "S2B01-041",
+   "S2B01-042",
+   "S2B01-043",
+   "S2B01-044",
+   "S2B01-045"
+  ],
+  "texts": [
+   "Et si je me trompe ?",
+   "Tu l’as dit cent fois à l’équipe. On essaie, on regarde, on ajuste.",
+   "Toi, tu voudrais que je fasse quoi ?",
+   "Je ne répondrai pas à ta place. C’est toi qui m’as appris ça.",
+   "Reste.",
+   "Demain. Sur le toit. Tu auras ma réponse.",
+   "J’apporte les cafés ?",
+   "Non. Les cafés, c’est moi."
+  ]
+ },
+ {
+  "ids": [
+   "S2B01-046",
+   "S2B01-047",
+   "S2B01-049",
+   "S2B01-050",
+   "S2B01-051"
+  ],
+  "texts": [
+   "Cette nuit-là, Ren n’est pas rentré chez lui.",
+   "J’ai toujours su quand partir. Personne ne m’a appris à rester.",
+   "Un Scrum Master réussit quand on n’a plus besoin de lui.",
+   "Mais un homme ? Il a peut-être le droit de rester sans être utile.",
+   "Le lendemain, il est arrivé le premier. Avec deux cafés."
+  ]
+ }
+]

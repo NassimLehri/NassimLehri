@@ -1,4 +1,4 @@
-# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (24 scènes, 62 répliques à faire)
+# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (13 scènes, 32 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,337 +18,14 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 28, 29 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Kevin | Puck |
-
-**Bloc 1 — Ren** (Orus) ✓ — Style : *calme, ferme*  
-`On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.`
-
-**Bloc 2 — Kevin** (Puck) — Style : *timide, naïf*  
-`Mais… si c’est l’écran qui décide qui reste ?`
-
-**Bloc 3 — Ren** (Orus) — Style : *après un silence, calme*  
-`Alors on lui montrera qu’il se trompe.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Ren) calme, ferme ; réplique 2 (Kevin) timide, naïf ; réplique 3 (Ren) après un silence, calme. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.
-Kevin: Mais… si c’est l’écran qui décide qui reste ?
-Ren: Alors on lui montrera qu’il se trompe.
-```
-</details>
-
-Répliques : S2E01-067 ✓, S2E01-068, S2E01-069
-
-## Scène 2 — plans 29, 30 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Dev1 | Fenrir |
-
-**Bloc 1 — Ren** (Orus) — Style : *après un silence, calme*  
-`Alors on lui montrera qu’il se trompe.`
-
-**Bloc 2 — Dev1** (Fenrir) — Style : *en chuchotant, complice*  
-`Cette histoire vaut trois points. On met huit ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Dev1 : jeune développeur qui chuchote, voix nerveuse. Jeu : réplique 1 (Ren) après un silence, calme ; réplique 2 (Dev1) en chuchotant, complice. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: Alors on lui montrera qu’il se trompe.
-Dev1: Cette histoire vaut trois points. On met huit ?
-```
-</details>
-
-Répliques : S2E01-069, S2E01-070
-
-## Scène 3 — plans 30 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Dev1 | Fenrir |
-| Dev2 | Enceladus |
-
-**Bloc 1 — Dev1** (Fenrir) — Style : *en chuchotant, complice*  
-`Cette histoire vaut trois points. On met huit ?`
-
-**Bloc 2 — Dev2** (Enceladus) — Style : *en chuchotant, blasé*  
-`Mets treize. L’équipe Phénix met treize partout.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Dev1 : jeune développeur qui chuchote, voix nerveuse. Dev2 : développeuse blasée qui chuchote, voix sèche et pressée. Jeu : réplique 1 (Dev1) en chuchotant, complice ; réplique 2 (Dev2) en chuchotant, blasé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Dev1: Cette histoire vaut trois points. On met huit ?
-Dev2: Mets treize. L’équipe Phénix met treize partout.
-```
-</details>
-
-Répliques : S2E01-070, S2E01-071
-
-## Scène 4 — plans 30, 31 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Dev2 | Enceladus |
-| Gerard | Algenib |
-
-**Bloc 1 — Dev2** (Enceladus) — Style : *en chuchotant, blasé*  
-`Mets treize. L’équipe Phénix met treize partout.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *trop fort, il applaudit*  
-`Bravo, l’équipe Phénix ! Cent quarante-deux ! Voilà l’esprit Hegemon !`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *en passant, sans regarder personne*  
-`Et courage aux derniers, hein…`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Dev2 : développeuse blasée qui chuchote, voix sèche et pressée. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Dev2) en chuchotant, blasé ; réplique 2 (Gerard) trop fort, il applaudit ; réplique 3 (Gerard) en passant, sans regarder personne. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Dev2: Mets treize. L’équipe Phénix met treize partout.
-Gerard: Bravo, l’équipe Phénix ! Cent quarante-deux ! Voilà l’esprit Hegemon !
-Gerard: Et courage aux derniers, hein…
-```
-</details>
-
-Répliques : S2E01-071, S2E01-072, S2E01-073
-
-## Scène 5 — plans 32, 33 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Sofia | Zephyr |
-
-**Bloc 1 — Yuki** (Leda) — Style : *pensée intérieure, voix intime, proche du micro, angoissée*  
-`Si on reste derniers, ils vont nous séparer.`
-
-**Bloc 2 — Yuki** (Leda) — Style : *pensée intérieure, voix intime, proche du micro, hésitante, tentée*  
-`Juste un peu plus. Personne ne verra la différence.`
-
-**Bloc 3 — Sofia** (Zephyr) — Style : *surprise, douce*  
-`Tu es encore là ? Il est vingt-deux heures.`
-
-**Bloc 4 — Yuki** (Leda) — Style : *trop vite, gênée*  
-`Je… je vérifiais un truc. J’y vais.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Yuki) pensée intérieure, voix intime, proche du micro, angoissée ; réplique 2 (Yuki) pensée intérieure, voix intime, proche du micro, hésitante, tentée ; réplique 3 (Sofia) surprise, douce ; réplique 4 (Yuki) trop vite, gênée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Si on reste derniers, ils vont nous séparer.
-Yuki: Juste un peu plus. Personne ne verra la différence.
-Sofia: Tu es encore là ? Il est vingt-deux heures.
-Yuki: Je… je vérifiais un truc. J’y vais.
-```
-</details>
-
-Répliques : S2E01-074, S2E01-075, S2E01-076, S2E01-077
-
-## Scène 6 — plans 33, 34 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Kevin | Puck |
-
-**Bloc 1 — Yuki** (Leda) — Style : *trop vite, gênée*  
-`Je… je vérifiais un truc. J’y vais.`
-
-**Bloc 2 — Kevin** (Puck) — Style : *perplexe*  
-`Obligatoire… pour une conférence sur l’auto-organisation ?`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Yuki) trop vite, gênée ; réplique 2 (Kevin) perplexe. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: Je… je vérifiais un truc. J’y vais.
-Kevin: Obligatoire… pour une conférence sur l’auto-organisation ?
-```
-</details>
-
-Répliques : S2E01-077, S2E01-078
-
-## Scène 7 — plans 34 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Kevin | Puck |
-| Ren | Orus |
-
-**Bloc 1 — Kevin** (Puck) — Style : *perplexe*  
-`Obligatoire… pour une conférence sur l’auto-organisation ?`
-
-**Bloc 2 — Ren** (Orus) — Style : *calme*  
-`On va y aller. Je veux savoir à qui on parle.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Kevin) perplexe ; réplique 2 (Ren) calme. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Kevin: Obligatoire… pour une conférence sur l’auto-organisation ?
-Ren: On va y aller. Je veux savoir à qui on parle.
-```
-</details>
-
-Répliques : S2E01-078, S2E01-079
-
-## Scène 8 — plans 34, 35 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Ren | Orus |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Ren** (Orus) — Style : *calme*  
-`On va y aller. Je veux savoir à qui on parle.`
-
-**Bloc 2 — Marco** (Rasalgethi) — Style : *grinçant*  
-`Obligatoire. Le mot préféré des gens qui n’ont rien à dire.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Ren) calme ; réplique 2 (Marco) grinçant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Ren: On va y aller. Je veux savoir à qui on parle.
-Marco: Obligatoire. Le mot préféré des gens qui n’ont rien à dire.
-```
-</details>
-
-Répliques : S2E01-079, S2E01-080
-
-## Scène 9 — plans 35, 36 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Jo | Umbriel |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *grinçant*  
-`Obligatoire. Le mot préféré des gens qui n’ont rien à dire.`
-
-**Bloc 2 — Jo** (Umbriel) — Style : *il désigne une caméra au plafond*  
-`Ou de ceux qui veulent compter qui vient.`
-
-**Bloc 3 — Marco** (Rasalgethi) — Style : *en chuchotant, méfiant*  
-`Je n’aime pas cette salle.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jo : administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse. Jeu : réplique 1 (Marco) grinçant ; réplique 2 (Jo) il désigne une caméra au plafond ; réplique 3 (Marco) en chuchotant, méfiant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Obligatoire. Le mot préféré des gens qui n’ont rien à dire.
-Jo: Ou de ceux qui veulent compter qui vient.
-Marco: Je n’aime pas cette salle.
-```
-</details>
-
-Répliques : S2E01-080, S2E01-081, S2E01-083
-
-## Scène 10 — plans 36 — Single-speaker
-
-| Nom | Voix |
-|---|---|
-| Narrateur | Charon |
-
-**Bloc 1 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
-`Le même auditorium. Les mêmes projecteurs.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Narrateur: Le même auditorium. Les mêmes projecteurs.
-```
-</details>
-
-Répliques : S2E01-082
-
-## Scène 11 — plans 36, 37 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Gerard | Algenib |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *en chuchotant, méfiant*  
-`Je n’aime pas cette salle.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *au micro, emphatique, en sueur*  
-`Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Marco) en chuchotant, méfiant ; réplique 2 (Gerard) au micro, emphatique, en sueur. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Je n’aime pas cette salle.
-Gerard: Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !
-```
-</details>
-
-Répliques : S2E01-083, S2E01-084
-
-## Scène 12 — plans 37, 38, 39 — Multi-speaker
+## Scène 1 — plans 37, 38, 39 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
 | Gerard | Algenib |
 | Daichi | Algieba |
 
-**Bloc 1 — Gerard** (Algenib) — Style : *au micro, emphatique, en sueur*  
+**Bloc 1 — Gerard** (Algenib) ✓ — Style : *au micro, emphatique, en sueur*  
 `Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !`
 
 **Bloc 2 — Daichi** (Algieba) — Style : *sur scène, voix chaleureuse et assurée*  
@@ -379,9 +56,9 @@ Daichi: Mais une équipe qu’on ne voit pas… on ne peut pas l’aider.
 ```
 </details>
 
-Répliques : S2E01-084, S2E01-085, S2E01-086, S2E01-087, S2E01-088
+Répliques : S2E01-084 ✓, S2E01-085, S2E01-086, S2E01-087, S2E01-088
 
-## Scène 13 — plans 39, 40 — Multi-speaker
+## Scène 2 — plans 39, 40 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -409,7 +86,7 @@ Sofia: Renne… C’est ta phrase. Mot pour mot.
 
 Répliques : S2E01-088, S2E01-089
 
-## Scène 14 — plans 40, 41 — Multi-speaker
+## Scène 3 — plans 40, 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -437,7 +114,7 @@ Kevin: Il est génial… Il parle exactement comme vous, monsieur Takeda !
 
 Répliques : S2E01-089, S2E01-090
 
-## Scène 15 — plans 41 — Multi-speaker
+## Scène 4 — plans 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -465,7 +142,7 @@ Marco: Chut, Kevin.
 
 Répliques : S2E01-090, S2E01-091
 
-## Scène 16 — plans 42 — Single-speaker
+## Scène 5 — plans 42 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -492,7 +169,7 @@ Ren: Il n’y a qu’une personne au monde qui parle comme ça.
 
 Répliques : S2E01-092, S2E01-093
 
-## Scène 17 — plans 43, 44 — Multi-speaker
+## Scène 6 — plans 43, 44 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -524,7 +201,7 @@ Jo: La confiance se mesure.  Voilà à quoi servent les sondes.
 
 Répliques : S2E01-094, S2E01-095, S2E01-096
 
-## Scène 18 — plans 45 — Single-speaker
+## Scène 7 — plans 45 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -551,7 +228,7 @@ Narrateur: Il s’arrête devant une seule personne.
 
 Répliques : S2E01-097, S2E01-098
 
-## Scène 19 — plans 46, 47 — Multi-speaker
+## Scène 8 — plans 46, 47 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -579,7 +256,7 @@ Ren: Daichi…
 
 Répliques : S2E01-099, S2E01-100
 
-## Scène 20 — plans 49, 50 — Multi-speaker
+## Scène 9 — plans 49, 50 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -619,7 +296,7 @@ Daichi: Maintenant, on va le faire à grande échelle. À ma façon.
 
 Répliques : S2E01-101, S2E01-102, S2E01-103, S2E01-104, S2E01-105
 
-## Scène 21 — plans 51 — Multi-speaker
+## Scène 10 — plans 51 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -647,7 +324,7 @@ Ren: C’était mon meilleur ami.
 
 Répliques : S2E01-106, S2E01-107
 
-## Scène 22 — plans 51, 52 — Multi-speaker
+## Scène 11 — plans 51, 52 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -687,7 +364,7 @@ Ren: Et il a suffi d’une poignée de main.
 
 Répliques : S2E01-107, S2E01-108, S2E01-109, S2E01-110, S2E01-111
 
-## Scène 23 — plans 52, 53, 54 — Multi-speaker
+## Scène 12 — plans 52, 53, 54 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -723,7 +400,7 @@ MonsieurH: Bien. Les gens résistent aux étrangers. Jamais à leurs amis.
 
 Répliques : S2E01-112, S2E01-113, S2E01-114, S2E01-116
 
-## Scène 24 — plans 54 — Single-speaker
+## Scène 13 — plans 54 — Single-speaker
 
 | Nom | Voix |
 |---|---|

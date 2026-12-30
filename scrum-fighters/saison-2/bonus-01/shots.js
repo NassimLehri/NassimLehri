@@ -13,9 +13,9 @@ window.SHOTS = [
   { img: '01', desc: 'La plante sur le rebord de la fenêtre, coucher de soleil', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.14, x1: .4, y1: .55 }, mood: 'soft', min: 11, fx: { sunbeams: { u: .6, v: .42, ang: .5, col: '255,205,130', a: .4 }, glow: { u: .6, v: .45, r: .4, col: OR, pulse: .3, a: .25 }, glint: [{ t: 1.4, x: .6, y: .43 }], subtitle: { t: 6.6, text: 'HORS-SÉRIE — LA VEILLE' }, sfx: [{ t: 6.5, type: 'glint', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Six mois après la chute de Monsieur H.', at: 1.2 },
     { k: 'narr', who: 'NARRATEUR', text: 'Un soir comme les autres. Ou presque.' }] },
-  { img: '02', desc: 'Le groupe devant la baie vitrée, ciel orange', cam: { z0: 1.68, x0: .665, y0: .42, z1: 1.57, x1: .682, y1: .42 }, mood: 'soft', min: 8, fx: { sunbeams: { u: .5, v: .1, ang: .3, col: '255,180,120', a: .3 }, glow: { u: .5, v: .3, r: .6, col: '255,170,110', pulse: .25, a: .18 }, sfx: [{ t: .2, type: 'murmur', amp: .4 }] }, lines: [
+  { img: '02', desc: 'Le groupe devant la baie vitrée, ciel orange', cam: { z0: 2.42, x0: .57, y0: .46, z1: 2.3, x1: .579, y1: .47 }, mood: 'soft', min: 8, fx: { sunbeams: { u: .5, v: .1, ang: .3, col: '255,180,120', a: .3 }, glow: { u: .5, v: .3, r: .6, col: '255,170,110', pulse: .25, a: .18 }, sfx: [{ t: .2, type: 'murmur', amp: .4 }] }, lines: [
     { k: 'off', who: 'JO', text: 'Marco est parti à dix-huit heures pile. Le modèle à suivre.', at: .9 },
-    { k: 'say', who: 'YUKI', pos: [.02, .04], text: 'Demain, sur le toit, au lever du soleil. Tout le monde vient ?' }] },
+    { k: 'say', who: 'YUKI', pos: BL, text: 'Demain, sur le toit, au lever du soleil. Tout le monde vient ?' }] },
   { img: '03', desc: 'Le groupe dit au revoir devant l’immeuble, la nuit', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .6, y1: .5 }, mood: 'comedy', min: 7, fx: { glow: [{ u: .82, v: .2, r: .22, col: OR, pulse: 1.6, a: .3 }, { u: .53, v: .24, r: .16, col: OR, pulse: 2.1, a: .22 }], glint: [{ t: .8, x: .55, y: .2 }, { t: 2.2, x: .8, y: .16 }, { t: 4.4, x: .9, y: .28 }] }, lines: [
     { k: 'say', who: 'YUKI', pos: [.55, .03], text: 'À demain, vous deux ! Ne rangez pas toute la nuit !', at: .8 },
     { k: 'whisper', who: 'JO', pos: [.4, .05], text: 'Ranger. Bien sûr.' }] },

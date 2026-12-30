@@ -1053,6 +1053,19 @@
     "sizeBytes": 83598
   },
   {
+    "id": "S2E01-082",
+    "order": 82,
+    "character": "NARRATEUR",
+    "voice": "Charon",
+    "intention": "voix off, narrée",
+    "text": "Le même auditorium. Les mêmes projecteurs.",
+    "filename": "S2E01-082.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.9,
+    "durationMs": 4900,
+    "sizeBytes": 235278
+  },
+  {
     "id": "S2E01-083",
     "order": 83,
     "character": "MARCO",
@@ -1064,5 +1077,18 @@
     "durationSeconds": 1.511,
     "durationMs": 1510,
     "sizeBytes": 72604
+  },
+  {
+    "id": "S2E01-084",
+    "order": 84,
+    "character": "GÉRARD",
+    "voice": "Algenib",
+    "intention": "au micro, emphatique, en sueur",
+    "text": "Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !",
+    "filename": "S2E01-084.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 7.42,
+    "durationMs": 7420,
+    "sizeBytes": 356238
   }
 ]

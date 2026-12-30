@@ -34,15 +34,16 @@ def title_png(lines, path):
 def end_png(ep, path):
     im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((90, 1520, W - 90, 1730), 34, fill=(0, 0, 0, 200), outline=(255, 214, 0), width=6)
-    d.text((W // 2, 1585), f'ÉPISODE {ep} COMPLET', font=F(84), fill=(255, 214, 0), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((W // 2, 1585), f'{ep} COMPLET', font=F(84 if len(ep) < 12 else 72), fill=(255, 214, 0), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
     d.text((W // 2 - 30, 1675), 'SUR LA CHAÎNE', font=F(64), fill=(255, 255, 255), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
     x = W // 2 + 205; d.polygon([(x, 1650), (x, 1700), (x + 42, 1675)], fill=(255, 214, 0), outline=(0, 0, 0))
     im.save(path)
 
 
 tmp = tempfile.mkdtemp()
-m = re.search(r'(s\d+-)?episode-(\d\d)', os.path.basename(src)); pre = f'{m.group(1) or ""}episode-{m.group(2)}-' if m else ''  # saison 2+ : s2-episode-01-
-ep = str(int(m.group(2))) if m else ''
+m = re.search(r'(s\d+-)?(episode|bonus|hs)-(\d\d)', os.path.basename(src)); pre = m.group(0) + '-' if m else ''  # saison 2+ : s2-episode-01-
+LIBRE = {'s2-bonus-01': '« LA VEILLE »', 'hs-01': '« TROP JUNIOR »'}  # bonus et hors-série : leur titre au lieu du numéro
+ep = LIBRE.get(m.group(0)) or f'ÉPISODE {int(m.group(3))}' if m else 'ÉPISODE'
 endp = os.path.join(tmp, 'end.png'); end_png(ep, endp)
 VERT = ('split[a{i}][b{i}];[a{i}]scale=-2:{H},crop={W}:{H},gblur=sigma=30,eq=brightness=-0.25[bg{i}];'
         '[b{i}]scale={W}:-2[fg{i}];[bg{i}][fg{i}]overlay=0:(H-h)/2')
