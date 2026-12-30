@@ -175,7 +175,7 @@
 ## Épilogue : le bouton vert
 
 ### Plan 32 : retour au présent, la salle de formation (S1 épisode 7, image 65)
-- *Effets* : soleil, la couleur revient ; jauge de Sofia (100 %)
+- *Effets* : soleil, la couleur revient
 - **NOUVELLE PO** (dialogue) : Et l'application des infirmières ?
 - **SOFIA** (dialogue) : Je n'ai jamais su. Je n'ai jamais osé regarder.
 
@@ -203,6 +203,7 @@
 - **REN** (dialogue) : … on ne se tait pas ?
 
 ### Plan 38 : gros plan sur Sofia, radieuse (nouvelle image)
+- *Jauge* : la confiance de Sofia remonte de 10 à 100 %
 - *Effets* : aura verte, fanfare douce
 - **SOFIA** (dialogue) : On insiste. Et on emmène quelqu'un avec soi.
 

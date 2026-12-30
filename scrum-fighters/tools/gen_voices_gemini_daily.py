@@ -27,7 +27,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          'DAICHI': 'Algieba', 'MONSIEUR H.': 'Alnilam', 'DÉV 1': 'Fenrir', 'DÉV 2': 'Enceladus',
          # saison 2, épisodes 3 à 7
          'LINA': 'Erinome', 'NADIA': 'Laomedeia', 'JEUNE REN': 'Orus', 'JEUNE DAICHI': 'Algieba', 'MANAGER': 'Iapetus',
-         'NOUVEAU PO': 'Fenrir', 'EMPLOYÉ HEGEMON': 'Enceladus', 'CHEF DE PHÉNIX': 'Fenrir', 'MEMBRE DU CONSEIL': 'Enceladus'}
+         'NOUVEAU PO': 'Fenrir', 'EMPLOYÉ HEGEMON': 'Enceladus', 'CHEF DE PHÉNIX': 'Fenrir', 'MEMBRE DU CONSEIL': 'Enceladus',
+         # hors-série 1
+         'JEUNE SOFIA': 'Zephyr', 'VICTOR': 'Sadaltager', 'ROSA': 'Vindemiatrix', 'AMIR': 'Schedar', 'NOUVELLE PO': 'Callirrhoe'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -43,7 +45,12 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'NOUVEAU PO': "jeune product owner hésitant, voix timide",
                'EMPLOYÉ HEGEMON': "employé de siège poli et pressé, voix neutre",
                'CHEF DE PHÉNIX': "chef d'équipe de 45 ans, voix grave qui se brise d'émotion",
-               'MEMBRE DU CONSEIL': "administratrice de 65 ans, voix grave, sévère et posée"})
+               'MEMBRE DU CONSEIL': "administratrice de 65 ans, voix grave, sévère et posée",
+               'JEUNE SOFIA': "jeune femme de 23 ans, voix vive, curieuse et enthousiaste",
+               'VICTOR': "directeur de 45 ans, voix de vendeur, chaleureuse et souriante, condescendante, il ne crie jamais",
+               'ROSA': "infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité",
+               'AMIR': "développeur de 35 ans, grand timide, voix grave, douce et basse",
+               'NOUVELLE PO': "jeune femme de 25 ans, voix claire, un peu timide"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}
@@ -125,7 +132,7 @@ def main_scenes(episodes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01')
+    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01,hs-01')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
     if not args.une_par_une:

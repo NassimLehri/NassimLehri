@@ -15,13 +15,16 @@ DIALOGUE = {'dialogue', 'chuchotement'}     # les pensées et voix off restent s
 SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel',
            'MONSIEUR H.': 'MonsieurH', 'DÉV 1': 'Dev1', 'DÉV 2': 'Dev2',
            'JEUNE REN': 'JeuneRen', 'JEUNE DAICHI': 'JeuneDaichi', 'NOUVEAU PO': 'NouveauPO', 'EMPLOYÉ HEGEMON': 'EmployeHegemon',
-           'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil'}
+           'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil', 'JEUNE SOFIA': 'JeuneSofia', 'NOUVELLE PO': 'NouvellePO'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
 
 
 def ep_path(e):
     """'07' → episode-07 (saison 1) ; 's2-01' → saison-2/episode-01."""
+    h = re.fullmatch(r'hs-(\d+)', e, re.I)  # 'hs-01' → hors-serie/hs-01-…
+    if h:
+        return glob.glob(os.path.join(ROOT, 'hors-serie', f'hs-{h.group(1)}-*'))[0]
     b = re.fullmatch(r's(\d+)-bonus-(\d+)', e, re.I)  # 's2-bonus-01' → saison-2/bonus-01
     if b:
         return os.path.join(ROOT, f'saison-{b.group(1)}', f'bonus-{b.group(2)}')
@@ -30,6 +33,8 @@ def ep_path(e):
 
 
 def ep_label(e):
+    if e.lower().startswith('hs-'):
+        return f'Hors-série {int(e[3:])}'
     b = re.fullmatch(r's(\d+)-bonus-(\d+)', e, re.I)
     if b:
         return f'Saison {b.group(1)}, bonus {int(b.group(2))}'
