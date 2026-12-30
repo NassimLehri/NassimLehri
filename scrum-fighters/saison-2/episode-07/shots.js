@@ -122,11 +122,11 @@ window.SHOTS = [
   { img: '31', desc: 'Ren et Daichi face à face, comme à l’épisode 1', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .3 }, mood: 'tension', min: 10, fx: { heartbeat: [.3, 5] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Tu m’as demandé qui me porterait le jour où je tomberais.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Je suis tombé, Ren. Ce matin. Devant tout le monde.' }] },
-  { img: '32', desc: 'Ren lui tend la main ; cette fois, le sourire de Daichi atteint ses yeux', cam: 'push', mood: 'hope', min: 13, fx: { sunbeams: { u: .5, v: 0, ang: .3, col: '255,240,210', a: .25 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Alors je te porte. Comme tu l’as fait pour moi.', at: 1.0 },
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Quatre cents entreprises. Tu veux vraiment les aider ?' },
-    { k: 'say', who: 'REN', side: 'l', text: 'Pas toutes en même temps. Une équipe à la fois. Avec elles, pas à leur place.' }] },
-  { img: '33', desc: 'Les deux auras, bleue et rouge, se rejoignent au-dessus d’eux au lieu de s’affronter', cam: 'up', mood: 'epic', min: 10, fx: { auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .5, v: .3, col: '#c08aff' }, src: [{ u: .38, v: .6, w: .1, h: .3, col: '#4ab8ff' }, { u: .62, v: .6, w: .1, h: .3, col: '#ff4a4a' }] }, sfx: [{ t: 6.5, type: 'fanfare', amp: 0.6 }] }, lines: [
+  { img: '32', desc: 'Ren lui tend la main ; cette fois, le sourire de Daichi atteint ses yeux', cam: { z0: 1.05, x0: .5, y0: .9, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 13, fx: { sunbeams: { u: .5, v: 0, ang: .3, col: '255,240,210', a: .25 }, glow: { u: .47, v: .8, r: .3, col: '255,235,190', pulse: .4, a: .25 }, glint: [{ t: .8, x: .47, y: .85 }], heartbeat: [1, 6] }, lines: [
+    { k: 'say', who: 'REN', side: 'r', pos: [.56, .82], text: 'Alors je te porte. Comme tu l’as fait pour moi.', at: 1.0 },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.005, .82], text: 'Quatre cents entreprises. Tu veux vraiment les aider ?' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.56, .82], text: 'Pas toutes en même temps. Une équipe à la fois. Avec elles, pas à leur place.' }] },
+  { img: '33', desc: 'Les deux auras, bleue et rouge, se rejoignent au-dessus d’eux au lieu de s’affronter', cam: 'up', mood: 'epic', min: 10, fx: { auras: { t: 0, rise: [0, 3], flow: [3, 6.5], burst: 6.6, hub: { u: .5, v: .3, col: '#c08aff' }, src: [{ u: .38, v: .6, w: .1, h: .3, col: '#ff4a4a' }, { u: .62, v: .6, w: .1, h: .3, col: '#4ab8ff' }] }, sfx: [{ t: 6.5, type: 'fanfare', amp: 0.6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Pour la première fois en douze ans, les deux auras ne s’affrontent pas.', at: 1.6 }] },
 
   // ---------------- ACTE 6 : LA TOUR ----------------

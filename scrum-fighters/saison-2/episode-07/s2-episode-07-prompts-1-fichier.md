@@ -1,4 +1,4 @@
-# S2E07 « Le visage » : les 11 images restantes (prompts courts)
+# S2E07 « Le visage » : les 10 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
@@ -6,27 +6,12 @@
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
 
-## Image 32
-**S2E07 · image 32 · fichier `32_Ren_tend_main_Daichi_sourit.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Ren serre la main de Daichi, qui sourit vraiment pour la première fois. Lumière douce entre eux. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.
-
-Seulement deux personnes. Une poignée de main naturelle : exactement deux mains jointes. Rien au revers de Daichi. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
 ## Image 33
 **S2E07 · image 33 · fichier `33_Auras_se_rejoignent.png` · à joindre : s2e07-ref-planche-unique.jpg**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Ren et Daichi se serrent la main au centre. Au-dessus d'eux, une aura de flammes bleue et une aura rouge montent et s'enroulent en une seule spirale lumineuse, avec des étincelles. En petit au fond, six personnes regardent, émerveillées. Plan large épique.
+Scène : dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche), Daichi (à gauche) et Ren (à droite) se serrent la main au centre. L'aura de flammes rouge de Daichi et l'aura de flammes bleue de Ren montent au-dessus d'eux et s'enroulent en une seule spirale lumineuse, avec des étincelles. En petit au fond, six personnes regardent, émerveillées. Plan large épique.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
