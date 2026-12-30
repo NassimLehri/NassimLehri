@@ -259,14 +259,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E03-010**  
 À coller : `Say in French from France, acting as: jeune homme de 25 ans, voix inquiète et fraternelle, à bout de souffle: "Tiens bon. Je te tiens. Je ne te lâche pas."`
 
-## MONSIEUR H. — voix : Alnilam (2 répliques)
-
-**S2E03-108**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme: "Admirable, docteur Cheng. Commencez par la Tour Monolithe."`
-
-**S2E03-110**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Parce que c’est là qu’ils croient encore être libres."`
-
 ## LINA — voix : Erinome (2 répliques)
 
 **S2E03-107**  
@@ -282,6 +274,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E03-006**  
 À coller : `Say in French from France, acting as: manager de 50 ans qui hurle, voix rauque et méprisante: "Et si ça ne vous plaît pas, la porte est là !"`
+
+## MONSIEUR H. — voix : Alnilam (2 répliques)
+
+**S2E03-108**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme: "Admirable, docteur Cheng. Commencez par la Tour Monolithe."`
+
+**S2E03-110**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Parce que c’est là qu’ils croient encore être libres."`
 
 ## JEUNE REN — voix : Orus (2 répliques)
 

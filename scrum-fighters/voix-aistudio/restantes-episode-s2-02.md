@@ -68,50 +68,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E02-100**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, plus ferme: "On a tout remis. Et on n’estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres."`
 
-## SOFIA — voix : Zephyr (14 répliques)
-
-**S2E02-006**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, fière: "Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien."`
-
-**S2E02-027**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, indignée: "Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré."`
-
-**S2E02-056**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro, soupçonneuse: "Mieux estimé ? On n’a fait aucune séance d’estimation."`
-
-**S2E02-057**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro, choquée: "Quatorze histoires. Toutes modifiées. Hier soir."`
-
-**S2E02-058**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, blessée: "Yuki… Non."`
-
-**S2E02-059**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en colère, la voix qui tremble: "Tu as doublé toutes les estimations. Sans rien dire à personne."`
-
-**S2E02-061**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, blessée, ferme: "Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix."`
-
-**S2E02-062**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, les larmes aux yeux: "J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander."`
-
-**S2E02-066**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, froide: "Tu savais ?"`
-
-**S2E02-081**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, adoucie, émue: "Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble."`
-
-**S2E02-086**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, décidée: "Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande."`
-
-**S2E02-094**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, fatiguée: "J’ai été dure avec elle."`
-
-**S2E02-096**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, un petit sourire: "Je serai à côté d’elle."`
-
-**S2E02-098**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, assurée, fière: "Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots."`
-
 ## DAICHI — voix : Algieba (14 répliques)
 
 **S2E02-018**  
@@ -155,6 +111,50 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E02-116**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone, posé: "Ils se croient libres parce qu’ils disent la vérité."`
+
+## SOFIA — voix : Zephyr (14 répliques)
+
+**S2E02-006**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, fière: "Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien."`
+
+**S2E02-027**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, indignée: "Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré."`
+
+**S2E02-056**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro, soupçonneuse: "Mieux estimé ? On n’a fait aucune séance d’estimation."`
+
+**S2E02-057**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, pensée intérieure, voix intime, proche du micro, choquée: "Quatorze histoires. Toutes modifiées. Hier soir."`
+
+**S2E02-058**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, blessée: "Yuki… Non."`
+
+**S2E02-059**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en colère, la voix qui tremble: "Tu as doublé toutes les estimations. Sans rien dire à personne."`
+
+**S2E02-061**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, blessée, ferme: "Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix."`
+
+**S2E02-062**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, les larmes aux yeux: "J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander."`
+
+**S2E02-066**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, froide: "Tu savais ?"`
+
+**S2E02-081**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, adoucie, émue: "Tu aurais dû nous le dire, Yuki. On aurait eu peur ensemble."`
+
+**S2E02-086**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, décidée: "Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande."`
+
+**S2E02-094**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, fatiguée: "J’ai été dure avec elle."`
+
+**S2E02-096**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, un petit sourire: "Je serai à côté d’elle."`
+
+**S2E02-098**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, assurée, fière: "Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots."`
 
 ## MARCO — voix : Rasalgethi (10 répliques)
 
@@ -257,14 +257,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E02-085**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, hésitant: "Alors on fait quoi ? On remet les vraies estimations ?"`
 
-## HÉLÈNE — voix : Kore (2 répliques)
-
-**S2E02-022**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, lasse: "J’ai demandé les critères de réorganisation. On m’a répondu :  confidentiel ."`
-
-**S2E02-024**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, amère: "Surtout pour la CEO."`
-
 ## DÉV 2 — voix : Enceladus (2 répliques)
 
 **S2E02-012**  
@@ -272,6 +264,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E02-102**  
 À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, livide: "Treize points pour une connexion… Ils vont voir."`
+
+## HÉLÈNE — voix : Kore (2 répliques)
+
+**S2E02-022**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, lasse: "J’ai demandé les critères de réorganisation. On m’a répondu :  confidentiel ."`
+
+**S2E02-024**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, amère: "Surtout pour la CEO."`
 
 ## MONSIEUR H. — voix : Alnilam (2 répliques)
 

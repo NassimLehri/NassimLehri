@@ -93,8 +93,8 @@ def main_scenes(episodes):
                 break
             try:
                 pcm = tts_scene(models[0], sc, prompt)
-            except g.QuotaDuJour:
-                print(f'  quota du jour atteint pour {models[0]}', flush=True)
+            except (g.QuotaDuJour, TimeoutError, ConnectionError) as e:
+                print(f'  {"quota du jour atteint pour" if isinstance(e, g.QuotaDuJour) else "pas de réponse de"} {models[0]}, modèle suivant', flush=True)
                 models.pop(0); continue
             if not pcm:
                 time.sleep(2); continue
@@ -104,7 +104,7 @@ def main_scenes(episodes):
             spans = sv.split_times(sv.heard_words(raw), [l['text'] for l in sc['lines']], raw)
             if spans and all(t1 - t0 <= g.max_dur({'text': l['text']}) for (t0, t1), l in zip(spans, sc['lines'])):
                 break
-            print(f'  scène {sc["lines"][0]["id"]}… : découpage impossible, nouvelle prise', flush=True)
+            print(f'  scène {sc["lines"][0]["id"]}… : découpage impossible ({models[0]}), nouvelle prise', flush=True)
             spans = None; time.sleep(2)
         if not models:
             break
@@ -160,8 +160,8 @@ def main():
                 break
             try:
                 pcm = g.tts(models[0], d['voice'], g.prompt_for(spoken))
-            except g.QuotaDuJour:
-                print(f'  quota du jour atteint pour {models[0]}', flush=True)
+            except (g.QuotaDuJour, TimeoutError, ConnectionError) as e:
+                print(f'  {"quota du jour atteint pour" if isinstance(e, g.QuotaDuJour) else "pas de réponse de"} {models[0]}, modèle suivant', flush=True)
                 models.pop(0); pcm = None
                 continue
             if pcm and len(pcm) / 48000 <= g.max_dur(d):

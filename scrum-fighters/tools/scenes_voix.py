@@ -209,6 +209,9 @@ def silences(path, thr=-45, min_len=.15):
     return out
 
 
+NOMBRE = re.compile(r'(un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingts?|trente|quarante|cinquante|soixante|cents?|mille|zero|zéro|\d+)(i[eè]me)?|troisi[eè]me')
+
+
 def split_times(words, texts, audio=None):
     """Aligne les mots entendus sur les répliques ; renvoie [(début, fin)] par réplique, ou None si l'une manque.
     La frontière entre deux répliques est le plus long silence entre leurs mots reconnus (un mot mal entendu
@@ -222,7 +225,8 @@ def split_times(words, texts, audio=None):
     rng = []
     for i, x in enumerate(texts):
         idx = [hit[j] for j, (t, li) in enumerate(script) if li == i and j in hit]
-        if not idx or len(idx) < max(1, len(norm(x)) * .5):
+        mots = [t for t in norm(x) if not NOMBRE.fullmatch(t)]   # la transcription perd les nombres : ne pas les exiger
+        if not idx or len(idx) < max(1, len(mots) * .5):
             return None
         rng.append((min(idx), max(idx)))
     if audio:                                        # coupes calées sur les vrais silences (les temps de la transcription

@@ -108,32 +108,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E06-073**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "On tire la corde !"`
 
-## SOFIA — voix : Zephyr (8 répliques)
-
-**S2E06-039**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, froide, puis plus douce: "Je vous déteste encore un peu."`
-
-**S2E06-040**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Mais merci."`
-
-**S2E06-041**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle  mes années de lâcheté ."`
-
-**S2E06-043**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Je sais. C’est bien ce qui m’énerve."`
-
-**S2E06-056**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure."`
-
-**S2E06-057**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Ils peuvent réorganiser trois équipes. Pas vingt-trois."`
-
-**S2E06-067**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités."`
-
-**S2E06-071**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code."`
-
 ## JO — voix : Umbriel (8 répliques)
 
 **S2E06-003**  
@@ -159,6 +133,32 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E06-096**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "On y va comment, au siège ? Avec les preuves, Lina, Gérard…"`
+
+## SOFIA — voix : Zephyr (8 répliques)
+
+**S2E06-039**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, froide, puis plus douce: "Je vous déteste encore un peu."`
+
+**S2E06-040**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Mais merci."`
+
+**S2E06-041**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Il raconte tout. Les nuits qu’il t’a imposées. La vidéo coupée. Ce qu’il appelle  mes années de lâcheté ."`
+
+**S2E06-043**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Je sais. C’est bien ce qui m’énerve."`
+
+**S2E06-056**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on publie nos vrais chiffres. Toutes les équipes. Le même jour, à la même heure."`
+
+**S2E06-057**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Ils peuvent réorganiser trois équipes. Pas vingt-trois."`
+
+**S2E06-067**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités."`
+
+**S2E06-071**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code."`
 
 ## DAICHI — voix : Algieba (7 répliques)
 
@@ -234,20 +234,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E06-102**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, pensée intérieure, voix intime, proche du micro: "Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois."`
 
-## NADIA — voix : Laomedeia (4 répliques)
-
-**S2E06-023**  
-À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "On invite aussi Phénix ? Ceux qui trichent ?"`
-
-**S2E06-032**  
-À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant."`
-
-**S2E06-034**  
-À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "C’est un côté, ça. C’est même le nôtre."`
-
-**S2E06-070**  
-À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée, pensée intérieure, voix intime, proche du micro: "Elle ne regarde pas les boutons. Elle cherche le bouton  Annuler … et il n’existe pas."`
-
 ## HÉLÈNE — voix : Kore (4 répliques)
 
 **S2E06-059**  
@@ -261,6 +247,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E06-090**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Une convocation au siège. Vendredi. Pour vous et pour moi."`
+
+## NADIA — voix : Laomedeia (4 répliques)
+
+**S2E06-023**  
+À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "On invite aussi Phénix ? Ceux qui trichent ?"`
+
+**S2E06-032**  
+À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Docteur Cheng ? Jo m’a dit que vous étiez de notre côté, maintenant."`
+
+**S2E06-034**  
+À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "C’est un côté, ça. C’est même le nôtre."`
+
+**S2E06-070**  
+À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée, pensée intérieure, voix intime, proche du micro: "Elle ne regarde pas les boutons. Elle cherche le bouton  Annuler … et il n’existe pas."`
 
 ## CHEF DE PHÉNIX — voix : Fenrir (3 répliques)
 

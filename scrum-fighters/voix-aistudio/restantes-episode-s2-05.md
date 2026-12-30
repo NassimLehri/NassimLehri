@@ -221,15 +221,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E05-014**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage."`
 
-## DÉV 2 — voix : Enceladus (1 répliques)
-
-**S2E05-041**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant: "Laisse. Il ne fait plus peur à personne."`
-
 ## DÉV 1 — voix : Fenrir (1 répliques)
 
 **S2E05-040**  
 À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant: "C’est lui qui faisait pleurer les stagiaires ?"`
+
+## DÉV 2 — voix : Enceladus (1 répliques)
+
+**S2E05-041**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant: "Laisse. Il ne fait plus peur à personne."`
 
 ## GÉRARD — voix : Algenib (20 répliques)
 

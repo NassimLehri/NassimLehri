@@ -138,26 +138,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-091**  
 À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, il rit: "Toujours le romantique de nous deux."`
 
-## HÉLÈNE — voix : Kore (6 répliques)
-
-**S2E07-008**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, à voix basse: "Vous avez peur, Renne ?"`
-
-**S2E07-030**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls."`
-
-**S2E07-068**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Pas à sa direction."`
-
-**S2E07-069**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire."`
-
-**S2E07-070**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Et chaque équipe choisira sa façon de travailler."`
-
-**S2E07-086**  
-À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Qui est pour retirer les écrans de classement ? … À l’unanimité."`
-
 ## SOFIA — voix : Zephyr (6 répliques)
 
 **S2E07-019**  
@@ -198,22 +178,25 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-097**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, un grand sourire: "Que j’étais  à accompagner . Et que j’acceptais."`
 
-## LINA — voix : Erinome (5 répliques)
+## HÉLÈNE — voix : Kore (6 répliques)
 
-**S2E07-026**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Mon laboratoire, c’est ARGUS. Je le débranche."`
+**S2E07-008**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes, à voix basse: "Vous avez peur, Renne ?"`
 
-**S2E07-032**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS."`
+**S2E07-030**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls."`
 
-**S2E07-033**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements."`
+**S2E07-068**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Pas à sa direction."`
 
-**S2E07-082**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent."`
+**S2E07-069**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "À ceux qui y travaillent. La Tour deviendra une coopérative. Chaque salarié en sera propriétaire."`
 
-**S2E07-083**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie."`
+**S2E07-070**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Et chaque équipe choisira sa façon de travailler."`
+
+**S2E07-086**  
+À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Qui est pour retirer les écrans de classement ? … À l’unanimité."`
 
 ## JO — voix : Umbriel (5 répliques)
 
@@ -232,19 +215,22 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-092**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Elle a survécu à Hegemon. Comme moi."`
 
-## YUKI — voix : Leda (4 répliques)
+## LINA — voix : Erinome (5 répliques)
 
-**S2E07-018**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Quatre cents entreprises…"`
+**S2E07-026**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Mon laboratoire, c’est ARGUS. Je le débranche."`
 
-**S2E07-024**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas."`
+**S2E07-032**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS."`
 
-**S2E07-071**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Une coopérative ?! On est… propriétaires ?"`
+**S2E07-033**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements."`
 
-**S2E07-085**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend."`
+**S2E07-082**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent."`
+
+**S2E07-083**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie."`
 
 ## MARCO — voix : Rasalgethi (4 répliques)
 
@@ -260,6 +246,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-084**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux."`
 
+## YUKI — voix : Leda (4 répliques)
+
+**S2E07-018**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, en chuchotant: "Quatre cents entreprises…"`
+
+**S2E07-024**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas."`
+
+**S2E07-071**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Une coopérative ?! On est… propriétaires ?"`
+
+**S2E07-085**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend."`
+
 ## NADIA — voix : Laomedeia (3 répliques)
 
 **S2E07-005**  
@@ -271,14 +271,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E07-081**  
 À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Et c’est l’équipe qui la choisit. Pas un indice."`
 
-## OKABE — voix : Gacrux (2 répliques)
-
-**S2E07-105**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, très calme: "Mon élève a grandi."`
-
-**S2E07-106**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde: "Il est temps qu’il rencontre les autres."`
-
 ## MEMBRE DU CONSEIL — voix : Enceladus (2 répliques)
 
 **S2E07-040**  
@@ -286,6 +278,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E07-067**  
 À coller : `Say in French from France, acting as: administratrice de 65 ans, voix grave, sévère et posée: "Le conseil a délibéré. Le Projet Monolithe est annulé. La Tour Monolithe est rendue à sa direction."`
+
+## OKABE — voix : Gacrux (2 répliques)
+
+**S2E07-105**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, très calme: "Mon élève a grandi."`
+
+**S2E07-106**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde: "Il est temps qu’il rencontre les autres."`
 
 ## GÉRARD — voix : Algenib (5 répliques)
 

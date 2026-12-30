@@ -196,26 +196,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-103**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  Le gardien du Gantt ."`
 
-## KEVIN — voix : Puck (6 répliques)
-
-**S2E04-008**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Moi ? On m’a confié une stagiaire ? À moi ?"`
-
-**S2E04-025**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: " Engagement faible  ? J’ai fait des heures supplémentaires toute la semaine !"`
-
-**S2E04-035**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne."`
-
-**S2E04-037**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon."`
-
-**S2E04-043**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite."`
-
-**S2E04-099**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."`
-
 ## SOFIA — voix : Zephyr (6 répliques)
 
 **S2E04-029**  
@@ -236,19 +216,25 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-095**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on attend le bon moment. Et on reste ensemble."`
 
-## MARCO — voix : Rasalgethi (4 répliques)
+## KEVIN — voix : Puck (6 répliques)
 
-**S2E04-070**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Trois semaines. Personne ne m’a appelé par mon prénom."`
+**S2E04-008**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Moi ? On m’a confié une stagiaire ? À moi ?"`
 
-**S2E04-071**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Le daily doit commencer, là-bas. Qui teste, maintenant ?"`
+**S2E04-025**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: " Engagement faible  ? J’ai fait des heures supplémentaires toute la semaine !"`
 
-**S2E04-073**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Grand. Très grand."`
+**S2E04-035**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Vous vous souvenez de la développeuse qui attendait une signature ? J’ai suivi dix demandes comme la sienne."`
 
-**S2E04-075**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro, après son départ: "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"`
+**S2E04-037**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Deux jours de travail. Dix-neuf jours d’attente. Validation, comité, signature. Tout chez Hegemon."`
+
+**S2E04-043**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Et livrer en petits morceaux. Un petit morceau, ça se valide plus vite."`
+
+**S2E04-099**  
+À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."`
 
 ## YUKI — voix : Leda (4 répliques)
 
@@ -263,6 +249,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E04-096**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Ensemble. Même ceux qui ne sont plus là."`
+
+## MARCO — voix : Rasalgethi (4 répliques)
+
+**S2E04-070**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Trois semaines. Personne ne m’a appelé par mon prénom."`
+
+**S2E04-071**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Le daily doit commencer, là-bas. Qui teste, maintenant ?"`
+
+**S2E04-073**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée: "Grand. Très grand."`
+
+**S2E04-075**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro, après son départ: "Accès à tout… Même aux dossiers qu’on ne m’a jamais montrés ?"`
 
 ## HÉLÈNE — voix : Kore (3 répliques)
 
@@ -283,15 +283,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-106**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Ce qu’on fait des outils usés, monsieur Mori. En public."`
 
-## EMPLOYÉ HEGEMON — voix : Enceladus (1 répliques)
-
-**S2E04-069**  
-À coller : `Say in French from France, acting as: employé de siège poli et pressé, voix neutre, en passant: "Bonjour, RTE Global."`
-
 ## EMPLOYÉ — voix : Achird (1 répliques)
 
 **S2E04-049**  
 À coller : `Say in French from France, acting as: employé résigné, voix lasse, las: "Ce qui me fatigue ? Refaire trois fois le même dossier parce que personne ne sait qui doit signer."`
+
+## EMPLOYÉ HEGEMON — voix : Enceladus (1 répliques)
+
+**S2E04-069**  
+À coller : `Say in French from France, acting as: employé de siège poli et pressé, voix neutre, en passant: "Bonjour, RTE Global."`
 
 ## GÉRARD — voix : Algenib (5 répliques)
 
