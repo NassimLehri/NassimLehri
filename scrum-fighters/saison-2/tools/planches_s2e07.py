@@ -86,7 +86,7 @@ Fichier de référence : `{PP}` (personnages et décors réunis). Quatre images 
 for k in RESTE:
     sc,ps,dec,img,x,*alt=M[k]; alt=alt[0] if alt else {}
     assert k in NOM and all(q in P or q in alt for q in ps),k
-    j=([PP] if ps or dec else [])+([f'ton image {img}'] if img else []); assert len(j)==1
+    j=([PP] if ps or dec else [])+([f"s2e07-ref-image-{img.split(' ')[0]}.png" if os.path.exists(E+f"references/s2e07-ref-image-{img.split(' ')[0]}.png") else f'ton image {img}'] if img else []); assert len(j)==1
     b="Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.\n\nScène : "+sc+"\n\n"
     if img: b+=f"Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image {img.split(' ')[0]} jointe.\n\n"
     if ps: b+="Personnages (vignettes de la planche) :\n"+''.join(f"- {q} : {alt.get(q) or P[q]}\n" for q in ps)+"\n"

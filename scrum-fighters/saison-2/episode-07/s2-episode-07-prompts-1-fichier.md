@@ -7,7 +7,7 @@
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quatre images demandent plutôt une image déjà faite.
 
 ## Image 28
-**S2E07 · image 28 · fichier `28_Main_nue_verre.png` · à joindre : ton image 27 (la même table, le même verre)**
+**S2E07 · image 28 · fichier `28_Main_nue_verre.png` · à joindre : s2e07-ref-image-27.png**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -112,7 +112,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 34
-**S2E07 · image 34 · fichier `34_Membre_conseil_grave.png` · à joindre : ton image 20 (la même femme)**
+**S2E07 · image 34 · fichier `34_Membre_conseil_grave.png` · à joindre : s2e07-ref-image-20.png**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
