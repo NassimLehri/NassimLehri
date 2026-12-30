@@ -156,11 +156,11 @@ window.SHOTS = [
     labels: [{ t: .4, x: .06, y: .08, text: 'LE LENDEMAIN' }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Le lendemain, Ren réunit l’équipe. Sans tableau. Sans post-its.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'J’ai apporté quelque chose.', em: 'calme, un sourire' }] },
-  { img: '33', desc: 'Gros plan : Ren frotte le thermomètre entre ses paumes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .5, y1: .5 }, mood: 'analysis', min: 9, fx: {
-    labels: [{ t: 2.5, x: .62, y: .3, text: '37,0°' }, { t: 4.5, x: .62, y: .42, text: '38,5°' }, { t: 6.5, x: .62, y: .54, text: '40,1°' }],
+  { img: '33', desc: 'Gros plan : Ren frotte le thermomètre entre ses paumes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .55 }, mood: 'analysis', min: 9, fx: { glow: { u: .5, v: .575, r: .16, col: '255,120,70', pulse: 1.2, a: .4 }, glint: [{ t: 6.5, x: .5, y: .575 }], heartbeat: [4.5, 9],
+    labels: [{ t: 2.5, x: .04, y: .06, text: '37,0°' }, { t: 4.5, x: .04, y: .16, text: '38,5°' }, { t: 6.5, x: .04, y: .26, text: '40,1°' }],
     sfx: [{ t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .5 }, { t: 6.5, type: 'beep', amp: .6 }] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Si je frotte ce thermomètre entre mes mains… il monte.', at: .8, em: 'joueur, pédagogue' },
-    { k: 'say', who: 'REN', side: 'l', text: 'Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?', em: 'faussement inquiet' }] },
+    { k: 'say', who: 'REN', side: 'l', pos: [.55, .8], text: 'Si je frotte ce thermomètre entre mes mains… il monte.', at: .8, em: 'joueur, pédagogue' },
+    { k: 'say', who: 'REN', side: 'l', pos: [.55, .8], text: 'Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?', em: 'faussement inquiet' }] },
   { img: '34', desc: 'Kevin, hésitant', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .25 }, mood: 'comedy', min: 5, fx: { glint: [{ t: .7, x: .35, y: .39 }], sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Non… Vous avez juste chauffé le thermomètre.', at: .8, em: 'hésitant, il comprend' }] },
   { img: '35', desc: 'Ren, calme, une légère aura bleue', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .48, y1: .3 }, mood: 'hero', min: 8, fx: { glint: [{ t: 1.2, x: .325, y: .51 }], sfx: [{ t: .2, type: 'whoosh', amp: .3 }],

@@ -1,4 +1,4 @@
-# S2E02 « L'indice » : les 20 images restantes (prompts courts)
+# S2E02 « L'indice » : les 19 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour les retouches 32 et 36.
@@ -17,17 +17,6 @@ Personnages (vignettes de la planche) :
 - KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
 
 Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 33
-**S2E02 · image 33 · fichier `33_Ren_frotte_thermometre.png` · à joindre : rien**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : très gros plan de deux mains d'homme qui frottent entre leurs paumes un petit thermomètre médical blanc à écran vide. Manches de blazer bleu marine, poignets de chemise grise. Fond flou, lumière chaude.
-
-Aucun visage. Exactement deux mains, un seul thermomètre. Aucun chiffre sur l'écran. Mains naturelles à cinq doigts. Aucun texte dans l'image.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 
