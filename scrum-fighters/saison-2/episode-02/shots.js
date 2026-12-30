@@ -233,8 +233,8 @@ window.SHOTS = [
     sfx: [{ t: .2, type: 'murmur', amp: .7 }] }, lines: [
     { k: 'whisper', who: 'DÉV 1', pos: [.03, .8], text: 'Elle est folle. Ils vont contrôler tout le monde.', at: .8, em: 'paniqué' },
     { k: 'whisper', who: 'DÉV 2', pos: [.55, .8], text: 'Treize points pour une connexion… Ils vont voir.', em: 'livide' }] },
-  { img: '49', desc: 'Ren se lève au dernier rang', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.8, y1: 0.35 }, mood: 'hero', min: 10, fx: { glint: [{ t: .5, x: .745, y: .3 }], sfx: [{ t: .2, type: 'whoosh', amp: .5 }, { t: .5, type: 'murmur', amp: .4 }],
-    glow: { u: .75, v: .4, r: .25, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
+  { img: '49', desc: 'Ren se lève au dernier rang', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.2, x1: .51, y1: .1 }, mood: 'hero', min: 10, fx: { glint: [{ t: .5, x: .51, y: .16 }], sfx: [{ t: .2, type: 'whoosh', amp: .5 }, { t: .5, type: 'murmur', amp: .4 }],
+    glow: { u: .51, v: .35, r: .25, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.', at: .8, em: 'calme, clair' },
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.', em: 'ferme, un demi-sourire' }] },
   { img: '50', desc: 'Gérard se penche vers Daichi, nerveux', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.15, x1: 0.5, y1: 0.3 }, mood: 'tension', min: 6, fx: { darken: .15, glint: [{ t: 3, x: .677, y: .515 }], heartbeat: [.3, 5] }, lines: [
@@ -244,21 +244,21 @@ window.SHOTS = [
     impact: [{ t: 0.6, end: 1.5, text: 'CLAP', x: 0.3, y: 0.2, size: 64, rot: -0.1, sfx: 'impact', amp: .25 }, { t: 1.8, end: 2.7, text: 'CLAP', x: 0.7, y: 0.24, size: 64, rot: 0.08, sfx: 'impact', amp: .25 }, { t: 3.0, end: 3.9, text: 'CLAP', x: 0.32, y: 0.3, size: 64, rot: 0.06, sfx: 'impact', amp: .25 }, { t: 4.2, end: 5.1, text: 'CLAP', x: 0.7, y: 0.14, size: 64, rot: -0.06, sfx: 'impact', amp: .25 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'r', pos: [0.54, 0.8], text: 'Magnifique.', at: 4.8, em: 'lentement, il applaudit' },
     { k: 'say', who: 'DAICHI', side: 'r', pos: [0.54, 0.8], text: 'Et totalement inutile.', em: 'sourire glacé' }] },
-  { img: '52', desc: 'Gros plan Daichi, regard froid', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .45 }, mood: 'villain', min: 10, fx: {
-    glint: [{ t: .5, x: .42, y: .4 }], tunnel: { t: .3, end: 10, max: .25 } }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.', at: .8, em: 'poli, glacial' },
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.', em: 'calme, définitif' }] },
-  { img: '53', desc: 'L’équipe figée devant l’écran', cam: 'pull', mood: 'drama', min: 8, fx: {
-    heartbeat: [.3, 5], gauge: { t: 1.0, from: .84, to: .78, ...G, ...REN } }, lines: [
-    { k: 'think', who: 'REN', text: 'Il ne s’est même pas fâché. Il savait déjà comment ça finirait.', at: 2.6, em: 'ébranlé' }] },
+  { img: '52', desc: 'Gros plan Daichi, regard froid', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .35 }, mood: 'villain', min: 10, fx: { darken: .15, sfx: [{ t: .4, type: 'sting', amp: .4 }],
+    glint: [{ t: .5, x: .58, y: .35 }], tunnel: { t: .3, end: 10, max: .25 } }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .78], text: 'L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.', at: .8, em: 'poli, glacial' },
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .78], text: 'Et dans cinq semaines, les derniers seront réorganisés. Honnêtes ou pas.', em: 'calme, définitif' }] },
+  { img: '53', desc: 'L’équipe figée devant l’écran', cam: { z0: 1.12, x0: .5, y0: .4, z1: 1.0, x1: .5, y1: .5 }, mood: 'drama', min: 8, fx: { glow: { u: .45, v: .2, r: .5, col: '255,60,60', pulse: .7, a: .25 },
+    heartbeat: [.3, 5], gauge: { t: 1.0, from: .84, to: .78, ...G, x: 40, y: 660, ...REN } }, lines: [
+    { k: 'think', who: 'REN', pos: [.28, .055], text: 'Il ne s’est même pas fâché. Il savait déjà comment ça finirait.', at: 2.6, em: 'ébranlé' }] },
 
   // ---------------- ACTE 9 : L'OFFRE ----------------
-  { img: '54', desc: 'Le soir, Marco seul, son téléphone allumé', cam: 'push', mood: 'night', min: 10, fx: {
-    board: { t: 1.2, u0: .5, v0: .3, u1: .85, v1: .5, size: 22, text: 'Proposition : RTE Global — Hegemon Europe     De : Daichi Mori' },
+  { img: '54', desc: 'Le soir, Marco seul, son téléphone allumé', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .4 }, mood: 'night', min: 10, fx: { glow: { u: .62, v: .74, r: .2, col: '110,170,255', flick: .3, a: .35 }, glint: [{ t: 1.0, x: .62, y: .73 }],
+    board: { t: 1.2, u0: .03, v0: .08, u1: .33, v1: .27, size: 22, text: 'Proposition : RTE Global — Hegemon Europe     De : Daichi Mori' },
     sfx: [{ t: 1.0, type: 'beep', amp: .6 }], heartbeat: [4, 10] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Le soir même.', at: .6 },
-    { k: 'think', who: 'MARCO', text: 'RTE Global… Le poste que j’attends depuis vingt ans.', em: 'troublé, ému' },
-    { k: 'think', who: 'MARCO', text: 'Pourquoi maintenant ?', em: 'méfiant' }] },
+    { k: 'narr', pos: [.01, .86], who: 'NARRATEUR', text: 'Le soir même.', at: .6 },
+    { k: 'think', who: 'MARCO', pos: [.02, .74], text: 'RTE Global… Le poste que j’attends depuis vingt ans.', em: 'troublé, ému' },
+    { k: 'think', who: 'MARCO', pos: [.02, .74], text: 'Pourquoi maintenant ?', em: 'méfiant' }] },
   { type: 'black', mood: 'silence', min: 6, fx: { nextEp: { t: .6, title: 'LE COACH' } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Prochain épisode : « Le coach ».', at: 1.0 }] },
   { img: '56', desc: 'Siège Hegemon : Monsieur H. devant son mur d’écrans', cam: 'push', mood: 'teaser', min: 12, fx: {
