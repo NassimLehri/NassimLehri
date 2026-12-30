@@ -30,6 +30,10 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 - `ref-fiche-00_REF_Ren_Takeda.png`
 - `ref-fiche-00_REF_Sofia.png`
 - `ref-fiche-00_REF_Yuki.png`
+- `ref-fiche-00_REF_SOFIA_JEUNE.png` (Sofia à 23 ans, hors-série 1)
+- `ref-fiche-00_REF_VICTOR.png` (hors-série 1)
+- `ref-fiche-00_REF_ROSA.png` (hors-série 1)
+- `ref-fiche-00_REF_AMIR.png` (hors-série 1)
 
 ## Décors
 
