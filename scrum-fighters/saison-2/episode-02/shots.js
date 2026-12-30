@@ -233,8 +233,8 @@ window.SHOTS = [
     sfx: [{ t: .2, type: 'murmur', amp: .7 }] }, lines: [
     { k: 'whisper', who: 'DÉV 1', pos: [.03, .8], text: 'Elle est folle. Ils vont contrôler tout le monde.', at: .8, em: 'paniqué' },
     { k: 'whisper', who: 'DÉV 2', pos: [.55, .8], text: 'Treize points pour une connexion… Ils vont voir.', em: 'livide' }] },
-  { img: '49', desc: 'Ren se lève au dernier rang', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.2, x1: .51, y1: .1 }, mood: 'hero', min: 10, fx: { glint: [{ t: .5, x: .51, y: .16 }], sfx: [{ t: .2, type: 'whoosh', amp: .5 }, { t: .5, type: 'murmur', amp: .4 }],
-    glow: { u: .51, v: .35, r: .25, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
+  { img: '49', desc: 'Ren se lève au milieu du public', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.45, x1: .5, y1: .22 }, mood: 'hero', min: 10, fx: { glint: [{ t: .5, x: .505, y: .26 }], sfx: [{ t: .2, type: 'whoosh', amp: .5 }, { t: .5, type: 'murmur', amp: .4 }],
+    glow: { u: .5, v: .32, r: .25, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.', at: .8, em: 'calme, clair' },
     { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.', em: 'ferme, un demi-sourire' }] },
   { img: '50', desc: 'Gérard se penche vers Daichi, nerveux', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.15, x1: 0.5, y1: 0.3 }, mood: 'tension', min: 6, fx: { darken: .15, glint: [{ t: 3, x: .677, y: .515 }], heartbeat: [.3, 5] }, lines: [
