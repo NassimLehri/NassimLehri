@@ -65,7 +65,7 @@ window.SHOTS = [
     { k: 'off', who: 'MONSIEUR H.', text: 'Très touchant. Mais mes chiffres disent que votre Tour est improductive.', at: 1.0 },
     { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.01, .04], text: 'Vos chiffres, nous les avons aussi. Et vous avez raison : nous ne sommes pas venus seuls.' }] },
   { img: '15', desc: 'Jo ouvre son ordinateur, Kevin branche un projecteur ; le mur blanc s’allume de douze visages en visio', cam: 'pull', mood: 'epic', min: 10, fx: { scan: { a: .3 }, sfx: [{ t: 0.5, type: 'beep', amp: 0.5 }, { t: 1.0, type: 'beep', amp: 0.5 }, { t: 1.5, type: 'riser', amp: 0.5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', pos: [.36, .88], text: 'Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct.', at: 1.0 },
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Sur le mur, douze visages s’allument. Le conseil d’administration de Hegemon. En direct.', at: 1.0 },
     { k: 'say', who: 'LINA', side: 'l', pos: [.54, .78], text: 'Mesdames et messieurs du conseil. Je suis Lina Cheng. C’est moi qui ai conçu ARGUS.' }] },
   { img: '16', desc: 'Les preuves projetées', cam: 'push', mood: 'analysis', min: 11, fx: { posterLabels: [['PROJET MONOLITHE', .22, .44], ['EXPORT RH — VALIDÉ PAR : D. MORI', .76, .4], ['INDICE DE STRESS : +60 % DEPUIS LE RACHAT', .25, .64]], scan: { a: .25 } }, lines: [
     { k: 'say', who: 'LINA', side: 'l', text: 'ARGUS n’a jamais servi à prévenir les burn-out. Il a servi à dresser une liste de licenciements.', at: 2.4 },
