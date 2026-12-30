@@ -1,4 +1,4 @@
-# Saison 2, épisode 1 : répliques restantes pour AI Studio (53 sur 116)
+# Saison 2, épisode 1 : répliques restantes pour AI Studio (49 sur 116)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -67,48 +67,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-113**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  L’indice ."`
 
-## SOFIA — voix : Zephyr (4 répliques)
-
-**S2E01-065**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, agacée: "Les autres équipes ne comptent pas comme nous, c’est tout."`
-
-**S2E01-076**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, surprise, douce: "Tu es encore là ? Il est vingt-deux heures."`
-
-**S2E01-089**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C’est ta phrase. Mot pour mot."`
-
-**S2E01-106**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, inquiète, doucement: "Renne… Tu le connais ?"`
-
-## MARCO — voix : Rasalgethi (4 répliques)
-
-**S2E01-066**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, posé: "En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse."`
-
-**S2E01-080**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, grinçant: "Obligatoire. Le mot préféré des gens qui n’ont rien à dire."`
-
-**S2E01-083**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, méfiant: "Je n’aime pas cette salle."`
-
-**S2E01-091**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, il lui donne un coup de coude: "Chut, Kevin."`
-
-## YUKI — voix : Leda (4 répliques)
-
-**S2E01-064**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, blessée: "On est derniers. Les autres nous regardent dans les couloirs."`
-
-**S2E01-074**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
-
-**S2E01-075**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
-
-**S2E01-077**  
-À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, trop vite, gênée: "Je… je vérifiais un truc. J’y vais."`
-
 ## KEVIN — voix : Puck (3 répliques)
 
 **S2E01-068**  
@@ -131,6 +89,39 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-108**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, sourcil levé: " C’était  ?"`
 
+## MARCO — voix : Rasalgethi (3 répliques)
+
+**S2E01-080**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, grinçant: "Obligatoire. Le mot préféré des gens qui n’ont rien à dire."`
+
+**S2E01-083**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, méfiant: "Je n’aime pas cette salle."`
+
+**S2E01-091**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, il lui donne un coup de coude: "Chut, Kevin."`
+
+## SOFIA — voix : Zephyr (3 répliques)
+
+**S2E01-076**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, surprise, douce: "Tu es encore là ? Il est vingt-deux heures."`
+
+**S2E01-089**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, en chuchotant, stupéfaite: "Renne… C’est ta phrase. Mot pour mot."`
+
+**S2E01-106**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, inquiète, doucement: "Renne… Tu le connais ?"`
+
+## YUKI — voix : Leda (3 répliques)
+
+**S2E01-074**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, angoissée: "Si on reste derniers, ils vont nous séparer."`
+
+**S2E01-075**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, pensée intérieure, voix intime, proche du micro, hésitante, tentée: "Juste un peu plus. Personne ne verra la différence."`
+
+**S2E01-077**  
+À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, trop vite, gênée: "Je… je vérifiais un truc. J’y vais."`
+
 ## MONSIEUR H. — voix : Alnilam (2 répliques)
 
 **S2E01-114**  
@@ -139,15 +130,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-116**  
 À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme, satisfait: "Bien. Les gens résistent aux étrangers. Jamais à leurs amis."`
 
-## DÉV 2 — voix : Enceladus (1 répliques)
-
-**S2E01-071**  
-À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, blasé: "Mets treize. L’équipe Phénix met treize partout."`
-
 ## DÉV 1 — voix : Fenrir (1 répliques)
 
 **S2E01-070**  
 À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse, en chuchotant, complice: "Cette histoire vaut trois points. On met huit ?"`
+
+## DÉV 2 — voix : Enceladus (1 répliques)
+
+**S2E01-071**  
+À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant, blasé: "Mets treize. L’équipe Phénix met treize partout."`
 
 ## GÉRARD — voix : Algenib (3 répliques)
 
@@ -160,10 +151,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-084**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, au micro, emphatique, en sueur: "Pour vous parler de l’agilité à l’échelle… le meilleur coach du groupe Hegemon !"`
 
-## REN — voix : Orus (11 répliques)
-
-**S2E01-067**  
-À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, calme, ferme: "On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre."`
+## REN — voix : Orus (10 répliques)
 
 **S2E01-069**  
 À coller : `Say in French from France, acting as: homme de 30 ans, voix posée, calme et déterminée, tension retenue, après un silence, calme: "Alors on lui montrera qu’il se trompe."`

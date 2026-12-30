@@ -817,5 +817,57 @@
     "durationSeconds": 8.96,
     "durationMs": 8960,
     "sizeBytes": 430158
+  },
+  {
+    "id": "S2E01-064",
+    "order": 64,
+    "character": "YUKI",
+    "voice": "Leda",
+    "intention": "blessée",
+    "text": "On est derniers. Les autres nous regardent dans les couloirs.",
+    "filename": "S2E01-064.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 4.06,
+    "durationMs": 4059,
+    "sizeBytes": 194958
+  },
+  {
+    "id": "S2E01-065",
+    "order": 65,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "agacée",
+    "text": "Les autres équipes ne comptent pas comme nous, c’est tout.",
+    "filename": "S2E01-065.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.12,
+    "durationMs": 2120,
+    "sizeBytes": 101838
+  },
+  {
+    "id": "S2E01-066",
+    "order": 66,
+    "character": "MARCO",
+    "voice": "Rasalgethi",
+    "intention": "posé",
+    "text": "En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.",
+    "filename": "S2E01-066.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 6.42,
+    "durationMs": 6420,
+    "sizeBytes": 308238
+  },
+  {
+    "id": "S2E01-067",
+    "order": 67,
+    "character": "REN",
+    "voice": "Orus",
+    "intention": "calme, ferme",
+    "text": "On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.",
+    "filename": "S2E01-067.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 4.68,
+    "durationMs": 4680,
+    "sizeBytes": 224718
   }
 ]

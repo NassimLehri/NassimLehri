@@ -1,4 +1,4 @@
-# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (27 scènes, 69 répliques à faire)
+# Saison 2, épisode 1 : scènes à deux voix pour AI Studio (24 scènes, 62 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,98 +18,14 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 28 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Yuki | Leda |
-| Sofia | Zephyr |
-
-**Bloc 1 — Yuki** (Leda) — Style : *blessée*  
-`On est derniers. Les autres nous regardent dans les couloirs.`
-
-**Bloc 2 — Sofia** (Zephyr) — Style : *agacée*  
-`Les autres équipes ne comptent pas comme nous, c’est tout.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Yuki) blessée ; réplique 2 (Sofia) agacée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Yuki: On est derniers. Les autres nous regardent dans les couloirs.
-Sofia: Les autres équipes ne comptent pas comme nous, c’est tout.
-```
-</details>
-
-Répliques : S2E01-064, S2E01-065
-
-## Scène 2 — plans 28 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Sofia | Zephyr |
-| Marco | Rasalgethi |
-
-**Bloc 1 — Sofia** (Zephyr) — Style : *agacée*  
-`Les autres équipes ne comptent pas comme nous, c’est tout.`
-
-**Bloc 2 — Marco** (Rasalgethi) — Style : *posé*  
-`En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Sofia) agacée ; réplique 2 (Marco) posé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Sofia: Les autres équipes ne comptent pas comme nous, c’est tout.
-Marco: En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.
-```
-</details>
-
-Répliques : S2E01-065, S2E01-066
-
-## Scène 3 — plans 28 — Multi-speaker
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Ren | Orus |
-
-**Bloc 1 — Marco** (Rasalgethi) — Style : *posé*  
-`En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.`
-
-**Bloc 2 — Ren** (Orus) — Style : *calme, ferme*  
-`On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Jeu : réplique 1 (Marco) posé ; réplique 2 (Ren) calme, ferme. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: En trente ans, je n’ai jamais vu un chiffre rendre une équipe meilleure. Seulement plus nerveuse.
-Ren: On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.
-```
-</details>
-
-Répliques : S2E01-066, S2E01-067
-
-## Scène 4 — plans 28, 29 — Multi-speaker
+## Scène 1 — plans 28, 29 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
 | Kevin | Puck |
 
-**Bloc 1 — Ren** (Orus) — Style : *calme, ferme*  
+**Bloc 1 — Ren** (Orus) ✓ — Style : *calme, ferme*  
 `On ne travaille pas pour un écran. On travaille pour les gens qui utilisent ce qu’on livre.`
 
 **Bloc 2 — Kevin** (Puck) — Style : *timide, naïf*  
@@ -132,9 +48,9 @@ Ren: Alors on lui montrera qu’il se trompe.
 ```
 </details>
 
-Répliques : S2E01-067, S2E01-068, S2E01-069
+Répliques : S2E01-067 ✓, S2E01-068, S2E01-069
 
-## Scène 5 — plans 29, 30 — Multi-speaker
+## Scène 2 — plans 29, 30 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -162,7 +78,7 @@ Dev1: Cette histoire vaut trois points. On met huit ?
 
 Répliques : S2E01-069, S2E01-070
 
-## Scène 6 — plans 30 — Multi-speaker
+## Scène 3 — plans 30 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -190,7 +106,7 @@ Dev2: Mets treize. L’équipe Phénix met treize partout.
 
 Répliques : S2E01-070, S2E01-071
 
-## Scène 7 — plans 30, 31 — Multi-speaker
+## Scène 4 — plans 30, 31 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -222,7 +138,7 @@ Gerard: Et courage aux derniers, hein…
 
 Répliques : S2E01-071, S2E01-072, S2E01-073
 
-## Scène 8 — plans 32, 33 — Multi-speaker
+## Scène 5 — plans 32, 33 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -258,7 +174,7 @@ Yuki: Je… je vérifiais un truc. J’y vais.
 
 Répliques : S2E01-074, S2E01-075, S2E01-076, S2E01-077
 
-## Scène 9 — plans 33, 34 — Multi-speaker
+## Scène 6 — plans 33, 34 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -286,7 +202,7 @@ Kevin: Obligatoire… pour une conférence sur l’auto-organisation ?
 
 Répliques : S2E01-077, S2E01-078
 
-## Scène 10 — plans 34 — Multi-speaker
+## Scène 7 — plans 34 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -314,7 +230,7 @@ Ren: On va y aller. Je veux savoir à qui on parle.
 
 Répliques : S2E01-078, S2E01-079
 
-## Scène 11 — plans 34, 35 — Multi-speaker
+## Scène 8 — plans 34, 35 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -342,7 +258,7 @@ Marco: Obligatoire. Le mot préféré des gens qui n’ont rien à dire.
 
 Répliques : S2E01-079, S2E01-080
 
-## Scène 12 — plans 35, 36 — Multi-speaker
+## Scène 9 — plans 35, 36 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -374,7 +290,7 @@ Marco: Je n’aime pas cette salle.
 
 Répliques : S2E01-080, S2E01-081, S2E01-083
 
-## Scène 13 — plans 36 — Single-speaker
+## Scène 10 — plans 36 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -397,7 +313,7 @@ Narrateur: Le même auditorium. Les mêmes projecteurs.
 
 Répliques : S2E01-082
 
-## Scène 14 — plans 36, 37 — Multi-speaker
+## Scène 11 — plans 36, 37 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -425,7 +341,7 @@ Gerard: Pour vous parler de l’agilité à l’échelle… le meilleur coach du
 
 Répliques : S2E01-083, S2E01-084
 
-## Scène 15 — plans 37, 38, 39 — Multi-speaker
+## Scène 12 — plans 37, 38, 39 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -465,7 +381,7 @@ Daichi: Mais une équipe qu’on ne voit pas… on ne peut pas l’aider.
 
 Répliques : S2E01-084, S2E01-085, S2E01-086, S2E01-087, S2E01-088
 
-## Scène 16 — plans 39, 40 — Multi-speaker
+## Scène 13 — plans 39, 40 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -493,7 +409,7 @@ Sofia: Renne… C’est ta phrase. Mot pour mot.
 
 Répliques : S2E01-088, S2E01-089
 
-## Scène 17 — plans 40, 41 — Multi-speaker
+## Scène 14 — plans 40, 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -521,7 +437,7 @@ Kevin: Il est génial… Il parle exactement comme vous, monsieur Takeda !
 
 Répliques : S2E01-089, S2E01-090
 
-## Scène 18 — plans 41 — Multi-speaker
+## Scène 15 — plans 41 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -549,7 +465,7 @@ Marco: Chut, Kevin.
 
 Répliques : S2E01-090, S2E01-091
 
-## Scène 19 — plans 42 — Single-speaker
+## Scène 16 — plans 42 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -576,7 +492,7 @@ Ren: Il n’y a qu’une personne au monde qui parle comme ça.
 
 Répliques : S2E01-092, S2E01-093
 
-## Scène 20 — plans 43, 44 — Multi-speaker
+## Scène 17 — plans 43, 44 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -608,7 +524,7 @@ Jo: La confiance se mesure.  Voilà à quoi servent les sondes.
 
 Répliques : S2E01-094, S2E01-095, S2E01-096
 
-## Scène 21 — plans 45 — Single-speaker
+## Scène 18 — plans 45 — Single-speaker
 
 | Nom | Voix |
 |---|---|
@@ -635,7 +551,7 @@ Narrateur: Il s’arrête devant une seule personne.
 
 Répliques : S2E01-097, S2E01-098
 
-## Scène 22 — plans 46, 47 — Multi-speaker
+## Scène 19 — plans 46, 47 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -663,7 +579,7 @@ Ren: Daichi…
 
 Répliques : S2E01-099, S2E01-100
 
-## Scène 23 — plans 49, 50 — Multi-speaker
+## Scène 20 — plans 49, 50 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -703,7 +619,7 @@ Daichi: Maintenant, on va le faire à grande échelle. À ma façon.
 
 Répliques : S2E01-101, S2E01-102, S2E01-103, S2E01-104, S2E01-105
 
-## Scène 24 — plans 51 — Multi-speaker
+## Scène 21 — plans 51 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -731,7 +647,7 @@ Ren: C’était mon meilleur ami.
 
 Répliques : S2E01-106, S2E01-107
 
-## Scène 25 — plans 51, 52 — Multi-speaker
+## Scène 22 — plans 51, 52 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -771,7 +687,7 @@ Ren: Et il a suffi d’une poignée de main.
 
 Répliques : S2E01-107, S2E01-108, S2E01-109, S2E01-110, S2E01-111
 
-## Scène 26 — plans 52, 53, 54 — Multi-speaker
+## Scène 23 — plans 52, 53, 54 — Multi-speaker
 
 | Nom | Voix |
 |---|---|
@@ -807,7 +723,7 @@ MonsieurH: Bien. Les gens résistent aux étrangers. Jamais à leurs amis.
 
 Répliques : S2E01-112, S2E01-113, S2E01-114, S2E01-116
 
-## Scène 27 — plans 54 — Single-speaker
+## Scène 24 — plans 54 — Single-speaker
 
 | Nom | Voix |
 |---|---|
