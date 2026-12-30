@@ -8,7 +8,7 @@
   - **Sofia à 23 ans** (JEUNE SOFIA) : cheveux détachés aux épaules, pull rayé bleu et blanc, jean, sac à dos. Vive, curieuse. **Ni gilet beige ni queue-de-cheval** : ils arrivent au plan 28, comme une armure.
   - **Victor Langlois**, directeur produit, 45 ans : costume bleu clair, sourire permanent, cheveux blonds plaqués. Il ne crie jamais.
   - **Rosa**, infirmière à domicile, 52 ans : blouse bleu ciel, manteau rouge, cheveux gris courts, gants.
-  - **Amir**, développeur, 35 ans : barbe courte, pull vert foncé. Il voit tout, il se tait.
+  - **Amir**, développeur, 35 ans : grand et costaud, crâne presque rasé, barbe fournie, pull prune. Il voit tout, il se tait.
   - Une nouvelle PO (NOUVELLE PO, celle de droite sur l'image 65 de l'épisode 7), Ren (une réplique), le narrateur.
 - **Le produit** : une application de tournées pour les infirmières à domicile.
 - **Pratiques mises en scène** : observation sur le terrain (gemba), prototype en papier, test auprès de cinq utilisatrices, trop de travail en cours, compter ce qui est terminé, le « non » du PO.
