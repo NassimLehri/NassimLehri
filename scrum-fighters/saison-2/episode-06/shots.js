@@ -185,7 +185,7 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .84], text: 'Toujours.', em: 'un sourire' }] },
   { type: 'black', mood: 'silence', min: 7, fx: { nextEp: { t: .6, title: 'LE VISAGE' } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Prochain épisode : « Le visage ». Le dernier épisode de la saison.', at: 1.0 }] },
-  { img: '45', desc: 'Post-générique : Monsieur H. seul dans une salle blanche, il retire lentement un gant ; sa main nue tremble', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIÈGE DE HEGEMON' }], glint: [{ t: 1.0, x: .5, y: .3 }], heartbeat: [4, 12], sfx: [{ t: 0.6, type: 'sting', amp: 0.7 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
+  { img: '45', desc: 'Post-générique : Monsieur H. seul dans une salle blanche, il retire lentement un gant ; sa main nue tremble', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.1, y: 0.9, text: 'SIÈGE DE HEGEMON' }], glint: [{ t: 1.0, x: .585, y: .23 }], heartbeat: [4, 12], sfx: [{ t: 0.6, type: 'sting', amp: 0.7 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
     { k: 'whisper', who: 'MONSIEUR H.', pos: [0.06, 0.1], text: 'Dix personnes… Ils viennent à dix.', at: 1.6 },
-    { k: 'think', who: 'MONSIEUR H.', side: 'l', text: 'Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois.' }] },
+    { k: 'think', who: 'MONSIEUR H.', side: 'l', pos: [.03, .06], text: 'Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois.' }] },
 ];

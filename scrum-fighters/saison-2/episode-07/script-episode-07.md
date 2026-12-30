@@ -237,6 +237,8 @@ Suite directe de l'épisode 6 (« L'alliance »). Format identique : *plan, imag
 - **REN** (dialogue) : Tant qu'on aura besoin de quelqu'un pour les cafés.
 - **SOFIA** (dialogue, elle rit) : Alors tu restes longtemps.
 
+### Plan 46b : main dans la main face au soleil ; Sofia pose la tête sur l'épaule de Ren (plan muet)
+
 ### Plan 47 : gros plan Ren face au soleil ; sa jauge monte à 100 %
 - **REN** (pensée) : Un Scrum Master réussit quand on n'a plus besoin de lui.
 - **REN** (pensée) : Une équipe réussit quand elle n'a plus peur.
@@ -255,5 +257,5 @@ Suite directe de l'épisode 6 (« L'alliance »). Format identique : *plan, imag
 
 ## Récapitulatif
 
-- **58 plans**, dont 4 sans nouvelle image : la tour noire (1 et 5, image 00 de l'épisode 1), le fond noir (48) et, au besoin, le plan 50 qui peut reprendre le 49 avec un autre cadrage.
+- **59 plans**, dont 4 sans nouvelle image : la tour noire (1 et 5, image 00 de l'épisode 1), le fond noir (48) et, au besoin, le plan 50 qui peut reprendre le 49 avec un autre cadrage.
 - Voix secondaire : **MEMBRE DU CONSEIL** utilise la voix de Dév 2. **OKABE** reprend sa voix de la saison 1.
