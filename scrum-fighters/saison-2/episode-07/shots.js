@@ -17,16 +17,16 @@ window.SHOTS = [
   { img: '01', desc: 'La tour noire de Hegemon à l’aube', cam: 'up', mood: 'dark', min: 10, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'VENDREDI — 8 H 50' }], sunbeams: { u: .5, v: 0, ang: .3, col: '255,220,170', a: .2 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Vendredi. Huit heures cinquante. La tour noire de Hegemon.', at: 1.6 },
     { k: 'narr', who: 'NARRATEUR', text: 'Dix personnes traversent le parvis. Ensemble.' }] },
-  { img: '02', desc: 'Contre-plongée : les dix marchent de front sur le parvis : Ren devant, l’équipe, Nadia, Hélène, Lina et Gérard', cam: 'up', mood: 'hero', min: 10, fx: { speed: .15, sfx: [{ t: 0.3, type: 'whoosh', amp: 0.6 }] }, lines: [
+  { img: '02', desc: 'Contre-plongée : les dix marchent de front sur le parvis : Ren devant, l’équipe, Nadia, Hélène, Lina et Gérard', cam: { z0: 1.05, x0: .5, y0: .6, z1: 1.0, x1: .5, y1: .5 }, mood: 'hero', min: 10, fx: { speed: .15, sfx: [{ t: 0.3, type: 'whoosh', amp: 0.6 }] }, lines: [
     { k: 'say', who: 'MARCO', side: 'l', text: 'La dernière fois que je suis entré ici, j’avais un costume trop serré.', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Cette fois, t’as des amis trop bruyants.' }] },
   { img: '03', desc: 'L’ascenseur ; tout le monde serré, Nadia entre Kevin et Gérard', cam: 'push', mood: 'comedy', min: 10, fx: { sfx: [{ t: .3, type: 'clunk', amp: .5 }, { t: 3.0, type: 'beep', amp: .3 }] }, lines: [
     { k: 'whisper', who: 'NADIA', pos: [0.06, 0.1], text: 'Si ça tourne mal, on fait quoi ?', at: 1.0 },
-    { k: 'whisper', who: 'KEVIN', pos: [0.54, 0.1], text: 'On reste ensemble. C’est tout le plan.' },
+    { k: 'whisper', who: 'KEVIN', pos: [.5, .04], text: 'On reste ensemble. C’est tout le plan.' },
     { k: 'think', who: 'GÉRARD', side: 'r', text: 'Je suis déjà monté dans cet ascenseur. Seul. Pour vendre ce qui me restait.' }] },
   { img: '03b', desc: 'Le couloir du dernier étage ; Hélène marche à côté de Ren', cam: 'panR', mood: 'tension', min: 8, fx: { heartbeat: [.4, 3], sfx: [{ t: .4, type: 'whoosh', amp: .3 }] }, lines: [
-    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Vous avez peur, Ren ?', at: 1.0, em: 'à voix basse' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Oui. Mais cette fois, je ne la porte pas seul.' }] },
+    { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.03, .82], text: 'Vous avez peur, Ren ?', at: 1.0, em: 'à voix basse' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Oui. Mais cette fois, je ne la porte pas seul.' }] },
   { img: '04', desc: 'Les portes s’ouvrent sur une salle immense, blanche et vide ; au fond, un homme de dos devant la baie vitrée, mains gantées dans le dos', cam: 'push', mood: 'silence', min: 8, fx: { glow: { u: .5, v: .4, r: .6, col: '255,255,255', a: .12 }, sfx: [{ t: 0.3, type: 'clunk', amp: 0.5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Une salle immense. Blanche. Vide. Et un homme de dos.', at: 1.6 }] },
   { img: '05', desc: 'Carton titre « LE VISAGE » sur la tour noire', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'SAISON 2 — ÉPISODE 7 (FINAL) — LE VISAGE' } } },
@@ -37,18 +37,18 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'l', text: 'Je sais. Je vous ai répondu.' }] },
   { img: '07', desc: 'Daichi, debout contre le mur latéral, silencieux, le regard ailleurs', cam: 'push', mood: 'doubt', min: 6, fx: { glow: { u: .5, v: .45, r: .3, col: '255,60,60', pulse: .8, a: .2 } }, lines: [
     { k: 'think', who: 'REN', side: 'l', text: 'Daichi est là. Il ne me regarde pas.', at: 1.0 }] },
-  { img: '08', desc: 'Monsieur H., toujours de dos, la ville à ses pieds', cam: 'push', mood: 'villain', min: 11, fx: { glint: [{ t: .8, x: .5, y: .3 }] }, lines: [
+  { img: '08', desc: 'Monsieur H., toujours de dos, la ville à ses pieds', cam: 'push', mood: 'villain', min: 11, fx: { glint: [{ t: .8, x: .405, y: .28 }] }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Vous avez fait tomber mon indice. Retourné ma directrice du bien-être. Repris mon testeur. Et même mon ancien directeur.', at: 1.0 },
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Je n’ai pas l’habitude qu’on me prenne des choses.' }] },
-  { img: '09', desc: 'Monsieur H. lève une main gantée', cam: 'push', mood: 'pompous', min: 12, fx: { glint: [{ t: .5, x: .5, y: .4 }], sfx: [{ t: 0.4, type: 'sting', amp: 0.5 }] }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Alors je vous fais une offre. Vendez-moi votre méthode, monsieur Takeda.', at: 1.0 },
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Je la déploierai dans quatre cents entreprises. Votre nom sur chaque bureau. Vous serez riche. Et célèbre.' }] },
+  { img: '09', desc: 'Monsieur H. lève une main gantée', cam: { z0: 1.1, x0: .4, y0: .5, z1: 1.0, x1: .5, y1: .5 }, mood: 'pompous', min: 12, fx: { glint: [{ t: .5, x: .56, y: .35 }], sfx: [{ t: 0.4, type: 'sting', amp: 0.5 }] }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.02, .04], text: 'Alors je vous fais une offre. Vendez-moi votre méthode, monsieur Takeda.', at: 1.0 },
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.02, .04], text: 'Je la déploierai dans quatre cents entreprises. Votre nom sur chaque bureau. Vous serez riche. Et célèbre.' }] },
   { img: '10', desc: 'Yuki et Kevin regardent Ren ; Sofia reste droite', cam: 'panL', mood: 'doubt', min: 7, fx: { heartbeat: [.4, 3] }, lines: [
-    { k: 'whisper', who: 'YUKI', pos: [0.06, 0.1], text: 'Quatre cents entreprises…', at: 1.0 },
-    { k: 'whisper', who: 'SOFIA', pos: [0.54, 0.1], text: 'Il ne veut pas la méthode. Il veut la mettre en cage.' }] },
-  { img: '11', desc: 'Ren s’avance seul de quelques pas, une aura bleue très calme', cam: 'up', mood: 'hero', min: 9, fx: { glow: { u: .5, v: .45, r: .4, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Ce n’est pas une méthode.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'l', text: 'Ce sont des gens qui se font confiance. Ça ne se vend pas.' }] },
+    { k: 'whisper', who: 'YUKI', pos: [.42, .05], text: 'Quatre cents entreprises…', at: 1.0 },
+    { k: 'whisper', who: 'SOFIA', pos: [.01, .03], text: 'Il ne veut pas la méthode. Il veut la mettre en cage.' }] },
+  { img: '11', desc: 'Ren s’avance seul de quelques pas, une aura bleue très calme', cam: { z0: 1.08, x0: .5, y0: .05, z1: 1.02, x1: .5, y1: .2 }, mood: 'hero', min: 9, fx: { glow: { u: .5, v: .45, r: .4, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.01, .05], text: 'Ce n’est pas une méthode.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.01, .05], text: 'Ce sont des gens qui se font confiance. Ça ne se vend pas.' }] },
   { img: '12', desc: 'Monsieur H., immobile', cam: 'push', mood: 'villain', min: 6, fx: { darken: .2, glint: [{ t: .8, x: .48, y: .3 }, { t: .8, x: .54, y: .3 }], sfx: [{ t: .8, type: 'sting', amp: .6 }] }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Tout se vend, monsieur Takeda. Je l’ai prouvé quatre cents fois.', at: 1.0 }] },
   { img: '12b', desc: 'Monsieur H. tourne légèrement la tête vers le groupe, sans montrer son visage', cam: 'push', mood: 'comedy', min: 14, fx: { glint: [{ t: .6, x: .55, y: .35 }] }, lines: [

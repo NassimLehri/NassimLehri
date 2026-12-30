@@ -1,2 +1,2 @@
-window.IMAGES = {"01": "01_Siege_Hegemon_nuit.png", "05": "05_Siege_Hegemon_nuit.png", "46b": "46b_Sofia_Ren_main_dans_la_main.png"};
+window.IMAGES = {"01": "01_Siege_Hegemon_nuit.png", "02": "02_Parvis_dix_marchent.png", "03": "03_Ascenseur_tous_serres.png", "03b": "03b_Couloir_Helene_Ren.png", "04": "04_Portes_salle_blanche.png", "05": "05_Siege_Hegemon_nuit.png", "06": "06_Monsieur_H_dos_groupe.png", "07": "07_Daichi_mur_lateral.png", "08": "08_Monsieur_H_dos_ville.png", "09": "09_Monsieur_H_main_gantee.png", "10": "10_Yuki_Kevin_Sofia.png", "11": "11_Ren_avance_aura.png", "46b": "46b_Sofia_Ren_main_dans_la_main.png"};
 window.CUTS = {};
