@@ -22,7 +22,7 @@
 
 ### Plan 2 : le groupe devant la baie vitrée, ciel orange
 - *Image* : `Groupe_coucher_soleil.jpg` · *Effets* : travelling latéral, lumière chaude, murmures
-- **JO** (dialogue) : Marco est parti à dix-huit heures pile. Le modèle à suivre.
+- **JO** (voix off) : Marco est parti à dix-huit heures pile. Le modèle à suivre.
 - **YUKI** (dialogue) : Demain, sur le toit, au lever du soleil. Tout le monde vient ?
 
 ### Plan 3 : le groupe dit au revoir devant l'immeuble, la nuit
@@ -71,7 +71,7 @@
 - **SOFIA** (voix off) : Toi aussi. Et toi, tu demandais quand même.
 
 ### Plan 10 : la rue, cadrage serré sur Sofia
-- *Image* : `Nuit_Ren_Sofia_rue.jpg` · *Effets* : lueur des lanternes sur son visage, la rumeur s'éteint
+- *Image* : `Nuit_Ren_Sofia_rue.jpg` (bouche retouchée) · *Effets* : lueur des lanternes sur son visage, la rumeur s'éteint
 - **SOFIA** (dialogue) : Je ne l'ai jamais dit à personne. Moi aussi, j'ai failli partir.
 - **REN** (dialogue) : Quand ?
 
@@ -145,11 +145,12 @@
 
 ---
 
-## À faire au montage
+## Montage (fait : `shots.js`)
 
-- **Plans 7, 10 et 12** : effacer l'enseigne d'une vraie marque de supérette, à droite.
+- **Plans 7, 10 et 12** : enseigne d'une vraie marque de supérette effacée, à droite.
 - **Plan 6** : assombrir le pantalon de Sofia, dessiné en jean.
-- **Plan 2** : Marco n'est pas sur l'image, d'où la réplique de Jo.
+- **Plan 2** : Marco n'est pas sur l'image, d'où la réplique de Jo, hors champ. Cadrage serré à droite : Ren y est dessiné en t-shirt.
+- **Plans 10 et 16** : Sofia souriait ; bouche fermée redessinée pour ses aveux.
 - **Plan 4** : assombrir un peu le ciel, plus clair que celui du plan 3.
 - **Plan 18** : sur le toit, la nuit, Ren n'a pas de sac ; il l'a posé en arrivant.
 - **Plan 19** : reprendre la voix de Sofia de la saison 1 (`E07-109`), sans la régénérer.

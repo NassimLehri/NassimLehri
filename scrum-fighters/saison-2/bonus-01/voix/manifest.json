@@ -1,0 +1,15 @@
+[
+  {
+    "id": "S2B01-048",
+    "order": 48,
+    "character": "SOFIA",
+    "voice": "Zephyr",
+    "intention": "",
+    "text": "Et maintenant, Ren ? Tu vas partir sauver une autre boîte ?",
+    "filename": "S2B01-048.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 3.22,
+    "durationMs": 3220,
+    "sizeBytes": 154638
+  }
+]

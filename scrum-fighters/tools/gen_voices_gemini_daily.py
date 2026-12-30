@@ -81,7 +81,7 @@ def save_line(ep, iid, src, order, character, intention, text, model):
 def main_scenes(episodes):
     import tempfile
     jobs = [(sv.ep_path(e), sc) for e in episodes for sc in sv.scenes(sv.ep_path(e))]
-    total = sum(l['todo'] for _, sc in jobs for l in sc['lines'])
+    total = len({l['id'] for _, sc in jobs for l in sc['lines'] if l['todo']})  # une réplique peut servir dans deux scènes
     print(f'{total} répliques encore en voix gratuite, en {len(jobs)} scènes', flush=True)
     models = [m for m in g.DEFAULT_MODELS.split(',') if m] + ['gemini-2.5-pro-preview-tts']  # pas les 3.8 : ils lisent les consignes à voix haute
     done, tmp = 0, tempfile.mkdtemp()
@@ -119,12 +119,13 @@ def main_scenes(episodes):
             done += 1
             print(f'{l["id"]} {l["who"]} ({models[0]}, scène) : {l["text"][:60]}', flush=True)
         time.sleep(1.5)
-    print(f'{done} voix Gemini générées aujourd’hui ; reste {total - done} en voix gratuite.')
+    reste = sum(r['todo'] for e in episodes for r in sv.rows(sv.ep_path(e)))
+    print(f'{total - reste} voix Gemini générées aujourd’hui ; reste {reste} en voix gratuite.')
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07')
+    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
     if not args.une_par_une:

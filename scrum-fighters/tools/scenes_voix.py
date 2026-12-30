@@ -22,11 +22,17 @@ DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, v
 
 def ep_path(e):
     """'07' → episode-07 (saison 1) ; 's2-01' → saison-2/episode-01."""
+    b = re.fullmatch(r's(\d+)-bonus-(\d+)', e, re.I)  # 's2-bonus-01' → saison-2/bonus-01
+    if b:
+        return os.path.join(ROOT, f'saison-{b.group(1)}', f'bonus-{b.group(2)}')
     m = re.fullmatch(r's(\d+)-(\d+)', e, re.I)
     return os.path.join(ROOT, f'saison-{m.group(1)}', f'episode-{m.group(2)}') if m else os.path.join(ROOT, f'episode-{e}')
 
 
 def ep_label(e):
+    b = re.fullmatch(r's(\d+)-bonus-(\d+)', e, re.I)
+    if b:
+        return f'Saison {b.group(1)}, bonus {int(b.group(2))}'
     m = re.fullmatch(r's(\d+)-(\d+)', e, re.I)
     return f'Saison {m.group(1)}, épisode {int(m.group(2))}' if m else f'Épisode {int(e)}'
 
