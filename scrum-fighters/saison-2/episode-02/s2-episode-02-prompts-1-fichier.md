@@ -45,7 +45,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour, deux développeurs debout se tapent dans la main avec un grand sourire complice. Derrière eux, l'écran de classement est flou. Plan moyen.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, deux développeurs debout se tapent dans la main avec un grand sourire complice. Derrière eux, l'écran de classement est flou. Plan moyen.
 
 Personnages (vignettes de la planche) :
 - DÉVELOPPEUR : cheveux noirs courts, chemise bleue rayée.
@@ -60,7 +60,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour, Gérard, à gauche, est arrêté debout, une tablette à la main, l'air froid et fatigué. En face, à droite, Ren, calme, avec Sofia et Yuki juste derrière lui. Plan moyen.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, Gérard, à gauche, est arrêté debout, une tablette à la main, l'air froid et fatigué. En face, à droite, Ren, calme, avec Sofia et Yuki juste derrière lui. Plan moyen.
 
 Personnages (vignettes de la planche) :
 - GÉRARD : cheveux gris coiffés en arrière, lunettes, rasé de près, costume noir, chemise noire, cravate bordeaux.
@@ -88,7 +88,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour, plusieurs grands écrans suspendus montrent le même gros plan de Daichi, souriant et rassurant, qui parle à la caméra. Dessous, des employés vus de dos lèvent la tête. Plan large en contre-plongée, lumière bleue.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, plusieurs grands écrans suspendus montrent le même gros plan de Daichi, souriant et rassurant, qui parle à la caméra. Dessous, des employés vus de dos lèvent la tête. Plan large en contre-plongée, lumière bleue.
 
 Personnages (vignettes de la planche) :
 - DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
@@ -102,7 +102,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour, tout le monde s'est figé. Les employés à l'arrière-plan tournent la tête vers cinq collègues debout ensemble au centre : Sofia, Yuki, Marco, Jo et Kevin, mal à l'aise. Plan large, silence lourd.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, tout le monde s'est figé. Les employés à l'arrière-plan tournent la tête vers cinq collègues debout ensemble au centre : Sofia, Yuki, Marco, Jo et Kevin, mal à l'aise. Plan large, silence lourd.
 
 Personnages (vignettes de la planche) :
 - SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
@@ -277,7 +277,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour. Yuki, à gauche, fait un sourire forcé et se gratte la nuque. Sofia, à droite, la regarde en plissant les yeux, pleine de doutes. Plan rapproché.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour. Yuki, à gauche, fait un sourire forcé et se gratte la nuque. Sofia, à droite, la regarde en plissant les yeux, pleine de doutes. Plan rapproché.
 
 Personnages (vignettes de la planche) :
 - YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
@@ -292,7 +292,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour. Sofia, assise à son bureau, fixe son ordinateur portable, une main devant la bouche, choquée. La lumière de l'écran éclaire son visage. Plan rapproché, de trois quarts.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour. Sofia, assise à son bureau, fixe son ordinateur portable, une main devant la bouche, choquée. La lumière de l'écran éclaire son visage. Plan rapproché, de trois quarts.
 
 Personnages (vignettes de la planche) :
 - SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
@@ -541,7 +541,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour. Ren, à droite, debout, sourit avec assurance. L'équipe, à gauche, se tourne vers lui, surprise. Plan moyen large.
+Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour. Ren, à droite, debout, sourit avec assurance. L'équipe, à gauche, se tourne vers lui, surprise. Plan moyen large.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.

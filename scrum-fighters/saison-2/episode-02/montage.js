@@ -22,7 +22,7 @@ window.READY = Promise.all([
 ]);
 
 // ---------- planning (durées calculées à partir des répliques) ----------
-const NAMECOL = { 'DR MOREL': '#3a8a8a', 'OKABE': '#6b5a3a', 'KEVIN': '#4a7ab0', 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555', 'DAICHI': '#8a1c2b', 'COACH': '#8a1c2b', 'MONSIEUR H.': '#1d1d24', 'DÉV 1': '#5b6b7a', 'DÉV 2': '#7a5b6b' };
+const NAMECOL = { 'EMPLOYÉ HEGEMON': '#4a4a5a', 'EMPLOYÉ': '#5b6b7a', 'NOUVEAU PO': '#3a7a6a', 'MANAGER': '#6b4a3a', 'JEUNE DAICHI': '#8a1c2b', 'JEUNE REN': '#2f6fd6', 'MEMBRE DU CONSEIL': '#4a4a5a', 'CHEF DE PHÉNIX': '#a0522d', 'NADIA': '#c99a1a', 'LINA': '#9aa3ad', 'DR MOREL': '#3a8a8a', 'OKABE': '#6b5a3a', 'KEVIN': '#4a7ab0', 'REN': '#2f6fd6', 'GÉRARD': '#b3202f', 'HÉLÈNE': '#7a3fa0', 'SOFIA': '#2e8b57', 'YUKI': '#d0508a', 'MARCO': '#c06a10', 'JO': '#5a3fa0', 'NARRATEUR': '#555', 'DAICHI': '#8a1c2b', 'COACH': '#8a1c2b', 'MONSIEUR H.': '#1d1d24', 'DÉV 1': '#5b6b7a', 'DÉV 2': '#7a5b6b' };
 // Voix : window.VOICES (voix/voices.js) = { 'E01-023': durée en secondes, … }.
 // Une réplique doublée dure exactement le temps de sa voix (+ un court souffle) ;
 // sans voix, on garde l'estimation d'après la longueur du texte.
@@ -78,7 +78,7 @@ function sparkle(x, y, s) { c.save(); c.translate(x, y); c.fillStyle = '#fff'; c
 // Fusion des auras (fx.auras) : flammes de couleur autour de chaque personnage, puis courants qui
 // convergent vers l'aura centrale (hub), qui s'embrase et reste comme une surface d'eau calme.
 const hexA = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${clamp(a)})`; };
-function glowDot(x, y, r, col, a) { if (a <= .004 || r <= .5) return; const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, hexA(col, a)); g.addColorStop(.45, hexA(col, a * .45)); g.addColorStop(1, hexA(col, 0)); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill(); }
+function glowDot(x, y, r, col, a) { if (a <= .004 || !(r > .5) || !isFinite(x + y)) return; const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, hexA(col, a)); g.addColorStop(.45, hexA(col, a * .45)); g.addColorStop(1, hexA(col, 0)); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill(); }
 function auras(A, lt, tf) {
   const t = lt - (A.t || 0); if (t < 0) return;
   const [r0] = A.rise || [0], [f0, f1] = A.flow || [3, 6.5], bt = A.burst ?? f1 + .1;
@@ -218,7 +218,7 @@ function bubble(lt, l, sh) {
   if (k === 'off' || k === 'narr') {
     const sz = k === 'off' ? 30 : 28; font(sz, 'RC', k === 'off' ? 700 : 400, 'italic');
     const w = k === 'off' ? 900 : Math.min(760, c.measureText(l.text).width + 60), lines = wrap(l.text, w - 48), h = lines.length * sz * 1.25 + 30;
-    const x = k === 'off' ? (W - w) / 2 : 40, y = k === 'off' ? (l.y ?? H - h - 40) : 36;  // l.y : boîte off plus haute (écrans VS)
+    const x = k === 'off' ? (W - w) / 2 : l.pos ? l.pos[0] * W : 40, y = k === 'off' ? (l.y ?? H - h - 40) : l.pos ? l.pos[1] * H : 36;  // l.y : boîte off plus haute (écrans VS)
     c.fillStyle = k === 'off' ? 'rgba(8,10,18,0.78)' : '#f3e3a0'; rr(x, y, w, h, 6); c.fill(); c.strokeStyle = k === 'off' ? 'rgba(255,255,255,0.25)' : '#000'; c.lineWidth = 3; c.stroke();
     c.fillStyle = k === 'off' ? '#f1f4ff' : '#1a1408'; typed(lines, typeP).forEach((s, i) => c.fillText(s, x + 24, y + 15 + i * sz * 1.25));
     if (k === 'off' && l.who) { font(18); const nw = c.measureText(l.who).width + 20; c.fillStyle = NAMECOL[l.who] || '#444'; rr(x + 18, y - 14, nw, 26, 5); c.fill(); c.fillStyle = '#fff'; c.fillText(l.who + ' (off)', x + 28, y - 10); }
@@ -343,10 +343,10 @@ function drawShot(sh, T) {
   (fx.impact || []).forEach(m => impactText(lt, m));
   if (fx.namecard) { const n = fx.namecard, q = easeOut(P(lt, n.t, n.t + .5)) * (1 - P(lt, (n.out || 99) - .4, n.out || 99)); if (q > 0) { c.save(); c.translate(lerp(W + 50, 0, q), 0); c.fillStyle = 'rgba(0,0,0,0.88)'; c.beginPath(); c.moveTo(760, 500); c.lineTo(W, 480); c.lineTo(W, 640); c.lineTo(720, 660); c.closePath(); c.fill(); c.font = '68px Bangers'; c.fillStyle = '#fff'; c.textBaseline = 'alphabetic'; c.fillText(n.title, 790, 570); font(24); c.fillStyle = n.col; c.fillText(n.sub, 796, 614); c.restore(); } }
   if (fx.logo !== undefined && lt > fx.logo) { const s = lerp(1.8, 1, easeOut(P(lt, fx.logo, fx.logo + .25))); speedLines(W / 2, H / 2 - 20, 90, 'rgba(255,255,255,0.18)', 260, T); logo(W / 2, H / 2 - 30, s * .95); }
-  if (fx.subtitle && lt > fx.subtitle.t) { c.save(); c.globalAlpha = easeOut(P(lt, fx.subtitle.t, fx.subtitle.t + .5)); c.fillStyle = 'rgba(0,0,0,0.75)'; c.fillRect(0, 590, W, 64); font(38); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(fx.subtitle.text, W / 2, 622); c.restore(); }
+  if (fx.subtitle && lt > fx.subtitle.t) { c.save(); c.globalAlpha = easeOut(P(lt, fx.subtitle.t, fx.subtitle.t + .5)); c.fillStyle = 'rgba(0,0,0,0.75)'; const sy = fx.subtitle.y ?? 590; c.fillRect(0, sy, W, 64); font(38); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(fx.subtitle.text, W / 2, sy + 32); c.restore(); }
   if (fx.nextEp && lt > fx.nextEp.t) { c.save(); c.globalAlpha = P(lt, fx.nextEp.t, fx.nextEp.t + .5); font(34); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('PROCHAIN ÉPISODE', W / 2, 150); c.restore(); impactText(lt, { t: fx.nextEp.t + .6, text: fx.nextEp.title, x: .5, y: .35, size: 96, grad: ['#f0e0ff', '#a070d0', '#4a2070'] }); }
   if (fx.gauge !== undefined) { const g = typeof fx.gauge === 'number' ? { t: fx.gauge, from: 0, to: 1 } : fx.gauge; if (lt > g.t) gauge(g.x || 260, g.y || 470, lerp(g.from, g.to, easeIO(P(lt, g.t + .5, g.t + 2.2))), P(lt, g.t, g.t + .4), g.to < g.from && lt > g.t + 2.2 && Math.floor(lt * 3) % 2 === 0, g.col, g.label); }
-  if (fx.logo2 && lt > fx.logo2) logo(W / 2, 640, .34, P(lt, fx.logo2, fx.logo2 + .5));
+  if (fx.logo2 && lt > fx.logo2) logo(W / 2, fx.logo2y ?? 640, fx.logo2y ? .5 : .34, P(lt, fx.logo2, fx.logo2 + .5));
   if (fx.doors) { const d = easeIO(P(lt, sh.dur - 3.2, sh.dur - .9)) * W / 2; if (d > 0) for (const s of [-1, 1]) { const x0 = s < 0 ? 0 : W - d, g = c.createLinearGradient(x0, 0, x0 + d, 0); g.addColorStop(0, '#8a9099'); g.addColorStop(.5, '#c9ced6'); g.addColorStop(1, '#7b818a'); c.fillStyle = g; c.fillRect(x0, 0, d, H); c.strokeStyle = '#222'; c.lineWidth = 4; c.strokeRect(x0, 0, d, H); } if (lt > sh.dur - .9) black(1); }
   // textes centrés (narrateur sur fond noir)
   let ci = 0;

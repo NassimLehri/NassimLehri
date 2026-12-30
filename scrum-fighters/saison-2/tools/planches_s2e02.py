@@ -27,7 +27,7 @@ P={
 'DÉVELOPPEUR':"cheveux noirs courts, chemise bleue rayée.",
 'DÉVELOPPEUSE':"cheveux bruns courts en petite queue de cheval, pull rouge.",
 }
-O="dans l'open space (vignette OPEN SPACE de la planche), de jour"
+O="dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour"
 TO="sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu"
 BR="dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée"
 RT="dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche)"
