@@ -148,12 +148,14 @@ window.SHOTS = [
   // ---------------- ACTE 7 : SIX MOIS PLUS TARD ----------------
   { img: '37', desc: 'La Tour Monolithe au printemps, sans écran de classement, les fenêtres ouvertes', cam: 'up', mood: 'hope', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIX MOIS PLUS TARD' }], sunbeams: { u: .5, v: 0, ang: .3, col: '255,245,220', a: .3 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Six mois plus tard.', at: 1.6 }] },
-  { img: '38', desc: 'Une revue de sprint ; des clients assis au premier rang, dont Madame Lemoine', cam: 'pull', mood: 'calm', min: 10, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'REVUE DE SPRINT — LES CLIENTS AU PREMIER RANG' }], sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Les clients assistent aux revues de sprint. Ils ont même une chaise à leur nom.', at: 1.6 },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?' }] },
-  { img: '39', desc: 'Un tableau « améliorations de la semaine » ; Kevin anime une rétro avec une autre équipe, Nadia à côté de lui', cam: 'panR', mood: 'calm', min: 10, fx: { posterLabels: [['KAIZEN – UNE AMÉLIORATION PAR SEMAINE', 0.5, 0.2]] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen.', at: 1.6 },
-    { k: 'say', who: 'NADIA', side: 'r', text: 'Et c’est l’équipe qui la choisit. Pas un indice.' }] },
+  { img: '38a', desc: 'Dans le hall, Sofia et Hélène accueillent un client venu à la revue', cam: { z0: 1.06, x0: .5, y0: .2, z1: 1.0, x1: .5, y1: .3 }, mood: 'calm', min: 6, fx: { sunbeams: { u: .85, v: 0, ang: .6, col: '255,240,205', a: .3 }, sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Les clients assistent aux revues de sprint. Ils ont même une chaise à leur nom.', at: 1.0 }] },
+  { img: '38', desc: 'Une revue de sprint ; des clients assis au premier rang, dont Madame Lemoine', cam: 'pull', mood: 'calm', min: 6, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'REVUE DE SPRINT — LES CLIENTS AU PREMIER RANG' }], sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', at: 1.0, text: 'Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?' }] },
+  { img: '38b', desc: 'Nadia montre à Sofia un prototype dessiné, avant d’écrire une seule ligne de code (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .5 }, mood: 'hope', min: 4.5, fx: { labels: [{ t: 0.4, x: 0.03, y: 0.87, text: 'DISCOVERY — ON TESTE L’IDÉE AVANT DE LA CODER' }], glint: [{ t: 1.4, x: .42, y: .7 }], sfx: [{ t: .3, type: 'whoosh', amp: .3 }, { t: 1.4, type: 'glint', amp: .4 }] } },
+  { img: '39', desc: 'Un tableau « améliorations de la semaine » ; Kevin anime une rétro avec une autre équipe, Nadia à côté de lui', cam: { z0: 1.0, x0: .5, y0: .3, z1: 1.06, x1: .55, y1: .3 }, mood: 'calm', min: 10, fx: { posterLabels: [['KAIZEN – UNE AMÉLIORATION PAR SEMAINE', 0.5, 0.06]] }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen.', at: 1.6 },
+    { k: 'say', who: 'NADIA', side: 'r', pos: [.54, .82], text: 'Et c’est l’équipe qui la choisit. Pas un indice.' }] },
   { img: '40', desc: 'Lina, assise en cercle avec des employés ; au mur, le boîtier d’ARGUS débranché', cam: 'push', mood: 'soft', min: 11, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
     { k: 'say', who: 'LINA', side: 'l', text: 'ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent.', at: 1.0 },
     { k: 'say', who: 'LINA', side: 'l', text: 'Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie.' }] },
