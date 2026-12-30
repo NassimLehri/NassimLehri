@@ -1,6 +1,6 @@
 """Retouches légères : 12 (la nuit à la fenêtre devient le jour, il est 13 h à l'horloge), 05 (faux mot sur un store)."""
 import numpy as np
-from PIL import Image,ImageDraw
+from PIL import Image,ImageDraw,ImageFilter
 p='images/12_Vieux_monsieur_et_Rosa.png'; im=Image.open(p); K=6
 if np.asarray(im)[20:50,5:35].mean()<120:
     # vitres (coordonnées ×4 relevées sur l'agrandissement), repeintes : ciel clair, immeuble d'en face, garde-corps
@@ -23,3 +23,6 @@ p='images/05_Sofia_court_rue_en_pente.png'; im=Image.open(p); b=(735,353,758,362
 # 18 : emblème de marque sur la calandre
 p='images/18_Parking_cinq_infirmieres.png'; im=Image.open(p); m=Image.new('L',(1344*4,756*4)); q=lambda P:[((760+x/6)*4,(450+y/6)*4) for x,y in P]
 ImageDraw.Draw(m).polygon(q([(604,262),(738,232),(792,448),(646,482)]),fill=255); im.paste((58,57,56),(0,0),m.resize(im.size,Image.LANCZOS)); im.save(p)
+# 22 : recadrage (Sofia semblait debout dans un trou de la table) ; à lancer une seule fois après installation
+import sys
+if '22' in sys.argv: p='images/22_Victor_se_penche.png'; Image.open(p).crop((165,22,1191,599)).resize((1344,756),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.5,60,2)).save(p)
