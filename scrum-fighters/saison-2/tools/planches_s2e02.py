@@ -98,7 +98,7 @@ RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
 t=f"""# S2E02 « L'indice » : les {len(RESTE)} images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour les retouches 32 et 36.
+2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour la retouche 32.
 3. Colle un seul bloc.
 
 Fichier de référence : `{PP}` (personnages et décors réunis).

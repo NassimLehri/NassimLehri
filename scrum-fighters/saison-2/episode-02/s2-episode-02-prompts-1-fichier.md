@@ -1,7 +1,7 @@
-# S2E02 « L'indice » : les 19 images restantes (prompts courts)
+# S2E02 « L'indice » : les 18 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour les retouches 32 et 36.
+2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour la retouche 32.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
@@ -17,20 +17,6 @@ Personnages (vignettes de la planche) :
 - KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
 
 Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 36
-**S2E02 · image 36 · fichier `36_Ren_classement_vitre.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-36_a_retoucher.png`  (image à corriger)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : corrige l'image 36 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, avec trois corrections. 1) Enlève la jeune femme en sweat vert vue de face, avec un casque gris, assise entre Sofia et Yuki : à sa place, on voit la vitre et le bureau derrière. 2) Sofia, à gauche en cardigan beige, porte un pantalon noir long, pas de jupe. 3) L'écran rouge ne montre que des barres, sans aucun texte ni chiffre.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Exactement six personnes : Sofia, Yuki de dos, Jo, Kevin, Marco et Ren debout. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 
