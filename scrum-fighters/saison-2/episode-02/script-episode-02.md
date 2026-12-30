@@ -213,6 +213,8 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **MARCO** (dialogue) : Tu veux qu'on avoue qu'on a triché ?
 - **REN** (dialogue) : Je veux qu'on explique pourquoi on a arrêté.
 
+### Plan ajouté — illustration 43c — Toute l’équipe lève le poing (sans réplique, 3,5 s, « OUI ! »)
+
 ### Plan 43b : Jo redessine le tableau en colonnes Kanban ; trois aimants rouges en haut de chaque colonne (texte ajouté à l'animation)
 - *Libellés* : « À FAIRE » ; « EN COURS (MAX 3) » ; « EN TEST (MAX 2) » ; « CHEZ LE CLIENT »
 - **JO** (dialogue) : Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.
@@ -224,6 +226,8 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **REN** (dialogue) : Tu as été honnête. Demain, elle aura besoin que tu sois à côté d'elle.
 - **SOFIA** (dialogue, un petit sourire) : Je serai à côté d'elle.
 - *Effets* : rayons de lune doux, pas de musique dramatique.
+
+### Plan ajouté — illustration 44b — L’équipe pilote traverse l’open space, tous les regards sur elle (sans réplique, 4,5 s)
 
 ## Acte 8 : la revue de sprint
 

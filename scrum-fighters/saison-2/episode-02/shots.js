@@ -195,11 +195,14 @@ window.SHOTS = [
     glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .2 }, sfx: [{ t: .5, type: 'beep', amp: .6 }], posterLabels: RANK(23, 58) }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'C’est fait. Vingt-troisièmes.', at: 1.2, em: 'soulagée, presque fière' },
     { k: 'say', who: 'JO', side: 'r', text: 'Bienvenue à la maison.', em: 'un demi-sourire' }] },
-  { img: '43', desc: 'Ren sourit ; l’équipe se tourne vers lui', cam: 'push', mood: 'hope', min: 10, fx: {
-    gauge: { t: 1.0, from: .8, to: .95, ...G, ...TEAM } }, lines: [
-    { k: 'say', who: 'REN', side: 'r', text: 'Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.', at: 2.4, em: 'calme, déterminé' },
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Tu veux qu’on avoue qu’on a triché ?', em: 'sceptique' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Je veux qu’on explique pourquoi on a arrêté.', em: 'un sourire' }] },
+  { img: '43', desc: 'Ren sourit ; l’équipe se tourne vers lui', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .6, y1: .25 }, mood: 'hope', min: 10, fx: { glint: [{ t: 2.4, x: .57, y: .3 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,235,190', a: .25 },
+    gauge: { t: 1.0, from: .8, to: .95, ...G, x: 40, y: 72, ...TEAM } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .78], text: 'Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.', at: 2.4, em: 'calme, déterminé' },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.02, .78], text: 'Tu veux qu’on avoue qu’on a triché ?', em: 'sceptique' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .78], text: 'Je veux qu’on explique pourquoi on a arrêté.', em: 'un sourire' }] },
+  { img: '43c', desc: 'Toute l’équipe lève le poing', cam: { z0: 1.15, x0: .5, y0: .2, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 3.5, fx: {
+    impact: [{ t: .4, text: 'OUI !', x: .5, y: .12, end: 2.6, size: 90 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,230,170', a: .35 },
+    glint: [{ t: .5, x: .3, y: .18 }, { t: .7, x: .545, y: .25 }, { t: .9, x: .76, y: .18 }], sfx: [{ t: .3, type: 'fanfare', amp: .4 }] }, lines: [] },
   { img: '43b', desc: 'Jo redessine le tableau en colonnes Kanban', cam: 'panR', mood: 'comedy', min: 10, fx: {
     labels: [{ t: .4, x: .06, y: .08, text: 'KANBAN' }], glint: [{ t: 1.2, x: .35, y: .2 }, { t: 1.6, x: .55, y: .2 }],
     posterLabels: [['À FAIRE', .25, .32], ['EN COURS (MAX 3)', .42, .32], ['EN TEST (MAX 2)', .6, .32], ['CHEZ LE CLIENT', .77, .32]] }, lines: [
@@ -212,6 +215,9 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Je serai à côté d’elle.', em: 'un petit sourire' }] },
 
   // ---------------- ACTE 8 : LA REVUE DE SPRINT ----------------
+  { img: '44b', desc: 'L’équipe pilote traverse l’open space, tous les regards sur elle', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .3 }, mood: 'tension', min: 4.5, fx: {
+    speed: .2, heartbeat: [.3, 4], glow: { u: .5, v: .4, r: .35, col: '120,190,255', pulse: .5, a: .25 },
+    sfx: [{ t: .2, type: 'murmur', amp: .4 }, { t: .4, type: 'impact', amp: .4 }, { t: 1.5, type: 'impact', amp: .4 }, { t: 2.6, type: 'riser', amp: .4 }] }, lines: [] },
   { img: '45', desc: 'La grande salle de revue, comble ; Daichi et Gérard au premier rang', cam: 'pull', mood: 'tension', min: 8, fx: {
     labels: [{ t: .4, x: .06, y: .08, text: 'VENDREDI — REVUE DE SPRINT' }], sfx: [{ t: .3, type: 'murmur', amp: .5 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.', at: 1.4 }] },
