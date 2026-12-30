@@ -228,5 +228,5 @@
 
 - 41 plans (carton de fin compris), 61 répliques, un peu moins de 7 minutes.
 - **31 images à générer**, plus les fiches de la jeune Sofia, de Victor, de Rosa et d'Amir. Les plans 1, 2, 30, 31, 32 et 37 reprennent des images de la saison 1 ; les plans 4 et 39 sont sur fond noir.
-- **Short possible** : plans 20 à 23, avec pour accroche « Tu es encore trop junior pour comprendre. »
+- **Shorts** : deux, décrits dans `hs-01-publication.md` (plans 20 à 23, plans 13 à 15).
 - Aucun rendu tant que toutes les voix ne sont pas en Gemini.
