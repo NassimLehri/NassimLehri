@@ -78,6 +78,7 @@ for i,(n,f,sc,ps,img,x,alt,amb) in enumerate(M):
     if ps: b+="Personnages (vignettes de la planche) :\n"+''.join(f"- {q} : {alt.get(q) or P[q]}\n" for q in ps)+"\n"
     b+=x+("" if n=='42' else " Mains naturelles à cinq doigts.")+" Aucun texte dans l'image, badges vierges."
     if 'vignette' in sc: b+=" Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes."
+    if 'vignette OPEN SPACE' in b: b+=" Chaque personnage n'apparaît qu'UNE SEULE fois : aucun double, aucun figurant qui lui ressemble ou porte les mêmes vêtements."
     b+=" Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène."
     b+="\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique."
     if amb=='p': b+=" Couleurs douces, légèrement délavées, comme un souvenir."

@@ -125,7 +125,7 @@ Scène : dans l'open space clair (vignette OPEN SPACE). Kevin, au premier plan, 
 Personnages (vignettes de la planche) :
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
 
-Aucun autre personnage de la planche sur l'image. Un petit voyant rouge allumé sur la caméra, seul rouge vif de l'image. Aucune marque sur la caméra. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Aucun autre personnage de la planche sur l'image. Un petit voyant rouge allumé sur la caméra, seul rouge vif de l'image. Aucune marque sur la caméra. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Chaque personnage n'apparaît qu'UNE SEULE fois : aucun double, aucun figurant qui lui ressemble ou porte les mêmes vêtements. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir. Format paysage 16:9.
 ```
 
@@ -249,7 +249,7 @@ Personnages (vignettes de la planche) :
 - SOFIA : 30 ans, cheveux bruns en queue de cheval, gilet beige à manches longues, chemise blanche à col, pantalon sombre. Pas de jupe.
 - YUKI : 24 ans, cheveux noirs au carré avec une frange, sweat à capuche VERT foncé (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
 
-Ni Kevin, ni Gérard, ni Ren sur l'image. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Ni Kevin, ni Gérard, ni Ren sur l'image. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Aucun rouge vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Chaque personnage n'apparaît qu'UNE SEULE fois : aucun double, aucun figurant qui lui ressemble ou porte les mêmes vêtements. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir. Format paysage 16:9.
 ```
 
@@ -373,7 +373,7 @@ Personnages (vignettes de la planche) :
 - JO : 38 ans, cheveux noirs ébouriffés, barbe de trois jours, sweat à capuche noir ouvert sur un haut gris foncé, badge, pantalon noir.
 - KEVIN : 22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge blanc à cordon bleu marine autour du cou, pantalon sombre. Pas de cravate.
 
-Exactement deux personnes. Le cordon fait la longueur d'un avant-bras. C'est le seul rouge vif. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement deux personnes. Le cordon fait la longueur d'un avant-bras. C'est le seul rouge vif. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Chaque personnage n'apparaît qu'UNE SEULE fois : aucun double, aucun figurant qui lui ressemble ou porte les mêmes vêtements. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
 ```
 
@@ -423,7 +423,7 @@ Personnages (vignettes de la planche) :
 - JO : 38 ans, cheveux noirs ébouriffés, barbe de trois jours, sweat à capuche noir ouvert sur un haut gris foncé, badge, pantalon noir.
 - REN : 32 ans, cheveux bleu nuit en bataille, veste de costume bleu marine ouverte sur une chemise GRISE À COL ouvert, sans cravate, pantalon bleu marine. Jamais de t-shirt.
 
-Exactement sept personnes, pas de figurants. Un seul cordon rouge, seul rouge vif de l'image. CLAIRE (pas sur la planche) : 52 ans, cheveux poivre et sel mi-longs, visage doux et marqué, manteau vert sapin ouvert sur un pull crème, pantalon sombre, une pochette en carton contre elle. Pas de lunettes. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement sept personnes, pas de figurants. Un seul cordon rouge, seul rouge vif de l'image. CLAIRE (pas sur la planche) : 52 ans, cheveux poivre et sel mi-longs, visage doux et marqué, manteau vert sapin ouvert sur un pull crème, pantalon sombre, une pochette en carton contre elle. Pas de lunettes. Mains naturelles à cinq doigts. Aucun texte dans l'image, badges vierges. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Chaque personnage n'apparaît qu'UNE SEULE fois : aucun double, aucun figurant qui lui ressemble ou porte les mêmes vêtements. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
 ```
 
