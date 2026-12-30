@@ -14,7 +14,11 @@ v=lambda i:PL.crop((10+i%4*1010,10+i//4*627,1010+i%4*1010,573+i//4*627))
 C=[(l,v(i)) for i,l in [(0,'REN'),(1,'SOFIA'),(2,'YUKI'),(3,'JO'),(4,'KEVIN'),(6,'MARCO'),(10,'DAICHI')]]
 C+=[('GÉRARD',Image.open(R+'ref-fiche-00_REF_GERARD_HEGEMON.png')),('LES DEUX DÉVELOPPEURS',v(15))]
 C+=[('DÉCOR : '+l,Image.open(R+f'ref-decor-{f}.png')) for l,f in [('OPEN SPACE','17_Open_space_regarde_ecran'),('DAILY','02a_Daily'),('TOIT','07c_Toit_equipe_inquiete'),('BUREAU DE REN','07_Bureau_Ren'),('SALLE DE RÉTRO','17b_Retrospective'),('SALLE SERVEURS','10_Jo_terminal_nuit'),('BUREAU DE GÉRARD','16c_Gerard_seul_bureau'),('ÉCRAN DE CLASSEMENT','09_Classement_ecran')]]
-PP='s2e02-ref-planche-unique.jpg'; planche(C,E+'references/'+PP,4)
+# Planche finale : seulement ce qui sert aux dernières images, avec la salle de revue (image 45)
+C=[(l,i) for l,i in C if l in ('REN','SOFIA','YUKI','JO','KEVIN','MARCO','DAICHI','DÉCOR : OPEN SPACE','DÉCOR : ÉCRAN DE CLASSEMENT')]
+C+=[('DÉCOR : SALLE DE REVUE',Image.open(E+'references/s2e02-ref-image-45.png'))]
+C=C[:7]+[C[9],C[8],C[7]]
+PP='s2e02-ref-planche-finale.jpg'; planche(C,E+'references/'+PP,3)
 P={
 'REN':"cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.",
 'SOFIA':"cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.",
@@ -31,7 +35,7 @@ O="dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cl
 TO="sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu"
 BR="dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée"
 RT="dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), en plein jour, ciel clair derrière les fenêtres"
-RV="dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois"
+RV="dans la salle de la vignette SALLE DE REVUE de la planche : une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois"
 VT="dans une petite salle de réunion aux murs de verre"
 TA="une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée"
 FV="Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche."
@@ -84,14 +88,14 @@ M={
 '49':('49_Ren_se_leve_fond.png',f"{RV}. Au dernier rang, Ren vient de se lever, calme et droit, tous les autres sont assis et se retournent vers lui. Plan moyen large.",['REN'],1,0,"Ren est le seul debout et le seul personnage connu. "+FV),
 '50':('50_Gerard_se_penche_Daichi.png',f"{RV}. Au premier rang, Gérard, à gauche, nerveux, se penche pour chuchoter vers Daichi, à droite, qui garde les yeux fixés devant lui, impassible. Plan rapproché.",['GÉRARD','DAICHI'],1,0,"Personne ne porte de gants. "+FV),
 '51':('51_Daichi_applaudit_seul.png',f"{RV}. Daichi, seul debout au premier rang, applaudit lentement, avec un sourire froid. Autour de lui, tout le monde est assis et immobile. Plan moyen.",['DAICHI'],1,0,"Daichi est le seul personnage connu. Ses deux mains sont nues et jointes. "+FV),
-'52':('52_Daichi_regard_froid.png',f"{RV}, gros plan du visage de Daichi, le regard froid, le sourire disparu, une ombre sur les yeux.",['DAICHI'],1,0,seul('Daichi')),
-'53':('53_Equipe_figee_ecran.png',f"dans la même grande salle de conférence claire, maintenant vide (murs crème, chaises grises en rangées). L'équipe est debout, figée, devant l'écran de classement (vignette ÉCRAN DE CLASSEMENT de la planche), éclairée en rouge. Plan large, de trois quarts.",SIX,1,0,"Exactement six personnes. L'écran ne montre que des barres."),
+'52':('52_Daichi_regard_froid.png',"gros plan du visage de Daichi, le regard froid, le sourire disparu, une ombre sur les yeux. Derrière lui, le mur crème de la SALLE DE REVUE de la planche, très flou.",['DAICHI'],1,0,seul('Daichi')),
+'53':('53_Equipe_figee_ecran.png',f"dans la salle de la vignette SALLE DE REVUE de la planche, maintenant vide (murs crème, chaises grises en rangées). L'équipe est debout, figée, devant l'écran de classement (vignette ÉCRAN DE CLASSEMENT de la planche), éclairée en rouge. Plan large, de trois quarts.",SIX,1,0,"Exactement six personnes. L'écran ne montre que des barres."),
 '54':('54_Marco_telephone_soir.png',"le soir, dans l'open space désert et sombre, Marco est assis seul à son bureau. Il regarde son téléphone allumé, bouleversé, le visage éclairé par l'écran. Plan rapproché.",['MARCO'],1,0,seul('Marco')+" On voit le téléphone de dos, sans logo."),
 }
 UN="Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert."
 for k in M:
     if M[k][2] is SIX: M[k]=M[k][:5]+(M[k][5]+" "+UN,)
-M['49']=('49_Ren_se_leve_fond.png',"dans la même salle que l'image 45 jointe, vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.",['REN'],1,'45',"Tous les sièges sont tournés dans le même sens, vers nous. Ren est la seule personne debout. Les autres sont des employés ordinaires, tous avec un visage dessiné.")
+M['49']=('49_Ren_se_leve_fond.png',"dans la salle de conférence de la vignette SALLE DE REVUE de la planche (mêmes murs crème, mêmes fenêtres, mêmes chaises), vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.",['REN'],1,0,"Tous les sièges sont tournés dans le même sens, vers nous. Ren est la seule personne debout. Les autres sont des employés ordinaires, tous avec un visage dessiné.")
 # Retouches : image à corriger jointe avec la planche
 M['32']=('32_Retro_thermometre.png',"corrige l'image 32 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, sauf une : tout à gauche, remplace la jeune femme en sweat vert par KEVIN, assis au même endroit, les yeux baissés vers la table, l'air inquiet. Les autres ne changent pas : Sofia, Yuki, Jo, Marco assis, Ren debout avec le thermomètre.",['KEVIN'],1,'32_a_retoucher',"Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. "+UN)
 M['36']=('36_Ren_classement_vitre.png',"corrige l'image 36 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, avec trois corrections. 1) Enlève la jeune femme en sweat vert vue de face, avec un casque gris, assise entre Sofia et Yuki : à sa place, on voit la vitre et le bureau derrière. 2) Sofia, à gauche en cardigan beige, porte un pantalon noir long, pas de jupe. 3) L'écran rouge ne montre que des barres, sans aucun texte ni chiffre.",['SOFIA'],1,'36_a_retoucher',"Exactement six personnes : Sofia, Yuki de dos, Jo, Kevin, Marco et Ren debout. "+UN)
@@ -99,7 +103,7 @@ RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
 t=f"""# S2E02 « L'indice » : les {len(RESTE)} images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image 45 pour la 49.
+2. Joins le même fichier unique pour les quatre images.
 3. Colle un seul bloc.
 
 Fichier de référence : `{PP}` (personnages et décors réunis).

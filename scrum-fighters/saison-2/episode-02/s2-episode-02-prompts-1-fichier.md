@@ -1,19 +1,17 @@
 # S2E02 « L'indice » : les 4 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image 45 pour la 49.
+2. Joins le même fichier unique pour les quatre images.
 3. Colle un seul bloc.
 
-Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
+Fichier de référence : `s2e02-ref-planche-finale.jpg` (personnages et décors réunis).
 
 ## Image 49
-**S2E02 · image 49 · fichier `49_Ren_se_leve_fond.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-45.png`  (la même pièce)**
+**S2E02 · image 49 · fichier `49_Ren_se_leve_fond.png` · à joindre : `s2e02-ref-planche-finale.jpg`**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même salle que l'image 45 jointe, vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 45 jointe.
+Scène : dans la salle de conférence de la vignette SALLE DE REVUE de la planche (mêmes murs crème, mêmes fenêtres, mêmes chaises), vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
@@ -23,11 +21,11 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 52
-**S2E02 · image 52 · fichier `52_Daichi_regard_froid.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 52 · fichier `52_Daichi_regard_froid.png` · à joindre : `s2e02-ref-planche-finale.jpg`**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois, gros plan du visage de Daichi, le regard froid, le sourire disparu, une ombre sur les yeux.
+Scène : gros plan du visage de Daichi, le regard froid, le sourire disparu, une ombre sur les yeux. Derrière lui, le mur crème de la SALLE DE REVUE de la planche, très flou.
 
 Personnages (vignettes de la planche) :
 - DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
@@ -37,11 +35,11 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 53
-**S2E02 · image 53 · fichier `53_Equipe_figee_ecran.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 53 · fichier `53_Equipe_figee_ecran.png` · à joindre : `s2e02-ref-planche-finale.jpg`**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même grande salle de conférence claire, maintenant vide (murs crème, chaises grises en rangées). L'équipe est debout, figée, devant l'écran de classement (vignette ÉCRAN DE CLASSEMENT de la planche), éclairée en rouge. Plan large, de trois quarts.
+Scène : dans la salle de la vignette SALLE DE REVUE de la planche, maintenant vide (murs crème, chaises grises en rangées). L'équipe est debout, figée, devant l'écran de classement (vignette ÉCRAN DE CLASSEMENT de la planche), éclairée en rouge. Plan large, de trois quarts.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
@@ -56,7 +54,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 54
-**S2E02 · image 54 · fichier `54_Marco_telephone_soir.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 54 · fichier `54_Marco_telephone_soir.png` · à joindre : `s2e02-ref-planche-finale.jpg`**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
