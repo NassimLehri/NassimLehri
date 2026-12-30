@@ -177,9 +177,9 @@ window.SHOTS = [
   { img: '44b', desc: 'Toute l’équipe autour d’un café, éclat de rire général (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.07, x1: .5, y1: .5 }, mood: 'comedy', min: 4, fx: { sunbeams: { u: .3, v: 0, ang: -.3, col: '255,220,150', a: .4 }, glow: { u: .5, v: .5, r: .5, col: '255,220,160', pulse: .3, a: .15 }, sfx: [{ t: .2, type: 'murmur', amp: .5 }] } },
 
   // ---------------- ACTE 8 : LE TOIT ----------------
-  { img: '45', desc: 'Le toit au lever du soleil ; sept silhouettes alignées sur le muret', cam: 'pull', mood: 'epic', min: 11, fx: { sunbeams: { u: .5, v: .3, ang: .2, col: '255,200,120', a: .4 }, glint: [{ t: 2.0, x: .5, y: .35 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Il était arrivé seul, sous la pluie.', at: 1.6 },
-    { k: 'narr', who: 'NARRATEUR', text: 'Ce matin, ils sont sept sur le toit. Et aucun d’eux n’est seul.' }] },
+  { img: '45', desc: 'Le toit au lever du soleil ; sept silhouettes alignées sur le muret', cam: { z0: 1.14, x0: .65, y0: .35, z1: 1.0, x1: .5, y1: .5 }, mood: 'epic', min: 11, fx: { sunbeams: { u: .71, v: .3, ang: .2, col: '255,200,120', a: .4 }, glow: { u: .71, v: .3, r: .35, col: '255,215,140', pulse: .3, a: .25 }, glint: [{ t: 2.0, x: .71, y: .3 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Il était arrivé seul, sous la pluie.', at: 1.6 },
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Ce matin, ils sont sept sur le toit. Et aucun d’eux n’est seul.' }] },
   { img: '45b', desc: 'Kevin, sur le muret, se tourne vers Ren', cam: 'push', mood: 'comedy', min: 11, fx: { sunbeams: { u: .1, v: .1, ang: .6, col: '255,215,160', a: .55 } }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Monsieur Takeda… L’équipe de Nadia m’a demandé de devenir son Scrum Master.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Et tu as répondu quoi ?' },

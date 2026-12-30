@@ -1,27 +1,10 @@
-# S2E07 « Le visage » : les 5 images restantes (prompts courts)
+# S2E07 « Le visage » : les 4 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 45
-**S2E07 · image 45 · fichier `45_Toit_aube_sept_silhouettes.png` · à joindre : s2e07-ref-planche-unique.jpg + s2e07-ref-image-45_a_retoucher.png**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : reprends l'image 45 jointe, vue de dos, au lever du soleil sur le toit. Élargis un peu le cadre et place exactement SEPT personnes côte à côte devant le muret, de gauche à droite : Marco, Yuki, Sofia, Ren, Kevin, Nadia, Jo. Enlève la femme rousse en tailleur à droite. Ajoute Kevin et Nadia entre Ren et Jo. Marco, Yuki, Sofia, Ren et Jo restent comme sur l'image.
-
-Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 45 jointe.
-
-Personnages (vignettes de la planche) :
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- NADIA : peau brune, chignon bouclé avec un crayon planté dedans, sweat à capuche jaune moutarde, jean.
-
-Exactement sept personnes, toutes de dos : compte-les avant de finir. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 45b
 **S2E07 · image 45b · fichier `45b_Kevin_se_tourne_Ren.png` · à joindre : s2e07-ref-planche-unique.jpg**
