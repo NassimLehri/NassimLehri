@@ -1,25 +1,10 @@
-# S2E07 « Le visage » : les 4 images restantes (prompts courts)
+# S2E07 « Le visage » : les 3 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
-
-## Image 45b
-**S2E07 · image 45b · fichier `45b_Kevin_se_tourne_Ren.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit, au lever du soleil, ciel doré (vignette TOIT À L'AUBE de la planche), Kevin, assis sur le muret à gauche, se tourne vers Ren avec un grand sourire fier. Ren, à droite, hausse les sourcils, amusé et fier de lui. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 46
 **S2E07 · image 46 · fichier `46_Sofia_Ren_soleil_dos.png` · à joindre : s2e07-ref-planche-unique.jpg**
