@@ -218,7 +218,7 @@ function bubble(lt, l, sh) {
   if (k === 'off' || k === 'narr') {
     const sz = k === 'off' ? 30 : 28; font(sz, 'RC', k === 'off' ? 700 : 400, 'italic');
     const w = k === 'off' ? 900 : Math.min(760, c.measureText(l.text).width + 60), lines = wrap(l.text, w - 48), h = lines.length * sz * 1.25 + 30;
-    const x = k === 'off' ? (W - w) / 2 : 40, y = k === 'off' ? (l.y ?? H - h - 40) : 36;  // l.y : boîte off plus haute (écrans VS)
+    const x = k === 'off' ? (W - w) / 2 : l.pos ? l.pos[0] * W : 40, y = k === 'off' ? (l.y ?? H - h - 40) : l.pos ? l.pos[1] * H : 36;  // l.y : boîte off plus haute (écrans VS)
     c.fillStyle = k === 'off' ? 'rgba(8,10,18,0.78)' : '#f3e3a0'; rr(x, y, w, h, 6); c.fill(); c.strokeStyle = k === 'off' ? 'rgba(255,255,255,0.25)' : '#000'; c.lineWidth = 3; c.stroke();
     c.fillStyle = k === 'off' ? '#f1f4ff' : '#1a1408'; typed(lines, typeP).forEach((s, i) => c.fillText(s, x + 24, y + 15 + i * sz * 1.25));
     if (k === 'off' && l.who) { font(18); const nw = c.measureText(l.who).width + 20; c.fillStyle = NAMECOL[l.who] || '#444'; rr(x + 18, y - 14, nw, 26, 5); c.fill(); c.fillStyle = '#fff'; c.fillText(l.who + ' (off)', x + 28, y - 10); }

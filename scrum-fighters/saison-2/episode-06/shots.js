@@ -119,12 +119,12 @@ window.SHOTS = [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Sur le papier, Ren. Seulement sur le papier.' }] },
 
   // ---------------- ACTE 6 : LE DÉBIT ET LE PAPIER ----------------
-  { img: '26', desc: 'Un petit groupe autour de l’ordinateur de Kevin, sur le toit', cam: 'panR', mood: 'analysis', min: 9, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
-    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', text: 'Mais sans points, comment on promet une date aux clients ?', at: 1.0 },
-    { k: 'say', who: 'KEVIN', side: 'r', text: 'On compte ce qu’on termine chaque semaine. Nous, c’est entre huit et douze demandes.' }] },
-  { img: '27', desc: 'L’écran de Kevin, un graphique simple', cam: 'push', mood: 'analysis', min: 11, fx: { glow: { u: .5, v: .5, r: .35, col: '140,255,180', a: .15 }, posterLabels: [['DÉBIT : 8 À 12 DEMANDES PAR SEMAINE', 0.5, 0.6], ['40 DEMANDES RESTANTES → 4 À 5 SEMAINES', 0.5, 0.71]] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Il reste quarante demandes. Donc entre quatre et cinq semaines. Sans une seule estimation.', at: 1.8 },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Le petit fait de la prévision par le débit. J’ai mis trente ans à comprendre ça.' }] },
+  { img: '26', desc: 'Un petit groupe autour de l’ordinateur de Kevin, sur le toit', cam: 'push', mood: 'analysis', min: 9, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
+    { k: 'say', who: 'CHEF DE PHÉNIX', side: 'l', pos: [.54, .8], text: 'Mais sans points, comment on promet une date aux clients ?', at: 1.0 },
+    { k: 'say', who: 'KEVIN', side: 'r', pos: [.03, .77], text: 'On compte ce qu’on termine chaque semaine. Nous, c’est entre huit et douze demandes.' }] },
+  { img: '27', desc: 'L’écran de Kevin, un graphique simple', cam: 'push', mood: 'analysis', min: 11, fx: { glow: { u: .5, v: .5, r: .35, col: '140,255,180', a: .15 }, posterLabels: [['DÉBIT : 8 À 12 DEMANDES PAR SEMAINE', 0.36, 0.17], ['40 DEMANDES RESTANTES → 4 À 5 SEMAINES', 0.36, 0.235]] }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.03, .77], text: 'Il reste quarante demandes. Donc entre quatre et cinq semaines. Sans une seule estimation.', at: 1.8 },
+    { k: 'say', who: 'MARCO', side: 'r', pos: [.54, .77], text: 'Le petit fait de la prévision par le débit. J’ai mis trente ans à comprendre ça.' }] },
   { img: '28', desc: 'Un autre coin du toit ; Sofia, Yuki et Nadia découpent un prototype en carton', cam: 'push', mood: 'comedy', min: 10, fx: { glow: { u: .5, v: .15, r: .5, col: '255,210,140', flick: .15, a: .2 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Notre hypothèse : les clients veulent valider leurs demandes eux-mêmes, sans passer par trois comités.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'r', text: 'Le moyen le moins cher de la tester ? Du papier, des ciseaux et un vrai client.' }] },
@@ -132,10 +132,10 @@ window.SHOTS = [
     { k: 'narr', who: 'NARRATEUR', text: 'Six heures du matin. Une cliente accepte de tester le prototype. Sur la terrasse d’un café.', at: 1.6 },
     { k: 'think', who: 'NADIA', side: 'l', text: 'Elle ne regarde pas les boutons. Elle cherche le bouton « Annuler »… et il n’existe pas.' }] },
   { img: '30', desc: 'Sofia et Yuki, des notes plein les mains, sourient', cam: 'push', mood: 'hope', min: 8, fx: { sunbeams: { u: .85, v: 0, ang: .7, col: '255,215,160', a: .3 } }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code.', at: 1.0 }] },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.03, .77], text: 'Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code.', at: 1.0 }] },
 
   // ---------------- ACTE 7 : ON TIRE LA CORDE ----------------
-  { img: '31', desc: 'L’open space à 10 h ; tout le monde devant son clavier ; Kevin compte', cam: 'push', mood: 'tension', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: '10 H 00' }], heartbeat: [.3, 5], impact: [{ t: 4.6, text: 'ANDON !', x: .5, y: .3, size: 110, sfx: 'bam', shake: 10, flash: .3 }] }, lines: [
+  { img: '31', desc: 'L’open space à 10 h ; tout le monde devant son clavier ; Kevin compte', cam: 'push', mood: 'tension', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: '10 H 00' }], heartbeat: [.3, 5], impact: [{ t: 4.6, text: 'ANDON !', x: .2, y: .42, size: 110, sfx: 'bam', shake: 10, flash: .3 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Trois… deux… un…', at: 1.4 },
     { k: 'say', who: 'KEVIN', side: 'l', text: 'On tire la corde !' }] },
   { img: '32', desc: 'L’écran de classement se dérègle, les chiffres s’effondrent', cam: 'push', mood: 'epic', min: 9, fx: { posterLabels: [['INDICE DE VÉLOCITÉ : ERREUR', .8, .15], ['1. ÉQUIPE PHÉNIX — 168 → 54', .36, .31]], wave: { t: 1.0, amp: 6 }, impact: [{ t: 1.0, text: 'CRAC !', x: .3, y: .7, size: 100, rot: -.1, sfx: 'glass', shake: 14, flash: .4 }], sfx: [{ t: 0.4, type: 'riser', amp: 0.6 }, { t: 1.0, type: 'alarm', amp: 0.4 }] }, lines: [
@@ -143,46 +143,46 @@ window.SHOTS = [
   { img: '33', desc: 'L’open space explose de joie ; on s’embrasse, on applaudit', cam: 'pull', mood: 'epic', min: 9, fx: { sfx: [{ t: 0.2, type: 'applause', amp: 0.8 }], speed: .2 }, lines: [
     { k: 'say', who: 'DÉV 1', side: 'l', text: 'On est vingtièmes ! Et on est honnêtes !', at: 1.0 },
     { k: 'say', who: 'JO', side: 'r', text: 'Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois.' }] },
-  { img: '33b', desc: 'Au sous-sol des archives, Gérard regarde la scène sur un petit écran, et rit doucement', cam: 'push', mood: 'soft', min: 7, fx: { glow: { u: .4, v: .45, r: .25, col: '200,225,255', pulse: .4, a: .35 }, darken: .15 }, lines: [
+  { img: '33b', desc: 'Au sous-sol des archives, Gérard regarde la scène sur un petit écran, et rit doucement', cam: 'push', mood: 'soft', min: 7, fx: { glow: { u: .77, v: .56, r: .2, col: '200,225,255', pulse: .4, a: .35 }, darken: .15 }, lines: [
     { k: 'think', who: 'GÉRARD', side: 'l', text: 'Mon Gantt n’a jamais fait pleurer de joie un open space.', at: 1.0 }] },
 
   // ---------------- ACTE 8 : LA MENACE ----------------
-  { img: '34', desc: 'Daichi entre en trombe dans le bureau de Ren ; pour la première fois, il a perdu son calme', cam: 'push', mood: 'drama', min: 9, fx: { impact: [{ t: .3, text: 'BLAM !', x: .3, y: .4, size: 100, sfx: 'bam', shake: 12 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu as détruit l’indice. Six mois de travail.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Non. On a juste arrêté de chauffer le thermomètre.' }] },
-  { img: '35', desc: 'Gros plan Daichi, son aura rouge qui s’embrase', cam: 'up', mood: 'villain', min: 12, fx: { glow: { u: .5, v: .45, r: .5, col: '255,40,40', pulse: 1.2, a: .35 }, speed: .25, heartbeat: [.3, 12] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu crois avoir gagné ? Monsieur H. peut fermer cette Tour d’un trait de stylo. Et tes cent quarante amis avec.', at: 1.0 },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Arrête maintenant, Ren. Pour eux. Pour toi.' }] },
+  { img: '34', desc: 'Daichi entre en trombe dans le bureau de Ren ; pour la première fois, il a perdu son calme', cam: 'push', mood: 'drama', min: 9, fx: { impact: [{ t: .3, text: 'BLAM !', x: .8, y: .2, size: 100, sfx: 'bam', shake: 12 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.03, .8], text: 'Tu as détruit l’indice. Six mois de travail.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Non. On a juste arrêté de chauffer le thermomètre.' }] },
+  { img: '35', desc: 'Gros plan Daichi, son aura rouge qui s’embrase', cam: { z0: 1.08, x0: .5, y0: .15, z1: 1.02, x1: .5, y1: .3 }, mood: 'villain', min: 12, fx: { glow: { u: .5, v: .45, r: .5, col: '255,40,40', pulse: 1.2, a: .35 }, speed: .25, heartbeat: [.3, 12] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.03, .77], text: 'Tu crois avoir gagné ? Monsieur H. peut fermer cette Tour d’un trait de stylo. Et tes cent quarante amis avec.', at: 1.0 },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.03, .8], text: 'Arrête maintenant, Ren. Pour eux. Pour toi.' }] },
   { type: 'vs', left: '36a', right: '36b', labelL: 'REN TAKEDA', labelR: 'DAICHI MORI', top: 'QUI TE PORTERA ?', mood: 'epic', min: 8, lines: [
     { k: 'off', who: 'DAICHI', text: 'Je t’ai protégé jusqu’ici. Je ne pourrai plus.', at: 2.2, y: 545 },
     { k: 'off', who: 'REN', text: 'Tu ne m’as jamais protégé, Daichi. Tu t’es protégé de moi.', y: 545 }] },
-  { img: '37', desc: 'Ren s’avance, calme', cam: 'up', mood: 'hero', min: 11, fx: { glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Tu m’as porté jusqu’à l’ambulance. Je te dois la vie.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'l', text: 'Mais toi, Daichi… Le jour où tu tomberas, qui te portera ?' }] },
+  { img: '37', desc: 'Ren s’avance, calme', cam: { z0: 1.08, x0: .5, y0: .15, z1: 1.02, x1: .5, y1: .3 }, mood: 'hero', min: 11, fx: { glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.54, .8], text: 'Tu m’as porté jusqu’à l’ambulance. Je te dois la vie.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.54, .8], text: 'Mais toi, Daichi… Le jour où tu tomberas, qui te portera ?' }] },
   { img: '38', desc: 'Très gros plan, les yeux de Daichi qui tremblent (comme ceux de Ren à l’épisode 1)', cam: { z0: 1.1, x0: 0.5, y0: 0.5, z1: 1.4, x1: 0.5, y1: 0.5 }, mood: 'silence', min: 9, fx: { tunnel: { t: .3, end: 9, max: .4 }, heartbeat: [.3, 9] }, lines: [
     { k: 'think', who: 'DAICHI', side: 'l', text: 'Qui me portera… ?', at: 1.0 },
     { k: 'narr', who: 'NARRATEUR', text: 'Pour la première fois depuis douze ans, Daichi Mori n’a rien à répondre.' }] },
   { img: '39', desc: 'Daichi sort sans un mot ; Ren seul', cam: 'pull', mood: 'hope', min: 8, fx: { gauge: { t: 1.0, from: 0.8, to: 0.9, ...G, ...REN } }, lines: [
-    { k: 'think', who: 'REN', side: 'l', text: 'Il y a encore quelqu’un, derrière le système. Je l’ai vu.', at: 2.4 }] },
-  { img: '39b', desc: 'Daichi seul dans l’ascenseur qui descend ; dans le reflet des portes, le jeune Daichi en noir et blanc', cam: 'push', mood: 'doubt', min: 8, fx: { film: true, glint: [{ t: 1.0, x: .5, y: .4 }] }, lines: [
-    { k: 'think', who: 'DAICHI', side: 'l', text: '« Je te tiens. Je ne te lâche pas. » C’est moi qui disais ça.', at: 1.0 }] },
+    { k: 'think', who: 'REN', side: 'l', pos: [.55, .06], text: 'Il y a encore quelqu’un, derrière le système. Je l’ai vu.', at: 2.4 }] },
+  { img: '39b', desc: 'Daichi seul dans l’ascenseur qui descend ; dans le reflet des portes, le jeune Daichi en noir et blanc', cam: 'push', mood: 'doubt', min: 8, fx: { film: true, glint: [{ t: 1.0, x: .42, y: .42 }] }, lines: [
+    { k: 'think', who: 'DAICHI', side: 'l', pos: [.03, .8], text: '« Je te tiens. Je ne te lâche pas. » C’est moi qui disais ça.', at: 1.0 }] },
 
   // ---------------- ACTE 9 : LA CONVOCATION ----------------
-  { img: '40', desc: 'Le soir, le bureau d’Hélène ; une enveloppe noire à l’hexagone sur la table', cam: 'push', mood: 'tension', min: 8, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'LE SOIR' }], glint: [{ t: 1.0, x: .5, y: .55 }] }, lines: [
+  { img: '40', desc: 'Le soir, le bureau d’Hélène ; une enveloppe noire à l’hexagone sur la table', cam: 'push', mood: 'tension', min: 8, fx: { labels: [{ t: 0.4, x: 0.84, y: 0.07, text: 'LE SOIR' }], glint: [{ t: 1.0, x: .44, y: .87 }] }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Une convocation au siège. Vendredi. Pour vous et pour moi.', at: 1.8 }] },
-  { img: '41', desc: 'L’écran d’Hélène : un appel vidéo, la silhouette sans visage de Monsieur H.', cam: 'push', mood: 'villain', min: 10, fx: { scan: { a: .3 }, glint: [{ t: 1.0, x: .5, y: .35 }], sfx: [{ t: 0.4, type: 'beep', amp: 0.5 }, { t: 0.6, type: 'sting', amp: 0.5 }] }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'l', text: 'Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer.', at: 1.0, em: 'très calme' },
-    { k: 'say', who: 'MONSIEUR H.', side: 'l', text: 'Venez seul, monsieur Takeda.' }] },
+  { img: '41', desc: 'L’écran d’Hélène : un appel vidéo, la silhouette sans visage de Monsieur H.', cam: 'push', mood: 'villain', min: 10, fx: { scan: { a: .3 }, glint: [{ t: 1.0, x: .5, y: .32 }], sfx: [{ t: 0.4, type: 'beep', amp: 0.5 }, { t: 0.6, type: 'sting', amp: 0.5 }] }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.03, .8], text: 'Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer.', at: 1.0, em: 'très calme' },
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.03, .84], text: 'Venez seul, monsieur Takeda.' }] },
   { img: '42', desc: 'Gros plan Ren, un léger sourire', cam: 'push', mood: 'hero', min: 8, fx: { glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Non.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'l', text: 'Je ne viens plus jamais seul.' }] },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .84], text: 'Non.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .8], text: 'Je ne viens plus jamais seul.' }] },
   { img: '43', desc: 'Derrière Ren, à travers la vitre, ils sont huit : l’équipe, Nadia, Lina et Gérard', cam: 'pull', mood: 'epic', min: 10, fx: { gauge: { t: 1.0, from: 0.95, to: 1, ...G, ...TEAM }, sunbeams: { u: .5, v: 0, ang: .3, col: '255,240,210', a: .25 } }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Derrière la vitre, ils sont huit. Lina Cheng. Gérard Bastion. Et toute l’équipe.', at: 2.0 }] },
+    { k: 'narr', who: 'NARRATEUR', pos: [.38, .04], text: 'Derrière la vitre, ils sont huit. Lina Cheng. Gérard Bastion. Et toute l’équipe.', at: 2.0 }] },
   { img: '43b', desc: 'La nuit, sur le toit ; les huit autour de Ren, qui préparent le voyage', cam: 'pull', mood: 'night', min: 12, fx: { glow: { u: .5, v: .2, r: .3, col: '200,220,255', a: .15 } }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'On y va comment, au siège ? Avec les preuves, Lina, Gérard…', at: 1.0 },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Et un thermomètre, au cas où.' },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Et un verre d’eau.' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Toujours.', em: 'un sourire' }] },
+    { k: 'say', who: 'JO', side: 'l', pos: [.03, .8], text: 'On y va comment, au siège ? Avec les preuves, Lina, Gérard…', at: 1.0 },
+    { k: 'say', who: 'MARCO', side: 'r', pos: [.54, .8], text: 'Et un thermomètre, au cas où.' },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.03, .84], text: 'Et un verre d’eau.' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .84], text: 'Toujours.', em: 'un sourire' }] },
   { type: 'black', mood: 'silence', min: 7, fx: { nextEp: { t: .6, title: 'LE VISAGE' } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Prochain épisode : « Le visage ». Le dernier épisode de la saison.', at: 1.0 }] },
   { img: '45', desc: 'Post-générique : Monsieur H. seul dans une salle blanche, il retire lentement un gant ; sa main nue tremble', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIÈGE DE HEGEMON' }], glint: [{ t: 1.0, x: .5, y: .3 }], heartbeat: [4, 12], sfx: [{ t: 0.6, type: 'sting', amp: 0.7 }], logo2: 10.0, fadeOut: 1.6 }, lines: [
