@@ -1,82 +1,10 @@
-# S2E02 « L'indice » : les 46 images restantes (prompts courts)
+# S2E02 « L'indice » : les 41 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, et ton image 27 pour les images 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
-
-## Image 04
-**S2E02 · image 04 · fichier `04_Ren_main_tableau.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : devant le tableau de post-it (vignette DAILY de la planche), Ren, à gauche, pose la main à plat sur le tableau et parle avec douceur. Yuki, à droite, détourne la tête, amère. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Seulement deux personnes. Les post-it sont vierges. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 05
-**S2E02 · image 05 · fichier `05_Deux_devs_tape_main.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, deux développeurs debout se tapent dans la main avec un grand sourire complice. Derrière eux, l'écran de classement est flou. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- DÉVELOPPEUR : cheveux noirs courts, chemise bleue rayée.
-- DÉVELOPPEUSE : cheveux bruns courts en petite queue de cheval, pull rouge.
-
-Ces deux personnes sont celles de la vignette LES DEUX DÉVELOPPEURS. Une seule main levée chacun. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 06
-**S2E02 · image 06 · fichier `06_Gerard_tablette_equipe.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, Gérard, à gauche, est arrêté debout, une tablette à la main, l'air froid et fatigué. En face, à droite, Ren, calme, avec Sofia et Yuki juste derrière lui. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- GÉRARD : cheveux gris coiffés en arrière, lunettes, rasé de près, costume noir, chemise noire, cravate bordeaux.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Exactement quatre personnes au premier plan. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 07
-**S2E02 · image 07 · fichier `07_Capteur_plafond.png` · à joindre : rien**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : très gros plan en contre-plongée d'un plafond de bureau blanc : un petit capteur noir rond, avec une minuscule lumière verte allumée. Ambiance froide et inquiétante, lumière tamisée.
-
-Personne sur l'image. Un seul capteur. Mains naturelles à cinq doigts. Aucun texte dans l'image.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 09
-**S2E02 · image 09 · fichier `09_Daichi_video_ecrans.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, plusieurs grands écrans suspendus montrent le même gros plan de Daichi, souriant et rassurant, qui parle à la caméra. Dessous, des employés vus de dos lèvent la tête. Plan large en contre-plongée, lumière bleue.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-
-Daichi n'apparaît que sur les écrans. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 10
 **S2E02 · image 10 · fichier `10_Open_space_fige.png` · à joindre : `s2e02-ref-planche-unique.jpg`**

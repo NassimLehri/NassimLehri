@@ -32,29 +32,29 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.', at: .8, em: 'fière' },
     { k: 'say', who: 'MARCO', side: 'l', pos: [.2, .8], text: 'Et zéro bug en recette. Je l’ai cassé dans tous les sens.', em: 'satisfait' },
     { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Et ça ne compte pour rien.', em: 'les yeux sur l’écran, amère' }] },
-  { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [.4, 3] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Ça compte pour les clients, Yuki. C’est eux qu’on sert.', at: .8, em: 'doux' },
-    { k: 'say', who: 'YUKI', side: 'r', text: 'Les clients ne décident pas qui reste dans la Tour.', em: 'tendue, elle détourne la tête' }] },
-  { img: '05', desc: 'Deux développeurs se tapent dans la main devant l’écran', cam: 'panL', mood: 'comedy', min: 7, fx: {
-    impact: [{ t: .6, text: 'CLAP !', x: .5, y: .22, size: 90, rot: -.08, sfx: 'bam', shake: 6 }] }, lines: [
-    { k: 'say', who: 'DÉV 1', side: 'l', text: 'Huitièmes ! Pour une histoire de connexion à treize points !', at: 1.0, em: 'surexcité' },
-    { k: 'say', who: 'DÉV 2', side: 'r', text: 'Personne ne vérifie. Phénix fait pareil.', em: 'rigolard' }] },
-  { img: '06', desc: 'Gérard s’arrête devant l’équipe, tablette à la main', cam: 'push', mood: 'villain', min: 11, fx: {
-    heartbeat: [7.5, 11], glint: [{ t: .6, x: .4, y: .3 }] }, lines: [
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Équipe pilote. Vingt-troisième. Encore.', at: .8, em: 'sec, faussement triomphant' },
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Vous qui aimez tant la transparence, Takeda… La voilà, votre transparence.', em: 'grinçant' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Ce chiffre ne dit pas ce que vous croyez, Gérard.', em: 'calme' },
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Ce que je crois n’a plus aucune importance.', em: 'à voix basse, un œil vers le plafond' }] },
-  { img: '07', desc: 'Gros plan au plafond : un petit capteur noir à lumière verte', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .5 }, mood: 'villain', min: 6, fx: {
-    glow: { u: .52, v: .55, r: .06, col: '90,255,140', pulse: 1.5, a: .6 }, sfx: [{ t: .5, type: 'beep', amp: .5 }, { t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .3 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Au plafond, une petite lumière verte clignote. Elle ne s’éteint jamais.', at: 1.2, em: 'inquiétant' }] },
+  { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, fx: { sunbeams: { u: .6, v: 0, ang: .4, col: '255,245,215', a: .2 }, heartbeat: [.4, 3] }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.02, .8], text: 'Ça compte pour les clients, Yuki. C’est eux qu’on sert.', at: .8, em: 'doux' },
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Les clients ne décident pas qui reste dans la Tour.', em: 'tendue, elle détourne la tête' }] },
+  { img: '05', desc: 'Deux développeurs se tapent dans la main devant l’écran', cam: { z0: 1.12, x0: .5, y0: .3, z1: 1.0, x1: .5, y1: .5 }, mood: 'comedy', min: 7, fx: { glint: [{ t: .6, x: .5, y: .28 }], speed: .15,
+    impact: [{ t: .6, end: 2.4, text: 'CLAP !', x: .5, y: .12, size: 90, rot: -.08, sfx: 'bam', shake: 6 }] }, lines: [
+    { k: 'say', who: 'DÉV 1', side: 'l', pos: [.02, .8], text: 'Huitièmes ! Pour une histoire de connexion à treize points !', at: 1.0, em: 'surexcité' },
+    { k: 'say', who: 'DÉV 2', side: 'r', pos: [.54, .8], text: 'Personne ne vérifie. Phénix fait pareil.', em: 'rigolard' }] },
+  { img: '06', desc: 'Gérard s’arrête devant l’équipe, tablette à la main', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .5, y1: .3 }, mood: 'villain', min: 11, fx: {
+    heartbeat: [7.5, 11], glint: [{ t: .6, x: .28, y: .245 }] }, lines: [
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.02, .8], text: 'Équipe pilote. Vingt-troisième. Encore.', at: .8, em: 'sec, faussement triomphant' },
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.02, .8], text: 'Vous qui aimez tant la transparence, Takeda… La voilà, votre transparence.', em: 'grinçant' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Ce chiffre ne dit pas ce que vous croyez, Gérard.', em: 'calme' },
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.02, .8], text: 'Ce que je crois n’a plus aucune importance.', em: 'à voix basse, un œil vers le plafond' }] },
+  { img: '07', desc: 'Gros plan au plafond : un petit capteur noir à lumière verte', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.5, x1: .47, y1: .45 }, mood: 'villain', min: 6, fx: {
+    glow: { u: .466, v: .458, r: .06, col: '90,255,140', pulse: 1.5, a: .6 }, sfx: [{ t: .5, type: 'beep', amp: .5 }, { t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .3 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Au plafond, une petite lumière verte clignote. Elle ne s’éteint jamais.', at: 1.2, em: 'inquiétant' }] },
   { img: '08', cam: 'still', mood: 'epic', min: 6.5, fx: { darken: .45, logo: .1, subtitle: { t: 1.4, text: 'SAISON 2 — ÉPISODE 2 — L’INDICE' } } },
 
   // ---------------- ACTE 2 : LA MENACE ----------------
-  { img: '09', desc: 'Les écrans de l’open space affichent Daichi en vidéo', cam: 'pull', mood: 'villain', min: 10, fx: {
-    scan: { a: .3 }, glow: { u: .5, v: .35, r: .5, col: '170,210,255', flick: .4, a: .25 }, sfx: [{ t: .3, type: 'beep', amp: .6 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Bonjour à tous. Hegemon croit en vous. Et pour que chacun puisse grandir…', at: 1.0, em: 'voix chaleureuse, en vidéo' },
-    { k: 'say', who: 'DAICHI', side: 'r', text: '…les trois dernières équipes du trimestre seront réorganisées.', em: 'toujours souriant, glaçant' }] },
+  { img: '09', desc: 'Les écrans de l’open space affichent Daichi en vidéo', cam: { z0: 1.7, x0: .5, y0: .1, z1: 1.0, x1: .5, y1: .5 }, mood: 'villain', min: 10, fx: {
+    scan: { a: .3 }, glow: { u: .5, v: .24, r: .35, col: '170,210,255', flick: .4, a: .25 }, sfx: [{ t: .3, type: 'beep', amp: .6 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .8], text: 'Bonjour à tous. Hegemon croit en vous. Et pour que chacun puisse grandir…', at: 1.0, em: 'voix chaleureuse, en vidéo' },
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .8], text: '…les trois dernières équipes du trimestre seront réorganisées.', em: 'toujours souriant, glaçant' }] },
   { img: '10', desc: 'L’open space figé, les têtes se tournent vers l’équipe pilote', cam: 'push', mood: 'drama', min: 9, fx: {
     speed: .2, heartbeat: [.3, 5], sfx: [{ t: .2, type: 'sting', amp: .6 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.', at: 1.0 },
