@@ -30,6 +30,21 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 
 Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pendant une pause. Chacun éclaire un détail déjà vu dans la série.
 
+### Répartition en trois vagues
+
+| Vague | Épisodes, dans l'ordre |
+|---|---|
+| **1. Entre les saisons 1 et 2** | S3 « Trop junior » (Sofia), à publier en premier pour tester le format ; puis S5 « Premier jour » (Kevin) et S2 « Le badge » (Marco) si le public suit, sinon ils passent en vague 2 |
+| **2. Entre les saisons 2 et 3** | bonus « La veille » (Ren et Sofia), puis S1 « Douze ans de nuits » (Jo), S7 « Le gardien du Gantt » (Gérard), S6 « L'ancienne entreprise » (Ren et Daichi) et S10 « Vingt-six ans » (Okabe et Ren), qui mène à la saison 3 |
+| **3. Après la saison 3** | S4 « Le fuseau horaire » (Yuki), S9 « La CEO » (Hélène), S8 « L'eau et la pierre » (Okabe) |
+
+- **Rythme** : un tous les quinze jours.
+- **Ne rien dévoiler** : la vague 1 ne doit rien révéler de la saison 2.
+- **Rangement** : `hors-serie/hs-NN-titre/`, et tous les fichiers préfixés par `hs-NN-` (à ne pas confondre avec `sN-`, réservé aux saisons).
+- **Script écrit** : `hors-serie/hs-01-trop-junior/hs-01-script.md`.
+
+### Les dix épisodes
+
 | N° | Titre provisoire | Personnage | Idée | Lien avec la série |
 |---|---|---|---|---|
 | S1 | **Douze ans de nuits** | Jo | Pourquoi Jo ne travaille que la nuit : un incident de production il y a douze ans, une erreur dont on l'a rendu seul responsable, et la nuit choisie pour ne plus jamais être en réunion. | « Douze ans de nuits » (épisode 7) ; les « sept personnes avant Ren, en douze ans » (épisode 6) |
@@ -107,5 +122,5 @@ Cet épisode est celui qui relie tous les autres : il explique qui est Ren avant
 
 - **Saison 1** : publication jusqu'à fin janvier, avec l'épisode 7 dès que ses voix sont prêtes.
 - **Saison 2** : écriture des épisodes 2 à 7, fiches personnages, images et voix. Publication possible à partir du printemps, au rythme d'un épisode par semaine.
-- **Épisodes spéciaux** : pendant la pause entre deux saisons, un tous les quinze jours.
+- **Épisodes spéciaux** : en trois vagues (voir la partie 2), un tous les quinze jours : le premier, « Trop junior », en février.
 - **Saison 3** : à écrire une fois la saison 2 publiée et les retours du public lus.
