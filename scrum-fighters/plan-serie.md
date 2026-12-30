@@ -43,6 +43,8 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 | S9 | **La CEO** | Hélène | Comment Hélène est devenue CEO, et pourquoi elle a laissé Gérard faire si longtemps. | Ses excuses (épisode 7) ; sa perte de pouvoir en saison 2 |
 | S10 | **Vingt-six ans** | Okabe et Ren | Comment Okabe est devenu le maître de Ren : sa première équipe, la colère, l'argument gagné et l'équipe perdue. Puis, des années plus tard, après le burn-out, le jardin d'Okabe où Ren se reconstruit avant d'arriver à la Tour. | Les flashbacks de l'épisode 5 (« Tu avais vingt-six ans », les post-its ramassés, « Sois l'eau ») ; la tasse d'Okabe en saison 2 et 3 |
 
+**Déjà écrit** : le bonus de la saison 2, « La veille » (Ren et Sofia, ≈ 2 min), dans `saison-2/bonus-01/`. À publier après l'épisode 7 de la saison 2.
+
 ### Épisode spécial S10 : « Vingt-six ans » (Okabe et Ren), le détail
 
 Cet épisode est celui qui relie tous les autres : il explique qui est Ren avant la Tour Monolithe. Durée visée : 8 à 9 minutes, avec deux époques en alternance.
