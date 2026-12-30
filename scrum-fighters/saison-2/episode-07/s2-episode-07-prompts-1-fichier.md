@@ -1,10 +1,10 @@
-# S2E07 « Le visage » : les 26 images restantes (prompts courts)
+# S2E07 « Le visage » : les 15 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués (un seul par image).
+2. Joins les fichiers indiqués (un seul par image, deux pour la 45).
 3. Colle un seul bloc.
 
-Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quatre images demandent plutôt une image déjà faite.
+Fichier de référence : `s2e07-ref-planche-unique.jpg` (personnages et décors réunis). Quelques images demandent une image déjà faite.
 
 ## Image 28
 **S2E07 · image 28 · fichier `28_Main_nue_verre.png` · à joindre : s2e07-ref-image-27.png**
@@ -30,19 +30,6 @@ Personnages (vignettes de la planche) :
 - DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.
 
 Daichi porte une petite épinglette hexagonale argentée au revers. Il est seul dans la salle. Aucun nom ni bouton sur les fenêtres vidéo. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 30
-**S2E07 · image 30 · fichier `30_Epinglette_posee.png` · à joindre : ton image 28 (la même table, le même verre, le même gant)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : très gros plan de la main nue d'un homme, manche de costume anthracite, qui dépose une petite épinglette hexagonale argentée sur la table blanche, à côté du verre d'eau et du gant noir. Lumière blanche.
-
-Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 28 jointe.
-
-Une seule main, jeune et nue. Aucun visage. Mains naturelles à cinq doigts. Aucun texte dans l'image.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 
@@ -173,147 +160,20 @@ Seulement deux personnes. Les deux mains de Monsieur H. sont nues, sans gants. M
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 
-## Image 37
-**S2E07 · image 37 · fichier `37_Tour_printemps.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : la même tour de verre qu'à la vignette LA TOUR de la planche, au printemps : beaucoup de fenêtres ouvertes, cerisiers en fleur au pied, des gens discutent sur la place. Grand ciel bleu, plan large en contre-plongée.
-
-Aucun logo ni enseigne sur la tour. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 38
-**S2E07 · image 38 · fichier `38_Revue_clients_premier_rang.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une salle de réunion claire (vignette SALLE DE REVUE de la planche), Sofia présente devant un écran. Au premier rang, plusieurs clients assis, dont une femme d'une cinquantaine d'années aux cheveux gris courts, avec des lunettes, qui prend des notes. Ambiance détendue, plan moyen large.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Sofia est le seul personnage connu. L'écran ne montre que des formes simples. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 40
-**S2E07 · image 40 · fichier `40_Lina_cercle_ARGUS_debranche.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une pièce claire, Lina est assise dans un petit cercle de chaises avec cinq employés. Elle les écoute, le visage ouvert. Au mur derrière eux, un petit boîtier noir éteint, orné d'un hexagone, son câble débranché qui pend. Lumière du jour, plan moyen.
-
-Personnages (vignettes de la planche) :
-- LINA CHENG : carré noir court avec une mèche blanche, blazer blanc, col roulé gris, pantalon gris clair. Pas de lunettes.
-
-Lina est le seul personnage connu, bien visible au centre. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 41
-**S2E07 · image 41 · fichier `41_Marco_jeunes_devs.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans un bureau lumineux, Marco, debout, montre un seul post-it jaune à un groupe de jeunes développeurs assis sur les tables. Il sourit comme un grand-père, les jeunes rient. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Marco est le seul personnage connu. Le post-it est vierge. Personne ne porte de gants. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 41b
-**S2E07 · image 41b · fichier `41b_Yuki_referente_Kanban.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : devant un tableau Kanban couvert de post-it (vignette TABLEAU KANBAN de la planche), Yuki explique avec assurance, un feutre à la main, à trois nouveaux jeunes développeurs qui l'écoutent. Lumière vive, plan moyen.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Yuki est le seul personnage connu. Les post-it et le tableau sont vierges. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 41c
-**S2E07 · image 41c · fichier `41c_Assemblee_cooperative.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans un grand auditorium rempli d'employés de tous les âges, une forêt de mains levées. À une tribune toute simple, Hélène sourit à la salle. Lumière chaude, plan large.
-
-Personnages (vignettes de la planche) :
-- HÉLÈNE : carré auburn, tailleur-pantalon bleu marine, chemisier bleu clair. Pas de jupe.
-
-Hélène est le seul personnage connu, à la tribune, bien visible. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 42
-**S2E07 · image 42 · fichier `42_Gerard_enseigne.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une salle de classe, Gérard, debout devant un tableau noir où un graphique en barres est barré à la craie, se tourne vers ses jeunes étudiants avec un sourire doux et moqueur envers lui-même. Lumière d'après-midi, plan moyen large.
-
-Personnages (vignettes de la planche) :
-- GÉRARD DÉCHU : même visage, mêmes cheveux gris et mêmes lunettes que sur la vignette, mais rasé de près et reposé. Il porte un cardigan gris sur une chemise blanche, sans veste ni cravate.
-
-Gérard est le seul personnage connu. Personne ne porte de gants. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 43
-**S2E07 · image 43 · fichier `43_Petit_bureau_Daichi_Ren.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : un petit bureau modeste, deux tables face à face, des post-it partout aux murs. Daichi, un téléphone à la main, rit. Ren, adossé à sa chaise, sourit. Sur la table, un verre d'eau et une vieille tasse à thé en céramique. Lumière chaude, plan moyen.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs en queue de cheval basse, chemise blanche à col ouvert, manches retroussées. Pas de veste.
-- REN : cheveux bleu nuit en bataille, chemise grise boutonnée à col, manches retroussées. Pas de t-shirt, pas de cravate, blazer marine posé sur le dossier de sa chaise.
-
-Seulement deux personnes. Les post-it sont vierges. Personne ne porte de gants. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 44
-**S2E07 · image 44 · fichier `44_Jo_plante_immense.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans le bureau (vignette OPEN SPACE de la planche, mais de jour et ensoleillé), Jo est debout, fier, à côté d'une plante verte devenue immense : elle touche le plafond, dans un tout petit pot. Il tient un arrosoir et sourit, ce qui est rare. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-
-Jo est le seul personnage connu. Aucun texte sur les écrans. Tous les figurants ont un vrai visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
 ## Image 45
-**S2E07 · image 45 · fichier `45_Toit_aube_sept_silhouettes.png` · à joindre : s2e07-ref-planche-unique.jpg**
+**S2E07 · image 45 · fichier `45_Toit_aube_sept_silhouettes.png` · à joindre : s2e07-ref-planche-unique.jpg + s2e07-ref-image-45_a_retoucher.png**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : sur le toit, au lever du soleil, ciel doré (vignette TOIT À L'AUBE de la planche), sept personnes sont assises côte à côte sur le muret, vues de dos, face à un immense soleil levant sur la ville. Leurs contours sont bordés d'or. De gauche à droite : Marco, Yuki, Sofia, Ren, Kevin, Nadia, Jo. Plan large épique et paisible.
+Scène : reprends l'image 45 jointe, vue de dos, au lever du soleil sur le toit. Élargis un peu le cadre et place exactement SEPT personnes côte à côte devant le muret, de gauche à droite : Marco, Yuki, Sofia, Ren, Kevin, Nadia, Jo. Enlève la femme rousse en tailleur à droite. Ajoute Kevin et Nadia entre Ren et Jo. Marco, Yuki, Sofia, Ren et Jo restent comme sur l'image.
+
+Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image 45 jointe.
 
 Personnages (vignettes de la planche) :
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
 - KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
 - NADIA : peau brune, chignon bouclé avec un crayon planté dedans, sweat à capuche jaune moutarde, jean.
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
 
-Exactement sept personnes, toutes de dos, reconnaissables à leurs cheveux et à leurs vêtements. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement sept personnes, toutes de dos : compte-les avant de finir. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 
@@ -344,20 +204,6 @@ Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
 
 Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 47
-**S2E07 · image 47 · fichier `47_Ren_face_soleil.png` · à joindre : s2e07-ref-planche-unique.jpg**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit, au lever du soleil, ciel doré (vignette TOIT À L'AUBE de la planche), gros plan de Ren face au soleil : yeux mi-clos, sourire profond et paisible, lumière dorée sur le visage, vent dans les cheveux.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Ren est seul. On voit le col de sa chemise grise et son blazer marine. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 

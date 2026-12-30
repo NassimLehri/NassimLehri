@@ -114,8 +114,8 @@ window.SHOTS = [
   { img: '29', desc: 'Daichi quitte le mur et s’avance au centre', cam: 'pull', mood: 'tension', min: 11, fx: { glow: { u: .5, v: .45, r: .3, col: '255,60,60', pulse: .8, a: .2 }, sfx: [{ t: .4, type: 'whoosh', amp: .5 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Monsieur le Président. Mesdames et messieurs du conseil.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', text: 'C’est moi qui ai validé les exports. Le plan d’accompagnement, c’était moi. Je l’assume.' }] },
-  { img: '30', desc: 'Gros plan : Daichi détache son épinglette hexagonale et la pose à côté du verre d’eau', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.5, y1: 0.5 }, mood: 'sting', min: 7, fx: { glint: [{ t: .8, x: .5, y: .5 }], impact: [{ t: 1.6, text: 'TIC', x: .6, y: .35, size: 60, sfx: 'clunk', shake: 3 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Je démissionne. Avec effet immédiat.', at: 1.0 }] },
+  { img: '30', desc: 'Gros plan : Daichi détache son épinglette hexagonale et la pose à côté du verre d’eau', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .4, y1: .85 }, mood: 'sting', min: 7, fx: { glint: [{ t: .8, x: .43, y: .84 }], impact: [{ t: 1.6, text: 'TIC', x: .56, y: .9, size: 60, sfx: 'clunk', shake: 3 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.54, .03], text: 'Je démissionne. Avec effet immédiat.', at: 1.0 }] },
   { img: '30b', desc: 'Monsieur H., le verre à la main, regarde Daichi', cam: 'push', mood: 'doubt', min: 9, fx: { ripples: { u: .5, v: .6, r: 120, flat: .3, per: 2.0, col: '200,230,255', a: .3 } }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Vous aussi, monsieur Mori ? Je vous ai tout donné.', at: 1.0 },
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Vous m’avez donné un volant, Monsieur. Mais la voiture n’allait nulle part.' }] },
@@ -146,34 +146,35 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', text: 'Ça revient. Il suffit parfois d’un verre d’eau.' }] },
 
   // ---------------- ACTE 7 : SIX MOIS PLUS TARD ----------------
-  { img: '37', desc: 'La Tour Monolithe au printemps, sans écran de classement, les fenêtres ouvertes', cam: 'up', mood: 'hope', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIX MOIS PLUS TARD' }], sunbeams: { u: .5, v: 0, ang: .3, col: '255,245,220', a: .3 } }, lines: [
+  { img: '37', desc: 'La Tour Monolithe au printemps, sans écran de classement, les fenêtres ouvertes', cam: { z0: 1.12, x0: .5, y0: .9, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 7, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'SIX MOIS PLUS TARD' }], sunbeams: { u: .5, v: 0, ang: .3, col: '255,245,220', a: .3 } }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Six mois plus tard.', at: 1.6 }] },
   { img: '38a', desc: 'Dans le hall, Sofia et Hélène accueillent un client venu à la revue', cam: { z0: 1.06, x0: .5, y0: .2, z1: 1.0, x1: .5, y1: .3 }, mood: 'calm', min: 6, fx: { sunbeams: { u: .85, v: 0, ang: .6, col: '255,240,205', a: .3 }, sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
     { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Les clients assistent aux revues de sprint. Ils ont même une chaise à leur nom.', at: 1.0 }] },
-  { img: '38', desc: 'Une revue de sprint ; des clients assis au premier rang, dont Madame Lemoine', cam: 'pull', mood: 'calm', min: 6, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'REVUE DE SPRINT — LES CLIENTS AU PREMIER RANG' }], sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', at: 1.0, text: 'Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?' }] },
+  { img: '38', desc: 'Une revue de sprint ; des clients assis au premier rang, dont Madame Lemoine', cam: { z0: 1.08, x0: .7, y0: .4, z1: 1.0, x1: .5, y1: .5 }, mood: 'calm', min: 6, fx: { sunbeams: { u: .12, v: 0, ang: -.5, col: '255,245,220', a: .3 }, labels: [{ t: 0.4, x: 0.55, y: 0.87, text: 'REVUE DE SPRINT — LES CLIENTS AU PREMIER RANG' }], sfx: [{ t: 0.3, type: 'murmur', amp: 0.3 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .04], at: 1.0, text: 'Madame Lemoine, à vous. Qu’est-ce qu’on a raté, ce sprint ?' }] },
   { img: '38b', desc: 'Nadia montre à Sofia un prototype dessiné, avant d’écrire une seule ligne de code (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .5 }, mood: 'hope', min: 4.5, fx: { labels: [{ t: 0.4, x: 0.03, y: 0.87, text: 'DISCOVERY — ON TESTE L’IDÉE AVANT DE LA CODER' }], glint: [{ t: 1.4, x: .42, y: .7 }], sfx: [{ t: .3, type: 'whoosh', amp: .3 }, { t: 1.4, type: 'glint', amp: .4 }] } },
   { img: '39', desc: 'Un tableau « améliorations de la semaine » ; Kevin anime une rétro avec une autre équipe, Nadia à côté de lui', cam: { z0: 1.0, x0: .5, y0: .3, z1: 1.06, x1: .55, y1: .3 }, mood: 'calm', min: 10, fx: { posterLabels: [['KAIZEN – UNE AMÉLIORATION PAR SEMAINE', 0.5, 0.06]] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Une seule amélioration par semaine. Petite. Mais tous les vendredis. Ça s’appelle le kaizen.', at: 1.6 },
     { k: 'say', who: 'NADIA', side: 'r', pos: [.54, .82], text: 'Et c’est l’équipe qui la choisit. Pas un indice.' }] },
-  { img: '40', desc: 'Lina, assise en cercle avec des employés ; au mur, le boîtier d’ARGUS débranché', cam: 'push', mood: 'soft', min: 11, fx: { glow: { u: .5, v: .4, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
-    { k: 'say', who: 'LINA', side: 'l', text: 'ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent.', at: 1.0 },
-    { k: 'say', who: 'LINA', side: 'l', text: 'Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie.' }] },
-  { img: '41', desc: 'Marco devant un groupe de jeunes développeurs, un post-it à la main', cam: 'panL', mood: 'comedy', min: 7, fx: { sfx: [{ t: .6, type: 'whoosh', amp: .3 }, { t: 2.6, type: 'applause', amp: .3 }] }, lines: [
-    { k: 'say', who: 'MARCO', side: 'l', text: 'Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux.', at: 1.0 }] },
-  { img: '41b', desc: 'Yuki, référente technique, devant de nouveaux développeurs, un tableau Kanban derrière elle', cam: 'push', mood: 'calm', min: 8, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend.', at: 1.0 }] },
-  { img: '41c', desc: 'La première assemblée de la coopérative ; Hélène à la tribune, une forêt de mains levées', cam: 'pull', mood: 'epic', min: 7, fx: { sfx: [{ t: 3.5, type: 'applause', amp: 0.7 }] }, lines: [
-    { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Qui est pour retirer les écrans de classement ? … À l’unanimité.', at: 1.0 }] },
-  { img: '42', desc: 'Une salle de classe d’école de management ; Gérard au tableau', cam: 'push', mood: 'hope', min: 11, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'ÉCOLE DE MANAGEMENT' }], gauge: { t: 1.0, from: 0.3, to: 0.5, ...G, ...GER } }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Gérard enseigne, maintenant. Dans une école de management.', at: 2.2 },
-    { k: 'say', who: 'GÉRARD', side: 'l', text: 'Leçon numéro un : un Gantt ne vous dira jamais la vérité. Vos équipes, si. Si vous les écoutez.' }] },
-  { img: '43', desc: 'Un petit bureau modeste à deux tables ; Daichi et Ren, en chemise, des post-its partout', cam: 'panR', mood: 'comedy', min: 11, fx: { posterLabels: [['COACHS – SUR DEMANDE DES ÉQUIPES', 0.5, 0.15]] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Une entreprise de Lyon nous appelle. Ils veulent un indice de vélocité.', at: 1.6 },
-    { k: 'say', who: 'REN', side: 'r', text: 'Alors on commencera par leur demander pourquoi.' },
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Toujours le romantique de nous deux.', em: 'il rit' }] },
-  { img: '44', desc: 'Jo devant la plante de l’épisode 1, devenue immense', cam: 'up', mood: 'comedy', min: 6, fx: { sunbeams: { u: .8, v: 0, ang: .6, col: '255,240,200', a: .3 } }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Elle a survécu à Hegemon. Comme moi.', at: 1.0 }] },
+  { img: '40', desc: 'Lina, assise en cercle avec des employés ; au mur, le boîtier d’ARGUS débranché', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .5, y1: .4 }, mood: 'soft', min: 11, fx: { glow: { u: .48, v: .45, r: .35, col: '255,230,190', pulse: .3, a: .25 } }, lines: [
+    { k: 'say', who: 'LINA', side: 'l', pos: [.02, .03], text: 'ARGUS est débranché. À la place, on se parle. Une fois par mois, avec Nadia, on écoute ceux qui le veulent.', at: 1.0 },
+    { k: 'say', who: 'LINA', side: 'l', pos: [.02, .03], text: 'Le respect des personnes. Le second pilier du lean. Celui que tout le monde oublie.' }] },
+  { img: '41', desc: 'Marco devant un groupe de jeunes développeurs, un post-it à la main', cam: { z0: 1.06, x0: .3, y0: .3, z1: 1.03, x1: .7, y1: .3 }, mood: 'comedy', min: 7, fx: { glint: [{ t: 1.6, x: .48, y: .36 }], sfx: [{ t: .6, type: 'whoosh', amp: .3 }, { t: 2.6, type: 'applause', amp: .3 }] }, lines: [
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.03, .8], text: 'Ici, tout le monde teste. Le testeur, c’est l’équipe. Moi, je suis juste le plus vieux.', at: 1.0 }] },
+  { img: '41b', desc: 'Yuki, référente technique, devant de nouveaux développeurs, un tableau Kanban derrière elle', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.07, x1: .45, y1: .4 }, mood: 'calm', min: 8, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.03, .78], text: 'Combien de points ? Aucun. On découpe petit, on termine, on compte. Et on regarde combien de jours le client attend.', at: 1.0 }] },
+  { img: '41c', desc: 'La première assemblée de la coopérative ; Hélène à la tribune, une forêt de mains levées', cam: { z0: 1.12, x0: .7, y0: .5, z1: 1.0, x1: .5, y1: .5 }, mood: 'epic', min: 7, fx: { sfx: [{ t: 3.5, type: 'applause', amp: 0.7 }] }, lines: [
+    { k: 'say', who: 'HÉLÈNE', side: 'l', pos: [.02, .03], text: 'Qui est pour retirer les écrans de classement ? … À l’unanimité.', at: 1.0 }] },
+  { img: '42', desc: 'Une salle de classe d’école de management ; Gérard au tableau', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .72, y1: .35 }, mood: 'hope', min: 11, fx: { sunbeams: { u: .2, v: 0, ang: -.5, col: '255,230,170', a: .35 }, labels: [{ t: 0.4, x: 0.74, y: 0.05, text: 'ÉCOLE DE MANAGEMENT' }], gauge: { t: 1.0, from: 0.3, to: 0.5, ...G, ...GER } }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Gérard enseigne, maintenant. Dans une école de management.', at: 2.2 },
+    { k: 'say', who: 'GÉRARD', side: 'l', pos: [.02, .03], text: 'Leçon numéro un : un Gantt ne vous dira jamais la vérité. Vos équipes, si. Si vous les écoutez.' }] },
+  { img: '43', desc: 'Un petit bureau modeste à deux tables ; Daichi et Ren, en chemise, des post-its partout', cam: { z0: 1.05, x0: .35, y0: .5, z1: 1.0, x1: .5, y1: .5 }, mood: 'comedy', min: 11, fx: { sunbeams: { u: .1, v: .1, ang: -.4, col: '255,225,160', a: .3 }, posterLabels: [['COACHS – SUR DEMANDE DES ÉQUIPES', 0.5, 0.06]] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.03, .8], text: 'Une entreprise de Lyon nous appelle. Ils veulent un indice de vélocité.', at: 1.6 },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Alors on commencera par leur demander pourquoi.' },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.03, .8], text: 'Toujours le romantique de nous deux.', em: 'il rit' }] },
+  { img: '44', desc: 'Jo devant la plante de l’épisode 1, devenue immense', cam: { z0: 1.12, x0: .4, y0: .9, z1: 1.0, x1: .5, y1: .5 }, mood: 'comedy', min: 6, fx: { glint: [{ t: 2.2, x: .5, y: .25 }], sunbeams: { u: .8, v: 0, ang: .6, col: '255,240,200', a: .3 } }, lines: [
+    { k: 'say', who: 'JO', side: 'l', pos: [.02, .04], text: 'Elle a survécu à Hegemon. Comme moi.', at: 1.0 }] },
+  { img: '44b', desc: 'Toute l’équipe autour d’un café, éclat de rire général (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.07, x1: .5, y1: .5 }, mood: 'comedy', min: 4, fx: { sunbeams: { u: .3, v: 0, ang: -.3, col: '255,220,150', a: .4 }, glow: { u: .5, v: .5, r: .5, col: '255,220,160', pulse: .3, a: .15 }, sfx: [{ t: .2, type: 'murmur', amp: .5 }] } },
 
   // ---------------- ACTE 8 : LE TOIT ----------------
   { img: '45', desc: 'Le toit au lever du soleil ; sept silhouettes alignées sur le muret', cam: 'pull', mood: 'epic', min: 11, fx: { sunbeams: { u: .5, v: .3, ang: .2, col: '255,200,120', a: .4 }, glint: [{ t: 2.0, x: .5, y: .35 }] }, lines: [
@@ -188,9 +189,9 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', text: 'Tant qu’on aura besoin de quelqu’un pour les cafés.' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Alors tu restes longtemps.', em: 'elle rit' }] },
   { img: '46b', desc: 'Main dans la main face au soleil ; Sofia pose la tête sur l’épaule de Ren (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .54, y1: .3 }, mood: 'soft', min: 7, fx: { sunbeams: { u: .71, v: .33, ang: .2, col: '255,210,140', a: .4 }, glow: { u: .71, v: .36, r: .35, col: '255,220,160', pulse: .3, a: .2 }, glint: [{ t: 2.4, x: .71, y: .33 }], heartbeat: [.6, 5.5] } },
-  { img: '47', desc: 'Gros plan Ren face au soleil ; sa jauge monte à 100 %', cam: 'up', mood: 'hero', min: 11, fx: { gauge: { t: 1.0, from: 0.9, to: 1, ...G, ...REN }, sunbeams: { u: .5, v: 0, ang: .2, col: '255,215,150', a: .4 }, glow: { u: .5, v: .45, r: .45, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
-    { k: 'think', who: 'REN', side: 'l', text: 'Un Scrum Master réussit quand on n’a plus besoin de lui.', at: 2.4 },
-    { k: 'think', who: 'REN', side: 'l', text: 'Une équipe réussit quand elle n’a plus peur.' }] },
+  { img: '47', desc: 'Gros plan Ren face au soleil ; sa jauge monte à 100 %', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.05, x1: .5, y1: .1 }, mood: 'hero', min: 11, fx: { gauge: { t: 1.0, from: 0.9, to: 1, ...G, x: 600, ...REN }, sunbeams: { u: .71, v: .33, ang: .2, col: '255,215,150', a: .4 }, glow: { u: .5, v: .45, r: .45, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
+    { k: 'think', who: 'REN', side: 'l', pos: [.03, .8], text: 'Un Scrum Master réussit quand on n’a plus besoin de lui.', at: 2.4 },
+    { k: 'think', who: 'REN', side: 'l', pos: [.03, .8], text: 'Une équipe réussit quand elle n’a plus peur.' }] },
   { type: 'black', mood: 'silence', min: 6, fx: { logo: .8 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Scrum Fighters. Fin de la saison 2.', at: 1.0 }] },
   { img: '49', desc: 'Post-générique : Tokyo, un petit jardin japonais à l’aube ; Okabe, très âgé, verse de l’eau dans deux tasses', cam: 'push', mood: 'teaser', min: 12, fx: { labels: [{ t: 0.4, x: 0.6, y: 0.87, text: 'TOKYO' }], sunbeams: { u: .3, v: 0, ang: .4, col: '255,225,170', a: .3 }, ripples: { u: .5, v: .65, r: 50, flat: .35, per: 1.3, col: '220,230,255', a: .3, w: 2 } }, lines: [
