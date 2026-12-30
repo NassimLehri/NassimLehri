@@ -1,76 +1,10 @@
-# S2E02 « L'indice » : les 26 images restantes (prompts courts)
+# S2E02 « L'indice » : les 22 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
-
-## Image 28
-**S2E02 · image 28 · fichier `28_Sofia_blessee.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une petite salle de réunion aux murs de verre, gros plan de Sofia, blessée et déçue, les yeux brillants, la mâchoire serrée.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Sofia est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 29
-**S2E02 · image 29 · fichier `29_Yuki_crie_larmes.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une petite salle de réunion aux murs de verre, gros plan de Yuki, qui crie, les larmes aux yeux, les poings serrés.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Yuki est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 30
-**S2E02 · image 30 · fichier `30_Ren_ouvre_porte.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une petite salle de réunion aux murs de verre, Ren ouvre la porte vitrée et entre, grave. Derrière la vitre, dans le couloir, Marco regarde, inquiet. Plan moyen vu depuis l'intérieur.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 31
-**S2E02 · image 31 · fichier `31_Sofia_passe_devant_Ren.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-27.png` (la même pièce)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans un couloir de bureau, devant une salle vitrée, Sofia, à gauche au premier plan, s'éloigne sans regarder Ren, le visage fermé. Ren, à droite, près de la porte, la suit des yeux avec regret. Plan moyen.
-
-Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 32
 **S2E02 · image 32 · fichier `32_Retro_thermometre.png` · à joindre : `s2e02-ref-planche-unique.jpg`**

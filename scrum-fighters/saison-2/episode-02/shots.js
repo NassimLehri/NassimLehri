@@ -136,20 +136,20 @@ window.SHOTS = [
   { img: '27', desc: 'Petite salle vitrée : Sofia face à Yuki, l’ordinateur entre elles', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .3 }, mood: 'drama', min: 8, fx: { speed: .15, sfx: [{ t: .1, type: 'clunk', amp: .5 }], heartbeat: [.5, 5] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Tu as doublé toutes les estimations. Sans rien dire à personne.', at: .8, em: 'en colère, la voix qui tremble' },
     { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Pour nous sauver ! Tu préfères qu’on soit séparés ?', em: 'sur la défensive' }] },
-  { img: '28', desc: 'Gros plan Sofia, blessée', cam: 'push', mood: 'drama', min: 9, fx: { tunnel: { t: .3, end: 3.5, max: .3 }, heartbeat: [.4, 3.5] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.', at: .8, em: 'blessée, ferme' },
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.', em: 'les larmes aux yeux' }] },
+  { img: '28', desc: 'Gros plan Sofia, blessée', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.2, x1: .48, y1: .3 }, mood: 'drama', min: 9, fx: { glint: [{ t: 9, x: .447, y: .38 }], tunnel: { t: .3, end: 3.5, max: .3 }, heartbeat: [.4, 3.5] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .77], text: 'Je préfère qu’on soit séparés plutôt que de devenir l’équipe Phénix.', at: .8, em: 'blessée, ferme' },
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .77], text: 'J’ai défendu nos chiffres devant les clients. Devant Hélène. Tu m’as fait mentir sans me demander.', em: 'les larmes aux yeux' }] },
   { img: '29', desc: 'Yuki, les larmes aux yeux, elle crie', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .45 }, mood: 'drama', min: 9, fx: {
-    speed: .35, impact: [{ t: .5, text: '!!', x: .86, y: .2, size: 110, rot: .1, sfx: 'impact', shake: 10, flash: .1 }] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'r', text: 'Facile, pour toi ! Tu es PO, on aura toujours besoin de toi !', at: .8, em: 'elle crie, en larmes' },
-    { k: 'say', who: 'YUKI', side: 'r', text: 'Moi, je suis la dernière arrivée. Si on coupe, c’est moi qu’on coupe.', em: 'désespérée, la voix brisée' }] },
-  { img: '30', desc: 'Ren ouvre la porte, Marco derrière la vitre', cam: 'still', mood: 'tension', min: 5, fx: {
+    speed: .35, impact: [{ t: .5, text: '!!', x: .84, y: .2, end: 4, size: 110, rot: .1, sfx: 'impact', shake: 10, flash: .1 }] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Facile, pour toi ! Tu es PO, on aura toujours besoin de toi !', at: .8, em: 'elle crie, en larmes' },
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Moi, je suis la dernière arrivée. Si on coupe, c’est moi qu’on coupe.', em: 'désespérée, la voix brisée' }] },
+  { img: '30', desc: 'Ren ouvre la porte, Marco derrière la vitre', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .35, y1: .3 }, mood: 'tension', min: 5, fx: { speed: .15,
     sfx: [{ t: .2, type: 'clunk', amp: .6 }] }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Arrêtez. Toutes les deux.', at: .7, em: 'ferme, sans crier' }] },
-  { img: '31', desc: 'Sofia sort et passe devant Ren sans le regarder', cam: 'panL', mood: 'doubt', min: 8, fx: {
-    gauge: { t: 1.0, from: .7, to: .55, ...G, ...TEAM }, heartbeat: [1, 4] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu savais ?', at: 2.4, em: 'froide' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Non. Mais j’aurais dû le voir venir.', em: 'touché, honnête' }] },
+    { k: 'say', who: 'REN', side: 'l', pos: [.02, .8], text: 'Arrêtez. Toutes les deux.', at: .7, em: 'ferme, sans crier' }] },
+  { img: '31', desc: 'Sofia sort et passe devant Ren sans le regarder', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .5, y1: 0 }, mood: 'doubt', min: 8, fx: { darken: .12, sfx: [{ t: .2, type: 'whoosh', amp: .25 }],
+    gauge: { t: 1.0, from: .7, to: .55, ...G, x: 40, y: 70, ...TEAM }, heartbeat: [1, 4] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Tu savais ?', at: 2.4, em: 'froide' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Non. Mais j’aurais dû le voir venir.', em: 'touché, honnête' }] },
 
   // ---------------- ACTE 6 : LE THERMOMÈTRE ----------------
   { img: '32', desc: 'La salle de rétro : l’équipe tendue, Ren tient un thermomètre', cam: 'pull', mood: 'calm', min: 8, fx: {
