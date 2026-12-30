@@ -182,7 +182,7 @@ window.SHOTS = [
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Tu restes, alors ?', at: 1.0 },
     { k: 'say', who: 'REN', side: 'r', text: 'Tant qu’on aura besoin de quelqu’un pour les cafés.' },
     { k: 'say', who: 'SOFIA', side: 'l', text: 'Alors tu restes longtemps.', em: 'elle rit' }] },
-  { img: '46b', desc: 'Main dans la main face au soleil ; Sofia pose la tête sur l’épaule de Ren (plan muet)', cam: 'push', mood: 'soft', min: 7, fx: { sunbeams: { u: .5, v: .25, ang: .2, col: '255,210,140', a: .4 }, glow: { u: .5, v: .5, r: .4, col: '255,220,160', pulse: .3, a: .2 }, glint: [{ t: 2.4, x: .5, y: .72 }], heartbeat: [.6, 5.5] } },
+  { img: '46b', desc: 'Main dans la main face au soleil ; Sofia pose la tête sur l’épaule de Ren (plan muet)', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.08, x1: .54, y1: .3 }, mood: 'soft', min: 7, fx: { sunbeams: { u: .71, v: .33, ang: .2, col: '255,210,140', a: .4 }, glow: { u: .71, v: .36, r: .35, col: '255,220,160', pulse: .3, a: .2 }, glint: [{ t: 2.4, x: .71, y: .33 }], heartbeat: [.6, 5.5] } },
   { img: '47', desc: 'Gros plan Ren face au soleil ; sa jauge monte à 100 %', cam: 'up', mood: 'hero', min: 11, fx: { gauge: { t: 1.0, from: 0.9, to: 1, ...G, ...REN }, sunbeams: { u: .5, v: 0, ang: .2, col: '255,215,150', a: .4 }, glow: { u: .5, v: .45, r: .45, col: '90,170,255', pulse: .5, a: .25 } }, lines: [
     { k: 'think', who: 'REN', side: 'l', text: 'Un Scrum Master réussit quand on n’a plus besoin de lui.', at: 2.4 },
     { k: 'think', who: 'REN', side: 'l', text: 'Une équipe réussit quand elle n’a plus peur.' }] },
