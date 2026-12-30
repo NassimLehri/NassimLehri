@@ -30,7 +30,7 @@ P={
 O="dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour"
 TO="sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu"
 BR="dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée"
-RT="dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche)"
+RT="dans la salle de réunion vitrée (vignette SALLE DE RÉTRO de la planche), le soir, la ville de nuit derrière les fenêtres"
 RV="dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois"
 VT="dans une petite salle de réunion aux murs de verre"
 TA="une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée"
@@ -88,20 +88,26 @@ M={
 '53':('53_Equipe_figee_ecran.png',f"dans la même grande salle de conférence claire, maintenant vide (murs crème, chaises grises en rangées). L'équipe est debout, figée, devant l'écran de classement (vignette ÉCRAN DE CLASSEMENT de la planche), éclairée en rouge. Plan large, de trois quarts.",SIX,1,0,"Exactement six personnes. L'écran ne montre que des barres."),
 '54':('54_Marco_telephone_soir.png',"le soir, dans l'open space désert et sombre, Marco est assis seul à son bureau. Il regarde son téléphone allumé, bouleversé, le visage éclairé par l'écran. Plan rapproché.",['MARCO'],1,0,seul('Marco')+" On voit le téléphone de dos, sans logo."),
 }
+UN="Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert."
+for k in M:
+    if M[k][2] is SIX: M[k]=M[k][:5]+(M[k][5]+" "+UN,)
+# Retouches : image à corriger jointe avec la planche
+M['32']=('32_Retro_thermometre.png',"corrige l'image 32 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, sauf une : tout à gauche, remplace la jeune femme en sweat vert par KEVIN, assis au même endroit, les yeux baissés vers la table, l'air inquiet. Les autres ne changent pas : Sofia, Yuki, Jo, Marco assis, Ren debout avec le thermomètre.",['KEVIN'],1,'32_a_retoucher',"Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. "+UN)
+M['36']=('36_Ren_classement_vitre.png',"corrige l'image 36 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, avec trois corrections. 1) Enlève la jeune femme en sweat vert vue de face, avec un casque gris, assise entre Sofia et Yuki : à sa place, on voit la vitre et le bureau derrière. 2) Sofia, à gauche en cardigan beige, porte un pantalon noir long, pas de jupe. 3) L'écran rouge ne montre que des barres, sans aucun texte ni chiffre.",['SOFIA'],1,'36_a_retoucher',"Exactement six personnes : Sofia, Yuki de dos, Jo, Kevin, Marco et Ren debout. "+UN)
 RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
 t=f"""# S2E02 « L'indice » : les {len(RESTE)} images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
+2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour les retouches 32 et 36.
 3. Colle un seul bloc.
 
 Fichier de référence : `{PP}` (personnages et décors réunis).
 
 """
 for k in RESTE:
-    f,sc,ps,dec,img,x=M[k]; j=([f'`{PP}`'] if dec else [])+([f'{('`s2e02-ref-image-'+img+'.png`') if os.path.exists(E+'references/s2e02-ref-image-'+img+'.png') else 'ton image '+img} (la même pièce)'] if img else [])
+    f,sc,ps,dec,img,x=M[k]; j=([f'`{PP}`'] if dec else [])+([f'{('`s2e02-ref-image-'+img+'.png`') if os.path.exists(E+'references/s2e02-ref-image-'+img+'.png') else 'ton image '+img} {' (la même pièce)' if 'retoucher' not in img else ' (image à corriger)'}'] if img else [])
     b="Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.\n\nScène : "+sc+"\n\n"
-    if img: b+=f"Garde la même pièce, les mêmes objets et la même lumière que sur l'image {img} jointe.\n\n"
+    if img and 'retoucher' not in img: b+=f"Garde la même pièce, les mêmes objets et la même lumière que sur l'image {img} jointe.\n\n"
     if ps: b+="Personnages (vignettes de la planche) :\n"+''.join(f"- {q} : {P[q]}\n" for q in ps)+"\n"
     b+=x+" Mains naturelles à cinq doigts. Aucun texte dans l'image."+(" Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène." if dec else "")+"\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9."
     t+=f"## Image {k}\n**S2E02 · image {k} · fichier `{f}` · à joindre : {' + '.join(j) or 'rien'}**\n```\n{b}\n```\n\n"

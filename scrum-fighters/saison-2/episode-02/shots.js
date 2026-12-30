@@ -161,12 +161,12 @@ window.SHOTS = [
     sfx: [{ t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .5 }, { t: 6.5, type: 'beep', amp: .6 }] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Si je frotte ce thermomètre entre mes mains… il monte.', at: .8, em: 'joueur, pédagogue' },
     { k: 'say', who: 'REN', side: 'l', text: 'Trente-huit. Trente-neuf. Quarante. J’ai de la fièvre ?', em: 'faussement inquiet' }] },
-  { img: '34', desc: 'Kevin, hésitant', cam: 'push', mood: 'comedy', min: 5, fx: { sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Non… Vous avez juste chauffé le thermomètre.', at: .8, em: 'hésitant, il comprend' }] },
-  { img: '35', desc: 'Ren, calme, une légère aura bleue', cam: 'push', mood: 'hero', min: 8, fx: {
+  { img: '34', desc: 'Kevin, hésitant', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .5, y1: .25 }, mood: 'comedy', min: 5, fx: { glint: [{ t: .7, x: .35, y: .39 }], sfx: [{ t: .6, type: 'whoosh', amp: .3 }] }, lines: [
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Non… Vous avez juste chauffé le thermomètre.', at: .8, em: 'hésitant, il comprend' }] },
+  { img: '35', desc: 'Ren, calme, une légère aura bleue', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .48, y1: .3 }, mood: 'hero', min: 8, fx: { glint: [{ t: 1.2, x: .325, y: .51 }], sfx: [{ t: .2, type: 'whoosh', amp: .3 }],
     glow: { u: .5, v: .45, r: .35, col: '90,170,255', pulse: .6, a: .3 }, sunbeams: { u: .2, v: 0, ang: .5, col: '200,225,255', a: .25 } }, lines: [
-    { k: 'say', who: 'REN', side: 'r', text: 'Si tu veux que le thermomètre monte, tu n’as pas besoin de soigner la fièvre.', at: .8, em: 'serein' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Il suffit de le chauffer.', em: 'un temps, puis simple' }] },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Si tu veux que le thermomètre monte, tu n’as pas besoin de soigner la fièvre.', at: .8, em: 'serein' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Il suffit de le chauffer.', em: 'un temps, puis simple' }] },
   { img: '36', desc: 'Ren face à l’équipe, le classement derrière la vitre', cam: 'pull', mood: 'analysis', min: 11, fx: {
     labels: [{ t: 1.0, x: .06, y: .08, text: 'LOI DE GOODHART' }], glint: [{ t: 1.0, x: .2, y: .1 }],
     glow: { u: .5, v: .25, r: .25, col: '200,225,255', flick: .2, a: .2 } }, lines: [
