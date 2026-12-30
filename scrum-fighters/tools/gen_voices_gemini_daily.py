@@ -132,7 +132,7 @@ def main_scenes(episodes):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01,hs-01')
+    ap.add_argument('--episodes', default='02,03,04,05,06,07,s2-01,hs-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
     if not args.une_par_une:

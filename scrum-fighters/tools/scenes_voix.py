@@ -285,7 +285,7 @@ def write_md(e):
     d = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
     ep = ep_path(e)
     S = scenes(ep)
-    n_todo = sum(l['todo'] for s in S for l in s['lines'])
+    n_todo = len({l['id'] for s in S for l in s['lines'] if l['todo']})  # une réplique peut servir dans deux scènes
     out = [f'# {ep_label(e)} : scènes à deux voix pour AI Studio ({len(S)} scènes, {n_todo} répliques à faire)', '',
            'Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).', '',
            '## Mode d\'emploi (AI Studio, Gemini 3.8 Flash TTS)', '',
