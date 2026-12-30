@@ -16,11 +16,11 @@ const RANK = (n, s) => [['INDICE DE VÉLOCITÉ HEGEMON', .64, .15], ['1. ÉQUIPE
 
 window.SHOTS = [
   // ---------------- ACTE 1 : LE CLASSEMENT ----------------
-  { img: '01', desc: 'L’open space le matin, l’écran de classement géant domine la salle', cam: 'up', mood: 'tension', min: 10, fx: {
+  { img: '01', desc: 'L’open space le matin, l’écran de classement géant domine la salle', cam: { z0: 1.45, x0: .49, y0: .05, z1: 1.0, x1: .5, y1: .5 }, mood: 'tension', min: 10, fx: {
     glow: { u: .5, v: .22, r: .3, col: '200,225,255', flick: .15, a: .3 }, scan: { a: .15 },
-    labels: [{ t: .5, x: .06, y: .08, text: 'DEUX SEMAINES PLUS TARD' }], sfx: [{ t: .3, type: 'murmur', amp: .35 }, { t: 5.0, type: 'beep', amp: .5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Deux semaines après l’arrivée de Daichi Mori.', at: 1.4 },
-    { k: 'narr', who: 'NARRATEUR', text: 'Le classement se met à jour toutes les heures. Plus personne ne lève les yeux de l’écran.' }] },
+    sfx: [{ t: .3, type: 'murmur', amp: .35 }, { t: 5.0, type: 'beep', amp: .5 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Deux semaines après l’arrivée de Daichi Mori.', at: 1.4 },
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .86], text: 'Le classement se met à jour toutes les heures. Plus personne ne lève les yeux de l’écran.' }] },
   { img: '02', desc: 'Gros plan sur l’écran de classement', cam: 'push', mood: 'drama', min: 9, fx: {
     glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .25 }, sfx: [{ t: .3, type: 'beep' }, { t: 1.4, type: 'alarm', amp: .3 }],
     posterLabels: RANK(23, 58) }, lines: [

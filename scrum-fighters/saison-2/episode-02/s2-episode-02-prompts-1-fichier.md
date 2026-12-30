@@ -1,21 +1,10 @@
-# S2E02 « L'indice » : les 48 images restantes (prompts courts)
+# S2E02 « L'indice » : les 47 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
 2. Joins les fichiers indiqués : la planche unique, et ton image 27 pour les images 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
-
-## Image 01
-**S2E02 · image 01 · fichier `01_Open_space_matin.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche), de jour, le matin. Un écran de classement géant, suspendu au-dessus des bureaux, brille d'une lumière froide. Des dizaines d'employés assis lèvent tous la tête vers lui au lieu de travailler. Plan large en légère contre-plongée, ambiance oppressante.
-
-L'écran ne montre que des barres de couleur. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
 
 ## Image 03
 **S2E02 · image 03 · fichier `03_Daily_tendu.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
