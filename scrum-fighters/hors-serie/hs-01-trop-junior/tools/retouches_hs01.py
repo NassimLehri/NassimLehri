@@ -20,3 +20,6 @@ if np.asarray(im)[20:50,5:35].mean()<120:
     d=d.resize((74,412),Image.LANCZOS); v=v.resize((74,412),Image.LANCZOS)
     im.paste(d,(0,0),v); im.save(p)
 p='images/05_Sofia_court_rue_en_pente.png'; im=Image.open(p); b=(735,353,758,362); x=im.crop((760,353,762,362)).resize((23,9)); im.paste(x,b[:2]); im.save(p)
+# 18 : emblème de marque sur la calandre
+p='images/18_Parking_cinq_infirmieres.png'; im=Image.open(p); m=Image.new('L',(1344*4,756*4)); q=lambda P:[((760+x/6)*4,(450+y/6)*4) for x,y in P]
+ImageDraw.Draw(m).polygon(q([(604,262),(738,232),(792,448),(646,482)]),fill=255); im.paste((58,57,56),(0,0),m.resize(im.size,Image.LANCZOS)); im.save(p)
