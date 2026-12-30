@@ -54,8 +54,9 @@ window.SHOTS = [
   { img: '12b', desc: 'Monsieur H. tourne légèrement la tête vers le groupe, sans montrer son visage', cam: { z0: 1.02, x0: .5, y0: .2, z1: 1.1, x1: .6, y1: .02 }, mood: 'comedy', min: 14, fx: { glint: [{ t: .6, x: .57, y: .23 }, { t: .6, x: .6, y: .22 }] }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', pos: [.02, .04], text: 'Mademoiselle Yuki, un poste de référente à Francfort. Monsieur Jo, un contrat sans clause de confidentialité. Docteur Cheng, votre laboratoire.', at: 1.0 },
     { k: 'say', who: 'YUKI', side: 'l', text: 'Non merci. J’ai déjà essayé de tricher pour rester. Ça ne marche pas.' },
-    { k: 'say', who: 'JO', side: 'l', text: 'Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas.' },
-    { k: 'say', who: 'LINA', side: 'l', text: 'Mon laboratoire, c’est ARGUS. Je le débranche.' }] },
+    { k: 'say', who: 'JO', side: 'l', text: 'Moi, j’aime bien ma salle serveurs. Elle, au moins, ne me surveille pas.' }] },
+  { img: '12c', desc: 'Lina, les yeux fermés, tourne la page', cam: 'push', mood: 'soft', min: 5, fx: { glow: { u: .5, v: .4, r: .4, col: '200,225,255', pulse: .4, a: .22 }, sfx: [{ t: 2.6, type: 'clunk', amp: .4 }] }, lines: [
+    { k: 'say', who: 'LINA', side: 'l', at: .8, pos: [.03, .82], text: 'Mon laboratoire, c’est ARGUS. Je le débranche.' }] },
   { img: '13', desc: 'Sofia rejoint Ren, à sa hauteur', cam: { z0: 1.08, x0: .5, y0: .05, z1: 1.02, x1: .5, y1: .2 }, mood: 'hero', min: 10, fx: { glow: { u: .5, v: .45, r: .35, col: '90,220,140', pulse: .6, a: .2 } }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Votre indice compte ce qu’on fabrique. Nous, on écoute pour qui on le fabrique.', at: 1.0 },
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Ça ne s’achète pas. Ça se fait. Tous les jours.' }] },
@@ -82,24 +83,26 @@ window.SHOTS = [
     { k: 'say', who: 'MEMBRE DU CONSEIL', side: 'l', pos: [.03, .82], text: 'Monsieur le Président… Est-ce exact ?', at: 1.0 }] },
 
   // ---------------- ACTE 4 : LE VISAGE ----------------
-  { img: '21', desc: 'Silence ; Monsieur H. commence à se retourner, lentement, à contre-jour', cam: { z0: 1.05, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.6, y1: 0.35 }, mood: 'silence', min: 7, fx: { darken: .18, glow: { u: .2, v: .25, r: .5, col: '255,250,235', pulse: .3, a: .25 }, glint: [{ t: 4.2, x: .57, y: .24 }], heartbeat: [.3, 7], tunnel: { t: .3, end: 7, max: .3 }, sfx: [{ t: 0.3, type: 'riser', amp: 0.6 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Alors, pour la première fois, Monsieur H. se retourne.', at: 1.6 }] },
-  { img: '22', desc: 'Gros plan : un visage rond et fatigué, une fine moustache blanche, des lunettes enfin transparentes', cam: 'push', mood: 'sting', min: 8, fx: { impact: [{ t: .2, text: '…', x: .5, y: .2, size: 60, sfx: 'gong', shake: 4, flash: .5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Pas de monstre. Pas de masque. Un vieil homme fatigué, avec une moustache blanche.', at: 1.8 }] },
+  { img: '21', desc: 'Silence ; Monsieur H. commence à se retourner, lentement, à contre-jour', cam: { z0: 1.05, x0: 0.5, y0: 0.5, z1: 1.25, x1: .46, y1: .3 }, mood: 'silence', min: 7, fx: { darken: .18, glow: { u: .2, v: .25, r: .5, col: '255,250,235', pulse: .3, a: .25 }, glint: [{ t: 4.2, x: .48, y: .22 }], heartbeat: [.3, 7], tunnel: { t: .3, end: 7, max: .3 }, sfx: [{ t: 0.3, type: 'riser', amp: 0.6 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.02, .86], text: 'Alors, pour la première fois, Monsieur H. se retourne.', at: 1.6 }] },
+  { img: '22', desc: 'Gros plan : un visage rond et fatigué, une fine moustache blanche, des lunettes enfin transparentes', cam: 'push', mood: 'sting', min: 8, fx: { impact: [{ t: .2, text: '…', x: -.5, y: .3, size: 60, sfx: 'gong', shake: 4, flash: .5 }] }, lines: [
+    { k: 'narr', who: 'NARRATEUR', pos: [.2, .84], text: 'Pas de monstre. Pas de masque. Un vieil homme fatigué, avec une moustache blanche.', at: 1.8 }] },
   { img: '23', desc: 'Nadia et Jo, côte à côte', cam: 'push', mood: 'comedy', min: 7, fx: { sfx: [{ t: 1.0, type: 'whoosh', amp: .3 }] }, lines: [
-    { k: 'whisper', who: 'NADIA', pos: [0.06, 0.1], text: 'C’est… juste un monsieur.', at: 1.0 },
-    { k: 'whisper', who: 'JO', pos: [0.54, 0.1], text: 'Ils le sont presque toujours.' }] },
-  { img: '24', desc: 'Monsieur H., la voix qui se fêle', cam: 'push', mood: 'drama', min: 12, fx: { tunnel: { t: .3, end: 4, max: .35 }, heartbeat: [.4, 4] }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Il y a trente ans, j’ai fondé une petite entreprise. Avec mon meilleur ami.', at: 1.0 },
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Un matin, il est parti avec nos clients, notre argent et la moitié de l’équipe. Je n’avais rien vu venir.' }] },
+    { k: 'whisper', who: 'NADIA', pos: [.03, .05], text: 'C’est… juste un monsieur.', at: 1.0 },
+    { k: 'whisper', who: 'JO', pos: [.72, .05], text: 'Ils le sont presque toujours.' }] },
+  { img: '24', desc: 'Monsieur H. se tourne vers la ville, la main vers la vitre ; la voix qui se fêle', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .52, y1: .35 }, mood: 'drama', min: 12, fx: { tunnel: { t: .3, end: 4, max: .35 }, heartbeat: [.4, 4] }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.01, .04], text: 'Il y a trente ans, j’ai fondé une petite entreprise. Avec mon meilleur ami.', at: 1.0 }] },
+  { img: '22', desc: 'Retour sur son visage : la trahison', cam: { z0: 1.12, x0: .5, y0: .3, z1: 1.3, x1: .5, y1: .3 }, mood: 'drama', min: 8, fx: { darken: .22, heartbeat: [.4, 5], sfx: [{ t: .3, type: 'sting', amp: .3 }] }, lines: [
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', at: .8, pos: [.03, .78], text: 'Un matin, il est parti avec nos clients, notre argent et la moitié de l’équipe. Je n’avais rien vu venir.' }] },
   { img: '25', desc: 'Il regarde ses mains gantées', cam: 'push', mood: 'drama', min: 12, fx: { darken: .2, heartbeat: [.6, 4] }, lines: [
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Depuis, je mesure tout. Chaque heure, chaque frappe, chaque sourire. Pour ne plus jamais avoir à faire confiance.', at: 1.0 },
-    { k: 'say', who: 'MONSIEUR H.', side: 'r', text: 'Quatre cents entreprises… et je n’ai jamais dormi tranquille.' }] },
-  { img: '25b', desc: 'Gérard, au dernier rang du groupe, le regarde sans y croire', cam: 'push', mood: 'doubt', min: 7, fx: { glint: [{ t: 1.0, x: .5, y: .32 }], sfx: [{ t: 1.0, type: 'glint', amp: .4 }] }, lines: [
-    { k: 'think', who: 'GÉRARD', side: 'l', text: 'Trente ans que j’obéis à des hommes qui avaient encore plus peur que moi.', at: 1.0 }] },
+    { k: 'say', who: 'MONSIEUR H.', side: 'l', pos: [.005, .03], text: 'Depuis, je mesure tout. Chaque heure, chaque frappe, chaque sourire. Pour ne plus jamais avoir à faire confiance.', at: 1.0 }] },
+  { img: '25c', desc: 'Sofia l’écoute, touchée', cam: 'push', mood: 'soft', min: 6, fx: { glow: { u: .5, v: .4, r: .4, col: '255,225,190', pulse: .4, a: .18 }, heartbeat: [.6, 4] }, lines: [
+    { k: 'off', who: 'MONSIEUR H.', at: .8, text: 'Quatre cents entreprises… et je n’ai jamais dormi tranquille.' }] },
+  { img: '25b', desc: 'Gérard, au dernier rang du groupe, le regarde sans y croire', cam: 'push', mood: 'doubt', min: 7, fx: { glint: [{ t: 1.0, x: .51, y: .22 }], sfx: [{ t: 1.0, type: 'glint', amp: .4 }] }, lines: [
+    { k: 'think', who: 'GÉRARD', side: 'l', pos: [.005, .03], text: 'Trente ans que j’obéis à des hommes qui avaient encore plus peur que moi.', at: 1.0 }] },
   { img: '26', desc: 'Gros plan Ren, qui comprend', cam: 'push', mood: 'soft', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .5, a: .2 } }, lines: [
-    { k: 'think', who: 'REN', side: 'l', text: 'Ce n’est pas le contrôle qui le fait tenir. C’est la peur.', at: 1.0 },
-    { k: 'think', who: 'REN', side: 'l', text: 'Comme Gérard. Comme moi, il y a douze ans.' }] },
+    { k: 'think', who: 'REN', side: 'l', pos: [.03, .82], text: 'Ce n’est pas le contrôle qui le fait tenir. C’est la peur.', at: 1.0 },
+    { k: 'think', who: 'REN', side: 'l', pos: [.03, .82], text: 'Comme Gérard. Comme moi, il y a douze ans.' }] },
   { img: '27', desc: 'Ren traverse la salle blanche et pose un verre d’eau devant lui', cam: 'pull', mood: 'soft', min: 9, fx: { ripples: { u: .5, v: .6, r: 60, flat: .35, per: 1.1, col: '200,230,255', a: .4, w: 2 } }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Buvez un peu d’eau.', at: 1.0 },
     { k: 'say', who: 'REN', side: 'l', text: 'Ça nous a aidés, nous aussi. Tous, à un moment.' }] },

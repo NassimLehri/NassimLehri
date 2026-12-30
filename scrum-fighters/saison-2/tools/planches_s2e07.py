@@ -72,7 +72,8 @@ M={
 '49':('OKABE','GESTE D’OKABE',0,'Keep only the pouring gesture of the vignette, in full color. Okabe is alone.'),
 '50':(0,0,'49 (la même véranda, les mêmes tasses)','Nobody in the picture.')}
 o=open(E+'s2-episode-07-prompts-images.md').read()
-REF={r'the floor numbers glowing above':'a plain glowing light strip above the doors',
+REF={r'face now fully visible: about 70':'face now fully visible: about 70, slicked-back hair in one uniform dark grey, temples included, no white in the hair',
+ r'the floor numbers glowing above':'a plain glowing light strip above the doors',
  r'(Marco \(see reference, [^)]*full grey beard)':r'\1, never glasses', r' as the attached image, but this time':' as in the vignette, but this time',
  r' \(see attached rooftop\)':'', r'the same glass skyscraper as the attached image':'the same glass skyscraper (see reference)', r'the same gesture as the attached image but in soft color':'the same gesture as in the vignette but in soft color',
  r' \(a monolithic matte-black glass tower with a pale hexagon logo near its top, its peak lost in low clouds\)':' (see reference, its peak lost in low clouds)',
