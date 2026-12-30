@@ -27,11 +27,11 @@ window.SHOTS = [
     { k: 'say', who: 'YUKI', side: 'l', text: 'Cinquante-huit. On a encore perdu trois points.', at: 2.0, em: 'abattue' },
     { k: 'say', who: 'KEVIN', side: 'l', text: 'Phénix a gagné vingt-six points en une semaine. Ils ont livré quoi ?', em: 'incrédule' },
     { k: 'say', who: 'JO', side: 'r', text: 'Rien. J’ai regardé les mises en production. Zéro.', em: 'pince-sans-rire' }] },
-  { img: '03', desc: 'Le daily de l’équipe pilote, Kevin chronomètre', cam: 'panR', mood: 'calm', min: 9, fx: {
-    labels: [{ t: .4, x: .06, y: .08, text: 'DAILY — 9H30' }], sfx: [{ t: .6, type: 'beep', amp: .5 }] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.', at: .8, em: 'fière' },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Et zéro bug en recette. Je l’ai cassé dans tous les sens.', em: 'satisfait' },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Et ça ne compte pour rien.', em: 'les yeux sur l’écran, amère' }] },
+  { img: '03', desc: 'Le daily de l’équipe pilote, Kevin chronomètre', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .35 }, mood: 'calm', min: 9, fx: {
+    labels: [{ t: .4, x: .06, y: .08, text: 'DAILY — 9H30' }], sunbeams: { u: .4, v: 0, ang: .5, col: '255,245,215', a: .25 }, glint: [{ t: .7, x: .25, y: .62 }], sfx: [{ t: .6, type: 'beep', amp: .5 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'Hier, on a livré le paiement en trois fois. Douze clients nous l’avaient demandé en entretien.', at: .8, em: 'fière' },
+    { k: 'say', who: 'MARCO', side: 'l', pos: [.2, .8], text: 'Et zéro bug en recette. Je l’ai cassé dans tous les sens.', em: 'satisfait' },
+    { k: 'say', who: 'YUKI', side: 'r', pos: [.54, .8], text: 'Et ça ne compte pour rien.', em: 'les yeux sur l’écran, amère' }] },
   { img: '04', desc: 'Ren pose la main sur le tableau, Yuki détourne la tête', cam: 'push', mood: 'doubt', min: 7, fx: { heartbeat: [.4, 3] }, lines: [
     { k: 'say', who: 'REN', side: 'l', text: 'Ça compte pour les clients, Yuki. C’est eux qu’on sert.', at: .8, em: 'doux' },
     { k: 'say', who: 'YUKI', side: 'r', text: 'Les clients ne décident pas qui reste dans la Tour.', em: 'tendue, elle détourne la tête' }] },
