@@ -1,139 +1,24 @@
-# S2E02 « L'indice » : les 12 images restantes (prompts courts)
+# S2E02 « L'indice » : les 4 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour la retouche 32.
+2. Joins les fichiers indiqués : la planche unique, et l’image 45 pour la 49.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
 
-## Image 32
-**S2E02 · image 32 · fichier `32_Retro_thermometre.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-32_a_retoucher.png`  (image à corriger)**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : corrige l'image 32 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, sauf une : tout à gauche, remplace la jeune femme en sweat vert par KEVIN, assis au même endroit, les yeux baissés vers la table, l'air inquiet. Les autres ne changent pas : Sofia, Yuki, Jo, Marco assis, Ren debout avec le thermomètre.
-
-Personnages (vignettes de la planche) :
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-
-Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 43b
-**S2E02 · image 43b · fichier `43b_Jo_colonnes_Kanban.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space clair, Jo, un feutre à la main, trace des colonnes verticales sur un grand tableau blanc. Quelques post-it de couleur sont bien rangés dans les colonnes. À droite, Marco le regarde faire, les bras croisés, amusé. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Seulement deux personnes. Tableau et post-it vierges. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 45
-**S2E02 · image 45 · fichier `45_Salle_revue_comble.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Au premier rang, Daichi, jambes croisées, sourit, et Gérard, raide, est assis à côté de lui. Derrière eux, des dizaines d'employés. Plan large vu depuis l'estrade.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-- GÉRARD : cheveux gris coiffés en arrière, lunettes, rasé de près, costume noir, chemise noire, cravate bordeaux.
-
-Daichi et Gérard sont les seuls personnages connus. Personne ne porte de gants. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 46
-**S2E02 · image 46 · fichier `46_Sofia_presente.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Sofia, debout à droite sur l'estrade, présente avec assurance devant un grand écran clair et vide, qui occupe toute la gauche de l'image. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Sofia est le seul personnage connu. Le grand écran est vide. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 47
-**S2E02 · image 47 · fichier `47_Yuki_avoue_Sofia.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Sur l'estrade, Yuki parle au public, les mains serrées l'une contre l'autre, courageuse malgré la peur. Sofia est debout juste à côté d'elle, une main dans son dos. Plan moyen de face.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-
-Seulement deux personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 48
-**S2E02 · image 48 · fichier `48_Deux_devs_transpirent.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Assis dans le public, les deux développeurs transpirent à grosses gouttes et se regardent, paniqués. Plan rapproché, touche comique.
-
-Personnages (vignettes de la planche) :
-- DÉVELOPPEUR : cheveux noirs courts, chemise bleue rayée.
-- DÉVELOPPEUSE : cheveux bruns courts en petite queue de cheval, pull rouge.
-
-Ces deux personnes sont celles de la vignette LES DEUX DÉVELOPPEURS. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
 ## Image 49
-**S2E02 · image 49 · fichier `49_Ren_se_leve_fond.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 49 · fichier `49_Ren_se_leve_fond.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-45.png`  (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Au dernier rang, Ren vient de se lever, calme et droit, tous les autres sont assis et se retournent vers lui. Plan moyen large.
+Scène : dans la même salle que l'image 45 jointe, vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.
+
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 45 jointe.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
 
-Ren est le seul debout et le seul personnage connu. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 50
-**S2E02 · image 50 · fichier `50_Gerard_se_penche_Daichi.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Au premier rang, Gérard, à gauche, nerveux, se penche pour chuchoter vers Daichi, à droite, qui garde les yeux fixés devant lui, impassible. Plan rapproché.
-
-Personnages (vignettes de la planche) :
-- GÉRARD : cheveux gris coiffés en arrière, lunettes, rasé de près, costume noir, chemise noire, cravate bordeaux.
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-
-Personne ne porte de gants. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 51
-**S2E02 · image 51 · fichier `51_Daichi_applaudit_seul.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans une grande salle de conférence claire et comble, murs crème, grandes fenêtres à gauche, chaises grises en rangées, petite estrade en bois. Daichi, seul debout au premier rang, applaudit lentement, avec un sourire froid. Autour de lui, tout le monde est assis et immobile. Plan moyen.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-
-Daichi est le seul personnage connu. Ses deux mains sont nues et jointes. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Tous les sièges sont tournés dans le même sens, vers nous. Ren est la seule personne debout. Les autres sont des employés ordinaires, tous avec un visage dessiné. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
 ```
 

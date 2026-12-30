@@ -203,6 +203,8 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **KEVIN** (dialogue) : Alors on fait quoi ? On remet les vraies estimations ?
 - **SOFIA** (dialogue) : Mieux : on arrête d'estimer en points. On compte ce qu'on termine, et combien de jours un client attend sa demande.
 
+### Plan ajouté — illustration 43c — Toute l’équipe lève le poing (sans réplique, 3,5 s, « OUI ! »)
+
 ### Plan 42 : Yuki appuie sur « Entrée » ; le classement repasse à 23 (texte ajouté à l'animation)
 - *Libellés* : « 23. Équipe Pilote – 58 »
 - **YUKI** (dialogue) : C'est fait. Vingt-troisièmes.
@@ -212,8 +214,6 @@ Format identique : *plan, image, puis répliques* (`narr` = récitatif, `say` = 
 - **REN** (dialogue) : Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.
 - **MARCO** (dialogue) : Tu veux qu'on avoue qu'on a triché ?
 - **REN** (dialogue) : Je veux qu'on explique pourquoi on a arrêté.
-
-### Plan ajouté — illustration 43c — Toute l’équipe lève le poing (sans réplique, 3,5 s, « OUI ! »)
 
 ### Plan 43b : Jo redessine le tableau en colonnes Kanban ; trois aimants rouges en haut de chaque colonne (texte ajouté à l'animation)
 - *Libellés* : « À FAIRE » ; « EN COURS (MAX 3) » ; « EN TEST (MAX 2) » ; « CHEZ LE CLIENT »

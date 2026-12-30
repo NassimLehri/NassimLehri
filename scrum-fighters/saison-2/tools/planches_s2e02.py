@@ -91,6 +91,7 @@ M={
 UN="Yuki n'apparaît qu'une seule fois : une seule personne en sweat vert."
 for k in M:
     if M[k][2] is SIX: M[k]=M[k][:5]+(M[k][5]+" "+UN,)
+M['49']=('49_Ren_se_leve_fond.png',"dans la même salle que l'image 45 jointe, vue depuis l'estrade : tout le public est assis face à nous. Tout au fond, au dernier rang, REN est debout, seul, droit et calme, face à nous. Devant lui, les gens assis tournent la tête en arrière pour le regarder. La caméra est assez proche : Ren est bien visible, au centre droit de l'image. Derrière lui, seulement le mur crème et une porte. Pas d'estrade ni de pupitre dans l'image.",['REN'],1,'45',"Tous les sièges sont tournés dans le même sens, vers nous. Ren est la seule personne debout. Les autres sont des employés ordinaires, tous avec un visage dessiné.")
 # Retouches : image à corriger jointe avec la planche
 M['32']=('32_Retro_thermometre.png',"corrige l'image 32 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, sauf une : tout à gauche, remplace la jeune femme en sweat vert par KEVIN, assis au même endroit, les yeux baissés vers la table, l'air inquiet. Les autres ne changent pas : Sofia, Yuki, Jo, Marco assis, Ren debout avec le thermomètre.",['KEVIN'],1,'32_a_retoucher',"Exactement six personnes, de gauche à droite : Kevin, Sofia, Yuki, Jo, Marco, Ren. "+UN)
 M['36']=('36_Ren_classement_vitre.png',"corrige l'image 36 jointe. Garde exactement le même cadrage, la même pièce, la même lumière et les mêmes personnes, avec trois corrections. 1) Enlève la jeune femme en sweat vert vue de face, avec un casque gris, assise entre Sofia et Yuki : à sa place, on voit la vitre et le bureau derrière. 2) Sofia, à gauche en cardigan beige, porte un pantalon noir long, pas de jupe. 3) L'écran rouge ne montre que des barres, sans aucun texte ni chiffre.",['SOFIA'],1,'36_a_retoucher',"Exactement six personnes : Sofia, Yuki de dos, Jo, Kevin, Marco et Ren debout. "+UN)
@@ -98,7 +99,7 @@ RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
 t=f"""# S2E02 « L'indice » : les {len(RESTE)} images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et l’image à corriger pour la retouche 32.
+2. Joins les fichiers indiqués : la planche unique, et l’image 45 pour la 49.
 3. Colle un seul bloc.
 
 Fichier de référence : `{PP}` (personnages et décors réunis).

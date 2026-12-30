@@ -152,10 +152,10 @@ window.SHOTS = [
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Non. Mais j’aurais dû le voir venir.', em: 'touché, honnête' }] },
 
   // ---------------- ACTE 6 : LE THERMOMÈTRE ----------------
-  { img: '32', desc: 'La salle de rétro : l’équipe tendue, Ren tient un thermomètre', cam: 'pull', mood: 'calm', min: 8, fx: {
+  { img: '32', desc: 'La salle de rétro : l’équipe tendue, Ren tient un thermomètre', cam: { z0: 1.12, x0: 0.6, y0: 0.35, z1: 1.0, x1: 0.5, y1: 0.5 }, mood: 'calm', min: 8, fx: { glint: [{ t: 5.5, x: .815, y: .355 }], glow: { u: .81, v: .36, r: .12, col: '255,240,200', pulse: .6, a: .25 }, sfx: [{ t: .3, type: 'murmur', amp: .2 }],
     labels: [{ t: .4, x: .06, y: .08, text: 'LE LENDEMAIN' }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Le lendemain, Ren réunit l’équipe. Sans tableau. Sans post-its.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'r', text: 'J’ai apporté quelque chose.', em: 'calme, un sourire' }] },
+    { k: 'narr', pos: [.01, .86], who: 'NARRATEUR', text: 'Le lendemain, Ren réunit l’équipe. Sans tableau. Sans post-its.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'r', pos: [0.54, 0.8], text: 'J’ai apporté quelque chose.', em: 'calme, un sourire' }] },
   { img: '33', desc: 'Gros plan : Ren frotte le thermomètre entre ses paumes', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.25, x1: .5, y1: .55 }, mood: 'analysis', min: 9, fx: { glow: { u: .5, v: .575, r: .16, col: '255,120,70', pulse: 1.2, a: .4 }, glint: [{ t: 6.5, x: .5, y: .575 }], heartbeat: [4.5, 9],
     labels: [{ t: 2.5, x: .04, y: .06, text: '37,0°' }, { t: 4.5, x: .04, y: .16, text: '38,5°' }, { t: 6.5, x: .04, y: .26, text: '40,1°' }],
     sfx: [{ t: 2.5, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .5 }, { t: 6.5, type: 'beep', amp: .6 }] }, lines: [
@@ -191,23 +191,23 @@ window.SHOTS = [
   { img: '41', desc: 'L’équipe autour de la table, penchée vers le centre', cam: { z0: 1.15, x0: .5, y0: .35, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '120,190,255', pulse: .4, a: .25 }, sfx: [{ t: .6, type: 'riser', amp: .4 }] }, lines: [
     { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .78], text: 'Alors on fait quoi ? On remet les vraies estimations ?', at: .8, em: 'hésitant' },
     { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .78], text: 'Mieux : on arrête d’estimer en points. On compte ce qu’on termine, et combien de jours un client attend sa demande.', em: 'décidée' }] },
+  { img: '43c', desc: 'Toute l’équipe lève le poing', cam: { z0: 1.15, x0: .5, y0: .2, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 3.5, fx: {
+    impact: [{ t: .4, text: 'OUI !', x: .5, y: .12, end: 2.6, size: 90 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,230,170', a: .35 },
+    glint: [{ t: .5, x: .3, y: .18 }, { t: .7, x: .545, y: .25 }, { t: .9, x: .76, y: .18 }], sfx: [{ t: .3, type: 'fanfare', amp: .4 }] }, lines: [] },
   { img: '02', desc: 'Le classement repasse à 23', cam: 'push', mood: 'hope', min: 7, fx: {
     glow: { u: .5, v: .5, r: .45, col: '140,200,255', flick: .2, a: .2 }, sfx: [{ t: .5, type: 'beep', amp: .6 }], posterLabels: RANK(23, 58) }, lines: [
     { k: 'say', who: 'YUKI', side: 'l', text: 'C’est fait. Vingt-troisièmes.', at: 1.2, em: 'soulagée, presque fière' },
     { k: 'say', who: 'JO', side: 'r', text: 'Bienvenue à la maison.', em: 'un demi-sourire' }] },
-  { img: '43', desc: 'Ren sourit ; l’équipe se tourne vers lui', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .6, y1: .25 }, mood: 'hope', min: 10, fx: { glint: [{ t: 2.4, x: .57, y: .3 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,235,190', a: .25 },
+  { img: '43', desc: 'Ren sourit ; l’équipe se tourne vers lui', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.06, x1: .5, y1: .4 }, mood: 'hope', min: 10, fx: { glint: [{ t: 2.4, x: .73, y: .36 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,235,190', a: .25 },
     gauge: { t: 1.0, from: .8, to: .95, ...G, x: 40, y: 72, ...TEAM } }, lines: [
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .78], text: 'Et à la revue de sprint, on le dira. Devant tout le monde. Devant Daichi.', at: 2.4, em: 'calme, déterminé' },
     { k: 'say', who: 'MARCO', side: 'l', pos: [.02, .78], text: 'Tu veux qu’on avoue qu’on a triché ?', em: 'sceptique' },
     { k: 'say', who: 'REN', side: 'r', pos: [.54, .78], text: 'Je veux qu’on explique pourquoi on a arrêté.', em: 'un sourire' }] },
-  { img: '43c', desc: 'Toute l’équipe lève le poing', cam: { z0: 1.15, x0: .5, y0: .2, z1: 1.0, x1: .5, y1: .5 }, mood: 'hope', min: 3.5, fx: {
-    impact: [{ t: .4, text: 'OUI !', x: .5, y: .12, end: 2.6, size: 90 }], sunbeams: { u: .1, v: 0, ang: .7, col: '255,230,170', a: .35 },
-    glint: [{ t: .5, x: .3, y: .18 }, { t: .7, x: .545, y: .25 }, { t: .9, x: .76, y: .18 }], sfx: [{ t: .3, type: 'fanfare', amp: .4 }] }, lines: [] },
-  { img: '43b', desc: 'Jo redessine le tableau en colonnes Kanban', cam: 'panR', mood: 'comedy', min: 10, fx: {
-    labels: [{ t: .4, x: .06, y: .08, text: 'KANBAN' }], glint: [{ t: 1.2, x: .35, y: .2 }, { t: 1.6, x: .55, y: .2 }],
-    posterLabels: [['À FAIRE', .25, .32], ['EN COURS (MAX 3)', .42, .32], ['EN TEST (MAX 2)', .6, .32], ['CHEZ LE CLIENT', .77, .32]] }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.', at: 1.0, em: 'méthodique' },
-    { k: 'say', who: 'MARCO', side: 'r', text: '« Arrêter de commencer, commencer à finir. » Il m’a fallu trente ans pour comprendre cette phrase.', em: 'nostalgique, amusé' }] },
+  { img: '43b', desc: 'Jo redessine le tableau en colonnes Kanban', cam: { z0: 1.35, x0: 0.12, y0: 0.4, z1: 1.0, x1: 0.5, y1: 0.5 }, mood: 'comedy', min: 10, fx: {
+    labels: [{ t: .4, x: .62, y: .06, text: 'KANBAN : LIMITER LE TRAVAIL EN COURS' }], glint: [{ t: 1.2, x: .24, y: .33 }, { t: 2.2, x: .285, y: .3 }],
+    posterLabels: [['À FAIRE', .11, .195], ['EN COURS (MAX 3)', .19, .47], ['EN TEST (MAX 2)', .255, .555], ['CHEZ LE CLIENT', .31, .64]] }, lines: [
+    { k: 'say', who: 'JO', side: 'l', pos: [0.02, 0.78], text: 'Et on limite le travail en cours. Trois cartes maximum. Fini de tout commencer sans rien finir.', at: 1.0, em: 'méthodique' },
+    { k: 'say', who: 'MARCO', side: 'r', pos: [0.54, 0.78], text: '« Arrêter de commencer, commencer à finir. » Il m’a fallu trente ans pour comprendre cette phrase.', em: 'nostalgique, amusé' }] },
   { img: '44', desc: 'La nuit, sur le toit, Sofia et Ren seuls', cam: { z0: 1.08, x0: .5, y0: .3, z1: 1.0, x1: .5, y1: .5 }, mood: 'soft', min: 10, fx: { glint: [{ t: 3, x: .82, y: .2 }], sfx: [{ t: .2, type: 'whoosh', amp: .2 }],
     sunbeams: { u: .8, v: 0, ang: .7, col: '190,210,255', a: .2 }, labels: [{ t: .4, x: .06, y: .08, text: 'LA NUIT — SUR LE TOIT' }] }, lines: [
     { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .8], text: 'J’ai été dure avec elle.', at: 1.4, em: 'fatiguée' },
@@ -218,32 +218,32 @@ window.SHOTS = [
   { img: '44b', desc: 'L’équipe pilote traverse l’open space, tous les regards sur elle', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .3 }, mood: 'tension', min: 4.5, fx: {
     speed: .2, heartbeat: [.3, 4], glow: { u: .5, v: .4, r: .35, col: '120,190,255', pulse: .5, a: .25 },
     sfx: [{ t: .2, type: 'murmur', amp: .4 }, { t: .4, type: 'impact', amp: .4 }, { t: 1.5, type: 'impact', amp: .4 }, { t: 2.6, type: 'riser', amp: .4 }] }, lines: [] },
-  { img: '45', desc: 'La grande salle de revue, comble ; Daichi et Gérard au premier rang', cam: 'pull', mood: 'tension', min: 8, fx: {
+  { img: '45', desc: 'La grande salle de revue, comble ; Daichi et Gérard au premier rang', cam: { z0: 1.3, x0: 0.52, y0: 0.45, z1: 1.0, x1: 0.5, y1: 0.5 }, mood: 'tension', min: 8, fx: { glint: [{ t: 1.2, x: .476, y: .527 }], heartbeat: [3, 7], sunbeams: { u: .15, v: 0, ang: .7, col: '255,240,210', a: .2 },
     labels: [{ t: .4, x: .06, y: .08, text: 'VENDREDI — REVUE DE SPRINT' }], sfx: [{ t: .3, type: 'murmur', amp: .5 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.', at: 1.4 }] },
-  { img: '46', desc: 'Sofia présente ; des citations de clients s’affichent', cam: 'push', mood: 'hope', min: 11, fx: {
-    labels: [{ t: 1.5, x: .06, y: .88, text: '11 DEMANDES TERMINÉES — DÉLAI CLIENT : 4 JOURS' },
-      { t: 6.5, x: .52, y: .3, text: '« ENFIN, JE PEUX PAYER EN TROIS FOIS ! » — CLAIRE, CLIENTE' },
-      { t: 8.0, x: .52, y: .4, text: '« SIMPLE. RAPIDE. MERCI. » — KARIM, CLIENT' }] }, lines: [
-    { k: 'say', who: 'SOFIA', side: 'l', text: 'Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots.', at: 1.0, em: 'assurée, fière' }] },
-  { img: '47', desc: 'Yuki s’avance, les mains qui tremblent ; Sofia juste à côté', cam: 'push', mood: 'drama', min: 11, fx: { heartbeat: [.3, 6] }, lines: [
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Et je dois vous dire autre chose. La semaine dernière, j’ai doublé nos estimations. Pour monter au classement.', at: 1.2, em: 'la voix tremblante, courageuse' },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'On a tout remis. Et on n’estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres.', em: 'plus ferme' }] },
-  { img: '48', desc: 'Murmures ; les deux développeurs transpirent', cam: 'panR', mood: 'comedy', min: 7, fx: {
+    { k: 'narr', pos: [.01, .86], who: 'NARRATEUR', text: 'Vendredi. Revue de sprint. Pour la première fois, Hegemon est dans la salle.', at: 1.4 }] },
+  { img: '46', desc: 'Sofia présente ; des citations de clients s’affichent', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .42, y1: .15 }, mood: 'hope', min: 11, fx: {
+    posterLabels: [['11 DEMANDES TERMINÉES', .305, .12, 1.8], ['DÉLAI CLIENT : 4 JOURS', .305, .2, 4.5], ['« ENFIN, JE PEUX PAYER EN TROIS FOIS ! »', .305, .32, 8], ['CLAIRE, CLIENTE', .305, .385, 8.4]],
+    glow: { u: .305, v: .28, r: .35, col: '190,225,255', pulse: .4, a: .25 }, glint: [{ t: 1.8, x: .2, y: .1 }, { t: 8, x: .42, y: .3 }],
+    sfx: [{ t: 1.8, type: 'beep', amp: .4 }, { t: 4.5, type: 'beep', amp: .4 }, { t: 8, type: 'beep', amp: .4 }] }, lines: [
+    { k: 'say', who: 'SOFIA', side: 'l', pos: [.02, .64], text: 'Ce sprint, nous avons terminé onze demandes. Un client attend en moyenne quatre jours entre sa demande et la mise en ligne. Et voici ce qu’en disent les clients, avec leurs mots.', at: 1.0, em: 'assurée, fière' }] },
+  { img: '47', desc: 'Yuki s’avance, les mains qui tremblent ; Sofia juste à côté', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.2, x1: 0.42, y1: 0.2 }, mood: 'drama', min: 11, fx: { glow: { u: .43, v: .35, r: .3, col: '255,230,190', pulse: .3, a: .25 }, tunnel: { t: .3, end: 6, max: .2 }, heartbeat: [.3, 6] }, lines: [
+    { k: 'say', who: 'YUKI', side: 'l', pos: [0.02, 0.76], text: 'Et je dois vous dire autre chose. La semaine dernière, j’ai doublé nos estimations. Pour monter au classement.', at: 1.2, em: 'la voix tremblante, courageuse' },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [0.02, 0.76], text: 'On a tout remis. Et on n’estime plus en points. Nous sommes derniers, et ce sont nos vrais chiffres.', em: 'plus ferme' }] },
+  { img: '48', desc: 'Murmures ; les deux développeurs transpirent', cam: { z0: 1.12, x0: 0.4, y0: 0.4, z1: 1.12, x1: 0.6, y1: 0.4 }, mood: 'comedy', min: 7, fx: { glint: [{ t: .8, x: .365, y: .41 }, { t: 3.5, x: .64, y: .5 }], speed: .12,
     sfx: [{ t: .2, type: 'murmur', amp: .7 }] }, lines: [
-    { k: 'whisper', who: 'DÉV 1', pos: [.06, .1], text: 'Elle est folle. Ils vont contrôler tout le monde.', at: .8, em: 'paniqué' },
-    { k: 'whisper', who: 'DÉV 2', pos: [.54, .1], text: 'Treize points pour une connexion… Ils vont voir.', em: 'livide' }] },
-  { img: '49', desc: 'Ren se lève au dernier rang', cam: 'up', mood: 'hero', min: 10, fx: {
-    glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
-    { k: 'say', who: 'REN', side: 'r', text: 'Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.', at: .8, em: 'calme, clair' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.', em: 'ferme, un demi-sourire' }] },
-  { img: '50', desc: 'Gérard se penche vers Daichi, nerveux', cam: 'push', mood: 'tension', min: 6, fx: { heartbeat: [.3, 5] }, lines: [
-    { k: 'whisper', who: 'GÉRARD', pos: [.06, .1], text: 'Monsieur Mori… Voulez-vous que j’interrompe ?', at: .8, em: 'nerveux, servile' }] },
-  { img: '51', desc: 'Daichi se lève et applaudit lentement, seul', cam: 'push', mood: 'villain', min: 9, fx: {
-    glow: { u: .5, v: .45, r: .4, col: '255,60,60', pulse: .5, a: .3 },
-    sfx: [{ t: .6, type: 'impact', amp: .25 }, { t: 1.8, type: 'impact', amp: .25 }, { t: 3.0, type: 'impact', amp: .25 }, { t: 4.2, type: 'impact', amp: .25 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Magnifique.', at: 4.8, em: 'lentement, il applaudit' },
-    { k: 'say', who: 'DAICHI', side: 'r', text: 'Et totalement inutile.', em: 'sourire glacé' }] },
+    { k: 'whisper', who: 'DÉV 1', pos: [.03, .8], text: 'Elle est folle. Ils vont contrôler tout le monde.', at: .8, em: 'paniqué' },
+    { k: 'whisper', who: 'DÉV 2', pos: [.55, .8], text: 'Treize points pour une connexion… Ils vont voir.', em: 'livide' }] },
+  { img: '49', desc: 'Ren se lève au dernier rang', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.25, x1: 0.8, y1: 0.35 }, mood: 'hero', min: 10, fx: { glint: [{ t: .5, x: .745, y: .3 }], sfx: [{ t: .2, type: 'whoosh', amp: .5 }, { t: .5, type: 'murmur', amp: .4 }],
+    glow: { u: .75, v: .4, r: .25, col: '90,170,255', pulse: .6, a: .25 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Votre indice mesure des points. Les points ne se comparent pas d’une équipe à l’autre. Le temps qu’un client attend, si.', at: .8, em: 'calme, clair' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.02, .76], text: 'Si vous voulez savoir qui travaille bien, demandez aux clients. Pas au thermomètre.', em: 'ferme, un demi-sourire' }] },
+  { img: '50', desc: 'Gérard se penche vers Daichi, nerveux', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.15, x1: 0.5, y1: 0.3 }, mood: 'tension', min: 6, fx: { darken: .15, glint: [{ t: 3, x: .677, y: .515 }], heartbeat: [.3, 5] }, lines: [
+    { k: 'whisper', who: 'GÉRARD', pos: [.03, .8], text: 'Monsieur Mori… Voulez-vous que j’interrompe ?', at: .8, em: 'nerveux, servile' }] },
+  { img: '51', desc: 'Daichi se lève et applaudit lentement, seul', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.18, x1: 0.5, y1: 0.15 }, mood: 'villain', min: 9, fx: {
+    glow: { u: .51, v: .35, r: .4, col: '255,60,60', pulse: .5, a: .3 },
+    impact: [{ t: 0.6, end: 1.5, text: 'CLAP', x: 0.3, y: 0.2, size: 64, rot: -0.1, sfx: 'impact', amp: .25 }, { t: 1.8, end: 2.7, text: 'CLAP', x: 0.7, y: 0.24, size: 64, rot: 0.08, sfx: 'impact', amp: .25 }, { t: 3.0, end: 3.9, text: 'CLAP', x: 0.32, y: 0.3, size: 64, rot: 0.06, sfx: 'impact', amp: .25 }, { t: 4.2, end: 5.1, text: 'CLAP', x: 0.7, y: 0.14, size: 64, rot: -0.06, sfx: 'impact', amp: .25 }] }, lines: [
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [0.54, 0.8], text: 'Magnifique.', at: 4.8, em: 'lentement, il applaudit' },
+    { k: 'say', who: 'DAICHI', side: 'r', pos: [0.54, 0.8], text: 'Et totalement inutile.', em: 'sourire glacé' }] },
   { img: '52', desc: 'Gros plan Daichi, regard froid', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .5, y1: .45 }, mood: 'villain', min: 10, fx: {
     glint: [{ t: .5, x: .42, y: .4 }], tunnel: { t: .3, end: 10, max: .25 } }, lines: [
     { k: 'say', who: 'DAICHI', side: 'r', text: 'L’honnêteté ne figure pas dans l’indice, Ren. Vos « délais clients » non plus. Vous êtes toujours derniers.', at: .8, em: 'poli, glacial' },
