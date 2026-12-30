@@ -23,5 +23,13 @@ def im19(a):  # écran : ni logo ni texte lisible, flou de profondeur
     t=poly(a.shape,[(0,304),(420,300),(420,318),(0,333)]); b[t>0]=(150,120,75)
     n=(m>0).astype(np.float32)[...,None]; k=lambda x:cv2.GaussianBlur(x,(0,0),5)
     d=k(b.astype(np.float32)*n)/np.maximum(k(n[...,0])[...,None],1e-3); return mix(a,d,m>0,1)
+def im22(a):  # la figurante de gauche ressemblait à Sofia : veste bleu-gris, cheveux noirs
+    f=a.astype(np.float32); L=f.mean(2); d=f[...,2]-f[...,0]
+    z=lambda *q:poly(a.shape,[(80+x/3.386,215+y/3.386) for x,y in q])>0
+    j=z((45,395),(165,330),(190,316),(222,420),(250,575),(238,600),(250,660),(255,690),(218,1000),(48,965),(90,745),(45,640))|z((280,335),(378,372),(412,440),(436,590),(452,650),(438,715),(400,725),(428,968),(385,985),(350,660),(345,590),(330,450))
+    j&=~z((350,480),(368,478),(380,515),(428,466),(436,490),(404,590),(395,635),(362,625),(348,580))&~z((236,592),(270,508),(318,452),(326,475),(296,590),(247,645))&(L>60)&(d>26)
+    a=mix(a,L[...,None]*np.array([.80,.80,.66]),j)
+    k=(poly(a.shape,[(118,232),(150,224),(196,232),(196,300),(140,320),(120,310)])>0)&(L<95)
+    return mix(a,(L*.62)[...,None]*np.array([1.08,1.,.98]),k)
 for n in sys.argv[1:]:
     p=glob.glob(f'images/{n}_*.png')[0]; cv2.imwrite(p,globals()['im'+n](cv2.imread(p))); print(p)
