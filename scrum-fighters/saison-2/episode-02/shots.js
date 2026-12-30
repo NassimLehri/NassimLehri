@@ -55,34 +55,34 @@ window.SHOTS = [
     scan: { a: .3 }, glow: { u: .5, v: .24, r: .35, col: '170,210,255', flick: .4, a: .25 }, sfx: [{ t: .3, type: 'beep', amp: .6 }] }, lines: [
     { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .8], text: 'Bonjour à tous. Hegemon croit en vous. Et pour que chacun puisse grandir…', at: 1.0, em: 'voix chaleureuse, en vidéo' },
     { k: 'say', who: 'DAICHI', side: 'r', pos: [.54, .8], text: '…les trois dernières équipes du trimestre seront réorganisées.', em: 'toujours souriant, glaçant' }] },
-  { img: '10', desc: 'L’open space figé, les têtes se tournent vers l’équipe pilote', cam: 'push', mood: 'drama', min: 9, fx: {
+  { img: '10', desc: 'L’open space figé, les têtes se tournent vers l’équipe pilote', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.3, x1: .52, y1: .5 }, mood: 'drama', min: 9, fx: {
     speed: .2, heartbeat: [.3, 5], sfx: [{ t: .2, type: 'sting', amp: .6 }] }, lines: [
-    { k: 'narr', who: 'NARRATEUR', text: 'Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.', at: 1.0 },
-    { k: 'whisper', who: 'MARCO', pos: [.06, .1], text: 'En trente ans, « réorganisé », ça a toujours voulu dire la même chose. Des cartons.', em: 'amer' }] },
+    { k: 'narr', who: 'NARRATEUR', pos: [.01, .012], text: 'Réorganisées. Le mot est doux. Tout le monde sait ce qu’il veut dire.', at: 1.0 },
+    { k: 'whisper', who: 'MARCO', pos: [.28, .02], text: 'En trente ans, « réorganisé », ça a toujours voulu dire la même chose. Des cartons.', em: 'amer' }] },
   { img: '11', desc: 'Le bureau d’Hélène, Ren debout devant elle', cam: { z0: 1.2, x0: .45, y0: .45, z1: 1.1, x1: .5, y1: .45 }, mood: 'doubt', min: 9, fx: { sunbeams: { u: .9, v: .12, ang: 2.5, col: '255,230,180', a: .5 } }, lines: [
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'J’ai demandé les critères de réorganisation. On m’a répondu : « confidentiel ».', at: .8, em: 'lasse' },
     { k: 'say', who: 'REN', side: 'r', text: 'Même pour la CEO ?', em: 'surpris' },
     { k: 'say', who: 'HÉLÈNE', side: 'l', text: 'Surtout pour la CEO.', em: 'amère' }] },
-  { img: '12', desc: 'Le toit à midi, l’équipe sur le muret, les sandwichs à peine entamés', cam: 'panR', mood: 'doubt', min: 10, fx: {
+  { img: '12', desc: 'Le toit à midi, l’équipe sur le muret, les sandwichs à peine entamés', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .5, y1: .3 }, mood: 'doubt', min: 10, fx: {
     labels: [{ t: .4, x: .06, y: .08, text: 'MIDI — SUR LE TOIT' }], sunbeams: { u: .5, v: 0, ang: .2, col: '255,250,230', a: .25 } }, lines: [
-    { k: 'say', who: 'JO', side: 'l', text: 'Il reste six semaines dans le trimestre. Trois sprints.', at: .8, em: 'il compte sur ses doigts' },
-    { k: 'say', who: 'KEVIN', side: 'l', text: 'Si on reste derniers, ils séparent l’équipe ?', em: 'inquiet' },
-    { k: 'say', who: 'SOFIA', side: 'r', text: 'Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré.', em: 'indignée' },
-    { k: 'say', who: 'MARCO', side: 'r', text: 'Ils peuvent tout faire, Sofia. Ils ont acheté la Tour.', em: 'sombre' }] },
-  { img: '13', desc: 'Ren debout, dos à la ville, face à l’équipe', cam: 'up', mood: 'hero', min: 9, fx: {
-    glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
-    { k: 'say', who: 'REN', side: 'r', text: 'On ne jouera pas à leur jeu. Si on gonfle nos chiffres, on perd la seule chose qu’ils ne peuvent pas acheter.', at: .8, em: 'déterminé, calme' },
-    { k: 'say', who: 'YUKI', side: 'l', text: 'Et c’est quoi ?', em: 'à voix basse' },
-    { k: 'say', who: 'REN', side: 'r', text: 'La vérité sur ce qu’on livre.', em: 'simple, sûr de lui' }] },
-  { img: '14', desc: 'Gros plan Yuki, qui fixe son sandwich sans le manger', cam: 'push', mood: 'doubt', min: 8, fx: { heartbeat: [3.5, 8] }, lines: [
-    { k: 'think', who: 'YUKI', text: 'La vérité ne paiera le loyer de personne.', at: 1.0, em: 'amère' },
-    { k: 'think', who: 'YUKI', text: 'Si l’équipe explose, ce sera parce qu’on a été trop fiers.', em: 'une décision qui se forme' }] },
+    { k: 'say', who: 'JO', side: 'l', pos: [.02, .8], text: 'Il reste six semaines dans le trimestre. Trois sprints.', at: .8, em: 'il compte sur ses doigts' },
+    { k: 'say', who: 'KEVIN', side: 'l', pos: [.02, .8], text: 'Si on reste derniers, ils séparent l’équipe ?', em: 'inquiet' },
+    { k: 'say', who: 'SOFIA', side: 'r', pos: [.54, .8], text: 'Ils ne peuvent pas faire ça. Pas après tout ce qu’on a livré.', em: 'indignée' },
+    { k: 'say', who: 'MARCO', side: 'r', pos: [.54, .8], text: 'Ils peuvent tout faire, Sofia. Ils ont acheté la Tour.', em: 'sombre' }] },
+  { img: '13', desc: 'Ren debout, dos à la ville, face à l’équipe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .5, y1: .15 }, mood: 'hero', min: 9, fx: { sunbeams: { u: .2, v: 0, ang: .4, col: '225,240,255', a: .25 }, sfx: [{ t: .2, type: 'whoosh', amp: .3 }],
+    glow: { u: .5, v: .35, r: .3, col: '90,170,255', pulse: .6, a: .2 } }, lines: [
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .77], text: 'On ne jouera pas à leur jeu. Si on gonfle nos chiffres, on perd la seule chose qu’ils ne peuvent pas acheter.', at: .8, em: 'déterminé, calme' },
+    { k: 'say', who: 'YUKI', side: 'l', pos: [.02, .8], text: 'Et c’est quoi ?', em: 'à voix basse' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'La vérité sur ce qu’on livre.', em: 'simple, sûr de lui' }] },
+  { img: '14', desc: 'Gros plan Yuki, qui fixe son sandwich sans le manger', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.18, x1: .5, y1: .3 }, mood: 'doubt', min: 8, fx: { darken: .15, heartbeat: [3.5, 8] }, lines: [
+    { k: 'think', who: 'YUKI', pos: [.02, .8], text: 'La vérité ne paiera le loyer de personne.', at: 1.0, em: 'amère' },
+    { k: 'think', who: 'YUKI', pos: [.02, .8], text: 'Si l’équipe explose, ce sera parce qu’on a été trop fiers.', em: 'une décision qui se forme' }] },
 
   // ---------------- ACTE 3 : LE VIEIL AMI ----------------
-  { img: '15', desc: 'Le petit bureau de Ren ; Daichi entre avec deux cafés', cam: 'push', mood: 'tension', min: 8, fx: {
+  { img: '15', desc: 'Le petit bureau de Ren ; Daichi entre avec deux cafés', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .55, y1: .45 }, mood: 'tension', min: 8, fx: { sunbeams: { u: .85, v: .1, ang: 2.5, col: '255,225,170', a: .35 }, glint: [{ t: 9, x: .492, y: .76 }],
     sfx: [{ t: .3, type: 'clunk', amp: .4 }] }, lines: [
-    { k: 'say', who: 'DAICHI', side: 'l', text: 'Café noir, sans sucre. Certaines choses ne changent pas.', at: 1.0, em: 'chaleureux, complice' },
-    { k: 'say', who: 'REN', side: 'r', text: 'Qu’est-ce que tu fais ici, Daichi ?', em: 'sur ses gardes' }] },
+    { k: 'say', who: 'DAICHI', side: 'l', pos: [.02, .8], text: 'Café noir, sans sucre. Certaines choses ne changent pas.', at: 1.0, em: 'chaleureux, complice' },
+    { k: 'say', who: 'REN', side: 'r', pos: [.54, .8], text: 'Qu’est-ce que tu fais ici, Daichi ?', em: 'sur ses gardes' }] },
   { img: '16', desc: 'Daichi sur le coin du bureau regarde la tasse d’Okabe', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.15, x1: .62, y1: .4 }, mood: 'soft', min: 10, fx: {
     glint: [{ t: 1.0, x: .7, y: .35 }], sunbeams: { u: .9, v: .1, ang: .9, col: '255,215,160', a: .3 } }, lines: [
     { k: 'say', who: 'DAICHI', side: 'l', text: 'Tu as gardé la tasse d’Okabe.', at: 1.6, em: 'nostalgique' },

@@ -1,96 +1,19 @@
-# S2E02 « L'indice » : les 41 images restantes (prompts courts)
+# S2E02 « L'indice » : les 36 images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et ton image 27 pour les images 28 à 31.
+2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `s2e02-ref-planche-unique.jpg` (personnages et décors réunis).
 
-## Image 10
-**S2E02 · image 10 · fichier `10_Open_space_fige.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans l'open space (vignette OPEN SPACE de la planche : grands bureaux sans cloisons, écrans plats), de jour, tout le monde s'est figé. Les employés à l'arrière-plan tournent la tête vers cinq collègues debout ensemble au centre : Sofia, Yuki, Marco, Jo et Kevin, mal à l'aise. Plan large, silence lourd.
-
-Personnages (vignettes de la planche) :
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Les cinq membres de l'équipe sont bien visibles au centre, côte à côte. Tous les figurants ont un vrai visage dessiné et ne ressemblent à aucun personnage de la planche. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 12
-**S2E02 · image 12 · fichier `12_Toit_midi_sandwichs.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu. L'équipe déjeune sur le muret, de gauche à droite : Jo, Kevin, Yuki, Sofia, Marco. Ils sont assis, les sandwichs à peine entamés dans les mains, les visages inquiets. Plan moyen large.
-
-Personnages (vignettes de la planche) :
-- JO : cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.
-- KEVIN : cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-- SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
-- MARCO : cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.
-
-Exactement cinq personnes. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 13
-**S2E02 · image 13 · fichier `13_Ren_dos_a_la_ville.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu. Ren est debout, dos à la ville, face à nous, déterminé et calme, le vent dans les cheveux. Plan moyen en légère contre-plongée.
-
-Personnages (vignettes de la planche) :
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Ren est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 14
-**S2E02 · image 14 · fichier `14_Yuki_fixe_sandwich.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : sur le toit de la tour (même muret que sur la vignette TOIT de la planche), à midi, ciel gris-bleu. Gros plan de Yuki assise, qui fixe le sandwich intact dans ses mains, le regard sombre et perdu.
-
-Personnages (vignettes de la planche) :
-- YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
-
-Yuki est la seule personne de l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
-## Image 15
-**S2E02 · image 15 · fichier `15_Daichi_deux_cafes.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
-```
-Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
-
-Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée. Daichi, à gauche, entre par la porte avec deux gobelets de café et un sourire. Ren, à droite, assis à son bureau, lève les yeux, sur ses gardes. Sur le bureau, une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée. Plan moyen large.
-
-Personnages (vignettes de la planche) :
-- DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
-- REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
-
-Seulement deux personnes. Exactement deux gobelets. Mains naturelles à cinq doigts. Aucun texte dans l'image. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9.
-```
-
 ## Image 16
-**S2E02 · image 16 · fichier `16_Daichi_regarde_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 16 · fichier `16_Daichi_regarde_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée. Daichi, à gauche, assis sur le coin du bureau, regarde avec nostalgie une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée, posée devant lui. Ren, à droite, assis, l'observe. Plan rapproché.
+
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
 
 Personnages (vignettes de la planche) :
 - DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
@@ -101,11 +24,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 18
-**S2E02 · image 18 · fichier `18_Daichi_porte_sourire.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 18 · fichier `18_Daichi_porte_sourire.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée. Daichi est à la porte ouverte, une main sur la poignée. Il se retourne vers nous avec un sourire triste. Plan moyen, la moitié de son visage dans l'ombre.
+
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
 
 Personnages (vignettes de la planche) :
 - DAICHI : longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir, petite épinglette hexagonale argentée au revers. Pas de cravate.
@@ -115,11 +40,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 19
-**S2E02 · image 19 · fichier `19_Ren_serre_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg`**
+**S2E02 · image 19 · fichier `19_Ren_serre_tasse.png` · à joindre : `s2e02-ref-planche-unique.jpg` + `s2e02-ref-image-15.png` (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans le bureau de Ren (vignette BUREAU DE REN de la planche), en fin de journée, dans la pénombre. Ren est assis seul, les yeux baissés, une main serrée autour de sa tasse, une vieille tasse à thé japonaise en céramique brune, sans anse, un peu ébréchée. Une seule lampe allumée. Plan rapproché.
+
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 15 jointe.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
@@ -226,13 +153,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 28
-**S2E02 · image 28 · fichier `28_Sofia_blessee.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même salle)**
+**S2E02 · image 28 · fichier `28_Sofia_blessee.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans une petite salle de réunion aux murs de verre, gros plan de Sofia, blessée et déçue, les yeux brillants, la mâchoire serrée.
 
-Garde la même salle et la même lumière que sur l'image 27 jointe.
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
 
 Personnages (vignettes de la planche) :
 - SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.
@@ -242,13 +169,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 29
-**S2E02 · image 29 · fichier `29_Yuki_crie_larmes.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même salle)**
+**S2E02 · image 29 · fichier `29_Yuki_crie_larmes.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans une petite salle de réunion aux murs de verre, gros plan de Yuki, qui crie, les larmes aux yeux, les poings serrés.
 
-Garde la même salle et la même lumière que sur l'image 27 jointe.
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
 
 Personnages (vignettes de la planche) :
 - YUKI : carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.
@@ -258,13 +185,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 30
-**S2E02 · image 30 · fichier `30_Ren_ouvre_porte.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même salle)**
+**S2E02 · image 30 · fichier `30_Ren_ouvre_porte.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans une petite salle de réunion aux murs de verre, Ren ouvre la porte vitrée et entre, grave. Derrière la vitre, dans le couloir, Marco regarde, inquiet. Plan moyen vu depuis l'intérieur.
 
-Garde la même salle et la même lumière que sur l'image 27 jointe.
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
 
 Personnages (vignettes de la planche) :
 - REN : cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.
@@ -275,13 +202,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 31
-**S2E02 · image 31 · fichier `31_Sofia_passe_devant_Ren.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même salle)**
+**S2E02 · image 31 · fichier `31_Sofia_passe_devant_Ren.png` · à joindre : `s2e02-ref-planche-unique.jpg` + ton image 27 (la même pièce)**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans un couloir de bureau, devant une salle vitrée, Sofia, à gauche au premier plan, s'éloigne sans regarder Ren, le visage fermé. Ren, à droite, près de la porte, la suit des yeux avec regret. Plan moyen.
 
-Garde la même salle et la même lumière que sur l'image 27 jointe.
+Garde la même pièce, les mêmes objets et la même lumière que sur l'image 27 jointe.
 
 Personnages (vignettes de la planche) :
 - SOFIA : cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.

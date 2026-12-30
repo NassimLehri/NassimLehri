@@ -51,9 +51,9 @@ M={
 '13':('13_Ren_dos_a_la_ville.png',f"{TO}. Ren est debout, dos à la ville, face à nous, déterminé et calme, le vent dans les cheveux. Plan moyen en légère contre-plongée.",['REN'],1,0,seul('Ren')),
 '14':('14_Yuki_fixe_sandwich.png',f"{TO}. Gros plan de Yuki assise, qui fixe le sandwich intact dans ses mains, le regard sombre et perdu.",['YUKI'],1,0,seul('Yuki')),
 '15':('15_Daichi_deux_cafes.png',f"{BR}. Daichi, à gauche, entre par la porte avec deux gobelets de café et un sourire. Ren, à droite, assis à son bureau, lève les yeux, sur ses gardes. Sur le bureau, {TA}. Plan moyen large.",['DAICHI','REN'],1,0,S2+" Exactement deux gobelets."),
-'16':('16_Daichi_regarde_tasse.png',f"{BR}. Daichi, à gauche, assis sur le coin du bureau, regarde avec nostalgie {TA}, posée devant lui. Ren, à droite, assis, l'observe. Plan rapproché.",['DAICHI','REN'],1,0,S2+" Une seule tasse."),
-'18':('18_Daichi_porte_sourire.png',f"{BR}. Daichi est à la porte ouverte, une main sur la poignée. Il se retourne vers nous avec un sourire triste. Plan moyen, la moitié de son visage dans l'ombre.",['DAICHI'],1,0,seul('Daichi')),
-'19':('19_Ren_serre_tasse.png',f"{BR}, dans la pénombre. Ren est assis seul, les yeux baissés, une main serrée autour de sa tasse, {TA}. Une seule lampe allumée. Plan rapproché.",['REN'],1,0,seul('Ren')+" Une seule tasse."),
+'16':('16_Daichi_regarde_tasse.png',f"{BR}. Daichi, à gauche, assis sur le coin du bureau, regarde avec nostalgie {TA}, posée devant lui. Ren, à droite, assis, l'observe. Plan rapproché.",['DAICHI','REN'],1,'15',S2+" Une seule tasse."),
+'18':('18_Daichi_porte_sourire.png',f"{BR}. Daichi est à la porte ouverte, une main sur la poignée. Il se retourne vers nous avec un sourire triste. Plan moyen, la moitié de son visage dans l'ombre.",['DAICHI'],1,'15',seul('Daichi')),
+'19':('19_Ren_serre_tasse.png',f"{BR}, dans la pénombre. Ren est assis seul, les yeux baissés, une main serrée autour de sa tasse, {TA}. Une seule lampe allumée. Plan rapproché.",['REN'],1,'15',seul('Ren')+" Une seule tasse."),
 '20':('20_Gerard_telephone_soir.png',"le soir, dans son bureau vitré (vignette BUREAU DE GÉRARD de la planche), Gérard est debout près de la vitre, un téléphone à l'oreille, l'air soumis et honteux. Les lumières de la ville derrière lui. Plan moyen.",['GÉRARD'],1,0,seul('Gérard')+" Mains nues, sans gants."),
 '21':('21_Yuki_seule_nuit.png',"la nuit, dans l'open space vide (vignette OPEN SPACE de la planche), Yuki est seule à son bureau, éclairée par son écran. Toutes les autres chaises sont vides. Plan large, solitude.",['YUKI'],1,0,seul('Yuki')),
 '22':('22_Ecran_de_Yuki.png',"gros plan d'un écran d'ordinateur dans le noir : une liste de lignes grises vides, avec une case vide au bout de chaque ligne. En bas, deux mains fines sur le clavier, manches de sweat vert. Lumière bleutée.",[],0,0,"Aucun visage. Exactement deux mains. Aucun chiffre sur l'écran."),
@@ -92,16 +92,16 @@ RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
 t=f"""# S2E02 « L'indice » : les {len(RESTE)} images restantes (prompts courts)
 
 1. Ouvre une **nouvelle conversation** pour chaque image.
-2. Joins les fichiers indiqués : la planche unique, et ton image 27 pour les images 28 à 31.
+2. Joins les fichiers indiqués : la planche unique, plus ton image 15 pour les 16, 18 et 19, et ton image 27 pour les 28 à 31.
 3. Colle un seul bloc.
 
 Fichier de référence : `{PP}` (personnages et décors réunis).
 
 """
 for k in RESTE:
-    f,sc,ps,dec,img,x=M[k]; j=([f'`{PP}`'] if dec else [])+([f'ton image {img} (la même salle)'] if img else [])
+    f,sc,ps,dec,img,x=M[k]; j=([f'`{PP}`'] if dec else [])+([f'{('`s2e02-ref-image-'+img+'.png`') if os.path.exists(E+'references/s2e02-ref-image-'+img+'.png') else 'ton image '+img} (la même pièce)'] if img else [])
     b="Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.\n\nScène : "+sc+"\n\n"
-    if img: b+=f"Garde la même salle et la même lumière que sur l'image {img} jointe.\n\n"
+    if img: b+=f"Garde la même pièce, les mêmes objets et la même lumière que sur l'image {img} jointe.\n\n"
     if ps: b+="Personnages (vignettes de la planche) :\n"+''.join(f"- {q} : {P[q]}\n" for q in ps)+"\n"
     b+=x+" Mains naturelles à cinq doigts. Aucun texte dans l'image."+(" Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène." if dec else "")+"\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9."
     t+=f"## Image {k}\n**S2E02 · image {k} · fichier `{f}` · à joindre : {' + '.join(j) or 'rien'}**\n```\n{b}\n```\n\n"
