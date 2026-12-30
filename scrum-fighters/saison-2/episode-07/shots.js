@@ -103,9 +103,9 @@ window.SHOTS = [
   { img: '26', desc: 'Gros plan Ren, qui comprend', cam: 'push', mood: 'soft', min: 9, fx: { glow: { u: .5, v: .45, r: .3, col: '90,170,255', pulse: .5, a: .2 } }, lines: [
     { k: 'think', who: 'REN', side: 'l', pos: [.03, .82], text: 'Ce n’est pas le contrôle qui le fait tenir. C’est la peur.', at: 1.0 },
     { k: 'think', who: 'REN', side: 'l', pos: [.03, .82], text: 'Comme Gérard. Comme moi, il y a douze ans.' }] },
-  { img: '27', desc: 'Ren traverse la salle blanche et pose un verre d’eau devant lui', cam: 'pull', mood: 'soft', min: 9, fx: { ripples: { u: .5, v: .6, r: 60, flat: .35, per: 1.1, col: '200,230,255', a: .4, w: 2 } }, lines: [
-    { k: 'say', who: 'REN', side: 'l', text: 'Buvez un peu d’eau.', at: 1.0 },
-    { k: 'say', who: 'REN', side: 'l', text: 'Ça nous a aidés, nous aussi. Tous, à un moment.' }] },
+  { img: '27', desc: 'Ren traverse la salle blanche et pose un verre d’eau devant lui', cam: { z0: 1.12, x0: .45, y0: .6, z1: 1.0, x1: .5, y1: .5 }, mood: 'soft', min: 9, fx: { ripples: { u: .496, v: .84, r: 34, flat: .35, per: 1.1, col: '200,230,255', a: .4, w: 2 } }, lines: [
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .04], text: 'Buvez un peu d’eau.', at: 1.0 },
+    { k: 'say', who: 'REN', side: 'l', pos: [.03, .04], text: 'Ça nous a aidés, nous aussi. Tous, à un moment.' }] },
   { img: '28', desc: 'Gros plan : Monsieur H. retire son gant et prend le verre ; sa main nue tremble', cam: { z0: 1.0, x0: 0.5, y0: 0.5, z1: 1.2, x1: 0.5, y1: 0.5 }, mood: 'soft', min: 9, fx: { ripples: { u: .5, v: .5, r: 80, flat: .35, per: 1.1, col: '200,230,255', a: .5, w: 2 } }, lines: [
     { k: 'say', who: 'MONSIEUR H.', side: 'r', text: '… Merci.', at: 1.0, em: 'presque inaudible' },
     { k: 'narr', who: 'NARRATEUR', text: 'Il retire son gant. Sa main tremble. C’est une main ordinaire.' }] },

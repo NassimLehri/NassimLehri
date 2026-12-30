@@ -17,100 +17,73 @@ B='SALLE BLANCHE'; V='MONSIEUR H. (VISAGE)'; T='TOIT À L’AUBE'
 NG='Nobody wears gloves.'; GN='He wears his two black leather gloves.'
 BD='Bare hands, no gloves.'
 # image : (personnages, décor de la planche, image déjà générée, précision)
+# Prompts courts (format validé sur l'image 27) : une seule scène, puis stop.
+P={
+'REN':"cheveux bleu nuit en bataille, blazer bleu marine ouvert, chemise grise boutonnée à col, pantalon marine. Pas de t-shirt, pas de cravate.",
+'SOFIA':"cheveux bruns en queue de cheval, cardigan beige, chemise blanche à col, pantalon sombre. Pas de t-shirt.",
+'YUKI':"carré noir raide à frange, sweat à capuche vert (jamais noir), casque audio autour du cou, jean sombre. Pas de jupe.",
+'JO':"cheveux noirs en bataille, barbe de trois jours, sweat à capuche noir, jean sombre.",
+'KEVIN':"cheveux châtain clair, lunettes rondes, yeux bruns, chemise bleu clair, pantalon sombre.",
+'NADIA':"peau brune, chignon bouclé avec un crayon planté dedans, sweat à capuche jaune moutarde, jean.",
+'MARCO':"cheveux argentés, barbe grise complète, gilet noir sur chemise bleu clair à col ouvert, pantalon sombre. Pas de lunettes, pas de cravate.",
+'HÉLÈNE':"carré auburn, tailleur-pantalon bleu marine, chemisier bleu clair. Pas de jupe.",
+'LINA CHENG':"carré noir court avec une mèche blanche, blazer blanc, col roulé gris, pantalon gris clair. Pas de lunettes.",
+'DAICHI':"longs cheveux noirs attachés en queue de cheval basse, costume anthracite, col roulé noir. Pas de cravate.",
+'MONSIEUR H. (VISAGE)':"environ 70 ans, cheveux plaqués gris foncé uniformes, fine moustache blanche et sourcils blancs, lunettes rondes, costume trois-pièces noir, chemise blanche, cravate noire.",
+'OKABE':"très âgé, cheveux blancs attachés, barbiche blanche, veste japonaise bleu nuit sur kimono gris.",
+}
+B="dans l'immense salle blanche et vide, grandes baies vitrées sur une ville grise (vignette SALLE BLANCHE de la planche des décors)"
+T="sur le toit, au lever du soleil, ciel doré (vignette TOIT À L'AUBE de la planche des décors)"
+NG="Personne ne porte de gants."; FV="Tous les figurants ont un vrai visage dessiné."
+# image : (scène, personnages, décors joints ?, image à joindre, précisions[, tenues remplacées])
 M={
-'02':('REN, SOFIA, YUKI, MARCO, JO, KEVIN, NADIA, HÉLÈNE, LINA CHENG et GÉRARD DÉCHU','SIÈGE DE HEGEMON',0,'Dawn light, not night. Exactly ten people, all ten faces visible. '+NG),
-'03':('NADIA, KEVIN, GÉRARD DÉCHU, JO, MARCO et YUKI',0,0,'Exactly six people in the picture. Only Gérard and Kevin wear glasses. '+NG),
-'03b':('HÉLÈNE et REN',0,0,NG),
-'04':('MONSIEUR H.',B,0,'Monsieur H. is alone, seen from behind. '+GN),
-'06':('REN, SOFIA, JO, YUKI et MONSIEUR H.',B,0,'Only Monsieur H. wears black gloves.'),
-'07':('DAICHI',B,0,'Daichi is alone. '+BD),
-'08':('MONSIEUR H.',B,0,'He is alone. '+GN),'09':('MONSIEUR H.',B,0,'He is alone. '+GN),
-'10':('YUKI, KEVIN et SOFIA',B,0,'Exactly three people in the picture. '+NG),
-'11':('REN',B,0,'Ren is alone. '+BD),
-'12':('MONSIEUR H.',B,0,'He is alone. '+GN),'12b':('MONSIEUR H.',B,0,'He is alone. '+GN),
-'13':('SOFIA et REN',B,0,'Only Sofia and Ren are in the picture. '+NG),
-'14':('HÉLÈNE',B,0,'Hélène is alone. '+BD),
-'15':('JO et KEVIN',B,0,'Only Jo and Kevin are in the room. No name or button on the video windows.'),
-'16':('LINA CHENG',B,0,'Lina is alone. The documents show only grey lines and shapes.'),
-'17':('KEVIN',B,0,'Kevin is alone. The boxes of the diagram are empty.'),
-'18':('GÉRARD DÉCHU',B,0,'Gérard is alone. The handwriting on the pages is not readable. '+BD),
-'19':(0,0,0,'Only one hand and its light-blue rolled sleeve are visible, bare hand, no glove.'),
-'20':(0,0,0,'No name or button on the video window.'),
-'21':('MONSIEUR H.',B,0,'He is alone. '+GN),
-'22':(V,0,0,'His hands are not visible.'),
-'23':('NADIA et JO',B,0,'Only Nadia and Jo are in the picture. '+NG),
-'24':(V,B,0,'He is alone. '+GN),
-'25':(V,B,0,'He is alone. '+GN),
-'25b':('GÉRARD DÉCHU',B,0,'Gérard is the only one in focus, no other main character. '+BD),
-'26':('REN',0,0,'Ren is alone.'),
-'27':('REN et '+V+', et en petit au fond SOFIA, YUKI, MARCO et HÉLÈNE',B,0,'Monsieur H. still wears his two black gloves, nobody else wears gloves.'),
-'28':(0,0,'27 (la même table, le même verre)','Only the hand, the glass and the glove are visible, no face.'),
-'29':('DAICHI',B,0,'Daichi is the only main character. No name or button on the video windows. '+BD),
-'30':(0,0,'28 (la même table, le même verre, le même gant)','Only this bare hand and the objects are visible, no face, nobody wears a glove.'),
-'30b':(V,B,0,'He is alone. Both hands are bare, his gloves are off.'),
-'31':('REN et DAICHI','FACE-À-FACE',0,'Keep only the composition and the positions of the vignette (Daichi on the left, Ren on the right); the setting is now an empty bright white room with a tall window over a grey city, no audience, no red seats. '+NG),
-'32':('REN et DAICHI',B,0,'Only Ren and Daichi are in the picture. One natural handshake, exactly two joined hands. '+NG),
-'33':('REN et DAICHI, et en petit au fond SOFIA, YUKI, MARCO, JO, KEVIN et NADIA',B,0,'One natural handshake, exactly two joined hands. '+NG),
-'34':(0,0,'20 (la même femme)','No name or button on the video windows.'),
-'35':('HÉLÈNE',B,0,'Hélène is alone.'),
-'36':('YUKI, MARCO, JO, KEVIN, NADIA, SOFIA et LINA CHENG',B,0,'Exactly seven people in the picture. '+NG),
-'36b':('REN et '+V,B,0,'Only Ren and Monsieur H. are in focus. Both hands of Monsieur H. are bare, his gloves are off, nobody wears gloves.'),
-'37':(0,'LA TOUR',0,'No logo and no sign on the building.'),
-'38':('SOFIA','SALLE DE REVUE',0,'Sofia is the only main character. The screen shows only simple shapes.'),
-'39':('KEVIN et NADIA','SALLE DE RÉTRO',0,'Kevin and Nadia are the only main characters. The wall screen is off. The sticky notes are blank.'),
-'40':('LINA CHENG',0,0,'Lina is the only main character. Lina does not wear glasses.'),
-'41':('MARCO',0,0,'Marco is the only main character. The sticky note is blank. '+BD),
-'41b':('YUKI','TABLEAU KANBAN',0,'Yuki is the only main character. The sticky notes and the board are blank.'),
-'41c':('HÉLÈNE',0,0,'Hélène is the only main character.'),
-'42':('GÉRARD DÉCHU (seulement pour son visage)',0,0,'Gérard is the only main character. '+BD),
-'43':('REN et DAICHI (visages et coiffures seulement)',0,0,'Only Ren and Daichi are in the picture. The sticky notes are blank. '+NG),
-'44':('JO','OPEN SPACE',0,'Jo is the only main character. Daytime, warm sunlight.'),
-'45':('REN, SOFIA, YUKI, MARCO, JO, KEVIN et NADIA',T,0,'Exactly seven people, seen from behind, each one recognizable by hair and clothes.'),
-'45b':('KEVIN et REN',T,0,'Only Kevin and Ren are in the picture.'),
-'46':('SOFIA et REN',T,0,'Only Sofia and Ren are in the picture, seen from the front.'),
-'47':('REN',T,0,'Ren is alone.'),
-'49':('OKABE','GESTE D’OKABE',0,'Keep only the pouring gesture of the vignette, in full color. Okabe is alone.'),
-'50':(0,0,'49 (la même véranda, les mêmes tasses)','Nobody in the picture.')}
+'27':(f"{B}, Ren pose un simple verre d'eau sur une petite table blanche, devant Monsieur H. assis. Plan moyen large, ambiance calme et tendre.",['REN','MONSIEUR H. (VISAGE)'],1,0,"Seul Monsieur H. porte des gants (noirs)."),
+'28':("très gros plan de la main nue et ridée d'un vieil homme, qui tremble en prenant le verre d'eau. À côté, posé à plat sur la table blanche, son gant de cuir noir, vide et intact. L'eau ondule. Lumière blanche et douce.",[],0,"27 (la même table, le même verre)","On ne voit que la main nue, la manche noire, le verre et le gant posé. Aucun visage."),
+'29':(f"{B}, Daichi marche vers le centre de la pièce, la tête haute, le regard décidé. Face à lui, projetés sur un mur, les membres d'un conseil dans des fenêtres de visioconférence. Plan moyen large.",['DAICHI'],1,0,"Daichi porte une petite épinglette hexagonale argentée au revers. Il est seul dans la salle. Aucun nom ni bouton sur les fenêtres vidéo. "+NG),
+'30':("très gros plan de la main nue d'un homme, manche de costume anthracite, qui dépose une petite épinglette hexagonale argentée sur la table blanche, à côté du verre d'eau et du gant noir. Lumière blanche.",[],0,"28 (la même table, le même verre, le même gant)","Une seule main, jeune et nue. Aucun visage."),
+'30b':(f"{B}, Monsieur H., assis, tient le verre d'eau dans sa main nue et lève les yeux vers quelqu'un hors champ, surpris et blessé. Plan moyen.",['MONSIEUR H. (VISAGE)'],1,0,"Il est seul. Ses deux mains sont nues, sans gants."),
+'31':(f"{B}, Daichi (à gauche) et Ren (à droite) se font face, debout. Le visage de Daichi est ouvert et humble, le regard de Ren est chaleureux. Plan moyen, de profil.",['DAICHI','REN'],1,0,"Seulement deux personnes. Rien au revers de Daichi. "+NG),
+'32':(f"{B}, Ren serre la main de Daichi, qui sourit vraiment pour la première fois. Lumière douce entre eux. Plan rapproché.",['REN','DAICHI'],1,0,"Seulement deux personnes. Une poignée de main naturelle : exactement deux mains jointes. Rien au revers de Daichi. "+NG),
+'33':(f"{B}, Ren et Daichi se serrent la main au centre. Au-dessus d'eux, une aura de flammes bleue et une aura rouge montent et s'enroulent en une seule spirale lumineuse, avec des étincelles. En petit au fond, six personnes regardent, émerveillées. Plan large épique.",['REN','DAICHI','SOFIA','YUKI','MARCO','JO','KEVIN','NADIA'],1,0,"Exactement huit personnes. Une seule poignée de main naturelle. "+NG+" "+FV),
+'34':("la même femme du conseil, dans la même fenêtre de visioconférence projetée : cheveux gris, collier de perles. Elle s'est adossée, l'air grave et décidé. Autour d'elle, les autres membres acquiescent dans leurs fenêtres. Plan rapproché.",[],0,"20 (la même femme)","Aucun nom ni bouton sur les fenêtres vidéo."),
+'35':(f"{B}, Hélène se tient droite, avec un sourire fier et radieux, les yeux brillants. Gros plan, lumière blanche.",['HÉLÈNE'],1,0,"Hélène est seule."),
+'36':(f"{B}, l'équipe éclate de joie : Yuki saute dans les bras de Marco, Jo soulève Kevin du sol, Nadia serre Sofia dans ses bras, Lina rit, la main devant la bouche. Lumière chaude, plan large.",['YUKI','MARCO','JO','KEVIN','NADIA','SOFIA','LINA CHENG'],1,0,"Exactement sept personnes. "+NG),
+'36b':(f"{B}, Ren et Monsieur H. sont debout côte à côte devant la baie vitrée et regardent la ville. Le vieil homme tient le verre d'eau. Conversation calme, plan moyen, trois quarts face.",['REN','MONSIEUR H. (VISAGE)'],1,0,"Seulement deux personnes. Les deux mains de Monsieur H. sont nues, sans gants."),
+'37':("la même tour de verre qu'à la vignette LA TOUR de la planche des décors, au printemps : beaucoup de fenêtres ouvertes, cerisiers en fleur au pied, des gens discutent sur la place. Grand ciel bleu, plan large en contre-plongée.",[],1,0,"Aucun logo ni enseigne sur la tour. "+FV),
+'38':("dans une salle de réunion claire (vignette SALLE DE REVUE de la planche des décors), Sofia présente devant un écran. Au premier rang, plusieurs clients assis, dont une femme d'une cinquantaine d'années aux cheveux gris courts, avec des lunettes, qui prend des notes. Ambiance détendue, plan moyen large.",['SOFIA'],1,0,"Sofia est le seul personnage connu. L'écran ne montre que des formes simples. "+FV),
+'40':("dans une pièce claire, Lina est assise dans un petit cercle de chaises avec cinq employés. Elle les écoute, le visage ouvert. Au mur derrière eux, un petit boîtier noir éteint, orné d'un hexagone, son câble débranché qui pend. Lumière du jour, plan moyen.",['LINA CHENG'],0,0,"Lina est le seul personnage connu, bien visible au centre. "+FV),
+'41':("dans un bureau lumineux, Marco, debout, montre un seul post-it jaune à un groupe de jeunes développeurs assis sur les tables. Il sourit comme un grand-père, les jeunes rient. Plan moyen.",['MARCO'],0,0,"Marco est le seul personnage connu. Le post-it est vierge. "+NG+" "+FV),
+'41b':("devant un tableau Kanban couvert de post-it (vignette TABLEAU KANBAN de la planche des décors), Yuki explique avec assurance, un feutre à la main, à trois nouveaux jeunes développeurs qui l'écoutent. Lumière vive, plan moyen.",['YUKI'],1,0,"Yuki est le seul personnage connu. Les post-it et le tableau sont vierges. "+FV),
+'41c':("dans un grand auditorium rempli d'employés de tous les âges, une forêt de mains levées. À une tribune toute simple, Hélène sourit à la salle. Lumière chaude, plan large.",['HÉLÈNE'],0,0,"Hélène est le seul personnage connu, à la tribune, bien visible. "+FV),
+'42':("dans une salle de classe, Gérard, debout devant un tableau noir où un graphique en barres est barré à la craie, se tourne vers ses jeunes étudiants avec un sourire doux et moqueur envers lui-même. Lumière d'après-midi, plan moyen large.",['GÉRARD DÉCHU'],0,0,"Gérard est le seul personnage connu. "+NG+" "+FV,{'GÉRARD DÉCHU':"même visage, mêmes cheveux gris et mêmes lunettes que sur la vignette, mais rasé de près et reposé. Il porte un cardigan gris sur une chemise blanche, sans veste ni cravate."}),
+'43':("un petit bureau modeste, deux tables face à face, des post-it partout aux murs. Daichi, un téléphone à la main, rit. Ren, adossé à sa chaise, sourit. Sur la table, un verre d'eau et une vieille tasse à thé en céramique. Lumière chaude, plan moyen.",['DAICHI','REN'],0,0,"Seulement deux personnes. Les post-it sont vierges. "+NG,{'DAICHI':"longs cheveux noirs en queue de cheval basse, chemise blanche à col ouvert, manches retroussées. Pas de veste.",'REN':"cheveux bleu nuit en bataille, chemise grise boutonnée à col, manches retroussées. Pas de t-shirt, pas de cravate, blazer marine posé sur le dossier de sa chaise."}),
+'44':("dans le bureau (vignette OPEN SPACE de la planche des décors, mais de jour et ensoleillé), Jo est debout, fier, à côté d'une plante verte devenue immense : elle touche le plafond, dans un tout petit pot. Il tient un arrosoir et sourit, ce qui est rare. Plan moyen.",['JO'],1,0,"Jo est le seul personnage connu. Aucun texte sur les écrans. "+FV),
+'45':(f"{T}, sept personnes sont assises côte à côte sur le muret, vues de dos, face à un immense soleil levant sur la ville. Leurs contours sont bordés d'or. De gauche à droite : Marco, Yuki, Sofia, Ren, Kevin, Nadia, Jo. Plan large épique et paisible.",['MARCO','YUKI','SOFIA','REN','KEVIN','NADIA','JO'],1,0,"Exactement sept personnes, toutes de dos, reconnaissables à leurs cheveux et à leurs vêtements."),
+'45b':(f"{T}, Kevin, assis sur le muret à gauche, se tourne vers Ren avec un grand sourire fier. Ren, à droite, hausse les sourcils, amusé et fier de lui. Plan moyen.",['KEVIN','REN'],1,0,"Seulement deux personnes."),
+'46':(f"{T}, Sofia (à gauche) et Ren (à droite) sont debout, vus de face, le soleil levant derrière eux. Sofia rit, Ren la regarde avec tendresse. Plan moyen, contour doré.",['SOFIA','REN'],1,0,"Seulement deux personnes."),
+'47':(f"{T}, gros plan de Ren face au soleil : yeux mi-clos, sourire profond et paisible, lumière dorée sur le visage, vent dans les cheveux.",['REN'],1,0,"Ren est seul. On voit le col de sa chemise grise et son blazer marine."),
+'49':("à l'aube, dans un petit jardin japonais (pierres moussues, érable, brume dorée), Okabe est à genoux sur une véranda en bois. Il verse de l'eau d'une petite bouilloire en fonte dans l'une des deux tasses simples en céramique posées devant lui. Le geste est celui de la vignette GESTE D'OKABE de la planche des décors, mais l'image est en couleurs douces. Plan moyen.",['OKABE'],1,0,"Okabe est seul. Exactement deux tasses. Pas de noir et blanc."),
+'50':("gros plan de deux tasses en céramique fumantes sur une table basse en bois, sur la même véranda japonaise à l'aube. L'une est posée devant un coussin vide. Brume du matin dans le jardin, attente silencieuse.",[],0,"49 (la même véranda, les mêmes tasses)","Personne sur l'image. Exactement deux tasses."),
+}
 o=open(E+'s2-episode-07-prompts-images.md').read()
-REF={r'face now fully visible: about 70':'face now fully visible: about 70, slicked-back hair in one uniform dark grey, temples included, no white in the hair',
- r'the floor numbers glowing above':'a plain glowing light strip above the doors',
- r'(Marco \(see reference, [^)]*full grey beard)':r'\1, never glasses', r' as the attached image, but this time':' as in the vignette, but this time',
- r' \(see attached rooftop\)':'', r'the same glass skyscraper as the attached image':'the same glass skyscraper (see reference)', r'the same gesture as the attached image but in soft color':'the same gesture as in the vignette but in soft color',
- r' \(a monolithic matte-black glass tower with a pale hexagon logo near its top, its peak lost in low clouds\)':' (see reference, its peak lost in low clouds)',
- r', black three-piece suit, black leather gloves\)':', dark grey slicked-back hair, black three-piece suit, black leather gloves)',
- r' The character sheets come as a labeled sheet:.*':''}
-S={}
-for m in re.finditer(r'^▶ S2E07 · image (\S+) · fichier (\S+) · .*\n(.+)',o,re.M): S[m[1]]=(m[2],m[3])
-assert set(S)==set(M),set(M)^set(S)
-FAIT=[k for k in M if glob.glob(E+f'images/{k}_*')]; RESTE=[k for k in M if k not in FAIT]
-avant=''.join(f"- la **{v[2].split(' ')[0]}** avant la {k} ;\n" for k,v in M.items() if v[2] and k not in FAIT)
-t=f'''# S2E07 « Le visage » : prompts, 2 fichiers au plus
+NOM=dict(re.findall(r'^▶ S2E07 · image (\S+) · fichier (\S+)',o,re.M))
+RESTE=[k for k in M if not glob.glob(E+f'images/{k}_*')]
+t=f"""# S2E07 « Le visage » : les {len(RESTE)} images restantes (prompts courts)
 
-**Seulement 2 fichiers de référence pour tout l'épisode :**
-- `{PP}` : tous les personnages ;
-- `{PD}` : tous les décors.
+1. Ouvre une **nouvelle conversation** pour chaque image.
+2. Joins les fichiers indiqués (2 au plus).
+3. Colle un seul bloc.
 
-Chaque prompt dit lesquels joindre (ChatGPT accepte 3 fichiers, Gemini 10). Quatre gros plans demandent aussi une image que tu as déjà générée : jamais plus de 2 fichiers en tout.
+Fichiers de référence : `{PP}` (personnages) et `{PD}` (décors).
 
-**Ordre à respecter**
-{avant}
-Une nouvelle conversation par image. Aucun texte dans les images : je l'ajoute au montage. Les plans 01, 05 et 48 n'ont pas besoin d'image.
-Si l'image à dix personnages (02) en oublie un, garde la meilleure version et envoie-la-moi quand même.
-
-✅ **Déjà installées ({len(FAIT)+1})** : {', '.join(FAIT+['46b'])}. **Restent {len(RESTE)} images**, ci-dessous.
-
-'''
+"""
 for k in RESTE:
-    f,p=S[k]; pers,dec,img,x=M[k]; p=p.split(' --ar 16:9')[0]
-    for a,b in REF.items(): p=re.sub(a,b,p)
-    if k in('31','32','33'):
-        assert ', small hexagon pin)' in p; p=p.replace(', small hexagon pin)',', no pin on his lapel anymore)')
-    assert 'attached' not in p,(k,p)
-    j=[];i=[]
-    if pers: j.append(PP); i.append(f"Personnages : sur {PP}, utilise uniquement {'les vignettes' if ' et ' in pers else 'la vignette'} {pers}.")
-    if dec: j.append(PD); i.append(f"Décor : sur {PD}, utilise uniquement la vignette {dec} ; "+("sers-t'en seulement pour la composition." if k in('31','49') else "garde ce lieu, mais pas les personnages qui s'y trouvent."))
-    if img: n=img.split(' ')[0]; j.append(f'ton image {img}'); i.append(f"Garde exactement les mêmes éléments et la même lumière que sur l'image {n} jointe.")
-    if pers or dec: i.append("Les planches ne servent que de modèle : dessine une seule image, pas une grille, et ne recopie aucune légende.")
-    assert len(j)<=2
-    t+=f"▶ S2E07 · image {k} · fichier {f} · à joindre : {' + '.join(j) or 'rien'}\n"+(' '.join(i)+' ' if i else '')+p.rstrip('.')+'.'+(' '+x if x else '')+" Mains naturelles à cinq doigts. Aucun texte dans l'image. Image au format paysage 16:9.\n\n"
+    sc,ps,dec,img,x,*alt=M[k]; alt=alt[0] if alt else {}
+    assert k in NOM and all(q in P or q in alt for q in ps),k
+    j=([PP] if ps else [])+([PD] if dec else [])+([f'ton image {img}'] if img else []); assert 0<len(j)<3
+    b="Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.\n\nScène : "+sc+"\n\n"
+    if img: b+=f"Garde le même décor, les mêmes objets, le même style et la même lumière que sur l'image {img.split(' ')[0]} jointe.\n\n"
+    if ps: b+="Personnages (vignettes de la planche des personnages) :\n"+''.join(f"- {q} : {alt.get(q) or P[q]}\n" for q in ps)+"\n"
+    b+=x+" Mains naturelles à cinq doigts. Aucun texte dans l'image."+(" Ne recopie pas "+("les planches" if len(j)>1 and not img else "la planche")+" : une seule scène, pas de grille." if ps or dec else "")+"\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9."
+    t+=f"## Image {k}\n**S2E07 · image {k} · fichier `{NOM[k]}` · à joindre : {' + '.join(j)}**\n```\n{b}\n```\n\n"
 open(E+'s2-episode-07-prompts-2-fichiers.md','w').write(t); print(len(M),len(RESTE))
