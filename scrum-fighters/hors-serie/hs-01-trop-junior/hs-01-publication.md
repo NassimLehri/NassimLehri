@@ -5,7 +5,7 @@
 Fichiers :
 - Vidéo : `scrum-fighters-hs-01-1080p.mp4` (6 min 59)
 - Miniature : `hs-01-miniature.jpg` (1280x720)
-- Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
+- Shorts : 2 vidéos et leurs couvertures dans `shorts/`
 
 ## Titre (à copier)
 
@@ -69,13 +69,13 @@ scrum fighters, product owner, scrum, agile, agilité, trop junior, premier empl
 
 Tous deux finissent sur « TROP JUNIOR » COMPLET SUR LA CHAÎNE. Vidéo associée : « Trop junior ».
 
-### Short 1 : `hs-01-short-01-trop-junior.mp4` (plans 20 à 23, environ 40 s)
+### Short 1 : `hs-01-short-01-trop-junior.mp4` (plans 20 à 23, 47 s)
 - Ouverture : « Tu as beaucoup d'enthousiasme. Mais tu es encore trop junior pour comprendre. » (Victor, plan 22), puis la réunion depuis le début
 - Texte à l'image : TROP JUNIOR / POUR COMPRENDRE
 - Titre YouTube : « Tu es encore trop junior pour comprendre. » #Shorts
 - Description : Elle avait passé dix jours sur le terrain. Lui, aucun. L'épisode complet est sur la chaîne. #ScrumFighters #ProductOwner #anime
 
-### Short 2 : `hs-01-short-02-la-premiere.mp4` (plans 13 à 15, environ 35 s)
+### Short 2 : `hs-01-short-02-la-premiere.mp4` (plans 13 à 15, 39 s)
 - Ouverture : « Vous savez, vous êtes la première à nous regarder travailler. » (Rosa, plan 15), puis la tablette aux petits boutons
 - Texte à l'image : LA PREMIÈRE / À NOUS REGARDER
 - Titre YouTube : « Vous êtes la première à nous regarder travailler. » #Shorts
