@@ -207,14 +207,17 @@
 
 ## Épilogue : la lampe
 
-### Plan 39 : l'open space ; Marco branche la vieille lampe sur le bureau de l'équipe
+### Plan 39 : l'open space ; la vieille lampe, éteinte, trône sur le bureau de l'équipe
 - *Effets* : poussière qui s'envole, clic
-- **YUKI** (dialogue) : C'est quoi, cette antiquité ?
-- **MARCO** (dialogue) : Vert, ça marche. Rouge, on s'arrête et on répare. Tous ensemble.
+- **YUKI** (voix off) : C'est quoi, cette antiquité ?
+- **MARCO** (voix off) : Vert, ça marche. Rouge, on s'arrête et on répare. Tous ensemble.
 
 ### Plan 40 : la lampe passe au rouge ; l'équipe éclate de rire
 - *Effets* : lueur rouge, rires, fanfare douce
 - **KEVIN** (dialogue) : Euh… elle est déjà rouge.
+
+### Plan 40b : Marco, assis devant la lampe rouge, ravi
+- *Effets* : lueur rouge, glint
 - **MARCO** (dialogue, ravi) : Parfait. C'est qu'elle marche.
 
 ### Plan 41 : gros plan ; le badge en laiton épinglé sur le gilet noir de Marco

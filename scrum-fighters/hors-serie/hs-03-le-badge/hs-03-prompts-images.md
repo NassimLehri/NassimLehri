@@ -102,18 +102,18 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 10
-**HS03 · image 10 · fichier `10_Toute_l_equipe_autour_du_bug.png` · à joindre : hs-03-ref-planche-unique.jpg + ton image 09**
+**HS03 · image 10 · fichier `10_Toute_l_equipe_autour_du_bug.png` · à joindre : hs-03-ref-planche-unique.jpg + hs-03-ref-equipe-et-lampe.jpg**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : dans les vieux bureaux (vignette VIEUX BUREAUX : gros écrans beiges, piles de papier), mais une petite salle chaleureuse de cinq ou six postes. Sur le mur du fond, une grosse lampe d'atelier : un boîtier gris en métal avec deux ampoules rondes côte à côte, une ROUGE à gauche et une VERTE à droite : l'ampoule ROUGE est allumée, la verte éteinte. Toute l'équipe (cinq personnes, dont le jeune Marco et la développeuse) est serrée autour d'un seul bureau et cherche la panne ensemble, concentrée et joyeuse. Lueur rouge sur les visages. Plan moyen large.
 
-La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : la même lampe, la même salle. Ne recopie pas sa composition, dessine la nouvelle scène.
+La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : en haut, la même salle, la développeuse et les deux collègues ; en bas, la même lampe au mur, avec l'ampoule ROUGE allumée. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages (vignettes de la planche) :
 - MARCO À 22 ANS : 22 ans, cheveux NOIRS en bataille, à peine un début de barbe, chemise bleu clair aux manches retroussées, cravate bleu marine desserrée, pantalon gris anthracite. Même visage que la vignette, mais sans veste. Pas de lunettes, pas de gilet.
 
-Exactement cinq personnes. LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, cheveux roux bouclés courts, grandes lunettes rondes, pull jaune moutarde sur une chemise beige, pantalon brun. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement cinq personnes. LA DÉVELOPPEUSE (sur l'autre image jointe) : 35 ans, cheveux roux bouclés courts, grandes lunettes rondes, pull jaune moutarde sur une chemise beige, pantalon brun. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir (en couleur, pas en sépia). Format paysage 16:9.
 ```
 
@@ -151,13 +151,13 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 14
-**HS03 · image 14 · fichier `14_Delmas_demande_la_signature.png` · à joindre : hs-03-ref-planche-unique.jpg + ton image 09**
+**HS03 · image 14 · fichier `14_Delmas_demande_la_signature.png` · à joindre : hs-03-ref-planche-unique.jpg + hs-03-ref-equipe-et-lampe.jpg**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : la nuit, dans la même salle. Delmas, debout à gauche, pose à plat sur le bureau une feuille et un stylo, et se penche vers le jeune Marco, assis à droite, qui lève vers lui un visage inquiet. Au mur, derrière eux, l'ampoule ROUGE de la lampe est allumée. Plan moyen, contraste marqué.
 
-La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : la même lampe, mais avec l'ampoule rouge allumée et la verte éteinte. Ne recopie pas sa composition, dessine la nouvelle scène.
+La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : en bas, la même salle la nuit et la même lampe au mur, avec l'ampoule ROUGE allumée. La développeuse et les collègues ne sont PAS sur l'image. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages (vignettes de la planche) :
 - DELMAS : 55 ans, cheveux gris plaqués en arrière, sans barbe, chemise blanche, cravate brune, pantalon sombre. Pas de lunettes.
@@ -381,7 +381,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même cuisine, au soleil de l'après-midi, le vieux père (à gauche) et Marco (à droite) sont assis à table devant deux bols de café. Le père lève un doigt, taquin. Marco rit franchement. La petite boîte en métal gris, nue et sans motif, est ouverte entre eux. Plan moyen, chaleureux.
+Scène : dans la même cuisine, au soleil de l'après-midi, le vieux père (à gauche) et Marco (à droite) sont assis à table devant deux bols de café. Le père lève un doigt, taquin. Marco rit franchement. La petite boîte en fer est ouverte entre eux. Plan moyen, chaleureux.
 
 La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : la même cuisine, le même vieux père. Ne recopie pas sa composition, dessine la nouvelle scène.
 
@@ -410,7 +410,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 40
-**HS03 · image 40 · fichier `40_Elle_est_deja_rouge.png` · à joindre : hs-03-ref-planche-unique.jpg + ton image 39**
+**HS03 · image 40 · fichier `40_Elle_est_deja_rouge.png` · à joindre : hs-03-ref-planche-unique.jpg + hs03-ref-image-40b.png**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
