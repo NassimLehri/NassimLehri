@@ -183,17 +183,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E05-104**  
 À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, méfiant: "Et ?"`
 
-## MARCO — voix : Rasalgethi (3 répliques)
-
-**S2E05-099**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: " Accès à tout.  Projet Monolithe. Calendrier de cession par lots."`
-
-**S2E05-100**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant: "Ils vont vendre la Tour. Et l’équipe avec."`
-
-**S2E05-101**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test."`
-
 ## NADIA — voix : Laomedeia (3 répliques)
 
 **S2E05-020**  
@@ -205,13 +194,16 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E05-082**  
 À coller : `Say in French from France, acting as: stagiaire de 20 ans, voix vive, curieuse et spontanée: "Moi, je ne le connais pas, ce monsieur. Je vois juste quelqu’un qui est tout seul."`
 
-## LINA — voix : Erinome (2 répliques)
+## MARCO — voix : Rasalgethi (3 répliques)
 
-**S2E05-103**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous."`
+**S2E05-099**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: " Accès à tout.  Projet Monolithe. Calendrier de cession par lots."`
 
-**S2E05-105**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux."`
+**S2E05-100**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant: "Ils vont vendre la Tour. Et l’équipe avec."`
+
+**S2E05-101**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: "Et c’est moi qu’ils ont nommé pour signer la cession des équipes de test."`
 
 ## HÉLÈNE — voix : Kore (2 répliques)
 
@@ -220,6 +212,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E05-014**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Ce n’est pas de la justice, ce qu’ils font. C’est un nettoyage."`
+
+## LINA — voix : Erinome (2 répliques)
+
+**S2E05-103**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Jo, c’est ça ? J’ai lu les entretiens de Nadia. Tous."`
+
+**S2E05-105**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Et je crois que j’ai construit une arme. J’ai besoin de quelqu’un qui sait où sont les journaux."`
 
 ## DÉV 1 — voix : Fenrir (1 répliques)
 

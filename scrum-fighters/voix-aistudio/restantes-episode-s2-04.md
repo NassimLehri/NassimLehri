@@ -138,35 +138,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-101**  
 À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu, pensée intérieure, voix intime, proche du micro: "Le stress de toute la Tour… Il monte depuis le rachat. Depuis nous."`
 
-## DAICHI — voix : Algieba (9 répliques)
-
-**S2E04-019**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "Évidemment."`
-
-**S2E04-072**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Alors, Marco ? Ce nouveau bureau ?"`
-
-**S2E04-074**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Vous avez accès à tout, maintenant. Profitez-en."`
-
-**S2E04-080**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, à travers la porte: "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça."`
-
-**S2E04-082**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…"`
-
-**S2E04-083**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "…vers d’autres horizons."`
-
-**S2E04-086**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Les données parlent pour elles, mademoiselle."`
-
-**S2E04-090**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi."`
-
-**S2E04-105**  
-À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone: "Je sais. Que dois-je faire de lui ?"`
-
 ## NARRATEUR — voix : Charon (9 répliques)
 
 **S2E04-001**  
@@ -196,25 +167,34 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E04-103**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  Le gardien du Gantt ."`
 
-## SOFIA — voix : Zephyr (6 répliques)
+## DAICHI — voix : Algieba (9 répliques)
 
-**S2E04-029**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Les gens n’osent plus faire de pause, Renne. Ils pensent qu’ARGUS compte."`
+**S2E04-019**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "Évidemment."`
 
-**S2E04-033**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, par-dessus son épaule: "Toi aussi ?"`
+**S2E04-072**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Alors, Marco ? Ce nouveau bureau ?"`
 
-**S2E04-036**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente."`
+**S2E04-074**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Vous avez accès à tout, maintenant. Profitez-en."`
 
-**S2E04-042**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Regrouper les validations. Une seule demande par semaine au lieu de dix."`
+**S2E04-080**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, à travers la porte: "Bonsoir, Gérard. Ne restez pas trop tard. ARGUS n’aime pas ça."`
 
-**S2E04-046**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "On leur demande. En les écoutant, pas en les mesurant."`
+**S2E04-082**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Grâce à ARGUS, nous savons qui souffre. Nous allons accompagner ces personnes…"`
 
-**S2E04-095**  
-À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on attend le bon moment. Et on reste ensemble."`
+**S2E04-083**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, sourire: "…vers d’autres horizons."`
+
+**S2E04-086**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Les données parlent pour elles, mademoiselle."`
+
+**S2E04-090**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond: "Merci, Renne. Toujours le sens du spectacle. Le plan d’accompagnement commence lundi."`
+
+**S2E04-105**  
+À coller : `Say in French from France, acting as: homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond, voix off, narrée, au téléphone: "Je sais. Que dois-je faire de lui ?"`
 
 ## KEVIN — voix : Puck (6 répliques)
 
@@ -235,6 +215,26 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E04-099**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "Alors on fera nos entretiens à deux. Les étiquettes, ça se décolle."`
+
+## SOFIA — voix : Zephyr (6 répliques)
+
+**S2E04-029**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Les gens n’osent plus faire de pause, Renne. Ils pensent qu’ARGUS compte."`
+
+**S2E04-033**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, par-dessus son épaule: "Toi aussi ?"`
+
+**S2E04-036**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Une carte de la chaîne de valeur. Chaque case, c’est du travail. Chaque flèche, c’est de l’attente."`
+
+**S2E04-042**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Regrouper les validations. Une seule demande par semaine au lieu de dix."`
+
+**S2E04-046**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "On leur demande. En les écoutant, pas en les mesurant."`
+
+**S2E04-095**  
+À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Alors on attend le bon moment. Et on reste ensemble."`
 
 ## YUKI — voix : Leda (4 répliques)
 

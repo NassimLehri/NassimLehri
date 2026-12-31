@@ -64,6 +64,14 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-113**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Prochain épisode :  L’indice ."`
 
+## MONSIEUR H. — voix : Alnilam (2 répliques)
+
+**S2E01-114**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, voix grave, très calme: "Alors, monsieur Mori ? Il vous a reconnu ?"`
+
+**S2E01-116**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme, satisfait: "Bien. Les gens résistent aux étrangers. Jamais à leurs amis."`
+
 ## JO — voix : Umbriel (2 répliques)
 
 **S2E01-096**  
@@ -80,23 +88,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E01-106**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique, inquiète, doucement: "Renne… Tu le connais ?"`
 
-## MONSIEUR H. — voix : Alnilam (2 répliques)
+## MARCO — voix : Rasalgethi (1 répliques)
 
-**S2E01-114**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, voix grave, très calme: "Alors, monsieur Mori ? Il vous a reconnu ?"`
-
-**S2E01-116**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme, satisfait: "Bien. Les gens résistent aux étrangers. Jamais à leurs amis."`
+**S2E01-091**  
+À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, il lui donne un coup de coude: "Chut, Kevin."`
 
 ## KEVIN — voix : Puck (1 répliques)
 
 **S2E01-090**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, en chuchotant, admiratif, sans comprendre: "Il est génial… Il parle exactement comme vous, monsieur Takeda !"`
-
-## MARCO — voix : Rasalgethi (1 répliques)
-
-**S2E01-091**  
-À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, en chuchotant, il lui donne un coup de coude: "Chut, Kevin."`
 
 ## REN — voix : Orus (8 répliques)
 

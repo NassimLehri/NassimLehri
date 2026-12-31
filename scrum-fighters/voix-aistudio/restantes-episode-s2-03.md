@@ -202,29 +202,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E03-091**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, pensée intérieure, voix intime, proche du micro: " Au-dessus de ça.  Comme si l’équipe était un problème."`
 
-## JO — voix : Umbriel (7 répliques)
-
-**S2E03-022**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Un examen pour prouver qu’on est agiles. On aura tout vu."`
-
-**S2E03-025**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Question sept :  Qui décide dans une équipe auto-organisée ?  Réponse attendue :  le coach certifié ."`
-
-**S2E03-027**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Non. C’est noté sur quarante."`
-
-**S2E03-064**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "T’as une tête de type qui ne dort plus. Je m’y connais."`
-
-**S2E03-085**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Sa voiture n’est pas au parking."`
-
-**S2E03-095**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Trente ans de métier. Et il part par un texto."`
-
-**S2E03-100**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Non. On la remplira à tour de rôle."`
-
 ## YUKI — voix : Leda (7 répliques)
 
 **S2E03-024**  
@@ -248,6 +225,29 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E03-094**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante, la voix brisée: "Il n’a même pas dit au revoir."`
 
+## JO — voix : Umbriel (7 répliques)
+
+**S2E03-022**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Un examen pour prouver qu’on est agiles. On aura tout vu."`
+
+**S2E03-025**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Question sept :  Qui décide dans une équipe auto-organisée ?  Réponse attendue :  le coach certifié ."`
+
+**S2E03-027**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, en chuchotant: "Non. C’est noté sur quarante."`
+
+**S2E03-064**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "T’as une tête de type qui ne dort plus. Je m’y connais."`
+
+**S2E03-085**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Sa voiture n’est pas au parking."`
+
+**S2E03-095**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Trente ans de métier. Et il part par un texto."`
+
+**S2E03-100**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Non. On la remplira à tour de rôle."`
+
 ## JEUNE DAICHI — voix : Algieba (3 répliques)
 
 **S2E03-004**  
@@ -258,14 +258,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E03-010**  
 À coller : `Say in French from France, acting as: jeune homme de 25 ans, voix inquiète et fraternelle, à bout de souffle: "Tiens bon. Je te tiens. Je ne te lâche pas."`
-
-## LINA — voix : Erinome (2 répliques)
-
-**S2E03-107**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu, posée: "ARGUS est prêt. Il détectera le stress de chaque employé avant qu’il ne soit trop tard."`
-
-**S2E03-109**  
-À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Pourquoi celle-là ?"`
 
 ## MANAGER — voix : Iapetus (2 répliques)
 
@@ -291,15 +283,23 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E03-008**  
 À coller : `Say in French from France, acting as: jeune homme de 25 ans, idéaliste, voix épuisée mais obstinée, pensée intérieure, voix intime, proche du micro: "Encore une nuit. Juste une. Après, ça ira mieux."`
 
-## NOUVEAU PO — voix : Fenrir (1 répliques)
+## LINA — voix : Erinome (2 répliques)
 
-**S2E03-051**  
-À coller : `Say in French from France, acting as: jeune product owner hésitant, voix timide, voix de Dév 1: "Euh… Ce n’est pas écrit."`
+**S2E03-107**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu, posée: "ARGUS est prêt. Il détectera le stress de chaque employé avant qu’il ne soit trop tard."`
+
+**S2E03-109**  
+À coller : `Say in French from France, acting as: scientifique de 38 ans, voix nette, précise et froide, qui se fissure peu à peu: "Pourquoi celle-là ?"`
 
 ## DÉV 2 — voix : Enceladus (1 répliques)
 
 **S2E03-033**  
 À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée, en chuchotant: "C’est lui, le  à accompagner  ?"`
+
+## NOUVEAU PO — voix : Fenrir (1 répliques)
+
+**S2E03-051**  
+À coller : `Say in French from France, acting as: jeune product owner hésitant, voix timide, voix de Dév 1: "Euh… Ce n’est pas écrit."`
 
 ## GÉRARD — voix : Algenib (3 répliques)
 

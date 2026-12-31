@@ -108,32 +108,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E06-073**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère: "On tire la corde !"`
 
-## JO — voix : Umbriel (8 répliques)
-
-**S2E06-003**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pince-sans-rire: "Tiens. Le RTE Global."`
-
-**S2E06-011**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Deux témoins, ça ne pèsera rien contre quatre cents entreprises."`
-
-**S2E06-027**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Pourquoi vous faites ça ? Vous allez perdre votre poste."`
-
-**S2E06-030**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Les exports RH, avec les dates… et la signature de Daichi Mori."`
-
-**S2E06-031**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte."`
-
-**S2E06-049**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes."`
-
-**S2E06-076**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois."`
-
-**S2E06-096**  
-À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "On y va comment, au siège ? Avec les preuves, Lina, Gérard…"`
-
 ## SOFIA — voix : Zephyr (8 répliques)
 
 **S2E06-039**  
@@ -159,6 +133,32 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E06-071**  
 À coller : `Say in French from France, acting as: femme de 30 ans, Product Owner débordée, débit rapide, énergique: "Hypothèse à moitié fausse. Tant mieux : on l’a appris avec du papier, pas avec trois mois de code."`
+
+## JO — voix : Umbriel (8 répliques)
+
+**S2E06-003**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse, pince-sans-rire: "Tiens. Le RTE Global."`
+
+**S2E06-011**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Deux témoins, ça ne pèsera rien contre quatre cents entreprises."`
+
+**S2E06-027**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Pourquoi vous faites ça ? Vous allez perdre votre poste."`
+
+**S2E06-030**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Les exports RH, avec les dates… et la signature de Daichi Mori."`
+
+**S2E06-031**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Cette fois, je ne viole aucun contrat. C’est la directrice d’ARGUS elle-même qui m’ouvre la porte."`
+
+**S2E06-049**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Applaudissez-la. Il en faut, pour dire ça devant cent quarante personnes."`
+
+**S2E06-076**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "Vingt-trois équipes, toutes dans les mêmes eaux. Bonne chance pour en choisir trois."`
+
+**S2E06-096**  
+À coller : `Say in French from France, acting as: administrateur système de nuit, voix décontractée, amusée, un peu mystérieuse: "On y va comment, au siège ? Avec les preuves, Lina, Gérard…"`
 
 ## DAICHI — voix : Algieba (7 répliques)
 
@@ -220,20 +220,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E06-098**  
 À coller : `Say in French from France, acting as: jeune femme de 24 ans, très timide, voix douce et hésitante: "Et un verre d’eau."`
 
-## MONSIEUR H. — voix : Alnilam (4 répliques)
-
-**S2E06-091**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme: "Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer."`
-
-**S2E06-092**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Venez seul, monsieur Takeda."`
-
-**S2E06-101**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, en chuchotant: "Dix personnes… Ils viennent à dix."`
-
-**S2E06-102**  
-À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, pensée intérieure, voix intime, proche du micro: "Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois."`
-
 ## HÉLÈNE — voix : Kore (4 répliques)
 
 **S2E06-059**  
@@ -247,6 +233,20 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **S2E06-090**  
 À coller : `Say in French from France, acting as: femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes: "Une convocation au siège. Vendredi. Pour vous et pour moi."`
+
+## MONSIEUR H. — voix : Alnilam (4 répliques)
+
+**S2E06-091**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, très calme: "Madame Vasseur. Monsieur Takeda. Je souhaite vous rencontrer."`
+
+**S2E06-092**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante: "Venez seul, monsieur Takeda."`
+
+**S2E06-101**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, en chuchotant: "Dix personnes… Ils viennent à dix."`
+
+**S2E06-102**  
+À coller : `Say in French from France, acting as: président sans visage, homme de 70 ans, voix grave, très calme, lente et glaçante, pensée intérieure, voix intime, proche du micro: "Il y a trente ans, j’ai fait confiance à un seul homme. Une seule fois."`
 
 ## NADIA — voix : Laomedeia (4 répliques)
 
@@ -273,15 +273,15 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **S2E06-063**  
 À coller : `Say in French from France, acting as: chef d'équipe de 45 ans, voix grave qui se brise d'émotion: "Mais sans points, comment on promet une date aux clients ?"`
 
-## DÉV 1 — voix : Fenrir (1 répliques)
-
-**S2E06-075**  
-À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse: "On est vingtièmes ! Et on est honnêtes !"`
-
 ## DÉV 2 — voix : Enceladus (1 répliques)
 
 **S2E06-052**  
 À coller : `Say in French from France, acting as: développeuse blasée qui chuchote, voix sèche et pressée: "Nous aussi. Treize points pour une connexion. Pardon, Yuki."`
+
+## DÉV 1 — voix : Fenrir (1 répliques)
+
+**S2E06-075**  
+À coller : `Say in French from France, acting as: jeune développeur qui chuchote, voix nerveuse: "On est vingtièmes ! Et on est honnêtes !"`
 
 ## GÉRARD — voix : Algenib (3 répliques)
 

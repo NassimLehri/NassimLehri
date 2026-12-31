@@ -1,4 +1,4 @@
-# Saison 2, épisode 2 : scènes à deux voix pour AI Studio (58 scènes, 159 répliques à faire)
+# Saison 2, épisode 2 : scènes à deux voix pour AI Studio (58 scènes, 117 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
