@@ -381,7 +381,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même cuisine, au soleil de l'après-midi, le vieux père (à gauche) et Marco (à droite) sont assis à table devant deux bols de café. Le père lève un doigt, taquin. Marco rit franchement. La petite boîte en fer est ouverte entre eux. Plan moyen, chaleureux.
+Scène : dans la même cuisine, au soleil de l'après-midi, le vieux père (à gauche) et Marco (à droite) sont assis à table devant deux bols de café. Le père lève un doigt, taquin. Marco rit franchement. La petite boîte en métal gris, nue et sans motif, est ouverte entre eux. Plan moyen, chaleureux.
 
 La planche jointe donne les personnages et les décors. L'autre image jointe sert de modèle pour : la même cuisine, le même vieux père. Ne recopie pas sa composition, dessine la nouvelle scène.
 
