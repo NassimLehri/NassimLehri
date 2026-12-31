@@ -12,7 +12,7 @@ window.SHOTS = [
   // ---------------- PROLOGUE : LA QUESTION ----------------
   { img: '01', desc: 'Sofia forme trois nouveaux PO', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.1, x1: .45, y1: .42 }, mood: 'soft', min: 7, fx: { sunbeams: { u: .12, v: .05, ang: .9, col: '255,235,190', a: .35 }, glint: [{ t: .8, x: .53, y: .55 }], sfx: [{ t: .2, type: 'murmur', amp: .3 }] }, lines: [
     { k: 'say', who: 'SOFIA', pos: BL, text: 'Règle numéro un : un PO dit non. Souvent. Et poliment.', at: 1.2 }] },
-  { img: '01', desc: 'La jeune PO de droite, cadrage serré', cam: { z0: 1.9, x0: .8, y0: .42, z1: 2.15, x1: .82, y1: .4 }, mood: 'soft', min: 5.5, fx: { glow: { u: .83, v: .4, r: .3, col: OR, pulse: .4, a: .18 }, sfx: [{ t: .1, type: 'whoosh', amp: .3 }] }, lines: [
+  { img: '02', desc: 'La jeune PO de droite, gros plan, son voisin flou derrière', cam: { z0: 1.0, x0: .5, y0: .5, z1: 1.12, x1: .62, y1: .5 }, mood: 'soft', min: 5.5, fx: { glow: { u: .5, v: .6, r: .35, col: OR, pulse: .4, a: .14 }, sfx: [{ t: .1, type: 'whoosh', amp: .3 }] }, lines: [
     { k: 'say', who: 'NOUVELLE PO', pos: BL, text: 'Et vous… vous avez toujours su dire non ?', at: .8, em: 'timide' }] },
   { img: '03', desc: 'Gros plan sur Sofia, son sourire s’efface', cam: { z0: 1.25, x0: .5, y0: .42, z1: 1.55, x1: .5, y1: .4 }, mood: 'doubt', min: 9, fx: { muffle: { t: .2, blur: 5, amp: 2 }, heartbeat: [.6, 4.5], dim: { to: .22, t: 1, end: 7 } }, lines: [
     { k: 'say', who: 'SOFIA', pos: BL, text: 'Non. J’ai même passé des années à dire oui à tout.', at: 1.8 },

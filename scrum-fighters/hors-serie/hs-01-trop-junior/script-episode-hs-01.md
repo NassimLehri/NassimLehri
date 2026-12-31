@@ -7,7 +7,7 @@ Durée : 6:59 — 41 plans. Généré automatiquement depuis `shots.js`.
 
 - **SOFIA** (dialogue) : Règle numéro un : un PO dit non. Souvent. Et poliment.  `HS01-001`
 
-### Plan 2 — 0:07 (6.1 s) — illustration 01 — La jeune PO de droite, cadrage serré
+### Plan 2 — 0:07 (6.1 s) — illustration 02 — La jeune PO de droite, gros plan, son voisin flou derrière
 
 - **NOUVELLE PO** (dialogue, timide) : Et vous… vous avez toujours su dire non ?  `HS01-002`
 
