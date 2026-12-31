@@ -1,0 +1,73 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS02-001;0:01;1;NARRATEUR;voix off;"Kevin. Ancien stagiaire. Embauché par toute une équipe.";
+HS02-002;0:06;1;KEVIN;dialogue;"On me demande souvent pourquoi j’ai gardé la vidéo.";
+HS02-003;0:15;2;KEVIN;dialogue;"On ne me demande jamais pourquoi je l’ai coupée.";
+HS02-004;0:24;3;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Premier jour.";
+HS02-005;0:32;4;NARRATEUR;voix off;"Un lundi, huit heures vingt. Un mois avant l’arrivée de Ren.";
+HS02-006;0:38;4;KEVIN;pensée;"La plus grande tour de la ville. Et moi, j’ai la veste de mon père.";impressionné
+HS02-007;0:47;5;KEVIN;dialogue;"Bonjour ! Je suis le nouveau stag…";poli, coupé dans son élan
+HS02-008;0:53;5;KEVIN;pensée;"Personne ne savait que j’arrivais.";le sourire qui s’éteint
+HS02-009;1:01;6;HOMME AU CARTON;dialogue;"Premier jour ?";fatigué
+HS02-010;1:03;6;KEVIN;dialogue;"Oui !";rayonnant
+HS02-011;1:06;6;HOMME AU CARTON;dialogue;"Moi, c’est le dernier. Bon courage, petit.";doucement
+HS02-012;1:14;7;GÉRARD;dialogue;"Kevin, c’est bien ça ? Gérard Bastion.";chaleureux
+HS02-013;1:18;7;GÉRARD;dialogue;"Pardon pour l’attente. On aurait dû descendre.";chaleureux, sincère
+HS02-014;1:27;8;KEVIN;pensée;"Il connaît mon prénom.";ému
+HS02-015;1:34;9;GÉRARD;dialogue;"Posez cette veste. Retroussez vos manches. Voilà. Vous êtes des nôtres.";paternel
+HS02-016;1:41;9;GÉRARD;dialogue;"Moi aussi, j’ai commencé stagiaire. Personne ne m’a dit bonjour.";plus bas, sincère
+HS02-017;1:50;10;MÈRE;voix off;"Et on s’occupe bien de toi ?";au téléphone, tendre
+HS02-018;1:54;10;KEVIN;dialogue;"Oui, maman. Un directeur. Il m’a payé à déjeuner !";radieux
+HS02-019;2:02;11;GÉRARD;voix off;"Faites-moi un film, Kevin. « Un jour dans la Tour ». Montrez les gens.";chaleureux
+HS02-020;2:08;11;KEVIN;pensée;"Les gens. J’ai adoré ça.";heureux
+HS02-021;2:14;12;MARCO;dialogue;"Mon métier ? J’attends qu’on me dise d’attendre.";pince-sans-rire
+HS02-022;2:20;12;MARCO;dialogue;"Ça, tu le gardes. Chiche.";malicieux
+HS02-023;2:26;13;YUKI;dialogue;"J’ai terminé trois choses ce mois-ci. Personne ne les a encore utilisées.";timide
+HS02-024;2:36;14;CLIENTE;voix off;"Ça fait trois semaines que j’attends. Il y a quelqu’un qui m’écoute ?";au téléphone, fatiguée
+HS02-025;2:43;14;KEVIN;pensée;"Moi, je vous écoute.";grave
+HS02-026;2:49;15;JO;dialogue;"Dans les bonnes usines, il y a un cordon rouge au-dessus de la chaîne.";
+HS02-027;2:56;15;JO;dialogue;"Celui qui voit un problème tire dessus. N’importe qui. Même le stagiaire.";
+HS02-028;3:03;15;KEVIN;dialogue;"Et on l’engueule ?";incrédule
+HS02-029;3:06;15;JO;dialogue;"On lui dit merci.";sourire en coin
+HS02-030;3:13;16;JO;voix off;"Ici, il n’y a pas de cordon. Alors tout le monde regarde passer.";
+HS02-031;3:22;17;KEVIN;pensée;"Douze minutes. Et tout est vrai.";fier
+HS02-032;3:32;18;GÉRARD;dialogue;"C’est beau, Kevin. C’est très beau.";sincère, ému
+HS02-033;3:36;18;GÉRARD;dialogue;"On va juste enlever une ou deux choses.";doux
+HS02-034;3:43;19;GÉRARD;voix off;"Ce soupir, là. Il ne sert à rien.";doux
+HS02-035;3:51;20;GÉRARD;voix off;"La phrase de Marco. On la comprendrait mal.";doux
+HS02-036;3:59;21;GÉRARD;voix off;"Et cette cliente. Elle n’est pas représentative.";toujours aussi doux
+HS02-037;4:04;21;KEVIN;pensée;"Une seconde. Puis une phrase. Puis quelqu’un.";honteux
+HS02-038;4:12;22;NARRATEUR;voix off;"Une minute trente. Tout le monde sourit. Plus personne ne parle.";
+HS02-039;4:23;23;MARCO;dialogue;"C’était donc ça, ton film.";sans se retourner, déçu
+HS02-040;4:26;23;KEVIN;pensée;"Je n’ai rien inventé. J’ai juste coupé.";honteux
+HS02-041;4:35;24;NARRATEUR;voix off;"Un mois plus tard, un nouveau Scrum Master arrive.";
+HS02-042;4:43;25;REN;dialogue;"Tu filmes quoi, Kevin ?";curieux
+HS02-043;4:47;25;KEVIN;dialogue;"Ce qu’on me demande, monsieur.";gêné
+HS02-044;4:51;25;REN;dialogue;"Et toi, tu filmerais quoi ?";sincère
+HS02-045;4:57;26;NARRATEUR;voix off;"Puis vient le jour du PI Planning.";
+HS02-046;5:02;26;GÉRARD;dialogue;"On ne sait jamais quels moments forts on va capturer.";
+HS02-047;5:09;27;KEVIN;voix off;"J’ai tout filmé. Ce qu’il a crié. Et les six minutes d’avant.";grave
+HS02-048;5:18;28;GÉRARD;chuchotement;"« Tu coupes au moment où il se lève. Le reste, tu effaces. »";
+HS02-049;5:28;29;GÉRARD;voix off;"Votre stage se termine bien en juin, Kevin ?";
+HS02-050;5:33;29;KEVIN;pensée;"Une seconde. Une phrase. Et maintenant, un homme.";brisé
+HS02-051;5:41;30;MÈRE;voix off;"On a vu la vidéo de ta tour, mon chéri. Ce monsieur qui crie. Tu le connais ?";au téléphone, inquiète
+HS02-052;5:49;30;KEVIN;chuchotement;"… Un peu.";à voix basse
+HS02-053;5:51;30;MÈRE;voix off;"Il avait l’air si malheureux.";au téléphone, tendre
+HS02-054;5:59;31;KEVIN;pensée;"Supprime. Et oublie.";
+HS02-055;6:08;32;JO;voix off;"Celui qui voit un problème tire dessus. N’importe qui.";souvenir, lointain
+HS02-056;6:13;32;KEVIN;pensée;"Même le stagiaire.";il se décide
+HS02-057;6:27;34;KEVIN;dialogue;"Monsieur Takeda… C’est moi qui ai coupé la vidéo du PI Planning. Il me l’a demandé.";
+HS02-058;6:37;35;NARRATEUR;voix off;"Six minutes. Sans une seule coupe. Et la chaîne s’est arrêtée.";
+HS02-059;6:47;36;NARRATEUR;voix off;"Tout le monde croit que Kevin a gagné, ce jour-là.";
+HS02-060;6:52;36;KEVIN;dialogue;"C’est le premier qui m’a dit bonjour.";la voix cassée
+HS02-061;7:01;37;SOFIA;dialogue;"Je sais. Et ça, ce n’est pas ta faute. C’est la nôtre.";doucement
+HS02-062;7:06;37;MARCO;dialogue;"On était trente à l’étage. C’était à nous de descendre.";sincère
+HS02-063;7:16;38;JO;dialogue;"Tiens. Pour ton bureau.";bourru et tendre
+HS02-064;7:19;38;KEVIN;dialogue;"Et si je tire dessus ?";ému
+HS02-065;7:22;38;JO;dialogue;"On s’arrête. Et on te dit merci.";sourire en coin
+HS02-066;7:29;39;NARRATEUR;voix off;"Aujourd’hui. Même hall. Même banc.";
+HS02-067;7:38;40;KEVIN;dialogue;"Claire, c’est bien ça ? Moi, c’est Kevin. On vous attendait.";chaleureux
+HS02-068;7:44;40;CLAIRE;dialogue;"Vous connaissez mon prénom ?";surprise, émue
+HS02-069;7:51;41;KEVIN;dialogue;"Si quelque chose vous semble bizarre, vous tirez là-dessus.";souriant
+HS02-070;7:57;41;CLAIRE;dialogue;"Même le premier jour ?";amusée
+HS02-071;8:00;41;REN;dialogue;"Surtout le premier jour.";souriant
+HS02-072;8:14;43;NARRATEUR;voix off;"On se souvient toujours du premier qui nous a dit bonjour. Alors, descendez.";

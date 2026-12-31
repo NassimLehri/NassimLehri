@@ -29,7 +29,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          'LINA': 'Erinome', 'NADIA': 'Laomedeia', 'JEUNE REN': 'Orus', 'JEUNE DAICHI': 'Algieba', 'MANAGER': 'Iapetus',
          'NOUVEAU PO': 'Fenrir', 'EMPLOYÉ HEGEMON': 'Enceladus', 'CHEF DE PHÉNIX': 'Fenrir', 'MEMBRE DU CONSEIL': 'Enceladus',
          # hors-série 1
-         'JEUNE SOFIA': 'Zephyr', 'VICTOR': 'Sadaltager', 'ROSA': 'Vindemiatrix', 'AMIR': 'Schedar', 'NOUVELLE PO': 'Callirrhoe'}
+         'JEUNE SOFIA': 'Zephyr', 'VICTOR': 'Sadaltager', 'ROSA': 'Vindemiatrix', 'AMIR': 'Schedar', 'NOUVELLE PO': 'Callirrhoe',
+         # hors-série 2
+         'HOMME AU CARTON': 'Zubenelgenubi', 'MÈRE': 'Sulafat', 'CLIENTE': 'Autonoe', 'CLAIRE': 'Achernar'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -50,7 +52,11 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'VICTOR': "directeur de 45 ans, voix de vendeur, chaleureuse et souriante, condescendante, il ne crie jamais",
                'ROSA': "infirmière à domicile de 52 ans, voix chaude, fatiguée et pleine d'humanité",
                'AMIR': "développeur de 35 ans, grand timide, voix grave, douce et basse",
-               'NOUVELLE PO': "jeune femme de 25 ans, voix claire, un peu timide"})
+               'NOUVELLE PO': "jeune femme de 25 ans, voix claire, un peu timide",
+               'HOMME AU CARTON': "Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante",
+               'MÈRE': "mère de 50 ans au téléphone, voix chaude et tendre",
+               'CLIENTE': "cliente de 60 ans au téléphone, voix fatiguée, digne, qui n'en peut plus d'attendre",
+               'CLAIRE': "femme de 52 ans, nouvelle employée, voix douce, polie et un peu intimidée"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

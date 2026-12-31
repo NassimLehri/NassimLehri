@@ -192,7 +192,7 @@
 
 ### Plan 34 : Kevin devant Ren, la voix tremblante (S1 épisode 7, image 36)
 - *Effets* : lumière du matin
-- **KEVIN** (dialogue) : Monsieur Takeda… C'est moi qui ai coupé la vidéo du PI Planning. *(voix `E07-058`)*
+- **KEVIN** (dialogue) : Monsieur Takeda… C'est moi qui ai coupé la vidéo du PI Planning. Il me l'a demandé. *(voix `E07-058`)*
 
 ### Plan 35 : Kevin projette la vidéo complète (S1 épisode 7, image 49)
 - *Compteur* : « 6 MIN », entières

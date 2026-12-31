@@ -15,7 +15,8 @@ DIALOGUE = {'dialogue', 'chuchotement'}     # les pensées et voix off restent s
 SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', 'EMPLOYÉ': 'Employe', 'DR MOREL': 'Morel',
            'MONSIEUR H.': 'MonsieurH', 'DÉV 1': 'Dev1', 'DÉV 2': 'Dev2',
            'JEUNE REN': 'JeuneRen', 'JEUNE DAICHI': 'JeuneDaichi', 'NOUVEAU PO': 'NouveauPO', 'EMPLOYÉ HEGEMON': 'EmployeHegemon',
-           'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil', 'JEUNE SOFIA': 'JeuneSofia', 'NOUVELLE PO': 'NouvellePO'}
+           'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil', 'JEUNE SOFIA': 'JeuneSofia', 'NOUVELLE PO': 'NouvellePO',
+           'HOMME AU CARTON': 'HommeAuCarton', 'MÈRE': 'Mere'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
 
