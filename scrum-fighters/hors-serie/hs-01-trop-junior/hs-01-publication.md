@@ -3,7 +3,7 @@
 **À publier en février, entre les saisons 1 et 2.** Il ne dévoile rien de la saison 2, mais il montre l'équipe après la fin de la saison 1 : à sortir après l'épisode 7.
 
 Fichiers :
-- Vidéo : `scrum-fighters-hs-01-1080p.mp4` (environ 7 min). Rendu quand les 61 répliques seront en voix Gemini ou AI Studio.
+- Vidéo : `scrum-fighters-hs-01-1080p.mp4` (6 min 59)
 - Miniature : `hs-01-miniature.jpg` (1280x720)
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
@@ -24,20 +24,20 @@ SCRUM FIGHTERS est une série animée originale, style anime des années 90, sur
 ▶️ Toute la saison 1 : [colle ici le lien de la playlist]
 ▶️ Épisode 2 « Le poison des rumeurs », où ces deux mots reviennent : [colle ici le lien de l'épisode 2]
 
-⏱️ Chapitres (provisoires, à recaler sur la vidéo finale)
+⏱️ Chapitres
 0:00 Règle numéro un
 0:33 Premier jour
-0:55 Soixante fonctions, zéro terminée
-1:23 Dix jours avec Rosa
-2:29 Une tablette en carton
-2:59 « Alors on arrête le reste »
-3:19 « C'est… mignon »
-3:41 Trop junior
-4:09 Six mois plus tard
-4:33 Dire oui à tout
-5:22 Je n'ai jamais osé regarder
-5:34 Le manteau rouge
-6:17 Règle numéro deux
+0:54 Soixante fonctions, zéro terminée
+1:19 Dix jours avec Rosa
+2:26 Une tablette en carton
+2:55 « Alors on arrête le reste »
+3:15 « C'est… mignon »
+3:28 Trop junior
+4:08 Six mois plus tard
+4:32 Dire oui à tout
+5:21 Je n'ai jamais osé regarder
+5:32 Le manteau rouge
+6:16 Règle numéro deux
 
 🔔 Abonne-toi pour la saison 2 : « L'Empire Hegemon ».
 💬 Et toi, on t'a déjà dit que tu étais « trop junior », alors que tu avais raison ? Raconte en commentaire.
