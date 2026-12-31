@@ -31,7 +31,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 1
          'JEUNE SOFIA': 'Zephyr', 'VICTOR': 'Sadaltager', 'ROSA': 'Vindemiatrix', 'AMIR': 'Schedar', 'NOUVELLE PO': 'Callirrhoe',
          # hors-série 2
-         'HOMME AU CARTON': 'Zubenelgenubi', 'MÈRE': 'Sulafat', 'CLIENTE': 'Autonoe', 'CLAIRE': 'Achernar'}
+         'HOMME AU CARTON': 'Zubenelgenubi', 'MÈRE': 'Sulafat', 'CLIENTE': 'Autonoe', 'CLAIRE': 'Achernar',
+         # hors-série 3
+         'JEUNE MARCO': 'Rasalgethi', 'PÈRE': 'Schedar', 'DELMAS': 'Iapetus', 'DÉVELOPPEUSE': 'Despina', 'CHEFFE': 'Pulcherrima', 'JEUNE CHEF': 'Zubenelgenubi'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -56,7 +58,13 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'HOMME AU CARTON': "Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante",
                'MÈRE': "mère de 50 ans au téléphone, voix chaude et tendre",
                'CLIENTE': "cliente de 60 ans au téléphone, voix fatiguée, digne, qui n'en peut plus d'attendre",
-               'CLAIRE': "femme de 52 ans, nouvelle employée, voix douce, polie et un peu intimidée"})
+               'CLAIRE': "femme de 52 ans, nouvelle employée, voix douce, polie et un peu intimidée",
+               'JEUNE MARCO': "jeune homme de 22 ans, testeur passionné, voix claire, vive et rieuse, qui se voile quand il doute",
+               'PÈRE': "ouvrier, contrôleur d'usine de 55 ans, voix grave, bourrue, lente et tendre",
+               'DELMAS': "chef de service de 55 ans, voix sèche et pressée, chaleureuse quand il promet",
+               'DÉVELOPPEUSE': "développeuse de 35 ans, voix amusée et complice",
+               'CHEFFE': "cheffe de service de 45 ans, voix aimable et désolée",
+               'JEUNE CHEF': "chef de service de 28 ans, voix distraite et indifférente"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

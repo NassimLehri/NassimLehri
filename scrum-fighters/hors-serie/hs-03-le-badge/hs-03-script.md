@@ -243,7 +243,7 @@
 
 ## Récapitulatif
 
-- 43 plans (carton de fin compris), 55 répliques, dont 6 reprises de la saison 1 : environ 7 min 30.
+- 44 plans (carton de fin compris), 55 répliques, dont 6 reprises de la saison 1 : environ 7 min 30.
 - **29 images à générer** (`hs-03-prompts-images.md`), aucune nouvelle fiche. Les plans 1, 23 et 27 à 33 reprennent des images des épisodes ; les plans 6 et 13 resserrent les images 05 et 12 ; les plans 4 et 42 sont sur fond noir.
 - **Shorts possibles** : plans 14 à 17 (« Alors signe vert. ») ; plans 34 à 37 (« Je sais. C'est ta signature, en bas. »).
 - Aucun rendu tant que toutes les voix ne sont pas en Gemini.

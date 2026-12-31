@@ -1,0 +1,56 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS03-001;0:01;1;MARCO;dialogue;"Je le lui rends.";
+HS03-002;0:07;2;YUKI;dialogue;"Ça t’a fait quoi, de rendre ton badge ?";curieuse, douce
+HS03-003;0:12;2;MARCO;dialogue;"Lequel ?";pensif
+HS03-004;0:18;3;MARCO;voix off;"J’en ai posé deux, dans ma vie. Celui d’aujourd’hui, c’était le facile.";grave
+HS03-005;0:29;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Le badge.";
+HS03-006;0:37;5;NARRATEUR;voix off;"Trente ans plus tôt. La veille d’un premier jour.";
+HS03-007;0:42;5;PÈRE;dialogue;"Contrôleur, atelier quatre. Trente-cinq ans de maison. Prends-le, il te portera chance.";bourru et tendre
+HS03-008;0:53;6;PÈRE;dialogue;"Et retiens ça. Un contrôleur ne signe jamais ce qu’il n’a pas vérifié.";grave
+HS03-009;1:02;7;NARRATEUR;voix off;"Marco. Vingt-deux ans. Testeur.";
+HS03-010;1:06;7;JEUNE MARCO;dialogue;"Donnez-moi tout ce que vous avez. Je vais le casser.";enthousiaste
+HS03-011;1:14;8;JEUNE MARCO;dialogue;"Trouvé ! Si on tape deux fois sur Entrée, ça efface tout !";triomphant
+HS03-012;1:20;8;DÉVELOPPEUSE;dialogue;"Il est insupportable. On le garde.";amusée
+HS03-013;1:28;9;JEUNE MARCO;dialogue;"Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble.";fier
+HS03-014;1:38;10;NARRATEUR;voix off;"Pendant six mois, la lampe ne reste jamais rouge plus d’une heure.";
+HS03-015;1:49;11;DELMAS;dialogue;"Un logiciel de paie. Pour l’usine. Huit cents ouvriers. Livraison avant Noël.";pressé
+HS03-016;1:56;11;JEUNE MARCO;pensée;"L’usine. L’atelier quatre.";
+HS03-017;2:03;12;JEUNE MARCO;pensée;"Ligne 212. Comme le badge. Plus de trente ans d’ancienneté… et la paie tombe à zéro.";inquiet
+HS03-018;2:16;13;JEUNE MARCO;chuchotement;"C’est rouge.";à voix basse
+HS03-019;2:23;14;DELMAS;dialogue;"On livre demain. Signe.";sec
+HS03-020;2:26;14;JEUNE MARCO;dialogue;"C’est rouge, monsieur.";mal à l’aise
+HS03-021;2:30;14;DELMAS;dialogue;"Alors signe vert. On corrigera en janvier.";pressé
+HS03-022;2:38;15;DELMAS;dialogue;"Chef des tests. L’année prochaine, Marco, il est à toi.";chaleureux
+HS03-023;2:49;16;JEUNE MARCO;pensée;"Juste cette fois.";
+HS03-024;3:04;18;NARRATEUR;voix off;"Vingt-quatre décembre. Quarante-trois ouvriers ouvrent une enveloppe vide.";
+HS03-025;3:16;19;PÈRE;dialogue;"Zéro. Trente-cinq ans, et zéro.";calme
+HS03-026;3:20;19;PÈRE;dialogue;"Sûrement un jeune qui n’a pas vérifié.";calme, sans colère
+HS03-027;3:30;20;JEUNE MARCO;pensée;"Dis-le. Dis-le-lui.";étranglé
+HS03-028;3:39;21;JEUNE MARCO;pensée;"Je corrige. Je vérifie. Je revérifie.";déterminé, épuisé
+HS03-029;3:45;21;NARRATEUR;voix off;"Ils seront payés le vingt-six. Personne ne saura pourquoi.";
+HS03-030;3:54;22;MARCO;voix off;"Celui-là, je l’ai posé cette nuit-là. Je ne le méritais plus.";grave
+HS03-031;4:05;23;DELMAS;dialogue;"L’année prochaine, Marco.";distrait
+HS03-032;4:12;24;CHEFFE;dialogue;"L’année prochaine, Marco.";désolée, aimable
+HS03-033;4:20;25;JEUNE CHEF;dialogue;"L’année prochaine… Marc, c’est ça ?";sans lever les yeux
+HS03-034;4:28;26;MARCO;voix off;"Soixante-quatre rapports verts. Sur des projets rouges.";amer
+HS03-035;4:37;27;MARCO;dialogue;"Tu sais combien de sauveurs j’ai vus passer, petit ?";
+HS03-036;4:45;28;GÉRARD;dialogue;"Release Train Engineer, Marco. Un vrai titre. Une vraie prime.";
+HS03-037;4:54;29;MARCO;pensée;"Juste celui-là. Et celui-là. Ça ne change rien.";
+HS03-038;5:03;30;MARCO;voix off;"Trente ans que j’attendais un badge. Il ne pesait rien.";désabusé
+HS03-039;5:13;31;MARCO;voix off;"Et puis un petit s’est excusé. En trente ans, personne ne l’avait fait.";ému
+HS03-040;5:23;32;MARCO;dialogue;"Je prends les tests. Rien ne repart sans mon feu vert.";
+HS03-041;5:31;33;MARCO;dialogue;"Là. La ligne 212.";
+HS03-042;5:38;34;NARRATEUR;voix off;"Le dimanche suivant.";
+HS03-043;5:41;34;MARCO;dialogue;"Papa. Le Noël des enveloppes vides… C’était moi.";la voix qui tremble
+HS03-044;5:52;35;PÈRE;dialogue;"Je sais. C’est ta signature, en bas.";vieux, paisible
+HS03-045;6:02;36;MARCO;dialogue;"Tu le savais ? Depuis trente ans ?";bouleversé
+HS03-046;6:06;36;PÈRE;voix off;"Je contrôle tout. J’attendais que tu me le dises.";vieux, tendre
+HS03-047;6:15;37;MARCO;voix off;"Je te le rends.";à voix basse
+HS03-048;6:18;37;PÈRE;voix off;"Garde-le. Un contrôleur qui avoue une erreur, c’est un contrôleur.";vieux, tendre et fier
+HS03-049;6:28;38;PÈRE;dialogue;"Et si on te promet encore « l’année prochaine » ?";vieux, malicieux
+HS03-050;6:34;38;MARCO;dialogue;"… Je vérifierai.";un temps, puis un sourire
+HS03-051;6:41;39;YUKI;voix off;"C’est quoi, cette antiquité ?";amusée
+HS03-052;6:44;39;MARCO;voix off;"Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble.";fier
+HS03-053;6:53;40;KEVIN;dialogue;"Euh… elle est déjà rouge.";hésitant
+HS03-054;7:01;41;MARCO;dialogue;"Parfait. C’est qu’elle marche.";ravi
+HS03-055;7:17;43;NARRATEUR;voix off;"On ne signe jamais ce qu’on n’a pas vérifié. Même pour l’année prochaine.";
