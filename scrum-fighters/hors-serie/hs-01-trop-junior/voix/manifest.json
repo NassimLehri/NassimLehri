@@ -468,6 +468,19 @@
     "sizeBytes": 292878
   },
   {
+    "id": "HS01-037",
+    "order": 37,
+    "character": "JEUNE SOFIA",
+    "voice": "Zephyr",
+    "intention": "pensée intérieure, voix intime, proche du micro, brisée",
+    "text": "Trop junior.",
+    "filename": "HS01-037.wav",
+    "model": "gemini-3.1-flash-tts-preview",
+    "durationSeconds": 1.86,
+    "durationMs": 1860,
+    "sizeBytes": 89324
+  },
+  {
     "id": "HS01-038",
     "order": 38,
     "character": "NARRATEUR",
