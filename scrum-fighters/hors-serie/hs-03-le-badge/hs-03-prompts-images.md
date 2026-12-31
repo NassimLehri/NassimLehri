@@ -241,7 +241,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même cuisine, gros plan du visage du jeune Marco, de face. Il est livide, les yeux écarquillés, la gorge serrée, incapable de parler. La lueur d'une bougie tremble sur sa joue. Fond sombre et flou.
+Scène : dans une petite cuisine sombre, gros plan du visage du jeune Marco, de face. Il est livide, les yeux écarquillés, la gorge serrée, incapable de parler. La lueur d'une bougie tremble sur sa joue. Fond sombre et flou.
 
 Personnages (vignettes de la planche) :
 - MARCO À 22 ANS : 22 ans, cheveux NOIRS en bataille, à peine un début de barbe, chemise bleu clair aux manches retroussées, cravate bleu marine desserrée, pantalon gris anthracite. Même visage que la vignette, mais sans veste. Pas de lunettes, pas de gilet.
@@ -354,7 +354,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : dans la même cuisine, gros plan du visage de Marco, bouleversé : les sourcils relevés, les yeux humides, la bouche entrouverte. Trente ans de honte qui tombent d'un coup. Lumière douce de la fenêtre, fond flou.
+Scène : dans une petite cuisine claire, gros plan du visage de Marco, bouleversé : les sourcils relevés, les yeux humides, la bouche entrouverte. Trente ans de honte qui tombent d'un coup. Lumière douce de la fenêtre, fond flou.
 
 Personnages (vignettes de la planche) :
 - MARCO AUJOURD'HUI : 52 ans, cheveux argentés courts, barbe grise courte, gilet NOIR sans manches boutonné sur une chemise bleu clair aux manches retroussées, pantalon sombre, sans cravate. JAMAIS de lunettes.
