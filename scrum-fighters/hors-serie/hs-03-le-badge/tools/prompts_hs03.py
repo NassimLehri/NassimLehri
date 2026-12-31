@@ -27,7 +27,7 @@ Jo:"38 ans, cheveux noirs ébouriffés, barbe de trois jours, sweat à capuche n
 K:"22 ans, cheveux châtain clair ébouriffés, lunettes rondes à monture fine, chemise bleu clair aux manches retroussées, badge à cordon bleu marine, pantalon sombre."}
 PE="LE PÈRE (pas sur la planche) : 55 ans, ouvrier, visage carré et doux, cheveux gris courts, épaisse moustache grise, veste de travail en toile bleue délavée sur une chemise à carreaux. Pas de lunettes."
 PV="LE PÈRE a maintenant 85 ans : même visage carré et doux, même moustache, devenue toute blanche, cheveux blancs clairsemés, gros gilet de laine brun sur une chemise à carreaux. Pas de lunettes."
-DV="LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, longs cheveux roux ondulés, veste vieux rose sur un chemisier blanc, sans lunettes."
+DV="LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, cheveux roux bouclés courts, grandes lunettes rondes, pull jaune moutarde sur une chemise beige, pantalon brun."
 BA="un vieux badge d'usine : une petite plaque ovale en LAITON doré, usée et rayée, avec un trou en haut"
 LA="une grosse lampe d'atelier : un boîtier gris en métal avec deux ampoules rondes côte à côte, une ROUGE à gauche et une VERTE à droite"
 CU="une petite cuisine ouvrière (table en bois, toile cirée à carreaux bleus, vieille horloge murale sans chiffres, buffet, suspension à lumière chaude)"
