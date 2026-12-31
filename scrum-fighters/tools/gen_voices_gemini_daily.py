@@ -35,7 +35,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 3
          'JEUNE MARCO': 'Rasalgethi', 'PÈRE': 'Schedar', 'DELMAS': 'Iapetus', 'DÉVELOPPEUSE': 'Despina', 'CHEFFE': 'Pulcherrima', 'JEUNE CHEF': 'Zubenelgenubi',
          # hors-série 4
-         'JEUNE JO': 'Umbriel', 'INÈS': 'Aoede', 'BOULANGÈRE': 'Gacrux'}
+         'JEUNE JO': 'Umbriel', 'INÈS': 'Aoede', 'BOULANGÈRE': 'Gacrux',
+         # hors-série 5
+         'JEUNE GÉRARD': 'Algenib', 'PAUL': 'Schedar', 'VALMONT': 'Sadaltager', 'CHEFFE DE GARE': 'Gacrux', 'ÉTUDIANTE': 'Leda'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -69,7 +71,12 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'JEUNE CHEF': "chef de service de 28 ans, voix distraite et indifférente",
                'JEUNE JO': "jeune informaticien de 26 ans, voix claire, solaire et rieuse, qui s'éteint peu à peu",
                'INÈS': "Scrum Master de 35 ans, voix chaude, franche et courageuse",
-               'BOULANGÈRE': "boulangère de 60 ans, voix forte, bourrue et drôle, au grand cœur"})
+               'BOULANGÈRE': "boulangère de 60 ans, voix forte, bourrue et drôle, au grand cœur",
+               'JEUNE GÉRARD': "jeune chef de projet de 26 ans, voix claire, chaleureuse et sincère, qui se raidit peu à peu",
+               'PAUL': "développeur au grand cœur, voix grave, chaude et franche",
+               'VALMONT': "grand patron de 60 ans, voix grave, lente, feutrée et paternelle, glaçante, il ne crie jamais",
+               'CHEFFE DE GARE': "cheffe de gare de 50 ans, voix forte, bourrue et directe",
+               'ÉTUDIANTE': "étudiante de 21 ans, voix vive, franche et malicieuse"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

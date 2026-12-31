@@ -18,7 +18,8 @@ SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', '
            'CHEF DE PHÉNIX': 'ChefPhenix', 'MEMBRE DU CONSEIL': 'Conseil', 'JEUNE SOFIA': 'JeuneSofia', 'NOUVELLE PO': 'NouvellePO',
            'HOMME AU CARTON': 'HommeAuCarton', 'MÈRE': 'Mere',
            'JEUNE MARCO': 'JeuneMarco', 'PÈRE': 'Pere', 'DÉVELOPPEUSE': 'Developpeuse', 'JEUNE CHEF': 'JeuneChef',
-           'JEUNE JO': 'JeuneJo', 'INÈS': 'Ines', 'BOULANGÈRE': 'Boulangere'}
+           'JEUNE JO': 'JeuneJo', 'INÈS': 'Ines', 'BOULANGÈRE': 'Boulangere',
+           'JEUNE GÉRARD': 'JeuneGerard', 'CHEFFE DE GARE': 'CheffeDeGare', 'ÉTUDIANTE': 'Etudiante'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
 

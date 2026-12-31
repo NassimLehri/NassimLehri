@@ -1,0 +1,49 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS05-001;0:01;1;GÉRARD;dialogue;"Un Gantt ne vous dira jamais la vérité. Des questions ?";professeur, tranquille
+HS05-002;0:09;2;ÉTUDIANTE;dialogue;"Alors pourquoi vous en gardez un, encadré ?";franche
+HS05-003;0:18;3;GÉRARD;dialogue;"Parce que c’est mon premier. Et qu’il est faux.";à voix basse
+HS05-004;0:30;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Le gardien du Gantt.";
+HS05-005;0:38;5;NARRATEUR;voix off;"Trente ans plus tôt. Gérard Bastion a vingt-six ans. Et une équipe.";
+HS05-006;0:45;5;JEUNE GÉRARD;dialogue;"Toujours au crayon ! Comme ça, on corrige tous les soirs.";enthousiaste
+HS05-007;0:54;6;PAUL;dialogue;"Un chef qui sert l’eau. On aura tout vu.";amusé
+HS05-008;0:58;6;JEUNE GÉRARD;dialogue;"Toi, tu codes. Moi, j’enlève la soif.";chaleureux
+HS05-009;1:06;7;PAUL;dialogue;"Tiens. Elle survit à tout. Sauf à l’oubli.";chaleureux
+HS05-010;1:15;8;JEUNE GÉRARD;dialogue;"On vous prépare un logiciel. Huit modules. De quoi avez-vous vraiment besoin ?";curieux
+HS05-011;1:23;8;CHEFFE DE GARE;dialogue;"De savoir quel train est en retard. Les voyageurs pardonnent un retard. Jamais un mensonge.";bourrue
+HS05-012;1:34;9;PAUL;dialogue;"On en termine deux par mois. Il en reste quatre.";
+HS05-013;1:39;9;JEUNE GÉRARD;dialogue;"Donc deux mois. Et on en a promis un.";pensif
+HS05-014;1:48;10;JEUNE GÉRARD;pensée;"Un mois de retard. Autant le dire tout de suite.";serein
+HS05-015;1:57;11;JEUNE GÉRARD;dialogue;"Nous aurons un mois de retard. Je préfère vous le dire aujourd’hui.";sincère
+HS05-016;2:08;12;VALMONT;dialogue;"Je ne vois pas de retard. Je vois un chef que son équipe n’écoute pas.";très calme
+HS05-017;2:27;14;VALMONT;dialogue;"Le crayon, c’est pour ceux qui doutent. À l’encre, Gérard.";paternel
+HS05-018;2:40;15;JEUNE GÉRARD;pensée;"Juste un trait.";à mi-voix
+HS05-019;2:46;16;JEUNE GÉRARD;dialogue;"On livre à la date prévue.";raide
+HS05-020;2:50;16;PAUL;dialogue;"Tu sais très bien que c’est impossible.";incrédule
+HS05-021;2:54;16;JEUNE GÉRARD;dialogue;"C’est sur le plan.";sec
+HS05-022;3:01;17;NARRATEUR;voix off;"Quatre semaines sans un dimanche. Il n’apporte plus d’eau. Il apporte des dates.";
+HS05-023;3:14;18;JEUNE GÉRARD;dialogue;"Paul ? … Paul !";effrayé
+HS05-024;3:24;19;NARRATEUR;voix off;"Paul s’en sortira. Mais il ne reviendra pas.";
+HS05-025;3:35;20;NARRATEUR;voix off;"Le jour prévu, on livre. Et plus un seul train n’affiche la bonne heure.";
+HS05-026;3:47;21;VALMONT;dialogue;"Un incident a toujours un nom. Le vôtre, Gérard… ou l’un des leurs.";doux
+HS05-027;3:59;22;JEUNE GÉRARD;pensée;"Il est à l’hôpital. Il ne le saura même pas.";la gorge serrée
+HS05-028;4:11;23;JEUNE GÉRARD;chuchotement;"Paul Mercier.";dans un souffle
+HS05-029;4:18;24;VALMONT;dialogue;"Un plan parfait. Encadrez-le.";satisfait
+HS05-030;4:28;25;JEUNE GÉRARD;pensée;"Plus jamais je ne serai celui qui tremble.";dur
+HS05-031;4:38;26;GÉRARD;dialogue;"Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.";
+HS05-032;4:47;27;GÉRARD;dialogue;"Comme demandé ? Mais… je ne vous ai jamais demandé ça, Ren.";surpris, désolé, parfait
+HS05-033;4:56;28;GÉRARD;voix off;"Tout ce qu’on m’avait fait, je l’avais appris par cœur.";grave
+HS05-034;5:05;29;GÉRARD;voix off;"Et puis un homme que j’avais détruit m’a servi un verre d’eau.";ému
+HS05-035;5:16;30;GÉRARD;voix off;"Trente ans. Un cadre, un stylo, et une plante que j’avais oubliée.";las
+HS05-036;5:27;31;ÉTUDIANTE;dialogue;"Et Paul ?";doucement
+HS05-037;5:35;32;GÉRARD;dialogue;"… Je ne suis jamais allé le voir.";honteux
+HS05-038;5:45;33;PAUL;voix off;"Bastion.";à 62 ans, voix vieillie, grave
+HS05-039;5:53;34;GÉRARD;dialogue;"Le retard était vrai. Et le coupable, c’était moi. J’ai écrit ton nom.";droit, la voix basse
+HS05-040;6:05;35;PAUL;dialogue;"Je le sais depuis trente ans. Et je ne te pardonne pas.";à 62 ans, voix vieillie, dur et calme
+HS05-041;6:16;36;GÉRARD;voix off;"Je ne suis pas venu pour ça. Je suis venu corriger le plan.";calme
+HS05-042;6:28;37;PAUL;dialogue;"Au début, tu nous apportais de l’eau. C’est ce type-là que j’aurais aimé revoir.";à 62 ans, voix vieillie, plus bas
+HS05-043;6:41;38;PAUL;voix off;"Une bouture. Arrose-la. Après… on verra.";à 62 ans, voix vieillie, bourru
+HS05-044;6:54;39;GÉRARD;pensée;"On verra.";un sourire qui tremble
+HS05-045;7:02;40;GÉRARD;dialogue;"Leçon numéro deux. Un plan, ça se dessine au crayon.";professeur, complice
+HS05-046;7:12;41;ÉTUDIANTE;dialogue;"Et si on est en retard ?";malicieuse
+HS05-047;7:19;42;GÉRARD;dialogue;"On le dit. Le jour même.";un vrai sourire
+HS05-048;7:37;44;NARRATEUR;voix off;"La peur se transmet. Un verre d’eau aussi.";

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "HS05-031",
+  "order": 31,
+  "character": "GÉRARD",
+  "voice": "Algenib",
+  "intention": "",
+  "text": "Ici, chacun reste à sa place. C’est comme ça que les trains arrivent à l’heure.",
+  "filename": "HS05-031.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 6.251,
+  "durationMs": 6250,
+  "sizeBytes": 300090,
+  "reprise": "E01-047"
+ },
+ {
+  "id": "HS05-032",
+  "order": 32,
+  "character": "GÉRARD",
+  "voice": "Algenib",
+  "intention": "surpris, désolé, parfait",
+  "text": "Comme demandé ? Mais… je ne vous ai jamais demandé ça, Ren.",
+  "filename": "HS05-032.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 4.42,
+  "durationMs": 4420,
+  "sizeBytes": 212238,
+  "fidelity": 0.82,
+  "heard": "comme demandée. Mais je ne vous ai jamais demandé ça, Reine.",
+  "reprise": "E03-028"
+ }
+]
