@@ -1,0 +1,18 @@
+[
+ {
+  "id": "HS06-043",
+  "order": 43,
+  "character": "GÉRARD",
+  "voice": "Algenib",
+  "intention": "chuchoté, complice",
+  "text": "Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?",
+  "filename": "HS06-043.wav",
+  "model": "aistudio",
+  "durationSeconds": 3.94,
+  "durationMs": 3940,
+  "sizeBytes": 189198,
+  "fidelity": 0.74,
+  "heard": "entre nous vous saviez que reine s avait vire de sa derniere boite",
+  "reprise": "E02-025"
+ }
+]

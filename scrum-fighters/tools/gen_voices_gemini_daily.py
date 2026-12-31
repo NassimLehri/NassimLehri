@@ -37,7 +37,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 4
          'JEUNE JO': 'Umbriel', 'INÈS': 'Aoede', 'BOULANGÈRE': 'Gacrux',
          # hors-série 5
-         'JEUNE GÉRARD': 'Algenib', 'PAUL': 'Schedar', 'VALMONT': 'Sadaltager', 'CHEFFE DE GARE': 'Gacrux', 'ÉTUDIANTE': 'Leda'}
+         'JEUNE GÉRARD': 'Algenib', 'PAUL': 'Schedar', 'VALMONT': 'Sadaltager', 'CHEFFE DE GARE': 'Gacrux', 'ÉTUDIANTE': 'Leda',
+         # hors-série 6
+         'INFIRMIÈRE': 'Despina'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -76,7 +78,8 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'PAUL': "développeur au grand cœur, voix grave, chaude et franche",
                'VALMONT': "grand patron de 60 ans, voix grave, lente, feutrée et paternelle, glaçante, il ne crie jamais",
                'CHEFFE DE GARE': "cheffe de gare de 50 ans, voix forte, bourrue et directe",
-               'ÉTUDIANTE': "étudiante de 21 ans, voix vive, franche et malicieuse"})
+               'ÉTUDIANTE': "étudiante de 21 ans, voix vive, franche et malicieuse",
+               'INFIRMIÈRE': "infirmière de nuit de 45 ans, voix chaude, pressée et fatiguée"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

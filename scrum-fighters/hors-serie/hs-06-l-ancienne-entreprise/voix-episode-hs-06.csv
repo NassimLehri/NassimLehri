@@ -1,0 +1,59 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS06-001;0:01;1;NARRATEUR;voix off;"Un petit bureau. Deux chaises. Et quatre cents entreprises qui appellent.";
+HS06-002;0:12;2;DAICHI;dialogue;"Trois cartes chacun. Tu tiens la règle ?";léger
+HS06-003;0:17;2;REN;dialogue;"Évidemment.";trop vite
+HS06-004;0:23;3;DAICHI;dialogue;"Alors retourne le tableau.";très calme
+HS06-005;0:33;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. L’ancienne entreprise.";
+HS06-006;0:42;5;NARRATEUR;voix off;"Douze ans plus tôt. Une autre entreprise. Un autre tableau.";
+HS06-007;0:48;5;JEUNE REN;dialogue;"La règle de trois ! Personne ne porte plus de trois cartes !";enthousiaste
+HS06-008;0:57;6;JEUNE DAICHI;dialogue;"On arrête de commencer. On commence à finir.";amusé
+HS06-009;1:04;7;JEUNE DAICHI;dialogue;"C’est quoi, ce vieux bol ?";amusé
+HS06-010;1:08;7;JEUNE REN;dialogue;"La tasse d’Okabe. Mon maître. Il dit que je ne sais pas demander de l’aide.";souriant
+HS06-011;1:15;7;JEUNE DAICHI;dialogue;"Et c’est vrai ?";curieux
+HS06-012;1:18;7;JEUNE REN;dialogue;"Non. Je m’en sors très bien.";souriant
+HS06-013;1:24;8;JEUNE DAICHI;dialogue;"On nous a commandé quarante fonctions. Laquelle vous aiderait le plus ?";en marchant
+HS06-014;1:31;8;INFIRMIÈRE;dialogue;"Une seule. Savoir où il y a un lit libre.";sans s’arrêter
+HS06-015;1:41;9;JEUNE REN;pensée;"Onze appels. Pour un lit. Voilà par quoi on commence.";décidé
+HS06-016;1:50;10;JEUNE REN;dialogue;"Une seule chose. Mais finie !";rayonnant
+HS06-017;1:58;11;JEUNE DAICHI;dialogue;"Promets-moi un truc. Si tu coules, tu le dis.";mi-sérieux
+HS06-018;2:03;11;JEUNE REN;dialogue;"Promis. Et toi ?";la bouche pleine
+HS06-019;2:06;11;JEUNE DAICHI;dialogue;"Moi ? Je flotte.";riant
+HS06-020;2:14;12;MANAGER;dialogue;"Le client veut tout pour vendredi ! Tout !";hurlant
+HS06-021;2:23;13;JEUNE DAICHI;voix off;"On en termine deux par semaine, monsieur.";poli, ferme
+HS06-022;2:27;13;MANAGER;dialogue;"Alors travaillez plus vite.";froid
+HS06-023;2:35;14;JEUNE REN;dialogue;"Rentre chez toi. Je la prends.";doux
+HS06-024;2:44;15;JEUNE REN;pensée;"Juste celle-là.";à mi-voix
+HS06-025;2:51;16;JEUNE DAICHI;dialogue;"Trois cartes chacun. Tu vois ? Ça tient !";fier
+HS06-026;2:56;16;JEUNE REN;dialogue;"Ça tient.";la voix fatiguée
+HS06-027;3:05;17;JEUNE REN;pensée;"Derrière, personne ne regarde.";las
+HS06-028;3:14;18;JEUNE DAICHI;dialogue;"Tu dors, en ce moment ?";inquiet
+HS06-029;3:17;18;JEUNE REN;voix off;"Bien sûr.";trop vite
+HS06-030;3:20;18;JEUNE DAICHI;pensée;"Il ment. Je lui en parle demain.";troublé
+HS06-031;3:30;19;JEUNE REN;pensée;"Encore une nuit. Juste une. Après, ça ira mieux.";
+HS06-032;3:39;20;JEUNE DAICHI;dialogue;"Ren ! REN ! Appelez une ambulance !";criant
+HS06-033;3:47;21;JEUNE DAICHI;dialogue;"Tiens bon. Je te tiens. Je ne te lâche pas.";à bout de souffle
+HS06-034;3:56;22;INFIRMIÈRE;dialogue;"Lit douze. Il est libre. On y va !";vive
+HS06-035;4:06;23;INFIRMIÈRE;dialogue;"C’est votre écran. Celle-là, vous l’aviez finie.";douce
+HS06-036;4:16;24;JEUNE DAICHI;pensée;"Trois cartes. Il n’avait que trois cartes…";perdu
+HS06-037;4:28;25;JEUNE DAICHI;pensée;"Quatorze. Il coulait. Et j’ai dit : demain.";effondré
+HS06-038;4:38;26;JEUNE DAICHI;voix off;"Ce n’est pas lui qu’il faut réparer. C’est le travail.";il écrit, grave
+HS06-039;4:49;27;MANAGER;dialogue;"« Instable ». Merci pour la note, Mori. Il ne reviendra pas.";plat, sans lever les yeux
+HS06-040;4:55;27;JEUNE DAICHI;dialogue;"Ce n’est pas ce que j’ai écrit !";la voix cassée
+HS06-041;5:03;28;JEUNE DAICHI;chuchotement;"J’ai voulu te défendre. J’ai signé ton renvoi.";dans un souffle
+HS06-042;5:14;29;NARRATEUR;voix off;"Il n’est jamais revenu. Il s’est juré de ne plus jamais supplier un système.";
+HS06-043;5:26;30;GÉRARD;chuchotement;"Entre nous… vous saviez que Ren s’est fait virer de sa dernière boîte ?";
+HS06-044;5:37;31;REN;dialogue;"Cinq. Seulement cinq.";un peu honteux
+HS06-045;5:47;32;DAICHI;dialogue;"La rumeur, à la Tour. Les « notes envoyées à la direction ». C’était la mienne.";honteux
+HS06-046;5:59;33;REN;dialogue;"« Ren ne demandera jamais d’aide. Alors je la demande pour lui. »";il lit, lentement
+HS06-047;6:12;34;DAICHI;dialogue;"J’ai vu ta main trembler. Et j’ai attendu le lendemain.";sincère
+HS06-048;6:18;34;DAICHI;dialogue;"Douze ans que j’attends que tu m’en veuilles.";plus bas
+HS06-049;6:27;35;REN;dialogue;"Je t’avais promis de te le dire, si je coulais. C’est moi qui ai menti.";triste, apaisé
+HS06-050;6:39;36;REN;voix off;"La tasse, sur ma table de nuit… J’ai cru que c’était Okabe.";songeur
+HS06-051;6:45;36;DAICHI;voix off;"Okabe aurait attendu ton réveil.";un demi-sourire
+HS06-052;6:55;37;REN;dialogue;"Daichi. J’ai besoin d’aide.";avec effort
+HS06-053;7:05;38;DAICHI;dialogue;"Il t’a fallu douze ans.";ému
+HS06-054;7:08;38;REN;voix off;"Et cinq cartes.";souriant
+HS06-055;7:18;39;DAICHI;dialogue;"Voilà. Contre le mur. Plus d’envers.";satisfait
+HS06-056;7:26;40;REN;dialogue;"Un hôpital. Ils veulent quarante fonctions.";la main sur le combiné
+HS06-057;7:30;40;DAICHI;dialogue;"Dis-leur une.";riant
+HS06-058;7:45;42;NARRATEUR;voix off;"Personne ne voit l’envers du tableau. Sauf si tu le retournes.";
