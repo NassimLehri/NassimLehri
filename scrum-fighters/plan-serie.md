@@ -41,7 +41,7 @@ Format : 6 à 8 minutes, hors arc principal, publiables entre deux saisons ou pe
 - **Rythme** : un tous les quinze jours.
 - **Ne rien dévoiler** : la vague 1 ne doit rien révéler de la saison 2.
 - **Rangement** : `hors-serie/hs-NN-titre/`, et tous les fichiers préfixés par `hs-NN-` (à ne pas confondre avec `sN-`, réservé aux saisons).
-- **Scripts écrits** : `hors-serie/hs-01-trop-junior/hs-01-script.md`, `hors-serie/hs-02-premier-jour/hs-02-script.md`, `hors-serie/hs-03-le-badge/hs-03-script.md`.
+- **Scripts écrits** : `hors-serie/hs-01-trop-junior/hs-01-script.md`, `hors-serie/hs-02-premier-jour/hs-02-script.md`, `hors-serie/hs-03-le-badge/hs-03-script.md`, `hors-serie/hs-04-douze-ans-de-nuits/hs-04-script.md`.
 
 ### Les dix épisodes
 
