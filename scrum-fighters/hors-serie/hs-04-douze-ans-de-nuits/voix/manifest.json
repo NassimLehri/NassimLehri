@@ -1,0 +1,16 @@
+[
+ {
+  "id": "HS04-038",
+  "order": 38,
+  "character": "JO",
+  "voice": "Umbriel",
+  "intention": "amusé",
+  "text": "Tiens, tiens… Un nouveau.",
+  "filename": "HS04-038.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 2.811,
+  "durationMs": 2810,
+  "sizeBytes": 134970,
+  "reprise": "E01-077"
+ }
+]

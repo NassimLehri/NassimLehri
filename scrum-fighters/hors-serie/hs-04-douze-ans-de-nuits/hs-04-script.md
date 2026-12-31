@@ -1,4 +1,4 @@
-# SCRUM FIGHTERS, hors-série 4 : « Douze ans de nuits » (≈ 7 min 30)
+# SCRUM FIGHTERS, hors-série 4 : « Douze ans de nuits » (≈ 8 min)
 
 Épisode spécial sur le passé de Jo, à publier **entre les saisons 2 et 3**, après « La veille ». Il se passe quelques semaines après la fin de la saison 2 et ne dévoile rien de la saison 3. Même format que les épisodes. Pour la synthèse vocale, « Ren » s'écrit « Renne ».
 

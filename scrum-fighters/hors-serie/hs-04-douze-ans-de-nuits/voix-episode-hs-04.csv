@@ -1,0 +1,57 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS04-001;0:01;1;NADIA;pensée;"Non. Non, non, non… J’ai tout effacé.";paniquée
+HS04-002;0:09;2;NADIA;dialogue;"C’est ma faute. Vous allez me renvoyer ?";en larmes
+HS04-003;0:14;2;JO;dialogue;"D’abord, on répare. Ensuite, je te raconte une histoire.";calme
+HS04-004;0:23;3;JO;dialogue;"Moi aussi, j’ai tout effacé. Un vendredi soir.";à voix basse
+HS04-005;0:33;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Douze ans de nuits.";
+HS04-006;0:41;5;NARRATEUR;voix off;"Douze ans plus tôt. En ce temps-là, Jo travaille le jour.";
+HS04-007;0:47;5;JEUNE JO;dialogue;"Midi. La meilleure heure du monde.";heureux
+HS04-008;0:54;6;INÈS;dialogue;"Inès. Scrum Master. La toute première de la Tour, il paraît.";chaleureuse
+HS04-009;1:00;6;JEUNE JO;dialogue;"Scrum quoi ?";amusé
+HS04-010;1:06;7;JEUNE JO;dialogue;"Les sauvegardes. On en fait tous les jours. On ne les a jamais testées.";
+HS04-011;1:13;7;INÈS;dialogue;"Alors on ne sait pas si on en a.";pensive
+HS04-012;1:19;8;JEUNE JO;dialogue;"Une journée. Juste pour vérifier que les sauvegardes marchent.";insistant
+HS04-013;1:26;8;GÉRARD;dialogue;"Une journée pour vérifier que tout va bien ? Ce n’est pas sur mon Gantt.";sans lever les yeux
+HS04-014;1:35;9;GÉRARD;dialogue;"Quatorze mois de travail. On livre tout. Ce soir.";
+HS04-015;1:41;9;INÈS;dialogue;"Tout d’un coup ? Un vendredi ?";inquiète
+HS04-016;1:48;10;JEUNE JO;pensée;"Quatorze mois de travail. Sur une seule touche.";tendu
+HS04-017;2:00;11;JEUNE JO;dialogue;"Les dossiers des clients… Il n’y en a plus.";sonné
+HS04-018;2:09;12;JEUNE JO;pensée;"Vides. Elles sont toutes vides.";anéanti
+HS04-019;2:18;13;NARRATEUR;voix off;"Trois nuits blanches. Dossier par dossier. Depuis le papier.";
+HS04-020;2:32;14;INÈS;chuchotement;"Tous. Tu les as tous retrouvés.";tendre, épuisée
+HS04-021;2:43;15;GÉRARD;dialogue;"Une seule question. Qui a appuyé sur le bouton ?";froid
+HS04-022;2:55;16;JEUNE JO;dialogue;"… Moi.";à voix basse
+HS04-023;3:03;17;INÈS;dialogue;"On ne cherche pas qui. On cherche comment.";ferme
+HS04-024;3:07;17;INÈS;dialogue;"Comment une seule touche peut-elle tout effacer ?";droite, courageuse
+HS04-025;3:16;18;GÉRARD;dialogue;"Mademoiselle. Un incident a toujours un nom.";glacial
+HS04-026;3:27;19;JEUNE JO;pensée;"Midi. Et plus personne ne s’assoit à ma table.";seul
+HS04-027;3:38;20;JEUNE JO;dialogue;"Mettez-moi de nuit.";éteint
+HS04-028;3:41;20;GÉRARD;dialogue;"Il n’y a personne, la nuit.";surpris
+HS04-029;3:44;20;JEUNE JO;dialogue;"Justement.";bas
+HS04-030;3:58;22;NARRATEUR;voix off;"Première nuit. Vingt-deux heures. Il fait une sauvegarde. Et il la teste.";
+HS04-031;4:11;23;INÈS;dialogue;"Ils disent que je suis fragile. Que j’invente. Toi, tu vois tout. Dis-leur.";épuisée, suppliante
+HS04-032;4:24;24;JO;voix off;"J’avais les messages. J’avais les preuves. Et je me suis tu.";honteux
+HS04-033;4:35;25;JO;voix off;"Une deuxième. Un troisième. Sept, en tout. Je gardais tout, et je ne disais rien.";grave
+HS04-034;4:49;26;JO;pensée;"Quatre heures dix. Chaque nuit, la même cliente. Chaque nuit, elle attend trois minutes.";intrigué
+HS04-035;5:02;27;BOULANGÈRE;dialogue;"C’est vous, les trois minutes ? Ma pâte, elle, elle n’attend pas !";bourrue, drôle
+HS04-036;5:11;28;BOULANGÈRE;dialogue;"Quatre secondes ! Pour vous, les croissants, c’est gratuit. À vie.";ravie
+HS04-037;5:17;28;JO;voix off;"En douze ans, c’était ma seule réunion.";tendre
+HS04-038;5:25;29;JO;dialogue;"Tiens, tiens… Un nouveau.";amusé
+HS04-039;5:33;30;JO;voix off;"Le huitième. Lui, je suis monté lui parler.";un sourire dans la voix
+HS04-040;5:41;31;JO;voix off;"Et j’ai enfin tout sorti. Les sept. Et lui.";ferme
+HS04-041;5:51;32;NADIA;dialogue;"Tout est revenu !";soulagée, en larmes
+HS04-042;5:54;32;JO;dialogue;"La sauvegarde de vingt-deux heures. Testée. Comme toutes les nuits.";tranquille
+HS04-043;6:04;33;NADIA;pensée;"Ils vont demander qui.";apeurée
+HS04-044;6:13;34;KEVIN;dialogue;"On ne cherche pas qui. On cherche comment.";doux et sûr de lui
+HS04-045;6:23;35;INÈS;voix off;"On ne cherche pas qui…";souvenir, lointaine
+HS04-046;6:31;36;YUKI;dialogue;"Pourquoi une seule touche a pu tout effacer ?";
+HS04-047;6:36;36;MARCO;dialogue;"Parce que rien ne la retenait.";pensif
+HS04-048;6:40;36;SOFIA;dialogue;"Alors on ajoute une sécurité. Aujourd’hui. Avant tout le reste.";décidée
+HS04-049;6:49;37;JO;dialogue;"Merci, Nadia. Sans toi, on ne l’aurait jamais trouvée, cette touche.";bourru et tendre
+HS04-050;7:02;38;JO;dialogue;"Inès ? C’est Jo. J’aurais dû parler, ce jour-là.";la voix qui tremble
+HS04-051;7:14;39;INÈS;dialogue;"On ne cherche pas qui, Jo. Tu te souviens ?";un temps, puis douce
+HS04-052;7:18;39;INÈS;dialogue;"Alors arrête de te chercher, toi.";très douce
+HS04-053;7:40;42;REN;dialogue;"Et cette nuit, qui garde les serveurs ?";souriant
+HS04-054;7:45;42;JO;dialogue;"Personne. Tout est testé.";tranquille
+HS04-055;7:49;42;JO;dialogue;"Midi. La meilleure heure du monde.";heureux
+HS04-056;7:57;43;NARRATEUR;voix off;"Quand tout casse, ne cherchez pas qui. Cherchez comment. Et n’attendez pas douze ans pour le dire.";
