@@ -31,7 +31,7 @@ Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoi
 Scène : dans la même salle de classe, gros plan : Gérard professeur tient à deux mains le vieux CADRE EN BOIS brun de la planche, avec son planning en barres un peu jauni sous le verre. Il le regarde avec honte et tendresse. Tableau vert flou derrière lui.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 
 Gérard est seul. Barres de planning grises et bleues, sans texte. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
@@ -366,7 +366,7 @@ Scène : dans la salle de classe, gros plan sur Gérard professeur, debout derri
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Gérard professeur et la salle. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 
 Gérard est seul. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
@@ -382,7 +382,7 @@ Scène : le matin, une grande serre ancienne en verre et en fer, remplie de plan
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Gérard professeur et le cadre. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 - PAUL, 62 ANS (pas sur la planche) : le même homme avec trente ans de plus : grand, large d'épaules, cheveux et barbe BLANCS avec des reflets roux, taches de rousseur, peau hâlée, chemise à carreaux verte, tablier de jardinier en toile brune.
 
 Exactement deux personnes. Soigne la serre : elle resservira. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
@@ -399,7 +399,7 @@ Scène : dans la même serre, dans une allée entre les plantes. Gérard profess
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Gérard professeur, Paul âgé et la serre. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 - PAUL, 62 ANS (pas sur la planche) : le même homme avec trente ans de plus : grand, large d'épaules, cheveux et barbe BLANCS avec des reflets roux, taches de rousseur, peau hâlée, chemise à carreaux verte, tablier de jardinier en toile brune.
 
 Exactement deux personnes. Les deux visages sont bien visibles. Soigne Paul âgé : il resservira. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
@@ -427,7 +427,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : très gros plan dans la serre : deux mains âgées, manches de laine GRISE et poignets blancs, tendent une vieille feuille jaunie avec un planning en barres. Une des barres a été prolongée au CRAYON, avec des hachures fraîches. En bas, un petit rectangle vide. Sous la feuille, un cadre en bois brun, vide.
+Scène : très gros plan dans la serre : deux mains âgées, manches et poignets de chemise BLANCHE, tendent une vieille feuille jaunie avec un planning en barres. Une des barres a été prolongée au CRAYON, avec des hachures fraîches. En bas, un petit rectangle vide. Sous la feuille, un cadre en bois brun, vide.
 
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : la barre et son prolongement au crayon. Ne recopie pas sa composition, dessine la nouvelle scène.
 
@@ -474,7 +474,7 @@ Scène : devant la serre, au soleil, sur un vieux banc en bois. Gérard professe
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Gérard professeur et la serre. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 
 Gérard est seul. Laisse le haut de l'image dégagé : j'y ajoute une jauge. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs franches et chaudes. Format paysage 16:9.
@@ -490,7 +490,7 @@ Scène : dans la salle de classe ensoleillée. Le cadre en bois, VIDE, est posé
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : l'étudiante et la salle. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 - L'ÉTUDIANTE (pas sur la planche) : 21 ans, adulte, peau noire, longues tresses fines attachées en arrière, veste en jean sur un t-shirt blanc, pantalon beige, regard vif et franc.
 
 Exactement deux personnes au premier plan ; quelques jeunes adultes flous au fond. La feuille est entièrement blanche. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
@@ -523,7 +523,7 @@ Scène : dans la même salle, Gérard professeur pose un grand VERRE D'EAU sur l
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : le geste et le cadrage seulement, aucune des personnes. 
 
 Personnages :
-- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS boutonné sur une chemise blanche à col, pantalon noir. PAS de cravate, pas de veste.
+- GÉRARD PROFESSEUR : 57 ans, cheveux gris peignés en arrière, lunettes fines, gilet de laine GRIS SANS MANCHES, boutonné sur une chemise blanche à col (manches de chemise blanches visibles), pantalon noir. PAS de cravate, pas de veste.
 - L'ÉTUDIANTE (pas sur la planche) : 21 ans, adulte, peau noire, longues tresses fines attachées en arrière, veste en jean sur un t-shirt blanc, pantalon beige, regard vif et franc.
 
 Exactement deux personnes. Pas de plateau. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.

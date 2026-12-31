@@ -12,7 +12,7 @@
   - **Monsieur Valmont**, le patron : 60 ans, cheveux blancs plaqués, costume noir, bague. Il ne crie jamais.
   - **La cheffe de gare** : 50 ans, casquette et uniforme bleu, sifflet.
   - **L'étudiante** : 21 ans, cheveux noirs tressés, veste en jean.
-  - **Gérard au présent**, professeur : cheveux gris, gilet de laine gris, chemise blanche, sans cravate.
+  - **Gérard au présent**, professeur : cheveux gris, gilet de laine gris sans manches, chemise blanche, sans cravate.
 - **Les objets** : le **crayon** contre le **stylo** ; le **cadre** ; le **verre d'eau** ; la **plante**. Le cadre, le stylo et la plante sont ceux du carton de la saison 2 (épisode 5).
 - **Pratiques mises en scène** : le plan qu'on corrige tous les jours, **compter ce qui est terminé** pour prévoir (deux modules par mois, il en reste quatre), aller voir **sur le terrain** ce dont l'utilisatrice a besoin (la gare), dire un retard le jour même, et ce que coûte une date imposée.
 - **Compteur** : « RETARD ANNONCÉ : 1 MOIS → 0 ».
