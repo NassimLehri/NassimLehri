@@ -81,7 +81,7 @@ La planche jointe donne les personnages et les décors. L'autre image jointe ser
 Personnages (vignettes de la planche) :
 - MARCO À 22 ANS : 22 ans, cheveux NOIRS en bataille, à peine un début de barbe, chemise bleu clair aux manches retroussées, cravate bleu marine desserrée, pantalon gris anthracite. Même visage que la vignette, mais sans veste. Pas de lunettes, pas de gilet.
 
-Exactement quatre personnes. LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, cheveux roux bouclés courts, grandes lunettes, pull moutarde. On ne voit pas le contenu de l'écran. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Aucun rouge vif ni vert vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement quatre personnes. LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, longs cheveux roux ondulés, veste vieux rose sur un chemisier blanc, sans lunettes. On ne voit pas le contenu de l'écran. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Aucun rouge vif ni vert vif sur l'image. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir (en couleur, pas en sépia). Format paysage 16:9.
 ```
 
@@ -113,7 +113,7 @@ La planche jointe donne les personnages et les décors. L'autre image jointe ser
 Personnages (vignettes de la planche) :
 - MARCO À 22 ANS : 22 ans, cheveux NOIRS en bataille, à peine un début de barbe, chemise bleu clair aux manches retroussées, cravate bleu marine desserrée, pantalon gris anthracite. Même visage que la vignette, mais sans veste. Pas de lunettes, pas de gilet.
 
-Exactement cinq personnes. LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, cheveux roux bouclés courts, grandes lunettes, pull moutarde. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
+Exactement cinq personnes. LA DÉVELOPPEUSE (pas sur la planche) : 35 ans, longs cheveux roux ondulés, veste vieux rose sur un chemisier blanc, sans lunettes. Tous les figurants ont un vrai visage dessiné, différent de celui des personnages. Mains naturelles à cinq doigts. Aucun texte dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Couleurs douces, légèrement délavées, comme un souvenir (en couleur, pas en sépia). Format paysage 16:9.
 ```
 
