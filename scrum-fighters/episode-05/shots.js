@@ -212,8 +212,8 @@ window.SHOTS = [
     labels: [{ t: .8, x: .08, y: .2, text: 'À Jo : « Je suis prêt. »' }, { t: 3.0, x: .08, y: .3, text: 'Jo : « Je sais. »' }],
     sfx: [{ t: .8, type: 'beep' }, { t: 3.0, type: 'beep' }] } },
   { img: '44', desc: 'Ren se retourne vers la porte, surpris (sonnette)', cam: 'push', mood: 'sting', min: 7, fx: {
-    impact: [{ t: .4, text: 'DING DONG', x: .78, y: .2, size: 90, rot: .1, sfx: 'beep', shake: 4 }] }, lines: [
-    { k: 'think', who: 'REN', text: 'Un dimanche matin ? Qui…', at: 2.0 }] },
+    impact: [{ t: .5, text: 'DING', x: .74, y: .17, size: 90, rot: -.06, sfx: 'ding', shake: 4, amp: .6, end: 2.6 }, { t: 1.2, text: 'DONG', x: .82, y: .31, size: 90, rot: .08, sfx: 'dong', shake: 4, amp: .6, end: 2.6 }] }, lines: [
+    { k: 'think', who: 'REN', text: 'Un dimanche matin ? Qui…', at: 2.7 }] },
   { type: 'black', mood: 'silence', min: 5, lines: [
     { k: 'off', who: 'KEVIN', text: 'Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.', em: 'derrière la porte, nerveux' }] },
 

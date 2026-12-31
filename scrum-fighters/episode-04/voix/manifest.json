@@ -469,15 +469,14 @@
     "order": 42,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "en chuchotant, chuchoté, hors micro",
+    "intention": "voix de basse, très bas, menaçante (non soufflée)",
     "text": "Personne ne vous croit, Ren. Même pas votre équipe.",
     "filename": "E04-042.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 3.5,
-    "durationMs": 3500,
-    "sizeBytes": 168078,
-    "fidelity": 0.84,
-    "heard": "Personne ne vous croit, Reine.  Hum, même pas votre équipe."
+    "durationSeconds": 5.531,
+    "durationMs": 5530,
+    "sizeBytes": 265530,
+    "heard": "personne ne vous croit reine même pas votre équipe"
   },
   {
     "id": "E04-043",
