@@ -456,7 +456,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : très gros plan dans la serre : une grande main hâlée et terreuse, manche à carreaux verte, dépose un petit POT EN TERRE cuite avec une jeune plante d'un vert éclatant, trois feuilles rondes, dans la main ouverte d'un autre homme, manche de laine GRISE.
+Scène : très gros plan dans la serre : une grande main hâlée et terreuse, manche à carreaux verte, dépose un petit POT EN TERRE cuite avec une jeune plante d'un vert éclatant, trois feuilles rondes, dans la main ouverte d'un autre homme, manche de chemise BLANCHE.
 
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : le pot et la plante. Ne recopie pas sa composition, dessine la nouvelle scène.
 
