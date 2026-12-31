@@ -212,7 +212,7 @@ La planche jointe donne les personnages, les objets et les décors. L'autre imag
 
 Personnages :
 - REN JEUNE : 25 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE bon marché un peu trop grand, chemise BLANCHE au col ouvert, pantalon marine, cordon de badge noir avec un badge vierge. PAS de cravate, pas de t-shirt.
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Exactement deux personnes. Un seul TABLEAU BLANC À ROULETTES, sur pied, qui peut pivoter pour montrer son dos. On le voit de face, avec deux rangées de trois cartes. Toutes les cartes sont vierges, sans écriture. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -245,7 +245,7 @@ La planche jointe donne les personnages, les objets et les décors. L'autre imag
 
 Personnages :
 - REN JEUNE : 25 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE bon marché un peu trop grand, chemise BLANCHE au col ouvert, pantalon marine, cordon de badge noir avec un badge vierge. PAS de cravate, pas de t-shirt.
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 On voit seulement la main et le bras de Ren au premier plan, et le visage de Daichi. Quelques petits traits autour de la main pour montrer le tremblement. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -263,7 +263,7 @@ La planche jointe donne les personnages, les objets et les décors. L'autre imag
 Personnages :
 - L'INFIRMIÈRE (pas sur la planche) : 45 ans, adulte, peau mate, cheveux bruns COURTS et bouclés, regard vif et fatigué, blouse et pantalon VERT D'EAU, petite montre épinglée sur la poitrine, baskets blanches.
 - REN JEUNE : 25 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE bon marché un peu trop grand, chemise BLANCHE au col ouvert, pantalon marine, cordon de badge noir avec un badge vierge. PAS de cravate, pas de t-shirt.
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Exactement trois personnes. L'écran montre seulement une grille de petits carrés gris et un seul carré vert. Aucun sang, aucun masque, aucun fil. Aucune croix ni panneau écrit. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image en NOIR ET BLANC, nuances de gris, SAUF la lumière VERTE de l'écran, seule couleur de l'image. Format paysage 16:9.
@@ -280,7 +280,7 @@ La planche jointe donne les personnages, les objets et les décors. L'autre imag
 
 Personnages :
 - L'INFIRMIÈRE (pas sur la planche) : 45 ans, adulte, peau mate, cheveux bruns COURTS et bouclés, regard vif et fatigué, blouse et pantalon VERT D'EAU, petite montre épinglée sur la poitrine, baskets blanches.
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Exactement deux personnes. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image en NOIR ET BLANC, nuances de gris, SAUF la lumière VERTE de l'écran, seule couleur de l'image. Format paysage 16:9.
@@ -296,7 +296,7 @@ Scène : à l'aube, l'open space vide, pluie aux vitres. Daichi jeune, les cheve
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Daichi jeune et le tableau. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Daichi est seul. Un seul TABLEAU BLANC À ROULETTES, sur pied, qui peut pivoter pour montrer son dos. Toutes les cartes sont vierges, sans écriture. Exactement trois cartes sur le tableau. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -312,7 +312,7 @@ Scène : même lieu, à l'aube. Le tableau vient de pivoter : on voit son dos GR
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : le dos du tableau. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Daichi est seul, vu de dos. Toutes les cartes sont vierges, sans écriture. Exactement quatorze cartes, deux rangées de sept. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -328,7 +328,7 @@ Scène : à l'aube, Daichi jeune est assis à un bureau de l'open space et écri
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Daichi jeune et le lieu. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Daichi est seul. Sur la feuille, seulement des traits illisibles. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -345,7 +345,7 @@ La planche jointe donne les personnages, les objets et les décors. L'autre imag
 
 Personnages :
 - LE MANAGER : la cinquantaine, massif, cheveux gris courts, visage dur, chemise blanche tendue sur le ventre, cravate noire. Pas de lunettes.
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Exactement deux personnes. Le manager regarde le dossier, jamais Daichi. Aucun texte sur les papiers. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -361,7 +361,7 @@ Scène : une chambre d'hôpital, la nuit. Ren jeune dort dans un lit, en tee-shi
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : les visages de Ren jeune et Daichi jeune, et la tasse. Ne recopie pas sa composition, dessine la nouvelle scène. Elle est en couleur, mais la nouvelle image doit être en noir et blanc.
 
 Personnages :
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Exactement deux personnes : Daichi, et REN JEUNE dans le lit (cheveux courts en pointes, sans blazer). Aucun masque, aucun fil, aucun appareil inquiétant. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
@@ -377,7 +377,7 @@ Scène : un long couloir d'hôpital, la nuit. Daichi jeune marche vers nous, la 
 La planche jointe donne les personnages, les objets et les décors. L'autre image jointe sert de modèle pour : Daichi jeune et le couloir. Ne recopie pas sa composition, dessine la nouvelle scène.
 
 Personnages :
-- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, CARDIGAN de laine GRIS à MANCHES LONGUES, ouvert (comme sur la planche, pas le gilet sans manches), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
+- DAICHI JEUNE : 25 ans, visage fin, cheveux NOIRS lisses et courts, libres (PAS de queue de cheval), yeux gris foncé, gilet en maille GRIS SANS MANCHES, col en V, sans boutons (comme sur ton image, pas le cardigan de la planche), sur une chemise BLANCHE au col ouvert, pantalon gris, cordon de badge noir avec un badge vierge. PAS de cravate.
 
 Daichi est seul. Noirs très profonds. Mains naturelles à cinq doigts. Aucun texte ni logo dans l'image. Des vignettes DÉCOR, reprends seulement le lieu, pas les personnes. Ne recopie pas la planche, sa grille ni ses légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, gris en aplats, lumière cinématographique. Image ENTIÈREMENT en NOIR ET BLANC, nuances de gris, trames de manga, comme la vignette de l'ancien open space. Format paysage 16:9.
