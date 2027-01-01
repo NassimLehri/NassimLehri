@@ -10,9 +10,11 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 |---|---|---|---|---|
 | 1 (publiée et en cours) | **L'Éveil du Sprint** | Gérard Bastion, un manager | Le contrôle par la peur, les rumeurs et l'épuisement | Ne plus se battre seul |
 | 2 (scriptée) | **L'Empire Hegemon** | Hegemon et Monsieur H. : un système qui a racheté l'agilité | La mesure qui devient un objectif, la surveillance, le pardon | Aider même ceux qui l'ont détruit |
-| 3 (à écrire) | **Les Maîtres** | Ren lui-même, devenu une légende | Le culte du héros, l'agilité devenue un produit à son nom | Disparaître pour que les autres continuent |
+| 3 (plan détaillé écrit, scripts à écrire) | **Les Maîtres** | Ren lui-même, devenu une légende | Le culte du héros, l'agilité devenue un produit à son nom | Disparaître pour que les autres continuent |
 
 ### Saison 3 : « Les Maîtres » (proposition)
+> Plan détaillé, épisode par épisode : `saison-3/s3-plan-saison.md`. En cas de différence, c'est lui qui fait foi.
+
 - **Point de départ** : la scène post-générique de la saison 2. Okabe réunit à Tokyo d'anciens élèves venus d'autres pays et d'autres métiers : une infirmière cheffe à l'hôpital, un chef d'atelier dans l'industrie, une directrice d'école, un développeur dans une petite start-up.
 - **Le danger** : depuis l'affaire Hegemon, Ren est célèbre. Un éditeur publie « La Méthode Takeda », des certifications « Takeda Certified » se vendent et des équipes copient ses rituels sans les comprendre. Daichi, repenti, le met en garde : « C'est comme ça que j'ai commencé. »
 - **L'arc** : Ren découvre que l'agilité ne ressemble pas à la même chose partout. Chaque maître lui apprend une forme différente de confiance.
