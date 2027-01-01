@@ -215,7 +215,7 @@
 - *Effets* : une goutte, onde, ciel dans l'eau, glint
 - **OKABE** (voix off) : Regarde-la bien. Elle n'a pas perdu. Elle a appris à porter l'eau.
 
-### Plan 41 : Ren remplit la tasse brune dans le creux du rocher ; Okabe, accroupi à côté de lui
+### Plan 41 : Ren verse l'eau de la tasse brune dans le creux du rocher ; Okabe, accroupi à côté de lui
 - *Effets* : filet d'eau, halo doré
 - **REN** (dialogue) : Cette tasse… c'était la sienne ?
 - **OKABE** (dialogue, tendre) : La sienne. La mienne. La tienne.
@@ -227,7 +227,7 @@
 
 ### Plan 43 : le jardin ; Okabe tourne la tête, sourit, deux tasses devant lui
 - *Effets* : clochette, soleil levant, filet d'eau
-- **OKABE** (dialogue) : Entrez. L'eau est fraîche.
+- **OKABE** (dialogue) : Entrez. L'eau est prête.
 
 ### Plan 44 : fond noir
 - **NARRATEUR** : La pierre veut gagner. L'eau veut passer. Un jour, la pierre apprend à porter l'eau.
