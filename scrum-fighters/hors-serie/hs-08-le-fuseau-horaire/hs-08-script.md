@@ -50,7 +50,7 @@
 ### Plan 6 : la cabine d'un cargo ; le père au téléphone, une photo de Yuki collée au hublot
 - *Effets* : houle, grésillement de la ligne
 - **PÈRE** (dialogue, joueur) : Il est quelle heure, chez toi ?
-- **PETITE YUKI** (voix off, fière) : Huit heures de plus que chez toi !
+- **PETITE YUKI** (voix off, fière) : Sept heures de plus que chez toi !
 
 ### Plan 7 : la cuisine ; petite Yuki, le combiné à l'oreille, brandit une copie
 - *Libellé* : « 98 / 100 »
