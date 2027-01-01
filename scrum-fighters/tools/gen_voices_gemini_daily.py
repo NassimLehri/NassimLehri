@@ -164,6 +164,9 @@ def main():
     ap.add_argument('--episodes', default='hs-01,02,03,04,05,06,07,s2-01,s2-02,s2-03,s2-04,s2-05,s2-06,s2-07,s2-bonus-01')
     ap.add_argument('--une-par-une', action='store_true', help='ancien mode : une requête par réplique')
     args = ap.parse_args()
+    # demande de l'utilisateur : les reprises de Gérard et de Ren (ép. 3 à 7) passent avant toutes les autres voix
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'refaire_voix.py')])
     if not args.une_par_une:
         return main_scenes(args.episodes.split(','))
 
