@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 6 : « Le retour »
 
-Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
+Durée : 10:19 — 65 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (15.0 s) — illustration 01 — Salon de Ren : Sofia devant l’ordinateur, Ren à la fenêtre
@@ -35,7 +35,7 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **SOFIA** (dialogue) : Il m’a dit que tu me trouvais trop junior pour être PO. Je l’ai cru.  `E06-010`
 - **SOFIA** (dialogue) : Je t’ai traité comme un ennemi pendant des semaines.  `E06-011`
 
-### Plan 8 — 1:03 (7.0 s) — illustration 05 — Ren se retourne enfin
+### Plan 8 — 1:03 (7.5 s) — illustration 05 — Ren se retourne enfin
 
 - **REN** (dialogue, doucement) : Je ne t’ai jamais rien reproché, Sofia.  `E06-012`
 - **SOFIA** (voix off) : Je sais. Maintenant, je sais.  `E06-013`
@@ -47,13 +47,13 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **SOFIA** (dialogue) : Alors quoi ?  `E06-016`
 - **REN** (dialogue) : Alors je reviens. Et je le laisse se montrer tel qu’il est.  `E06-017`
 
-### Plan 10 — 1:25 (6.0 s) — illustration 07 — Très gros plan : les yeux de Ren, reflet bleu net
+### Plan 10 — 1:26 (6.0 s) — illustration 07 — Très gros plan : les yeux de Ren, reflet bleu net
 
 
-### Plan 11 — 1:31 (6.5 s) — illustration R01
+### Plan 11 — 1:32 (6.5 s) — illustration R01
 
 
-### Plan 12 — 1:37 (9.3 s) — illustration 08 — La Tour, lundi matin, bannière délavée
+### Plan 12 — 1:38 (9.3 s) — illustration 08 — La Tour, lundi matin, bannière délavée
 
 - **NARRATEUR** (récitatif) : Lundi matin. La bannière du PI Planning est toujours là. Un peu délavée.  `E06-018`
 
@@ -66,44 +66,44 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **NARRATEUR** (récitatif) : Les têtes se lèvent. Une collègue fait semblant de téléphoner pour ne pas avoir à le saluer.  `E06-020`
 - **NARRATEUR** (récitatif) : Il ne baisse pas les yeux. Et les rumeurs s’écartent sur son passage.  `E06-021`
 
-### Plan 15 — 2:10 (11.2 s) — illustration 11 — Son ancien bureau couvert de cartons, un post-it
+### Plan 15 — 2:10 (11.6 s) — illustration 11 — Son ancien bureau couvert de cartons, un post-it
 
 - **NARRATEUR** (récitatif) : Avant, il aurait serré les poings. Là, il photographie le post-it.  `E06-022`
 - **REN** (chuchotement, murmure) : Trace numéro 14.  `E06-023`
 
-### Plan 16 — 2:21 (11.0 s) — illustration 12 — Ren rédige un mail près de la fenêtre
+### Plan 16 — 2:22 (11.0 s) — illustration 12 — Ren rédige un mail près de la fenêtre
 
 
-### Plan 17 — 2:32 (7.0 s) — illustration 13 — Gérard lit le mail, reflet dans ses lunettes
+### Plan 17 — 2:33 (7.0 s) — illustration 13 — Gérard lit le mail, reflet dans ses lunettes
 
 
-### Plan 18 — 2:39 (8.0 s) — illustration 14 — Vue scouter de Gérard : filtre vert sur Ren au loin
+### Plan 18 — 2:40 (8.0 s) — illustration 14 — Vue scouter de Gérard : filtre vert sur Ren au loin
 
 
-### Plan 19 — 2:47 (8.9 s) — illustration 13 — Gérard plisse les yeux
+### Plan 19 — 2:48 (7.3 s) — illustration 13 — Gérard plisse les yeux
 
 - **GÉRARD** (chuchotement, murmure) : Il se croit guéri. On va voir combien de temps ça tient.  `E06-024`
 
-### Plan 20 — 2:56 (3.2 s) — fond noir
+### Plan 20 — 2:55 (3.2 s) — fond noir
 
 
-### Plan 21 — 2:59 (11.0 s) — illustration 15 — Round 1 : la réunion fantôme, Gérard incrédule
+### Plan 21 — 2:58 (11.0 s) — illustration 15 — Round 1 : la réunion fantôme, Gérard incrédule
 
 
-### Plan 22 — 3:10 (3.2 s) — fond noir
+### Plan 22 — 3:09 (3.2 s) — fond noir
 
 
-### Plan 23 — 3:13 (9.0 s) — illustration 16 — Round 2 : split-screen, Gérard éveillé, Ren dort
+### Plan 23 — 3:12 (9.0 s) — illustration 16 — Round 2 : split-screen, Gérard éveillé, Ren dort
 
 - **NARRATEUR** (récitatif) : Le téléphone de Ren est retourné, écran contre le bois. Il dort.  `E06-025`
 
-### Plan 24 — 3:22 (9.0 s) — illustration 17 — Le lendemain, 9h35, café à la main
+### Plan 24 — 3:21 (9.0 s) — illustration 17 — Le lendemain, 9h35, café à la main
 
 
-### Plan 25 — 3:31 (3.2 s) — fond noir
+### Plan 25 — 3:30 (3.2 s) — fond noir
 
 
-### Plan 26 — 3:34 (19.0 s) — illustration 18 — Round 3 : « Je n’ai jamais dit ça »
+### Plan 26 — 3:33 (19.0 s) — illustration 18 — Round 3 : « Je n’ai jamais dit ça »
 
 - **GÉRARD** (dialogue) : Ren, pourquoi avez-vous présenté des chiffres de vélocité au comité ? Je ne vous ai jamais demandé ça.  `E06-026`
 - **REN** (dialogue, il tourne l’écran) : Votre mail de mardi, 14h02 : « Merci d’ajouter vos chiffres de vélocité pour le comité de jeudi. »  `E06-027`
@@ -121,7 +121,7 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **GÉRARD** (dialogue) : Vous ne nous ferez pas une petite crise aujourd’hui, j’espère ?  `E06-030`
 - **NARRATEUR** (récitatif) : Quelques rires gênés. Tout le monde regarde Ren. Il inspire sur quatre temps.  `E06-031`
 
-### Plan 30 — 4:23 (10.7 s) — illustration 21 — Ren se retourne avec un sourire tranquille
+### Plan 30 — 4:23 (11.3 s) — illustration 21 — Ren se retourne avec un sourire tranquille
 
 - **REN** (dialogue, sourire tranquille) : C’est gentil de t’inquiéter, Gérard.  `E06-032`
 - **REN** (dialogue) : Si tu as quelque chose à me dire sur ma santé, on peut en parler en tête-à-tête. Ou avec les RH, si tu préfères.  `E06-033`
@@ -135,7 +135,7 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 ### Plan 32 — 4:46 (6.0 s) — illustration 14 — Le scouter de Gérard s’affole et grésille
 
 
-### Plan 33 — 4:52 (14.7 s) — illustration 23 — Gérard seul aux toilettes, devant le miroir
+### Plan 33 — 4:52 (15.2 s) — illustration 23 — Gérard seul aux toilettes, devant le miroir
 
 - **NARRATEUR** (récitatif) : Pour la première fois, une jauge apparaît au-dessus de Gérard. Lui ne la voit pas.  `E06-037`
 - **GÉRARD** (chuchotement, au miroir, entre ses dents) : Qu’est-ce qui lui est arrivé ?  `E06-038`
@@ -144,11 +144,11 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 
 - **NARRATEUR** (récitatif) : L’étage est désert. Une seule salle est encore allumée, au bout du couloir.  `E06-039`
 
-### Plan 35 — 5:16 (7.0 s) — illustration 25 — Ren, Sofia, et Marco méfiant avec son badge de RTE
+### Plan 35 — 5:17 (7.0 s) — illustration 25 — Ren, Sofia, et Marco méfiant avec son badge de RTE
 
 - **MARCO** (dialogue, méfiant) : Sofia m’a dit de venir. J’ai vingt minutes.  `E06-040`
 
-### Plan 36 — 5:23 (12.4 s) — illustration 26 — Yuki arrive essoufflée
+### Plan 36 — 5:24 (12.4 s) — illustration 26 — Yuki arrive essoufflée
 
 - **YUKI** (dialogue, essoufflée) : J’ai dit à mon nouveau chef que j’avais rendez-vous chez le dentiste.  `E06-041`
 - **NARRATEUR** (récitatif) : Sofia rit. Pour la première fois depuis longtemps, l’air se détend.  `E06-042`
@@ -161,14 +161,14 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 
 - **NARRATEUR** (récitatif) : Pas un conseil de guerre. Une rétro.  `E06-044`
 
-### Plan 39 — 5:48 (19.0 s) — illustration 29 — Ren debout présente ses excuses
+### Plan 39 — 5:49 (19.0 s) — illustration 29 — Ren debout présente ses excuses
 
 - **REN** (dialogue) : Avant toute chose, je vous dois des excuses.  `E06-045`
 - **REN** (dialogue) : Au PI Planning, j’ai perdu le contrôle. J’ai hurlé devant tout le monde.  `E06-046`
 - **REN** (dialogue) : Quelles que soient les raisons, ce n’est pas celui que je veux être. Ni ce qu’un Scrum Master doit faire.  `E06-047`
 - **REN** (dialogue) : Je suis désolé.  `E06-048`
 
-### Plan 40 — 6:07 (6.8 s) — illustration 30 — Marco surpris, ses bras se desserrent
+### Plan 40 — 6:08 (6.8 s) — illustration 30 — Marco surpris, ses bras se desserrent
 
 - **NARRATEUR** (récitatif) : Marco ne s’attendait pas à des excuses.  `E06-049`
 
@@ -194,12 +194,12 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **MARCO** (dialogue) : Il m’a dit : « Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. »  `E06-055`
 - **MARCO** (dialogue, un temps) : J’ai cru que c’était une façon de parler.  `E06-056`
 
-### Plan 46 — 7:13 (10.0 s) — illustration 34 — Sofia : « Et on l’a tous laissé faire »
+### Plan 46 — 7:14 (10.0 s) — illustration 34 — Sofia : « Et on l’a tous laissé faire »
 
 - **SOFIA** (dialogue) : Il m’a montée contre toi. Il a joué avec Marco. Il a écarté Yuki. Il a essayé de te détruire.  `E06-057`
 - **SOFIA** (dialogue, aux autres) : Et on l’a tous laissé faire.  `E06-058`
 
-### Plan 47 — 7:23 (3.5 s) — illustration 28 — Silence dans la salle
+### Plan 47 — 7:24 (3.5 s) — illustration 28 — Silence dans la salle
 
 
 ### Plan 48 — 7:27 (15.1 s) — illustration 29 — Ren, très calme
@@ -243,37 +243,37 @@ Durée : 10:18 — 65 plans. Généré automatiquement depuis `shots.js`.
 - **NARRATEUR** (récitatif) : Hélène ne voit pas son visage. Une fraction de seconde, il se décompose.  `E06-071`
 - **NARRATEUR** (récitatif) : Puis le sourire revient. Plus mince. Plus froid.  `E06-072`
 
-### Plan 57 — 8:58 (9.0 s) — illustration 43 — Nuit, 23h04 : Gérard seul devant la console
+### Plan 57 — 8:58 (9.5 s) — illustration 43 — Nuit, 23h04 : Gérard seul devant la console
 
 - **GÉRARD** (chuchotement, murmure) : Vingt minutes… pour présenter un produit qui n’existe plus.  `E06-073`
 
-### Plan 58 — 9:07 (9.0 s) — illustration 44 — Très gros plan : le doigt de Gérard sur la souris
+### Plan 58 — 9:08 (9.0 s) — illustration 44 — Très gros plan : le doigt de Gérard sur la souris
 
 
-### Plan 59 — 9:16 (8.0 s) — illustration 45 — Salle serveurs : Jo à moitié endormi, alerte rouge
+### Plan 59 — 9:17 (8.0 s) — illustration 45 — Salle serveurs : Jo à moitié endormi, alerte rouge
 
 
-### Plan 60 — 9:24 (6.0 s) — illustration 46 — Jo se redresse d’un bond
+### Plan 60 — 9:25 (6.0 s) — illustration 46 — Jo se redresse d’un bond
 
 - **JO** (dialogue, le visage fermé) : …Oh, le salaud.  `E06-074`
 
-### Plan 61 — 9:30 (15.9 s) — illustration 47 — Ren se réveille et décroche dans la pénombre
+### Plan 61 — 9:31 (15.9 s) — illustration 47 — Ren se réveille et décroche dans la pénombre
 
 - **NARRATEUR** (récitatif) : Une seule exception à son mode « Ne pas déranger ».  `E06-075`
 - **JO** (voix off, au téléphone) : Ren. Il a effacé la prod. Tout. Les clients sont déconnectés.  `E06-076`
 - **JO** (voix off) : Le Codir est dans onze heures.  `E06-077`
 
-### Plan 62 — 9:46 (8.0 s) — illustration 48 — Très gros plan : les yeux calmes de Ren dans le noir
+### Plan 62 — 9:47 (8.0 s) — illustration 48 — Très gros plan : les yeux calmes de Ren dans le noir
 
 - **REN** (dialogue, calme) : Appelle les autres. J’arrive.  `E06-078`
 
-### Plan 63 — 9:54 (6.0 s) — écran VS (49 / 50)
+### Plan 63 — 9:55 (6.0 s) — écran VS (49 / 50)
 
 
-### Plan 64 — 10:00 (3.0 s) — fond noir
+### Plan 64 — 10:01 (3.0 s) — fond noir
 
 
-### Plan 65 — 10:03 (15.1 s) — illustration R01
+### Plan 65 — 10:04 (15.1 s) — illustration R01
 
 - **NARRATEUR** (récitatif) : Onze heures. Un produit détruit. Une équipe épuisée.  `E06-079`
 - **NARRATEUR** (récitatif) : Et un homme qui a juré de ne plus jamais se battre seul.  `E06-080`

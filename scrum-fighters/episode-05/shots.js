@@ -15,7 +15,7 @@ window.SHOTS = [
     labels: [{ t: .8, x: .84, y: .12, text: 'J+4' }] }, lines: [
     { k: 'think', who: 'REN', text: 'Je vais me lever. Dans cinq minutes.', at: 2.6 }] },
   { img: '03', desc: 'Ren ouvre son ordinateur : boîte mail débordante', cam: 'push', mood: 'tension', fx: {
-    labels: [{ t: 1.2, x: .52, y: .24, text: 'BOÎTE DE RÉCEPTION : 147 NON LUS' }, { t: 2.4, x: .52, y: .34, text: 'G. BASTION — URGENT (x 12)' }],
+    labels: [{ t: 1.2, x: .04, y: .1, text: 'BOÎTE DE RÉCEPTION : 147 NON LUS' }, { t: 2.4, x: .04, y: .2, text: 'G. BASTION — URGENT (x 12)' }],
     sfx: [{ t: 1.2, type: 'beep' }, { t: 2.4, type: 'beep' }] }, lines: [
     { k: 'think', who: 'REN', text: 'Juste un. Je lis juste un mail.', at: 3.6 }] },
   { img: '04', desc: 'Vue subjective : crise de panique, l’écran ondule', cam: { z0: 1.05, x0: .5, y0: .5, z1: 1.3, x1: .5, y1: .5 }, mood: 'tension', min: 7, fx: { wave: { t: .5, amp: 7 }, tunnel: { t: .3, end: 6.5 },

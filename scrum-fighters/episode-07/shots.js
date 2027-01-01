@@ -66,7 +66,7 @@ window.SHOTS = [
     labels: [{ t: .4, x: .06, y: .1, text: '04H02 — G. BASTION (appel manqué ×6)' }],
     sfx: [{ t: .6, type: 'clunk', amp: .4 }, { t: 1.1, type: 'clunk', amp: .4 }, { t: 1.6, type: 'clunk', amp: .4 }, { t: 2.1, type: 'clunk', amp: .4 }, { t: 2.6, type: 'clunk', amp: .4 }] } },
   { img: '17', desc: 'Gérard, nuit, appelle et envoie des messages en rafale', cam: 'push', mood: 'villain', min: 9, fx: {
-    labels: [{ t: 1.2, x: .55, y: .08, text: '« Rentrez chez vous. C’est un ordre. »' }, { t: 2.6, x: .55, y: .17, text: '« Accès non autorisé = faute grave. »' }, { t: 4.0, x: .55, y: .26, text: '« Ren vous manipule. »' }],
+    labels: [{ t: 1.2, x: .64, y: .08, text: '« Rentrez chez vous. C’est un ordre. »' }, { t: 2.6, x: .64, y: .17, text: '« Accès non autorisé = faute grave. »' }, { t: 4.0, x: .64, y: .26, text: '« Ren vous manipule. »' }],
     sfx: [{ t: 1.2, type: 'beep' }, { t: 2.6, type: 'beep' }, { t: 4.0, type: 'beep' }] }, lines: [
     { k: 'whisper', who: 'GÉRARD', pos: [.06, .74], text: 'Ils vont lâcher. Ils lâchent toujours.', at: 5.0, em: 'murmure' }] },
   { img: '18', desc: 'L’équipe figée, fumée noire qui s’enroule vers les téléphones', cam: 'push', mood: 'dark', min: 9, fx: { heartbeat: [.4, 5] }, lines: [
