@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-01-1080p.mp4` (6 min 59)
-- Miniature : `hs-01-miniature.jpg` (1280x720)
+- Miniature : `hs-01-miniature-b.jpg` (1280x720, « À LA POUBELLE »), dans `miniatures-ab/`
 - Shorts : 2 vidéos et leurs couvertures dans `shorts/`
 
 ## Titre (à copier)
@@ -58,7 +58,7 @@ scrum fighters, product owner, scrum, agile, agilité, trop junior, premier empl
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-01-miniature.jpg`
+- Miniature : `hs-01-miniature-b.jpg` (« À LA POUBELLE »)
 - Playlist : « Scrum Fighters – Saison 1 », après l'épisode 7
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

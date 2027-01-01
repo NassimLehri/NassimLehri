@@ -2,7 +2,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-episode-04-1080p.mp4` (10 min 35, voix Gemini, motion design)
-- Miniature : `miniature-episode-04.jpg` (1280x720)
+- Miniature : `episode-04-miniature-b.jpg` (1280x720, « TOUT ÉTAIT FILMÉ »), dans `miniatures-ab/`
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-04-textes-shorts.md`)
 
 ## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
@@ -67,7 +67,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, pi planning, burnout
 
 ## Réglages dans YouTube Studio
 
-- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-04.jpg`
+- Miniature : « Importer une miniature » → `episode-04-miniature-b.jpg` (« TOUT ÉTAIT FILMÉ »)
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-05-1080p.mp4` (environ 7 min 55). Rendu quand les 48 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-05-miniature.jpg` (1280x720)
+- Miniature : `hs-05-miniature-b.jpg` (1280x720, « 30 ANS DE MENSONGE »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -58,7 +58,7 @@ scrum fighters, gantt, planning, gestion de projet, chef de projet, retard de pr
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-05-miniature.jpg`
+- Miniature : `hs-05-miniature-b.jpg` (« 30 ANS DE MENSONGE »)
 - Playlist : « Scrum Fighters – Saison 2 », après « Douze ans de nuits »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

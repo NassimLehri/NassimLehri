@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-04-1080p.mp4` (environ 8 min 15). Rendu quand les 56 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-04-miniature.jpg` (1280x720)
+- Miniature : `hs-04-miniature-b.jpg` (1280x720, « TOUT EFFACÉ »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -58,7 +58,7 @@ scrum fighters, post mortem, retour d'expérience, blameless, incident informati
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-04-miniature.jpg`
+- Miniature : `hs-04-miniature-b.jpg` (« TOUT EFFACÉ »)
 - Playlist : « Scrum Fighters – Saison 2 », après « La veille »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

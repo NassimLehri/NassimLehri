@@ -2,7 +2,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-episode-05-1080p.mp4` (9 min 40, voix Gemini et AI Studio, motion design)
-- Miniature : `miniature-episode-05.jpg` (1280x720)
+- Miniature : `episode-05-miniature-a.jpg` (1280x720, « IL A LA PREUVE »), dans `miniatures-ab/`
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-05-textes-shorts.md`)
 
 ## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
@@ -71,7 +71,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, burnout, épuisement
 
 ## Réglages dans YouTube Studio
 
-- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-05.jpg`
+- Miniature : « Importer une miniature » → `episode-05-miniature-a.jpg` (« IL A LA PREUVE »)
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

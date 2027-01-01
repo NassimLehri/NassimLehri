@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-08-1080p.mp4` (environ 8 min). Rendu quand les 55 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-08-miniature.jpg` (1280x720)
+- Miniature : `hs-08-miniature-b.jpg` (1280x720, « 98 / 100 »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -61,7 +61,7 @@ scrum fighters, droit à l'erreur, bug, développeuse, développeur, fuseau hora
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-08-miniature.jpg`
+- Miniature : `hs-08-miniature-b.jpg` (« 98 / 100 »)
 - Playlist : « Scrum Fighters – Saison 3 », avant « La CEO »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

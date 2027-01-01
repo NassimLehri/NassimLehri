@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-s2-bonus-01-1080p.mp4` (environ 4 min 40). Rendu quand les 51 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `s2-bonus-01-miniature.jpg` (1280x720)
+- Miniature : `s2-bonus-01-miniature-b.jpg` (1280x720, « DERNIER SOIR ? »), dans `miniatures-ab/`
 - Short : `shorts/s2-bonus-01-short-01-ne-lui-demande-pas.mp4` (à rendre après la vidéo), couverture `shorts/s2-bonus-01-miniature-short-01.jpg`
 
 ## Titre (à copier)
@@ -53,7 +53,7 @@ scrum fighters, scrum, agile, agilité, scrum master, product owner, limite de t
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `s2-bonus-01-miniature.jpg`
+- Miniature : `s2-bonus-01-miniature-b.jpg` (« DERNIER SOIR ? »)
 - Playlist : « Scrum Fighters – Saison 2 », juste après l'épisode 7
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

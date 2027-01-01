@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-03-1080p.mp4` (environ 7 min 30). Rendu quand les 55 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-03-miniature.jpg` (1280x720)
+- Miniature : `hs-03-miniature-b.jpg` (1280x720, « 43 PAIES À ZÉRO »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -57,7 +57,7 @@ scrum fighters, testeur, test logiciel, qualité logicielle, scrum, agile, agili
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-03-miniature.jpg`
+- Miniature : `hs-03-miniature-b.jpg` (« 43 PAIES À ZÉRO »)
 - Playlist : « Scrum Fighters – Saison 1 », après « Premier jour »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

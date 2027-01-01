@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-07-1080p.mp4` (environ 8 min 30). Rendu quand les 61 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-07-miniature.jpg` (1280x720)
+- Miniature : `hs-07-miniature-b.jpg` (1280x720, « TOUS PARTIS »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -60,7 +60,7 @@ scrum fighters, mentor, coaching, coach agile, scrum master, leadership, posture
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-07-miniature.jpg`
+- Miniature : `hs-07-miniature-b.jpg` (« TOUS PARTIS »)
 - Playlist : « Scrum Fighters – Saison 2 », après « L'ancienne entreprise »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

@@ -2,7 +2,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-episode-06-1080p.mp4` (10 min 19, voix Gemini, motion design)
-- Miniature : `miniature-episode-06.jpg` (1280x720)
+- Miniature : `episode-06-miniature-a.jpg` (1280x720, « TROP TARD »), dans `miniatures-ab/`
 - Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-06-textes-shorts.md`)
 
 ## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
@@ -73,7 +73,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, rétrospective, rét
 
 ## Réglages dans YouTube Studio
 
-- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-06.jpg`
+- Miniature : « Importer une miniature » → `episode-06-miniature-a.jpg` (« TROP TARD »)
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

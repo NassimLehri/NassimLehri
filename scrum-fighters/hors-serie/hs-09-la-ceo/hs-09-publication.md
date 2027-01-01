@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-09-1080p.mp4` (environ 9 min). Rendu quand les 49 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-09-miniature.jpg` (1280x720)
+- Miniature : `hs-09-miniature-b.jpg` (1280x720, « ELLE SAVAIT »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -60,7 +60,7 @@ scrum fighters, leadership, management, CEO, PDG, dirigeante, rapport pastèque,
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-09-miniature.jpg`
+- Miniature : `hs-09-miniature-b.jpg` (« ELLE SAVAIT »)
 - Playlist : « Scrum Fighters – Saison 3 », après « Le fuseau horaire »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

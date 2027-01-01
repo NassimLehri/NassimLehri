@@ -2,7 +2,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-episode-07-1080p.mp4` (13 min 05, voix Gemini, motion design)
-- Miniature : `episode-07-miniature.jpg` (1280x720)
+- Miniature : `episode-07-miniature-b.jpg` (1280x720, « SUSPENDU »), dans `miniatures-ab/`
 - Shorts : dossier `shorts/` (4 vidéos verticales à rendre après l'épisode, 4 couvertures prêtes, `episode-07-textes-shorts.md`)
 
 ## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
@@ -75,7 +75,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, équipe auto-organis
 
 ## Réglages dans YouTube Studio
 
-- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `episode-07-miniature.jpg`
+- Miniature : « Importer une miniature » → `episode-07-miniature-b.jpg` (« SUSPENDU »)
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

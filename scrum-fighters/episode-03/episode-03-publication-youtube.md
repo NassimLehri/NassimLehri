@@ -2,7 +2,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-episode-03-1080p.mp4` (8 min 26, voix Gemini, motion design)
-- Miniature : `miniature-episode-03.jpg` (1280x720)
+- Miniature : `episode-03-miniature-b.jpg` (1280x720, « IL NIE TOUT »), dans `miniatures-ab/`
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-03-textes-shorts.md`)
 
 ## Titre (à copier) : l'accroche d'abord, la série à la fin (lisible en entier sur mobile)
@@ -65,7 +65,7 @@ scrum fighters, scrum, agile, agilité, scrum master, safe, burnout, épuisement
 
 ## Réglages dans YouTube Studio
 
-- Miniature (nouvelle version : plus contrastée, Gérard contre Ren, mot-choc) : « Importer une miniature » → `miniature-episode-03.jpg`
+- Miniature : « Importer une miniature » → `episode-03-miniature-b.jpg` (« IL NIE TOUT »)
 - Playlist : « Scrum Fighters – Saison 1 »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

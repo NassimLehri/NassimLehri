@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-02-1080p.mp4` (environ 8 min). Rendu quand les 72 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-02-miniature.jpg` (1280x720)
+- Miniature : `hs-02-miniature-b.jpg` (1280x720, « 6 MINUTES EFFACÉES »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -59,7 +59,7 @@ scrum fighters, premier jour, stage, stagiaire, premier emploi, onboarding, int�
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-02-miniature.jpg`
+- Miniature : `hs-02-miniature-b.jpg` (« 6 MINUTES EFFACÉES »)
 - Playlist : « Scrum Fighters – Saison 1 », après « Trop junior »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »

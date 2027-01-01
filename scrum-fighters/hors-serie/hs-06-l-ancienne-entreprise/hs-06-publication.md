@@ -4,7 +4,7 @@
 
 Fichiers :
 - Vidéo : `scrum-fighters-hs-06-1080p.mp4` (environ 8 min). Rendu quand les 58 répliques seront en voix Gemini ou AI Studio.
-- Miniature : `hs-06-miniature.jpg` (1280x720)
+- Miniature : `hs-06-miniature-b.jpg` (1280x720, « 14 CARTES CACHÉES »), dans `miniatures-ab/`
 - Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
 
 ## Titre (à copier)
@@ -59,7 +59,7 @@ scrum fighters, kanban, limite de travail en cours, WIP, surcharge de travail, b
 
 ## Réglages dans YouTube Studio
 
-- Miniature : `hs-06-miniature.jpg`
+- Miniature : `hs-06-miniature-b.jpg` (« 14 CARTES CACHÉES »)
 - Playlist : « Scrum Fighters – Saison 2 », après « Le gardien du Gantt »
 - Public : « Non, cette vidéo n'est pas conçue pour les enfants »
 - Contenu modifié ou synthétique : « Oui »
