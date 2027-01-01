@@ -14,6 +14,10 @@ GER = "Homme de 60 ans, voix de basse très grave, masculine, lente et bien timb
 REN = "Homme de 38 ans, voix grave, calme et bien timbrée, {}."
 # ordre de sortie des épisodes ; l'épisode 2 est publié : ne pas y toucher
 LISTE = [
+    ('E03-042', GER.format('basse, complice et mielleuse')),
+    ('E04-040', GER.format('posée, menaçante, sûre de faire mal')),
+    ('E05-074', GER.format('basse, froide, il donne un ordre en secret')),
+    ('E06-033', REN.format('tranquille et ferme, avec un léger sourire')),
     ('E03-077', GER.format('satisfaite et sournoise')),
     ('E04-018', REN.format('fatiguée, qui se veut rassurante')),
     ('E04-025', REN.format('forte et assurée, il interpelle toute une salle')),

@@ -290,13 +290,13 @@
     "order": 28,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "en chuchotant, murmure",
+    "intention": "Homme de 60 ans, voix de basse très grave, masculine, lente et bien timbrée, basse, sûre de lui, obstinée. (timbre refait)",
     "text": "Ils vont lâcher. Ils lâchent toujours.",
     "filename": "E07-028.wav",
     "model": "gemini-3.1-flash-tts-preview",
-    "durationSeconds": 4.16,
-    "durationMs": 4160,
-    "sizeBytes": 199758
+    "durationSeconds": 4.84,
+    "durationMs": 4840,
+    "sizeBytes": 232364
   },
   {
     "id": "E07-029",
@@ -888,13 +888,13 @@
     "order": 85,
     "character": "GÉRARD",
     "voice": "Algenib",
-    "intention": "voix off, narrée, enregistrement, chuchoté",
+    "intention": "enregistrement de E04-042 et E04-043 (timbre refait)",
     "text": "…Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.",
     "filename": "E07-085.wav",
     "model": "gemini-2.5-flash-preview-tts",
-    "durationSeconds": 4.1,
-    "durationMs": 4100,
-    "sizeBytes": 196878
+    "durationSeconds": 6.543,
+    "durationMs": 6542,
+    "sizeBytes": 314090
   },
   {
     "id": "E07-087",

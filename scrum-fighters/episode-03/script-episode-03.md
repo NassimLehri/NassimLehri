@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 3 : « L’usure »
 
-Durée : 8:24 — 45 plans. Généré automatiquement depuis `shots.js`.
+Durée : 8:26 — 45 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (13.6 s) — illustration 01 — Gérard coche « Phase 1 : Épuiser » au feutre rouge
@@ -198,20 +198,20 @@ Durée : 8:24 — 45 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (dialogue, trop tard) : Yuki ! Attends !  `E03-074`
 - **YUKI** (dialogue) : Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.  `E03-075`
 
-### Plan 41 — 7:30 (8.8 s) — illustration 34 — Gérard observe la scène derrière ses stores
+### Plan 41 — 7:30 (10.7 s) — illustration 34 — Gérard observe la scène derrière ses stores
 
 - **GÉRARD** (pensée) : Isoler, ce sera pour la semaine prochaine.  `E03-076`
 - **GÉRARD** (pensée) : Mais on peut prendre un peu d’avance.  `E03-077`
 
-### Plan 42 — 7:39 (9.6 s) — fond noir
+### Plan 42 — 7:41 (9.6 s) — fond noir
 
 
-### Plan 43 — 7:48 (10.6 s) — écran VS (35 / 36)
+### Plan 43 — 7:50 (10.6 s) — écran VS (35 / 36)
 
 
-### Plan 44 — 7:59 (9.6 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
+### Plan 44 — 8:01 (9.6 s) — illustration 28 — Ren épuisé, la jauge descend à 50 % et clignote
 
 - **REN** (pensée) : La moitié. Il m’en reste la moitié.  `E03-078`
 
-### Plan 45 — 8:08 (15.6 s) — illustration R01
+### Plan 45 — 8:10 (15.6 s) — illustration R01
 
