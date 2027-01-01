@@ -41,7 +41,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 6
          'INFIRMIÈRE': 'Despina',
          # hors-série 7
-         'SATO': 'Sadaltager', 'MIKA': 'Callirrhoe', 'AOI': 'Autonoe', 'POTIÈRE': 'Gacrux'}
+         'SATO': 'Sadaltager', 'MIKA': 'Callirrhoe', 'AOI': 'Autonoe', 'POTIÈRE': 'Gacrux',
+         # hors-série 8
+         'PETITE YUKI': 'Leda', 'JEUNE YUKI': 'Leda', 'HANA': 'Achernar', 'PAPA': 'Achird', 'LENOIR': 'Fenrir', 'CHAUFFEUSE': 'Vindemiatrix'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -85,7 +87,13 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'SATO': "employé japonais de 55 ans, voix grave, posée et digne, lasse mais sans colère",
                'MIKA': "jeune employée de 28 ans, voix douce et hésitante",
                'AOI': "stagiaire de 21 ans, voix vive, solaire et étonnée",
-               'POTIÈRE': "vieille potière de 75 ans, voix rocailleuse, rieuse et chaleureuse"})
+               'POTIÈRE': "vieille potière de 75 ans, voix rocailleuse, rieuse et chaleureuse",
+               'PETITE YUKI': "fillette de 9 ans, voix enfantine, claire et vive",
+               'JEUNE YUKI': "jeune développeuse de 22 ans, voix douce, appliquée et timide",
+               'HANA': "fillette de 9 ans, voix enfantine, toute petite, inquiète",
+               'PAPA': "marin au long cours, père de famille, voix grave, chaude, douce et un peu malicieuse",
+               'LENOIR': "patron de 40 ans, voix pressée, énergique, toujours en mouvement",
+               'CHAUFFEUSE': "conductrice de bus de 55 ans, voix forte, bourrue et chaleureuse"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

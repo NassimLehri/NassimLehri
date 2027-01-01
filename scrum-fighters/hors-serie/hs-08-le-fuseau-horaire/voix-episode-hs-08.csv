@@ -1,0 +1,56 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS08-001;0:01;1;YUKI;dialogue;"Je m’appelle Yuki. Mon métier, c’est de me tromper.";timide, puis souriante
+HS08-002;0:12;2;HANA;pensée;"Il ne faut pas que ça se voie.";paniquée
+HS08-003;0:20;3;YUKI;dialogue;"Moi aussi, j’ai fait un trou. Un très gros. À trois heures du matin.";tout bas, complice
+HS08-004;0:34;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Le fuseau horaire.";
+HS08-005;0:42;5;NARRATEUR;voix off;"Chez Yuki, il y a deux horloges. Celle de la maison. Et celle de papa.";
+HS08-006;0:54;6;PAPA;dialogue;"Il est quelle heure, chez toi ?";joueur, au téléphone
+HS08-007;0:58;6;PETITE YUKI;voix off;"Sept heures de plus que chez toi !";fière, au téléphone
+HS08-008;1:05;7;PETITE YUKI;dialogue;"Quatre-vingt-dix-huit sur cent !";rayonnante
+HS08-009;1:09;7;PAPA;voix off;"Bravo. Et les deux points ?";taquin, au téléphone
+HS08-010;1:18;8;PETITE YUKI;pensée;"Les deux points.";toute petite voix
+HS08-011;1:26;9;NARRATEUR;voix off;"Elle ne les a plus jamais perdus. Et elle n’a plus jamais montré un brouillon.";
+HS08-012;1:39;10;PAPA;dialogue;"Comme ça, tu m’entendras mieux.";tendre
+HS08-013;1:51;11;PETITE YUKI;dialogue;"Je t’ai réveillé ! J’ai compté à l’envers…";catastrophée
+HS08-014;1:56;11;PAPA;voix off;"Trois heures du matin. C’est ma meilleure heure.";ensommeillé, doux, au téléphone
+HS08-015;2:05;12;NARRATEUR;voix off;"Son premier emploi. Une application qui réveille les chauffeurs de bus.";
+HS08-016;2:16;13;LENOIR;dialogue;"Tu as tout testé ?";pressé, sans s’arrêter
+HS08-017;2:19;13;JEUNE YUKI;dialogue;"Oui. Enfin… presque.";hésitante
+HS08-018;2:23;13;LENOIR;voix off;"Parfait ! On livre.";déjà loin
+HS08-019;2:32;14;JEUNE YUKI;pensée;"L’heure d’hiver. J’ai oublié l’heure d’hiver.";livide
+HS08-020;2:43;15;CHAUFFEUSE;dialogue;"Quatre heures ?!";hirsute, furieuse
+HS08-021;2:51;16;JEUNE YUKI;pensée;"Ne réveille personne. Débrouille-toi.";les dents serrées
+HS08-022;3:01;17;CHAUFFEUSE;voix off;"Une heure trop tôt, ma petite !";sonore, au téléphone
+HS08-023;3:05;17;JEUNE YUKI;dialogue;"Pardon. Pardon, madame.";minuscule
+HS08-024;3:12;18;CHAUFFEUSE;dialogue;"Remarquez… J’ai vu le soleil se lever. Ça faisait vingt ans.";adoucie, au téléphone
+HS08-025;3:26;19;JEUNE YUKI;pensée;"C’est réparé. Personne ne saura.";épuisée
+HS08-026;3:36;20;LENOIR;dialogue;"Il y a eu un problème, ce week-end ?";sans méfiance
+HS08-027;3:41;20;JEUNE YUKI;dialogue;"Non. Aucun.";un temps, trop vite
+HS08-028;3:50;21;NARRATEUR;voix off;"Cinq mois plus tard. L’heure d’été. Cette fois, les réveils sonnent une heure trop tard.";
+HS08-029;4:03;22;LENOIR;dialogue;"C’est la deuxième fois. Quelqu’un savait ?";grave, il regarde toute l’équipe
+HS08-030;4:15;23;JEUNE YUKI;pensée;"Moi. Moi, je savais.";la gorge nouée
+HS08-031;4:25;24;NARRATEUR;voix off;"Elle n’a rien dit. Elle est partie. Et elle a cessé de parler en réunion.";
+HS08-032;4:40;25;YUKI;dialogue;"Je… je ne parle pas beaucoup en réunion.";
+HS08-033;4:49;26;YUKI;pensée;"Il… m’a demandé mon avis ?";
+HS08-034;4:57;27;YUKI;dialogue;"C’est moi qui vais tout faire rater.";
+HS08-035;5:06;28;YUKI;dialogue;"Oh non… J’ai changé le fuseau horaire à trois heures du matin.";
+HS08-036;5:10;28;MARCO;dialogue;"Tout le monde fait ça à trois heures du matin.";
+HS08-037;5:20;29;YUKI;pensée;"Tout le monde. Pas seulement moi.";bouleversée
+HS08-038;5:30;30;YUKI;voix off;"Cette nuit-là, quelqu’un était réveillé avec moi.";émue
+HS08-039;5:41;31;YUKI;dialogue;"Bug numéro un. Le mien.";fière
+HS08-040;5:46;31;JO;dialogue;"On a droit à combien ?";sa pile dans les bras
+HS08-041;5:53;32;SOFIA;dialogue;"Bloqué depuis quinze minutes ? On appelle quelqu’un. Même la nuit.";décidée, souriante
+HS08-042;6:04;33;YUKI;dialogue;"L’heure en trop… C’était moi.";elle prend son élan
+HS08-043;6:08;33;CHAUFFEUSE;dialogue;"Je sais, ma petite. Merci pour le soleil.";riant
+HS08-044;6:21;34;YUKI;dialogue;"Papa ? Les deux points… Tu te souviens ?";hésitante
+HS08-045;6:32;35;PAPA;dialogue;"Je voulais qu’on les cherche ensemble. J’étais à neuf mille kilomètres.";ému, vieilli
+HS08-046;6:39;35;PAPA;dialogue;"Je n’ai pas su le dire autrement.";plus bas
+HS08-047;6:49;36;YUKI;dialogue;"Moi non plus.";dans un souffle
+HS08-048;6:59;37;HANA;dialogue;"Et si je me trompe encore ?";inquiète
+HS08-049;7:03;37;YUKI;dialogue;"Tu le dis. Et on cherche à deux.";douce
+HS08-050;7:12;38;YUKI;voix off;"Regarde. Ça laisse passer la lumière.";émerveillée, tout bas
+HS08-051;7:24;39;YUKI;dialogue;"Papa… Il est quelle heure, chez toi ?";la voix qui tremble
+HS08-052;7:28;39;PAPA;dialogue;"La même que chez toi.";souriant, gauche
+HS08-053;7:37;40;YUKI;voix off;"J’ai fait trop de riz. Beaucoup trop.";riant
+HS08-054;7:41;40;PAPA;voix off;"Par accident ?";amusé
+HS08-055;7:51;41;NARRATEUR;voix off;"Une erreur qu’on cache finit par revenir. Une erreur qu’on montre fait grandir tout le monde.";

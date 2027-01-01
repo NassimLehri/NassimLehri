@@ -1,0 +1,72 @@
+[
+ {
+  "id": "HS08-032",
+  "order": 32,
+  "character": "YUKI",
+  "voice": "Leda",
+  "intention": "",
+  "text": "Je… je ne parle pas beaucoup en réunion.",
+  "filename": "HS08-032.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 3.211,
+  "durationMs": 3210,
+  "sizeBytes": 154170,
+  "reprise": "E01-028"
+ },
+ {
+  "id": "HS08-033",
+  "order": 33,
+  "character": "YUKI",
+  "voice": "Leda",
+  "intention": "pensée intérieure, voix intime, proche du micro",
+  "text": "Il… m’a demandé mon avis ?",
+  "filename": "HS08-033.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 2.531,
+  "durationMs": 2530,
+  "sizeBytes": 121530,
+  "reprise": "E01-042"
+ },
+ {
+  "id": "HS08-034",
+  "order": 34,
+  "character": "YUKI",
+  "voice": "Leda",
+  "intention": "",
+  "text": "C’est moi qui vais tout faire rater.",
+  "filename": "HS08-034.wav",
+  "model": "gemini-3.1-flash-tts-preview",
+  "durationSeconds": 2.53,
+  "durationMs": 2530,
+  "sizeBytes": 121484,
+  "reprise": "E07-021"
+ },
+ {
+  "id": "HS08-035",
+  "order": 35,
+  "character": "YUKI",
+  "voice": "Leda",
+  "intention": "",
+  "text": "Oh non… J’ai changé le fuseau horaire à trois heures du matin.",
+  "filename": "HS08-035.wav",
+  "model": "gemini-3.1-flash-tts-preview",
+  "durationSeconds": 3.84,
+  "durationMs": 3840,
+  "sizeBytes": 184398,
+  "reprise": "E07-045"
+ },
+ {
+  "id": "HS08-036",
+  "order": 36,
+  "character": "MARCO",
+  "voice": "Rasalgethi",
+  "intention": "",
+  "text": "Tout le monde fait ça à trois heures du matin.",
+  "filename": "HS08-036.wav",
+  "model": "gemini-3.1-flash-tts-preview",
+  "durationSeconds": 3.98,
+  "durationMs": 3980,
+  "sizeBytes": 191118,
+  "reprise": "E07-046"
+ }
+]

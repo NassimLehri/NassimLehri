@@ -49,14 +49,14 @@
 
 ### Plan 6 : la cabine d'un cargo ; le père au téléphone, une photo de Yuki collée au hublot
 - *Effets* : houle, grésillement de la ligne
-- **PÈRE** (dialogue, joueur) : Il est quelle heure, chez toi ?
+- **PAPA** (dialogue, joueur) : Il est quelle heure, chez toi ?
 - **PETITE YUKI** (voix off, fière) : Sept heures de plus que chez toi !
 
 ### Plan 7 : la cuisine ; petite Yuki, le combiné à l'oreille, brandit une copie
 - *Libellé* : « 98 / 100 »
 - *Effets* : glint, puis la ligne grésille
 - **PETITE YUKI** (dialogue, rayonnante) : Quatre-vingt-dix-huit sur cent !
-- **PÈRE** (voix off) : Bravo. Et les deux points ?
+- **PAPA** (voix off) : Bravo. Et les deux points ?
 
 ### Plan 8 : gros plan ; son sourire s'éteint
 - *Libellé* : « − 2 »
@@ -69,12 +69,12 @@
 
 ### Plan 10 : le quai d'un port ; le père lui pose un casque beaucoup trop grand sur les oreilles
 - *Effets* : vent, mouettes, corne de brume
-- **PÈRE** (dialogue, tendre) : Comme ça, tu m'entendras mieux.
+- **PAPA** (dialogue, tendre) : Comme ça, tu m'entendras mieux.
 
 ### Plan 11 : la cuisine, petite Yuki au téléphone, une main sur la bouche, les yeux sur les horloges
 - *Effets* : sonnerie lointaine, tic-tac
 - **PETITE YUKI** (dialogue, catastrophée) : Je t'ai réveillé ! J'ai compté à l'envers…
-- **PÈRE** (voix off, ensommeillé, doux) : Trois heures du matin. C'est ma meilleure heure.
+- **PAPA** (voix off, ensommeillé, doux) : Trois heures du matin. C'est ma meilleure heure.
 
 ## Acte 2 : l'heure d'hiver
 
@@ -189,8 +189,8 @@
 
 ### Plan 35 : une cabine de cargo ; le père, les cheveux gris, une valise ouverte pleine de vieilles copies
 - *Effets* : houle, papier, un battement de cœur
-- **PÈRE** (dialogue) : Je voulais qu'on les cherche ensemble. J'étais à neuf mille kilomètres.
-- **PÈRE** (dialogue, plus bas) : Je n'ai pas su le dire autrement.
+- **PAPA** (dialogue) : Je voulais qu'on les cherche ensemble. J'étais à neuf mille kilomètres.
+- **PAPA** (dialogue, plus bas) : Je n'ai pas su le dire autrement.
 
 ### Plan 36 : gros plan ; Yuki, le casque sur les oreilles, pleure et sourit
 - *Effets* : une larme, lumière dorée
@@ -210,12 +210,12 @@
 ### Plan 39 : la porte de l'appartement ; le père sur le seuil, sa valise dans une main, un énorme sac de riz sous le bras
 - *Effets* : sonnette, tout s'arrête, halo doré
 - **YUKI** (dialogue, la voix qui tremble) : Papa… Il est quelle heure, chez toi ?
-- **PÈRE** (dialogue) : La même que chez toi.
+- **PAPA** (dialogue) : La même que chez toi.
 
 ### Plan 40 : la table ; deux bols, une montagne de riz, et les deux horloges à la même heure
 - *Effets* : vapeur, les deux tic-tac n'en font plus qu'un
 - **YUKI** (dialogue, off) : J'ai fait trop de riz. Beaucoup trop.
-- **PÈRE** (dialogue, off, amusé) : Par accident ?
+- **PAPA** (dialogue, off, amusé) : Par accident ?
 
 ### Plan 41 : fond noir
 - **NARRATEUR** : Une erreur qu'on cache finit par revenir. Une erreur qu'on montre fait grandir tout le monde.
