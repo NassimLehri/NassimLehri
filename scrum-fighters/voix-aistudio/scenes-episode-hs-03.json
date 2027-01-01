@@ -1,0 +1,218 @@
+[
+ {
+  "ids": [
+   "HS03-001",
+   "HS03-002",
+   "HS03-003",
+   "HS03-004"
+  ],
+  "texts": [
+   "Je le lui rends.",
+   "Ça t’a fait quoi, de rendre ton badge ?",
+   "Lequel ?",
+   "J’en ai posé deux, dans ma vie. Celui d’aujourd’hui, c’était le facile."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-005",
+   "HS03-006"
+  ],
+  "texts": [
+   "Scrum Fighters. Hors-série. Le badge.",
+   "Trente ans plus tôt. La veille d’un premier jour."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-007",
+   "HS03-008",
+   "HS03-010"
+  ],
+  "texts": [
+   "Contrôleur, atelier quatre. Trente-cinq ans de maison. Prends-le, il te portera chance.",
+   "Et retiens ça. Un contrôleur ne signe jamais ce qu’il n’a pas vérifié.",
+   "Donnez-moi tout ce que vous avez. Je vais le casser."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-009"
+  ],
+  "texts": [
+   "Marco. Vingt-deux ans. Testeur."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-011",
+   "HS03-012",
+   "HS03-013"
+  ],
+  "texts": [
+   "Trouvé ! Si on tape deux fois sur Entrée, ça efface tout !",
+   "Il est insupportable. On le garde.",
+   "Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-014",
+   "HS03-015"
+  ],
+  "texts": [
+   "Pendant six mois, la lampe ne reste jamais rouge plus d’une heure.",
+   "Un logiciel de paie. Pour l’usine. Huit cents ouvriers. Livraison avant Noël."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-016",
+   "HS03-017",
+   "HS03-018",
+   "HS03-019",
+   "HS03-020",
+   "HS03-021",
+   "HS03-022",
+   "HS03-023"
+  ],
+  "texts": [
+   "L’usine. L’atelier quatre.",
+   "Ligne 212. Comme le badge. Plus de trente ans d’ancienneté… et la paie tombe à zéro.",
+   "C’est rouge.",
+   "On livre demain. Signe.",
+   "C’est rouge, monsieur.",
+   "Alors signe vert. On corrigera en janvier.",
+   "Chef des tests. L’année prochaine, Marco, il est à toi.",
+   "Juste cette fois."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-024",
+   "HS03-025",
+   "HS03-026"
+  ],
+  "texts": [
+   "Vingt-quatre décembre. Quarante-trois ouvriers ouvrent une enveloppe vide.",
+   "Zéro. Trente-cinq ans, et zéro.",
+   "Sûrement un jeune qui n’a pas vérifié."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-027",
+   "HS03-028",
+   "HS03-029"
+  ],
+  "texts": [
+   "Dis-le. Dis-le-lui.",
+   "Je corrige. Je vérifie. Je revérifie.",
+   "Ils seront payés le vingt-six. Personne ne saura pourquoi."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-030"
+  ],
+  "texts": [
+   "Celui-là, je l’ai posé cette nuit-là. Je ne le méritais plus."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-031",
+   "HS03-032"
+  ],
+  "texts": [
+   "L’année prochaine, Marco.",
+   "L’année prochaine, Marco."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-032",
+   "HS03-033"
+  ],
+  "texts": [
+   "L’année prochaine, Marco.",
+   "L’année prochaine… Marc, c’est ça ?"
+  ]
+ },
+ {
+  "ids": [
+   "HS03-034"
+  ],
+  "texts": [
+   "Soixante-quatre rapports verts. Sur des projets rouges."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-038",
+   "HS03-039"
+  ],
+  "texts": [
+   "Trente ans que j’attendais un badge. Il ne pesait rien.",
+   "Et puis un petit s’est excusé. En trente ans, personne ne l’avait fait."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-042"
+  ],
+  "texts": [
+   "Le dimanche suivant."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-043",
+   "HS03-044",
+   "HS03-045",
+   "HS03-046",
+   "HS03-047",
+   "HS03-048",
+   "HS03-049",
+   "HS03-050"
+  ],
+  "texts": [
+   "Papa. Le Noël des enveloppes vides… C’était moi.",
+   "Je sais. C’est ta signature, en bas.",
+   "Tu le savais ? Depuis trente ans ?",
+   "Je contrôle tout. J’attendais que tu me le dises.",
+   "Je te le rends.",
+   "Garde-le. Un contrôleur qui avoue une erreur, c’est un contrôleur.",
+   "Et si on te promet encore « l’année prochaine » ?",
+   "… Je vérifierai."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-051",
+   "HS03-052"
+  ],
+  "texts": [
+   "C’est quoi, cette antiquité ?",
+   "Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-053",
+   "HS03-054"
+  ],
+  "texts": [
+   "Euh… elle est déjà rouge.",
+   "Parfait. C’est qu’elle marche."
+  ]
+ },
+ {
+  "ids": [
+   "HS03-055"
+  ],
+  "texts": [
+   "On ne signe jamais ce qu’on n’a pas vérifié. Même pour l’année prochaine."
+  ]
+ }
+]

@@ -1,4 +1,4 @@
-# Hors-série 2 : répliques restantes pour AI Studio (60 sur 72)
+# Hors-série 2 : répliques restantes pour AI Studio (48 sur 72)
 
 Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, modèle **Gemini 2.5 Pro TTS** (ou Flash TTS).
 
@@ -12,19 +12,7 @@ Où : aistudio.google.com → **Generate speech** → **Single-speaker audio**, 
 Ordre : la génération automatique du matin commence par Ren puis Gérard ; cette liste commence donc
 par les autres personnages et finit par Ren, pour que vous ne fassiez pas les mêmes répliques.
 
-## KEVIN — voix : Puck (19 répliques)
-
-**HS02-007**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, poli, coupé dans son élan: "Bonjour ! Je suis le nouveau stag…"`
-
-**HS02-010**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, rayonnant: "Oui !"`
-
-**HS02-014**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro, ému: "Il connaît mon prénom."`
-
-**HS02-018**  
-À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, radieux: "Oui, maman. Un directeur. Il m’a payé à déjeuner !"`
+## KEVIN — voix : Puck (15 répliques)
 
 **HS02-020**  
 À coller : `Say in French from France, acting as: stagiaire de 22 ans, voix jeune, nerveuse et sincère, pensée intérieure, voix intime, proche du micro, heureux: "Les gens. J’ai adoré ça."`
@@ -131,17 +119,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS02-062**  
 À coller : `Say in French from France, acting as: homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée, sincère: "On était trente à l’étage. C’était à nous de descendre."`
 
-## MÈRE — voix : Sulafat (3 répliques)
-
-**HS02-017**  
-À coller : `Say in French from France, acting as: mère de 50 ans au téléphone, voix chaude et tendre, voix off, narrée, au téléphone, tendre: "Et on s’occupe bien de toi ?"`
-
-**HS02-051**  
-À coller : `Say in French from France, acting as: mère de 50 ans au téléphone, voix chaude et tendre, voix off, narrée, au téléphone, inquiète: "On a vu la vidéo de ta tour, mon chéri. Ce monsieur qui crie. Tu le connais ?"`
-
-**HS02-053**  
-À coller : `Say in French from France, acting as: mère de 50 ans au téléphone, voix chaude et tendre, voix off, narrée, au téléphone, tendre: "Il avait l’air si malheureux."`
-
 ## CLAIRE — voix : Achernar (2 répliques)
 
 **HS02-068**  
@@ -150,13 +127,13 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS02-070**  
 À coller : `Say in French from France, acting as: femme de 52 ans, nouvelle employée, voix douce, polie et un peu intimidée, amusée: "Même le premier jour ?"`
 
-## HOMME AU CARTON — voix : Zubenelgenubi (2 répliques)
+## MÈRE — voix : Sulafat (2 répliques)
 
-**HS02-009**  
-À coller : `Say in French from France, acting as: Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante, fatigué: "Premier jour ?"`
+**HS02-051**  
+À coller : `Say in French from France, acting as: mère de 50 ans au téléphone, voix chaude et tendre, voix off, narrée, au téléphone, inquiète: "On a vu la vidéo de ta tour, mon chéri. Ce monsieur qui crie. Tu le connais ?"`
 
-**HS02-011**  
-À coller : `Say in French from France, acting as: Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante, doucement: "Moi, c’est le dernier. Bon courage, petit."`
+**HS02-053**  
+À coller : `Say in French from France, acting as: mère de 50 ans au téléphone, voix chaude et tendre, voix off, narrée, au téléphone, tendre: "Il avait l’air si malheureux."`
 
 ## SOFIA — voix : Zephyr (1 répliques)
 
@@ -173,22 +150,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS02-024**  
 À coller : `Say in French from France, acting as: cliente de 60 ans au téléphone, voix fatiguée, digne, qui n'en peut plus d'attendre, voix off, narrée, au téléphone, fatiguée: "Ça fait trois semaines que j’attends. Il y a quelqu’un qui m’écoute ?"`
 
-## GÉRARD — voix : Algenib (10 répliques)
-
-**HS02-012**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, chaleureux: "Kevin, c’est bien ça ? Gérard Bastion."`
-
-**HS02-013**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, chaleureux, sincère: "Pardon pour l’attente. On aurait dû descendre."`
-
-**HS02-015**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, paternel: "Posez cette veste. Retroussez vos manches. Voilà. Vous êtes des nôtres."`
-
-**HS02-016**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, plus bas, sincère: "Moi aussi, j’ai commencé stagiaire. Personne ne m’a dit bonjour."`
-
-**HS02-019**  
-À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, voix off, narrée, chaleureux: "Faites-moi un film, Kevin.  Un jour dans la Tour . Montrez les gens."`
+## GÉRARD — voix : Algenib (5 répliques)
 
 **HS02-032**  
 À coller : `Say in French from France, acting as: homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix, sincère, ému: "C’est beau, Kevin. C’est très beau."`

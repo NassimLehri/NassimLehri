@@ -1,56 +1,6 @@
 [
  {
   "ids": [
-   "HS02-007",
-   "HS02-009",
-   "HS02-010",
-   "HS02-011"
-  ],
-  "texts": [
-   "Bonjour ! Je suis le nouveau stag…",
-   "Premier jour ?",
-   "Oui !",
-   "Moi, c’est le dernier. Bon courage, petit."
-  ]
- },
- {
-  "ids": [
-   "HS02-011",
-   "HS02-012",
-   "HS02-013"
-  ],
-  "texts": [
-   "Moi, c’est le dernier. Bon courage, petit.",
-   "Kevin, c’est bien ça ? Gérard Bastion.",
-   "Pardon pour l’attente. On aurait dû descendre."
-  ]
- },
- {
-  "ids": [
-   "HS02-014",
-   "HS02-015",
-   "HS02-016",
-   "HS02-018"
-  ],
-  "texts": [
-   "Il connaît mon prénom.",
-   "Posez cette veste. Retroussez vos manches. Voilà. Vous êtes des nôtres.",
-   "Moi aussi, j’ai commencé stagiaire. Personne ne m’a dit bonjour.",
-   "Oui, maman. Un directeur. Il m’a payé à déjeuner !"
-  ]
- },
- {
-  "ids": [
-   "HS02-017",
-   "HS02-019"
-  ],
-  "texts": [
-   "Et on s’occupe bien de toi ?",
-   "Faites-moi un film, Kevin. « Un jour dans la Tour ». Montrez les gens."
-  ]
- },
- {
-  "ids": [
    "HS02-020"
   ],
   "texts": [

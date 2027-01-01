@@ -1,4 +1,4 @@
-# Hors-série 2 : scènes à deux voix pour AI Studio (25 scènes, 60 répliques à faire)
+# Hors-série 2 : scènes à deux voix pour AI Studio (21 scènes, 48 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,147 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 5, 6 — Multi-speaker
-
-*Kevin seul sur le banc du hall, la foule passe / L’homme au carton sort de l’ascenseur*
-
-| Nom | Voix |
-|---|---|
-| Kevin | Puck |
-| HommeAuCarton | Zubenelgenubi |
-
-**Bloc 1 — Kevin** (Puck) — Style : *poli, coupé dans son élan*  
-`Bonjour ! Je suis le nouveau stag…`
-
-**Bloc 2 — HommeAuCarton** (Zubenelgenubi) — Style : *fatigué*  
-`Premier jour ?`
-
-**Bloc 3 — Kevin** (Puck) — Style : *rayonnant*  
-`Oui !`
-
-**Bloc 4 — HommeAuCarton** (Zubenelgenubi) — Style : *doucement*  
-`Moi, c’est le dernier. Bon courage, petit.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kevin seul sur le banc du hall, la foule passe / L’homme au carton sort de l’ascenseur. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. HommeAuCarton : Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante. Jeu : réplique 1 (Kevin) poli, coupé dans son élan ; réplique 2 (HommeAuCarton) fatigué ; réplique 3 (Kevin) rayonnant ; réplique 4 (HommeAuCarton) doucement. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Kevin: Bonjour ! Je suis le nouveau stag…
-HommeAuCarton: Premier jour ?
-Kevin: Oui !
-HommeAuCarton: Moi, c’est le dernier. Bon courage, petit.
-```
-</details>
-
-Répliques : HS02-007, HS02-009, HS02-010, HS02-011
-
-## Scène 2 — plans 6, 7 — Multi-speaker
-
-*L’homme au carton sort de l’ascenseur / Gérard, chaleureux, lui serre la main*
-
-| Nom | Voix |
-|---|---|
-| HommeAuCarton | Zubenelgenubi |
-| Gerard | Algenib |
-
-**Bloc 1 — HommeAuCarton** (Zubenelgenubi) — Style : *doucement*  
-`Moi, c’est le dernier. Bon courage, petit.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *chaleureux*  
-`Kevin, c’est bien ça ? Gérard Bastion.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *chaleureux, sincère*  
-`Pardon pour l’attente. On aurait dû descendre.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’homme au carton sort de l’ascenseur / Gérard, chaleureux, lui serre la main. HommeAuCarton : Scrum Master de 45 ans qui quitte l'entreprise, voix lasse, douce et bienveillante. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (HommeAuCarton) doucement ; réplique 2 (Gerard) chaleureux ; réplique 3 (Gerard) chaleureux, sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-HommeAuCarton: Moi, c’est le dernier. Bon courage, petit.
-Gerard: Kevin, c’est bien ça ? Gérard Bastion.
-Gerard: Pardon pour l’attente. On aurait dû descendre.
-```
-</details>
-
-Répliques : HS02-011, HS02-012, HS02-013
-
-## Scène 3 — plans 8, 9, 10 — Multi-speaker
-
-*Gros plan : Kevin bouleversé / Le bureau de Gérard ; la veste accrochée / Le soir, Kevin appelle sa mère*
-
-| Nom | Voix |
-|---|---|
-| Kevin | Puck |
-| Gerard | Algenib |
-
-**Bloc 1 — Kevin** (Puck) — Style : *pensée intérieure, voix intime, proche du micro, ému*  
-`Il connaît mon prénom.`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *paternel*  
-`Posez cette veste. Retroussez vos manches. Voilà. Vous êtes des nôtres.`
-
-**Bloc 3 — Gerard** (Algenib) — Style : *plus bas, sincère*  
-`Moi aussi, j’ai commencé stagiaire. Personne ne m’a dit bonjour.`
-
-**Bloc 4 — Kevin** (Puck) — Style : *radieux*  
-`Oui, maman. Un directeur. Il m’a payé à déjeuner !`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Gros plan : Kevin bouleversé / Le bureau de Gérard ; la veste accrochée / Le soir, Kevin appelle sa mère. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Kevin) pensée intérieure, voix intime, proche du micro, ému ; réplique 2 (Gerard) paternel ; réplique 3 (Gerard) plus bas, sincère ; réplique 4 (Kevin) radieux. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Kevin: Il connaît mon prénom.
-Gerard: Posez cette veste. Retroussez vos manches. Voilà. Vous êtes des nôtres.
-Gerard: Moi aussi, j’ai commencé stagiaire. Personne ne m’a dit bonjour.
-Kevin: Oui, maman. Un directeur. Il m’a payé à déjeuner !
-```
-</details>
-
-Répliques : HS02-014, HS02-015, HS02-016, HS02-018
-
-## Scène 4 — plans 10, 11 — Multi-speaker
-
-*Le soir, Kevin appelle sa mère / Kevin filme l’open space, émerveillé*
-
-| Nom | Voix |
-|---|---|
-| Mere | Sulafat |
-| Gerard | Algenib |
-
-**Bloc 1 — Mere** (Sulafat) — Style : *voix off, narrée, posée, au téléphone, tendre*  
-`Et on s’occupe bien de toi ?`
-
-**Bloc 2 — Gerard** (Algenib) — Style : *voix off, narrée, posée, chaleureux*  
-`Faites-moi un film, Kevin.  Un jour dans la Tour . Montrez les gens.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le soir, Kevin appelle sa mère / Kevin filme l’open space, émerveillé. Mere : mère de 50 ans au téléphone, voix chaude et tendre. Gerard : homme de 55 ans, voix grave un peu rauque, mielleuse et menaçante, sourire dans la voix. Jeu : réplique 1 (Mere) voix off, narrée, posée, au téléphone, tendre ; réplique 2 (Gerard) voix off, narrée, posée, chaleureux. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Mere: Et on s’occupe bien de toi ?
-Gerard: Faites-moi un film, Kevin.  Un jour dans la Tour . Montrez les gens.
-```
-</details>
-
-Répliques : HS02-017, HS02-019
-
-## Scène 5 — plans 11 — Single-speaker
+## Scène 1 — plans 11 — Single-speaker
 
 *Kevin filme l’open space, émerveillé*
 
@@ -183,7 +43,7 @@ Kevin: Les gens. J’ai adoré ça.
 
 Répliques : HS02-020
 
-## Scène 6 — plans 12, 13 — Multi-speaker
+## Scène 2 — plans 12, 13 — Multi-speaker
 
 *Dans le viseur : Marco, les bras croisés / Dans le viseur : Yuki, derrière son ordinateur*
 
@@ -217,7 +77,7 @@ Yuki: J’ai terminé trois choses ce mois-ci. Personne ne les a encore utilisé
 
 Répliques : HS02-021, HS02-022, HS02-023
 
-## Scène 7 — plans 14 — Multi-speaker
+## Scène 3 — plans 14 — Multi-speaker
 
 *Au support, Kevin écoute un appel*
 
@@ -247,7 +107,7 @@ Kevin: Moi, je vous écoute.
 
 Répliques : HS02-024, HS02-025
 
-## Scène 8 — plans 15, 16, 17 — Multi-speaker
+## Scène 4 — plans 15, 16, 17 — Multi-speaker
 
 *Le sous-sol : Jo explique le cordon rouge / Vision : l’ouvrière tire le cordon, la chaîne s’arrête / La nuit, Kevin monte son film, heureux*
 
@@ -293,7 +153,7 @@ Kevin: Douze minutes. Et tout est vrai.
 
 Répliques : HS02-026, HS02-027, HS02-028, HS02-029, HS02-030, HS02-031
 
-## Scène 9 — plans 18, 19, 20, 21 — Multi-speaker
+## Scène 5 — plans 18, 19, 20, 21 — Multi-speaker
 
 *Gérard regarde le film, la main sur l’épaule de Kevin / Le doigt au-dessus de la touche / Le doigt, plus serré / Le doigt, très serré, presque en noir et blanc*
 
@@ -339,7 +199,7 @@ Kevin: Une seconde. Puis une phrase. Puis quelqu’un.
 
 Répliques : HS02-032, HS02-033, HS02-034, HS02-035, HS02-036, HS02-037
 
-## Scène 10 — plans 22, 23 — Multi-speaker
+## Scène 6 — plans 22, 23 — Multi-speaker
 
 *Des applaudissements sans joie / Marco s’éloigne, Kevin seul à la machine à café*
 
@@ -369,7 +229,7 @@ Marco: C’était donc ça, ton film.
 
 Répliques : HS02-038, HS02-039
 
-## Scène 11 — plans 23, 24 — Multi-speaker
+## Scène 7 — plans 23, 24 — Multi-speaker
 
 *Marco s’éloigne, Kevin seul à la machine à café / Un mois plus tard, Ren passe le portique (saison 1)*
 
@@ -399,7 +259,7 @@ Narrateur: Un mois plus tard, un nouveau Scrum Master arrive.
 
 Répliques : HS02-040, HS02-041
 
-## Scène 12 — plans 25 — Multi-speaker
+## Scène 8 — plans 25 — Multi-speaker
 
 *Ren porte le trépied de Kevin*
 
@@ -433,7 +293,7 @@ Ren: Et toi, tu filmerais quoi ?
 
 Répliques : HS02-042, HS02-043, HS02-044
 
-## Scène 13 — plans 26, 27 — Multi-speaker
+## Scène 9 — plans 26, 27 — Multi-speaker
 
 *L’auditorium, le jour du PI Planning (saison 1) / Ren frappe le pupitre, vu dans le viseur (saison 1)*
 
@@ -463,7 +323,7 @@ Kevin: J’ai tout filmé. Ce qu’il a crié. Et les six minutes d’avant.
 
 Répliques : HS02-045, HS02-047
 
-## Scène 14 — plans 29, 30 — Multi-speaker
+## Scène 10 — plans 29, 30 — Multi-speaker
 
 *Gros plan : Kevin face à l’écran (saison 1) / La nuit, Kevin par terre, au téléphone*
 
@@ -501,7 +361,7 @@ Mere: Il avait l’air si malheureux.
 
 Répliques : HS02-050, HS02-051, HS02-052, HS02-053
 
-## Scène 15 — plans 32 — Multi-speaker
+## Scène 11 — plans 32 — Multi-speaker
 
 *Vision : le cordon rouge dans le noir*
 
@@ -531,7 +391,7 @@ Kevin: Même le stagiaire.
 
 Répliques : HS02-055, HS02-056
 
-## Scène 16 — plans 35, 36 — Multi-speaker
+## Scène 12 — plans 35, 36 — Multi-speaker
 
 *La vidéo complète devant le Codir (saison 1) / Après le Codir, Kevin assis par terre dans un couloir*
 
@@ -565,7 +425,7 @@ Kevin: C’est le premier qui m’a dit bonjour.
 
 Répliques : HS02-058, HS02-059, HS02-060
 
-## Scène 17 — plans 36, 37 — Multi-speaker
+## Scène 13 — plans 36, 37 — Multi-speaker
 
 *Après le Codir, Kevin assis par terre dans un couloir / Sofia et Marco s’assoient de chaque côté de lui*
 
@@ -595,7 +455,7 @@ Sofia: Je sais. Et ça, ce n’est pas ta faute. C’est la nôtre.
 
 Répliques : HS02-060, HS02-061
 
-## Scène 18 — plans 37 — Multi-speaker
+## Scène 14 — plans 37 — Multi-speaker
 
 *Sofia et Marco s’assoient de chaque côté de lui*
 
@@ -625,7 +485,7 @@ Marco: On était trente à l’étage. C’était à nous de descendre.
 
 Répliques : HS02-061, HS02-062
 
-## Scène 19 — plans 37, 38 — Multi-speaker
+## Scène 15 — plans 37, 38 — Multi-speaker
 
 *Sofia et Marco s’assoient de chaque côté de lui / Jo lui tend un petit cordon rouge*
 
@@ -655,7 +515,7 @@ Jo: Tiens. Pour ton bureau.
 
 Répliques : HS02-062, HS02-063
 
-## Scène 20 — plans 38 — Multi-speaker
+## Scène 16 — plans 38 — Multi-speaker
 
 *Jo lui tend un petit cordon rouge*
 
@@ -689,7 +549,7 @@ Jo: On s’arrête. Et on te dit merci.
 
 Répliques : HS02-063, HS02-064, HS02-065
 
-## Scène 21 — plans 39 — Single-speaker
+## Scène 17 — plans 39 — Single-speaker
 
 *Le même banc, au soleil ; Claire attend*
 
@@ -714,7 +574,7 @@ Narrateur: Aujourd’hui. Même hall. Même banc.
 
 Répliques : HS02-066
 
-## Scène 22 — plans 40 — Multi-speaker
+## Scène 18 — plans 40 — Multi-speaker
 
 *Kevin lui tend la main*
 
@@ -744,7 +604,7 @@ Claire: Vous connaissez mon prénom ?
 
 Répliques : HS02-067, HS02-068
 
-## Scène 23 — plans 40, 41 — Multi-speaker
+## Scène 19 — plans 40, 41 — Multi-speaker
 
 *Kevin lui tend la main / Toute l’équipe accueille Claire*
 
@@ -778,7 +638,7 @@ Claire: Même le premier jour ?
 
 Répliques : HS02-068, HS02-069, HS02-070
 
-## Scène 24 — plans 41 — Multi-speaker
+## Scène 20 — plans 41 — Multi-speaker
 
 *Toute l’équipe accueille Claire*
 
@@ -808,7 +668,7 @@ Ren: Surtout le premier jour.
 
 Répliques : HS02-070, HS02-071
 
-## Scène 25 — plans 43 — Single-speaker
+## Scène 21 — plans 43 — Single-speaker
 
 | Nom | Voix |
 |---|---|
