@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 7 : « Le Sprint Ultime »
 
-Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
+Durée : 13:05 — 81 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (13.0 s) — illustration 01 — La Tour de nuit sous la pluie, un étage s’allume
@@ -81,7 +81,7 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 ### Plan 17 — 2:32 (6.0 s) — illustration 16 — Les téléphones vibrent les uns après les autres
 
 
-### Plan 18 — 2:38 (10.2 s) — illustration 17 — Gérard, nuit, appelle et envoie des messages en rafale
+### Plan 18 — 2:38 (10.8 s) — illustration 17 — Gérard, nuit, appelle et envoie des messages en rafale
 
 - **GÉRARD** (chuchotement, murmure) : Ils vont lâcher. Ils lâchent toujours.  `E07-028`
 
@@ -94,7 +94,7 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 
 - **REN** (dialogue, calme) : Les messages, c’est mon travail. Le vôtre, c’est le produit.  `E07-031`
 
-### Plan 21 — 3:08 (10.4 s) — illustration 20 — Ren entre l’équipe et la porte, yeux fermés
+### Plan 21 — 3:09 (10.4 s) — illustration 20 — Ren entre l’équipe et la porte, yeux fermés
 
 - **NARRATEUR** (récitatif) : Au PI Planning, la pression l’avait brisé.  `E07-032`
 - **NARRATEUR** (récitatif) : Cette nuit, il la laisse venir.  `E07-033`
@@ -110,25 +110,25 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 
 - **NARRATEUR** (récitatif) : Pas une aura de combat. Une aura qui protège.  `E07-035`
 
-### Plan 25 — 3:47 (5.0 s) — illustration 24 — La Tour de nuit, un étage baigné de lueur bleue
+### Plan 25 — 3:48 (5.0 s) — illustration 24 — La Tour de nuit, un étage baigné de lueur bleue
 
 
-### Plan 26 — 3:52 (15.4 s) — illustration 25 — Split-screen : Ren calme appelle / Gérard décroche
+### Plan 26 — 3:53 (15.4 s) — illustration 25 — Split-screen : Ren calme appelle / Gérard décroche
 
 - **GÉRARD** (dialogue, au téléphone) : Enfin. Vous allez leur dire de rentrer, Takeda ?  `E07-036`
 - **REN** (dialogue, parfaitement calme) : Non. Je vous appelle pour vous dire qu’ils ne répondront plus. C’est moi qui réponds pour eux.  `E07-037`
 - **REN** (dialogue) : Et je vous invite à 10 heures. Vous verrez le produit. En direct.  `E07-038`
 
-### Plan 27 — 4:07 (7.6 s) — illustration 26 — Gérard, la main crispée sur le téléphone
+### Plan 27 — 4:08 (7.6 s) — illustration 26 — Gérard, la main crispée sur le téléphone
 
 - **GÉRARD** (dialogue) : Vous n’avez rien à montrer. Il n’y a plus rien.  `E07-039`
 - **REN** (voix off) : Justement. Bonne nuit, Gérard.  `E07-040`
 
-### Plan 28 — 4:15 (10.5 s) — illustration 27 — Le bouclier : les messages se brisent sur le dôme
+### Plan 28 — 4:16 (10.5 s) — illustration 27 — Le bouclier : les messages se brisent sur le dôme
 
 - **NARRATEUR** (récitatif) : Vingt-trois messages cette nuit-là. Aucun n’a traversé le dôme.  `E07-041`
 
-### Plan 29 — 4:25 (13.1 s) — illustration 28 — Sous le dôme, les auras de l’équipe tournent autour de Ren
+### Plan 29 — 4:26 (13.1 s) — illustration 28 — Sous le dôme, les auras de l’équipe tournent autour de Ren
 
 - **NARRATEUR** (récitatif) : Et sous le dôme, quelque chose d’autre s’allume.  `E07-042`
 - **NARRATEUR** (récitatif) : Ce n’est plus l’aura d’un seul homme. C’est celle d’une équipe.  `E07-043`
@@ -153,7 +153,7 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 - **MARCO** (dialogue) : Tu vois, petite ? Personne n’a rien fait rater.  `E07-050`
 - **JO** (dialogue) : Café pour tout le monde ! Le vrai, cette fois !  `E07-051`
 
-### Plan 34 — 5:26 (11.7 s) — illustration 33 — Plan iconique : les cinq silhouettes devant le soleil levant
+### Plan 34 — 5:27 (11.7 s) — illustration 33 — Plan iconique : les cinq silhouettes devant le soleil levant
 
 - **NARRATEUR** (récitatif) : 7h14. Le produit est en ligne. Plus stable qu’avant.  `E07-052`
 - **NARRATEUR** (récitatif) : Personne ne leur a dit quoi faire.  `E07-053`
@@ -194,7 +194,7 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 - **NARRATEUR** (récitatif) : Une ombre passe sur son visage. Une seconde. Puis le sourire revient.  `E07-067`
 - **GÉRARD** (dialogue) : Quelle loyauté touchante. Dommage qu’elle repose sur un mensonge.  `E07-068`
 
-### Plan 42 — 7:05 (6.5 s) — écran VS (77 / 78)
+### Plan 42 — 7:06 (6.5 s) — écran VS (77 / 78)
 
 
 ### Plan 43 — 7:12 (7.0 s) — illustration 41 — Ren, trois secondes de silence, regard presque triste
@@ -216,7 +216,7 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 - **YUKI** (dialogue, la voix tremblante) : J’ai… j’ai corrigé le bug de connexion. Avec Jo.  `E07-074`
 - **YUKI** (dialogue, de plus en plus assurée) : Et je peux vous expliquer chaque ligne. Posez-moi n’importe quelle question.  `E07-075`
 
-### Plan 47 — 7:48 (6.7 s) — illustration 45 — Hélène se penche en avant, captivée
+### Plan 47 — 7:49 (6.7 s) — illustration 45 — Hélène se penche en avant, captivée
 
 - **HÉLÈNE** (pensée) : En vingt ans, personne ne m’a jamais montré un produit en marche dans cette salle.  `E07-076`
 
@@ -226,142 +226,142 @@ Durée : 13:02 — 81 plans. Généré automatiquement depuis `shots.js`.
 - **JO** (dialogue) : Jeudi, 23h04. La prod a été supprimée. Depuis ce compte-là.  `E07-078`
 - **JO** (dialogue) : Le « incident majeur », il a un nom d’utilisateur.  `E07-079`
 
-### Plan 49 — 8:11 (8.0 s) — illustration 47 — Gérard crispé sur le pupitre
+### Plan 49 — 8:12 (8.0 s) — illustration 47 — Gérard crispé sur le pupitre
 
 - **GÉRARD** (dialogue, la voix serrée) : C’est… une erreur de manipulation. Un test. N’importe qui aurait pu…  `E07-080`
 
-### Plan 50 — 8:19 (14.4 s) — illustration 48 — Marco pose son badge sur la table du Codir
+### Plan 50 — 8:20 (14.4 s) — illustration 48 — Marco pose son badge sur la table du Codir
 
 - **MARCO** (dialogue) : Mon badge de Release Train Engineer. Il me l’a offert trois semaines avant le craquage de Ren.  `E07-081`
 - **MARCO** (dialogue) : « Ne t’inquiète pas pour Ren. Il ne sera bientôt plus un problème. » Ce sont ses mots.  `E07-082`
 - **MARCO** (dialogue) : Je le lui rends.  `E07-083`
 
-### Plan 51 — 8:34 (11.0 s) — illustration 49 — Kevin projette la vidéo complète
+### Plan 51 — 8:34 (13.3 s) — illustration 49 — Kevin projette la vidéo complète
 
 - **KEVIN** (dialogue, les mains qui tremblent) : C’est la version complète. Celle d’avant le montage. C’est moi qui avais coupé le début.  `E07-084`
 - **GÉRARD** (voix off, enregistrement, chuchoté) : …Personne ne vous croit, Ren. Même pas votre équipe. Regardez-les.  `E07-085`
 
-### Plan 52 — 8:45 (8.0 s) — illustration 50 — Les directeurs se tournent lentement vers Gérard
+### Plan 52 — 8:48 (8.0 s) — illustration 50 — Les directeurs se tournent lentement vers Gérard
 
 - **NARRATEUR** (récitatif) : Douze têtes se tournent. Lentement. Sans un mot.  `E07-086`
 
-### Plan 53 — 8:53 (8.7 s) — illustration 51 — Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)
+### Plan 53 — 8:56 (8.7 s) — illustration 51 — Très gros plan : yeux de Gérard, pupilles rétractées (miroir ép. 4)
 
 - **GÉRARD** (pensée) : Non. Non, non, non. Pas comme ça. Pas devant eux.  `E07-087`
 
-### Plan 54 — 9:01 (6.0 s) — illustration 52 — Aura gris acier chaotique, le Gantt-cape se déchire
+### Plan 54 — 9:04 (6.0 s) — illustration 52 — Aura gris acier chaotique, le Gantt-cape se déchire
 
 
-### Plan 55 — 9:07 (13.7 s) — illustration 53 — BAM : Gérard frappe le pupitre et hurle
+### Plan 55 — 9:10 (13.7 s) — illustration 53 — BAM : Gérard frappe le pupitre et hurle
 
 - **GÉRARD** (dialogue, hurlant) : ASSEZ ! Vous ne comprenez rien ! Sans MOI, sans CONTRÔLE, cette boîte s’effondre !  `E07-088`
 - **GÉRARD** (dialogue, hurlant) : Ces gens-là ne sont RIEN sans un chef !  `E07-089`
 
-### Plan 56 — 9:21 (5.0 s) — illustration 54 — Tout le Codir sursaute
+### Plan 56 — 9:24 (5.0 s) — illustration 54 — Tout le Codir sursaute
 
 
-### Plan 57 — 9:26 (8.3 s) — illustration 55 — Gérard essoufflé, l’aura retombe
+### Plan 57 — 9:29 (8.3 s) — illustration 55 — Gérard essoufflé, l’aura retombe
 
 - **NARRATEUR** (récitatif) : Le même cri. La même salle de réunion. Mais cette fois, c’est lui.  `E07-090`
 
-### Plan 58 — 9:34 (6.8 s) — illustration 56 — Gérard comprend, goutte de sueur
+### Plan 58 — 9:37 (6.8 s) — illustration 56 — Gérard comprend, goutte de sueur
 
 - **GÉRARD** (pensée) : C’est ce que je lui ai fait. Exactement ça.  `E07-091`
 
-### Plan 59 — 9:41 (8.0 s) — illustration 57 — Ren pose un verre d’eau devant lui
+### Plan 59 — 9:44 (8.0 s) — illustration 57 — Ren pose un verre d’eau devant lui
 
 - **REN** (dialogue, doucement, sans triomphe) : Buvez un peu d’eau, Gérard.  `E07-092`
 - **REN** (dialogue) : Ça m’a aidé, la dernière fois.  `E07-093`
 
-### Plan 60 — 9:49 (5.0 s) — illustration 58 — Très gros plan : le verre d’eau dont la surface s’immobilise
+### Plan 60 — 9:52 (5.0 s) — illustration 58 — Très gros plan : le verre d’eau dont la surface s’immobilise
 
 
-### Plan 61 — 9:54 (7.9 s) — illustration 59 — Gérard fixe le verre, il a l’air vieux
+### Plan 61 — 9:57 (7.9 s) — illustration 59 — Gérard fixe le verre, il a l’air vieux
 
 - **NARRATEUR** (récitatif) : Pour la première fois, Gérard Bastion a l’air de son âge.  `E07-094`
 
-### Plan 62 — 10:02 (14.5 s) — illustration 60 — Hélène debout, froide, prononce la suspension
+### Plan 62 — 10:05 (14.5 s) — illustration 60 — Hélène debout, froide, prononce la suspension
 
 - **HÉLÈNE** (dialogue, froide, sans hausser le ton) : Gérard. Vous êtes suspendu, avec effet immédiat, en attendant l’enquête interne.  `E07-095`
 - **HÉLÈNE** (dialogue) : Vous avez détruit le produit de votre propre entreprise pour gagner une réunion.  `E07-096`
 - **HÉLÈNE** (dialogue) : La sécurité vous raccompagnera.  `E07-097`
 
-### Plan 63 — 10:17 (8.0 s) — illustration 61 — Plongée zénithale : Gérard tout petit, entouré de vide
+### Plan 63 — 10:20 (8.0 s) — illustration 61 — Plongée zénithale : Gérard tout petit, entouré de vide
 
 - **NARRATEUR** (récitatif) : Le gardien du Gantt. Seul, dans un cercle de lumière.  `E07-098`
 
-### Plan 64 — 10:25 (12.1 s) — illustration 62 — Hélène se tourne vers Ren et l’équipe
+### Plan 64 — 10:28 (12.1 s) — illustration 62 — Hélène se tourne vers Ren et l’équipe
 
 - **HÉLÈNE** (dialogue, sincère) : Monsieur Takeda. Je vous dois des excuses. À vous tous.  `E07-099`
 - **REN** (dialogue) : Ne me les faites pas à moi. Ce sont eux qui ont tout fait cette nuit.  `E07-100`
 - **HÉLÈNE** (dialogue) : Alors c’est eux qui décideront de la suite. Pas un comité.  `E07-101`
 
-### Plan 65 — 10:37 (8.8 s) — illustration 63 — La Tour en été, ciel bleu, sans bannière
+### Plan 65 — 10:40 (8.8 s) — illustration 63 — La Tour en été, ciel bleu, sans bannière
 
 - **NARRATEUR** (récitatif) : Six mois plus tard. Plus de bannière. Plus de Gantt sur les murs.  `E07-102`
 
-### Plan 66 — 10:46 (12.7 s) — illustration 64 — Marco anime un PI Planning, les équipes collent leurs objectifs
+### Plan 66 — 10:48 (12.7 s) — illustration 64 — Marco anime un PI Planning, les équipes collent leurs objectifs
 
 - **MARCO** (dialogue) : C’est vous qui fixez vos objectifs. Moi, je tiens juste les post-its !  `E07-103`
 - **NARRATEUR** (récitatif) : Marco a gardé un PI Planning. Mais c’est lui qui l’anime. À sa manière.  `E07-104`
 
-### Plan 67 — 10:58 (7.0 s) — illustration 65 — Sofia forme trois nouveaux PO
+### Plan 67 — 11:01 (7.0 s) — illustration 65 — Sofia forme trois nouveaux PO
 
 - **SOFIA** (dialogue) : Règle numéro un : un PO dit non. Souvent. Et poliment.  `E07-105`
 
-### Plan 68 — 11:05 (7.0 s) — illustration 66 — Yuki fait une démo devant 200 personnes
+### Plan 68 — 11:08 (7.0 s) — illustration 66 — Yuki fait une démo devant 200 personnes
 
 - **YUKI** (dialogue, un peu nerveuse, mais souriante) : Bonjour à tous ! Aujourd’hui, je vais vous montrer comment on livre toutes les deux semaines.  `E07-106`
 
-### Plan 69 — 11:12 (6.0 s) — illustration 67 — Jo de jour, il plisse les yeux au soleil
+### Plan 69 — 11:15 (6.0 s) — illustration 67 — Jo de jour, il plisse les yeux au soleil
 
 - **JO** (dialogue, ébloui) : C’est quoi, cette grosse lampe jaune ? Éteignez-moi ça.  `E07-107`
 
-### Plan 70 — 11:18 (7.0 s) — illustration 68 — Kevin embauché, lettre encadrée sur son bureau
+### Plan 70 — 11:21 (7.0 s) — illustration 68 — Kevin embauché, lettre encadrée sur son bureau
 
 - **KEVIN** (pensée) : CDI. Signé par Hélène Vasseur. Et par toute l’équipe, au dos.  `E07-108`
 
-### Plan 71 — 11:25 (6.0 s) — illustration 69 — Le vieux fax dans une vitrine à l’accueil
+### Plan 71 — 11:28 (6.0 s) — illustration 69 — Le vieux fax dans une vitrine à l’accueil
 
 
-### Plan 72 — 11:31 (12.0 s) — illustration 70 — Toit au coucher du soleil : Ren assis avec son équipe
+### Plan 72 — 11:34 (12.0 s) — illustration 70 — Toit au coucher du soleil : Ren assis avec son équipe
 
 - **SOFIA** (dialogue) : Et maintenant, Ren ? Tu vas partir sauver une autre boîte ?  `E07-109`
 - **REN** (dialogue) : Un Scrum Master réussit quand on n’a plus besoin de lui.  `E07-110`
 - **MARCO** (dialogue) : Alors t’as raté. On a encore besoin de toi pour les cafés.  `E07-111`
 
-### Plan 73 — 11:43 (10.2 s) — illustration 71 — Les cinq silhouettes en contre-jour devant le couchant
+### Plan 73 — 11:46 (10.2 s) — illustration 71 — Les cinq silhouettes en contre-jour devant le couchant
 
 - **NARRATEUR** (récitatif) : Il était arrivé seul, sous la pluie.  `E07-112`
 - **NARRATEUR** (récitatif) : Il n’est plus jamais seul.  `E07-113`
 
-### Plan 74 — 11:53 (14.1 s) — fond noir
+### Plan 74 — 11:56 (14.1 s) — fond noir
 
 - **NARRATEUR** (narrateur) : SCRUM FIGHTERS — FIN DE LA SAISON 1  `E07-114`
 - **NARRATEUR** (narrateur) : Merci d’avoir suivi Ren, Sofia, Marco, Yuki, Jo et Kevin.  `E07-115`
 
-### Plan 75 — 12:08 (7.0 s) — illustration 72 — Une tour plus haute dans une autre ville, nuit
+### Plan 75 — 12:11 (7.0 s) — illustration 72 — Une tour plus haute dans une autre ville, nuit
 
 
-### Plan 76 — 12:15 (7.9 s) — illustration 73 — Gérard entre dans un bureau immense et minimaliste
+### Plan 76 — 12:18 (7.9 s) — illustration 73 — Gérard entre dans un bureau immense et minimaliste
 
 - **NARRATEUR** (récitatif) : Certains hommes ne tombent jamais vraiment.  `E07-116`
 
-### Plan 77 — 12:22 (10.4 s) — illustration 74 — Gérard ouvre un carnet neuf
+### Plan 77 — 12:25 (10.4 s) — illustration 74 — Gérard ouvre un carnet neuf
 
 - **GÉRARD** (chuchotement, sourire froid) : Nouvelle entreprise. Nouveau Gantt. Et cette fois… pas de Scrum Master.  `E07-117`
 
-### Plan 78 — 12:33 (10.1 s) — illustration 75 — Une main se pose sur son épaule : homme sans visage, lunettes brillantes
+### Plan 78 — 12:36 (10.1 s) — illustration 75 — Une main se pose sur son épaule : homme sans visage, lunettes brillantes
 
 - **???** (dialogue, voix grave, très calme) : Bienvenue chez Hegemon, monsieur Bastion.  `E07-118`
 - **???** (dialogue) : Ici, ce n’est pas vous qui tenez le Gantt.  `E07-119`
 
-### Plan 79 — 12:43 (5.0 s) — illustration 76 — Très gros plan : la peur dans les yeux de Gérard
+### Plan 79 — 12:46 (5.0 s) — illustration 76 — Très gros plan : la peur dans les yeux de Gérard
 
 
-### Plan 80 — 12:48 (2.0 s) — fond noir
+### Plan 80 — 12:51 (2.0 s) — fond noir
 
 
-### Plan 81 — 12:50 (12.0 s) — illustration R01
+### Plan 81 — 12:53 (12.0 s) — illustration R01
 
 - **NARRATEUR** (récitatif) : Le contrôle ne disparaît jamais. Il change juste d’adresse.  `E07-120`
