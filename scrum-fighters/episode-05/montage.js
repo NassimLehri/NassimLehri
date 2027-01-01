@@ -125,18 +125,18 @@ function waveWarp(Wv, lt) {
 }
 function tunnel(Tn, lt) {
   const q = easeIO(P(lt, Tn.t || 0, Tn.end || 6)), pulse = .5 + .5 * Math.sin(lt * (5 + q * 7)), r0 = lerp(H * .8, H * .3, q) * (1 - .05 * pulse);
-  const g = c.createRadialGradient(W / 2, H / 2, r0 * .55, W / 2, H / 2, r0 * 1.6); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(12,0,0,${.15 + .8 * q})`);
+  const g = c.createRadialGradient(W / 2, H / 2, r0 * .55, W / 2, H / 2, r0 * 1.6); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(12,0,0,${.15 + (Tn.max ?? .8) * q})`);
   c.fillStyle = g; c.fillRect(0, 0, W, H);
 }
 function sunbeams(Sb, lt, tf) {
-  const a = easeOut(P(lt, Sb.t || 0, (Sb.t || 0) + 1.5)) * (Sb.a || .6); if (a <= 0) return; const [x, y] = tf.map(Sb.u, Sb.v);
+  const a = easeOut(P(lt, Sb.t || 0, (Sb.t || 0) + 1.5)) * (Sb.a || .6); if (a <= 0) return; const [x, y] = tf.map(Sb.u, Sb.v), col = Sb.col || '255,238,195', nb = Sb.n ?? 9, sp = Sb.spread ?? .085;
   c.save(); c.globalCompositeOperation = 'lighter';
-  for (let i = 0; i < 9; i++) {
-    const ang = (Sb.ang ?? .6) + (i - 4) * .085 + Math.sin(lt * .4 + i) * .015, len = 1700, w = .02 + rnd(i) * .03, fl = .6 + .4 * Math.sin(lt * .9 + i * 1.7);
-    const g = c.createLinearGradient(x, y, x + Math.cos(ang) * len, y + Math.sin(ang) * len); g.addColorStop(0, `rgba(255,238,195,${.2 * a * fl})`); g.addColorStop(1, 'rgba(255,238,195,0)');
+  for (let i = 0; i < nb; i++) {
+    const ang = (Sb.ang ?? .6) + (i - (nb - 1) / 2) * sp + Math.sin(lt * .4 + i) * .015, len = 1700, w = .02 + rnd(i) * .03, fl = .6 + .4 * Math.sin(lt * .9 + i * 1.7);
+    const g = c.createLinearGradient(x, y, x + Math.cos(ang) * len, y + Math.sin(ang) * len); g.addColorStop(0, `rgba(${col},${.2 * a * fl})`); g.addColorStop(1, `rgba(${col},0)`);
     c.fillStyle = g; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(ang - w) * len, y + Math.sin(ang - w) * len); c.lineTo(x + Math.cos(ang + w) * len, y + Math.sin(ang + w) * len); c.closePath(); c.fill();
   }
-  for (let i = 0; i < 80; i++) {
+  for (let i = 0; i < (Sb.dust ?? 80); i++) {
     const px = ((rnd(i * 3.3) * W + Math.sin(lt * .3 + i) * 30 + lt * 6) % W + W) % W, py = ((rnd(i * 7.1) * H - lt * (4 + rnd(i) * 9)) % H + H) % H, sz = 1 + rnd(i * 1.9) * 2.2, tw = .5 + .5 * Math.sin(lt * 2 + i);
     c.fillStyle = `rgba(255,246,218,${.5 * a * tw})`; c.beginPath(); c.arc(px, py, sz, 0, 7); c.fill();
   }
@@ -144,10 +144,10 @@ function sunbeams(Sb, lt, tf) {
 }
 function ripples(R, lt, tf) {
   const t = lt - (R.t || 0); if (t < 0) return; const [x, y] = tf.map(R.u ?? .5, R.v ?? .5), per = R.per || 1.6, n = R.n || 4, fl = R.flat ?? .35, a0 = (R.a || .6) * easeOut(P(t, 0, .6));
-  c.save(); c.globalCompositeOperation = 'lighter';
+  c.save(); c.globalCompositeOperation = R.dark ? 'source-over' : 'lighter';
   for (let i = 0; i < n; i++) {
     const k = (t / per + i / n) % 1, r = lerp(8, R.r || 420, easeOut(k)), a = a0 * (1 - k) * clamp(k * 6);
-    c.lineWidth = 2.5; c.strokeStyle = `rgba(140,210,255,${a})`; c.beginPath(); c.ellipse(x, y, r, r * fl, 0, 0, 7); c.stroke();
+    c.lineWidth = R.w || 2.5; c.strokeStyle = `rgba(${R.col || '140,210,255'},${a})`; c.beginPath(); c.ellipse(x, y, r, r * fl, 0, 0, 7); c.stroke();
     c.lineWidth = 1.2; c.strokeStyle = `rgba(225,246,255,${a * .55})`; c.beginPath(); c.ellipse(x, y, r * .95, r * .95 * fl, 0, 0, 7); c.stroke();
   }
   c.restore();
@@ -170,6 +170,27 @@ function breathCircle(B, lt, sh) {
   c.fillStyle = g; c.beginPath(); c.arc(x, y, r * 1.5, 0, 7); c.fill();
   c.globalCompositeOperation = 'source-over'; c.strokeStyle = 'rgba(205,238,255,0.9)'; c.lineWidth = 3; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
   font(26); c.fillStyle = '#eaf6ff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(lt < t1 ? 'INSPIRE' : 'EXPIRE', x, y); c.restore();
+}
+// fx.glow {u, v, r, col, flick, pulse, a, t} : halo d'un écran ou d'un téléphone qui scintille.
+function screenGlow(G, lt, tf) {
+  const a0 = easeOut(P(lt, G.t || 0, (G.t || 0) + .4)) * (G.a ?? .5); if (a0 <= 0) return; const [x, y] = tf.map(G.u, G.v), f = Math.floor(lt * 24);
+  const k = a0 * (1 - (G.flick ?? .25) * rnd(f * 1.37)) * (G.pulse ? .75 + .25 * Math.sin(lt * G.pulse * 6.283) : 1), r = (G.r || .3) * W;
+  c.save(); c.globalCompositeOperation = 'lighter'; const g = c.createRadialGradient(x, y, 0, x, y, r);
+  g.addColorStop(0, `rgba(${G.col || '120,170,255'},${.45 * k})`); g.addColorStop(.4, `rgba(${G.col || '120,170,255'},${.18 * k})`); g.addColorStop(1, `rgba(${G.col || '120,170,255'},0)`);
+  c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
+}
+// fx.scan {a} : lignes de balayage et scintillement d'écrans.
+function scanlines(Sc, lt) {
+  const a = Sc.a ?? .25, f = Math.floor(lt * 24); c.save(); c.fillStyle = `rgba(0,0,0,${a * .5})`; for (let y = 0; y < H; y += 4) c.fillRect(0, y, W, 1.6);
+  const by = ((lt * 140) % (H + 120)) - 60, g = c.createLinearGradient(0, by - 60, 0, by + 60); g.addColorStop(0, 'rgba(180,220,255,0)'); g.addColorStop(.5, `rgba(180,220,255,${a * .35})`); g.addColorStop(1, 'rgba(180,220,255,0)');
+  c.globalCompositeOperation = 'lighter'; c.fillStyle = g; c.fillRect(0, by - 60, W, 120); c.fillStyle = `rgba(160,200,255,${a * .12 * rnd(f)})`; c.fillRect(0, 0, W, H); c.restore();
+}
+// fx.muffle {t, blur, amp} : acouphène, les bords de l'image se brouillent et ondulent légèrement.
+function muffle(M, lt) {
+  const q = easeIO(P(lt, M.t || 0, (M.t || 0) + 1.2)); if (q <= 0) return; WB.width = cv.width; WB.height = cv.height; WB.getContext('2d').drawImage(cv, 0, 0);
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `blur(${(M.blur || 7) * q * S}px)`; const dx = Math.sin(lt * 3) * (M.amp || 4) * q * S; c.drawImage(WB, dx, 0); c.filter = 'none';
+  c.beginPath(); c.ellipse(cv.width / 2, cv.height * .45, cv.width * lerp(.8, .3, q), cv.height * lerp(.8, .34, q), 0, 0, 7); c.clip(); c.drawImage(WB, 0, 0); c.restore();
+  c.save(); const g = c.createRadialGradient(W / 2, H * .45, H * .3, W / 2, H * .45, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${.45 * q})`); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
 }
 function black(a) { if (a > 0) { c.fillStyle = `rgba(0,0,0,${clamp(a)})`; c.fillRect(0, 0, W, H); } }
 function impactText(lt, m) {
@@ -269,9 +290,9 @@ function scouterHUD(T, lt, sc, tf) {
   c.restore();
 }
 function gauge(x, y, fill, a, warn, col = '#2ee86b', label = 'RÉSISTANCE DE REN') {
-  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.fillText(label, x, y - 40);
+  c.save(); c.globalAlpha = a; font(26); c.fillStyle = '#fff'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.strokeStyle = '#000'; c.lineWidth = 6; c.strokeText(label, x, y - 40); c.fillText(label, x, y - 40);
   for (let i = 0; i < 10; i++) { const on = i < Math.round(fill * 10); c.fillStyle = on ? (warn ? '#ffb02e' : col) : '#222'; c.strokeStyle = '#000'; c.lineWidth = 3; c.fillRect(x + i * 52, y - 18, 46, 36); c.strokeRect(x + i * 52, y - 18, 46, 36); }
-  c.font = '48px Bangers'; c.fillStyle = col; c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
+  c.font = '48px Bangers'; c.fillStyle = col; c.strokeStyle = '#000'; c.lineWidth = 7; c.strokeText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.fillText(Math.round(fill * 100) + ' %', x + 540, y + 2); c.restore();
 }
 
 // ---------- rendu d'un plan ----------
@@ -302,11 +323,19 @@ function drawShot(sh, T) {
   // effets
   if (fx.wave) waveWarp(fx.wave, lt);
   if (fx.tunnel) tunnel(fx.tunnel, lt);
+  if (fx.heartbeat && lt >= fx.heartbeat[0] && lt < fx.heartbeat[1] + .6) {  // battement de cœur : les bords s'assombrissent à chaque coup
+    const q = (lt - fx.heartbeat[0]) % .85, a = .34 * (Math.exp(-q * 9) + .6 * (q > .18 ? Math.exp(-(q - .18) * 9) : 0));
+    const g = c.createRadialGradient(W / 2, H / 2, H * .42, W / 2, H / 2, H * 1.05); g.addColorStop(0, 'rgba(40,0,0,0)'); g.addColorStop(1, `rgba(40,0,0,${Math.min(.5, a)})`); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  }
   if (fx.darken) black(fx.darken);
+  if (fx.muffle) muffle(fx.muffle, lt);
+  if (fx.dim) black(lerp(fx.dim.from || 0, fx.dim.to, easeIO(P(lt, fx.dim.t || 0, fx.dim.end || sh.dur))));
+  [].concat(fx.glow || []).forEach(G => screenGlow(G, lt, tf));
+  if (fx.scan) scanlines(fx.scan, lt);
   if (fx.speed) speedLines(W / 2, H / 2, 110, 'rgba(255,255,255,0.5)', 300, T, fx.speed);
   if (fx.rain) rain(T, fx.rain);
-  if (fx.sunbeams) sunbeams(fx.sunbeams, lt, tf);
-  if (fx.ripples) ripples(fx.ripples, lt, tf);
+  [].concat(fx.sunbeams || []).forEach(B => sunbeams(B, lt, tf));
+  [].concat(fx.ripples || []).forEach(R => ripples(R, lt, tf));
   if (fx.film) filmAge(fx.film, T);
   if (fx.breath) breathCircle(fx.breath, lt, sh);
   if (fx.scouter) scouterHUD(T, lt, fx.scouter, tf);

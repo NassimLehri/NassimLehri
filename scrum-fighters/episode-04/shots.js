@@ -187,3 +187,30 @@ window.SHOTS = [
   { img: 'R01', cam: 'push', mood: 'teaser', min: 13, fx: { darken: .35, nextEp: { t: .6, title: 'AU FOND DU TROU' }, logo2: 8.0, fadeOut: 1.4 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'On ne se relève pas en un jour. Mais on ne se relève jamais seul.', at: 3.0 }] },
 ];
+
+// ---------- compléments d'effets : un effet visuel et un bruitage par plan (les plans calmes restent discrets) ----------
+(() => {
+  const R = (u, v, ang, a = .32, col) => ({ sunbeams: { u, v, ang, a, n: 7, dust: 45, ...(col ? { col } : {}) } });          // rayons
+  const L = (u, v, r, col = '150,195,255', pulse = .25, a = .4) => ({ glow: { u, v, r, col, pulse, flick: .12, a } });       // halo
+  const T = (max = .35, end = 3, t = 0) => ({ tunnel: { t, end, max } });                                                    // vignette
+  const H = (a = .4, b = 5) => ({ heartbeat: [a, b] });
+  const S = (...l) => ({ sfx: l.map(([type, t, amp]) => ({ type, t, amp })) });
+  const D = d => ({ darken: d });
+  const CHAUD = '255,214,150', ROUGE = '255,70,55', FROID = '190,212,245';
+  const PLUS = {
+    2: [S(['heartbeat', .6, .5], ['heartbeat', 2.4, .5])], 4: [S(['clunk', .8, .25], ['clunk', 2.4, .2])], 5: [H(.3, 4.5)], 6: [R(.28, .1, .9, .28, FROID)], 7: [S(['gong', .4, .4])],
+    9: [R(.74, .03, 1.9, .3), S(['murmur', .3, .3], ['clunk', 1.2, .35], ['clunk', 2.1, .3])], 10: [L(.57, .44, .09, ROUGE, 1, .6), S(['beep', .8, .35], ['clunk', .4, .35])],
+    12: [L(.36, .5, .2, '200,225,255', .4)], 13: [L(.5, .3, .32, '235,240,255', .1, .25)], 14: [T(.35, 3), H(.4, 4.5)], 16: [D(.14), S(['murmur', .3, .4])],
+    17: [S(['beep', .8, .35], ['beep', 3, .35], ['beep', 5.2, .35])], 18: [R(.5, 0, 1.57, .28, FROID), S(['clunk', .5, .4], ['murmur', 1, .25])], 21: [R(.5, 0, 1.57, .28, FROID), S(['heartbeat', .5, .5], ['heartbeat', 2, .5])],
+    22: [T(.3, 4), S(['murmur', .4, .2], ['heartbeat', 2.5, .4])], 23: [S(['applause', .3, .35])], 25: [R(.4, 0, 1.45, .3), S(['clunk', .5, .35], ['murmur', .8, .25])], 26: [R(.5, 0, 1.57, .28), H(.5, 4.5)],
+    27: [R(.45, 0, 1.45, .28)], 28: [R(.5, 0, 1.57, .28), S(['heartbeat', .4, .5], ['heartbeat', 2.2, .5])], 29: [T(.4, 4)], 35: [R(.45, 0, 1.45, .28), S(['murmur', .3, .4])],
+    37: [T(.5, 1.2), { wave: { t: .1, amp: 5 } }], 39: [{ wave: { t: 0, amp: 4 } }], 40: [L(.68, .08, .12, ROUGE, 1, .6)], 41: [R(.45, 0, 1.57, .26, FROID), H(.6, 5)], 42: [D(.12), H(.5, 4.5)],
+    43: [R(.6, 0, 1.7, .26), S(['clunk', .6, .3], ['murmur', 1.2, .3])], 44: [L(.49, .57, .2, '240,244,255', .15, .35), S(['heartbeat', .6, .5], ['heartbeat', 2.4, .4], ['heartbeat', 4.2, .3])],
+    45: [L(.87, .4, .24)], 46: [L(.12, .55, .3)], 48: [L(.59, .55, .18), S(['sting', 1, .35])], 49: [R(.5, .1, 1.9, .22, FROID), S(['clunk', .4, .4])], 51: [R(.58, .25, 1.05, .45), S(['clunk', 1, .2])],
+    52: [L(.5, .55, .25, '160,210,255', .9, .5)], 53: [R(.25, .1, .9, .26), S(['heartbeat', 1, .4], ['heartbeat', 3, .35])], 54: [R(.8, 0, 2.1, .36), S(['glint', 1, .25])], 55: [L(.5, .55, .25, '160,210,255', .9, .5)],
+    58: [S(['whoosh', .3, .4])]
+  };
+  for (const [n, L_] of Object.entries(PLUS)) { const sh = window.SHOTS[n - 1], f = sh.fx = sh.fx || {};
+    for (const e of L_) for (const [k, v] of Object.entries(e)) if (k === 'sfx') f.sfx = (f.sfx || []).concat(v.filter(s => !(s.type === 'glint' && f.glint || s.type === 'thunder' && f.lightning || f.logo !== undefined || f.nextEp)));  // ces effets ont déjà leur son
+      else if (f[k] === undefined) f[k] = v; }
+})();

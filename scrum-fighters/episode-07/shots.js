@@ -258,3 +258,22 @@ window.SHOTS = [
   { img: 'R01', cam: 'push', mood: 'teaser', min: 12, fx: { darken: .55, nextEp: { t: .6, title: 'SAISON 2 : L’EMPIRE HEGEMON' }, logo2: 9.0, fadeOut: 1.6 }, lines: [
     { k: 'narr', who: 'NARRATEUR', text: 'Le contrôle ne disparaît jamais. Il change juste d’adresse.', at: 3.2 }] },
 ];
+
+// ---------- compléments d'effets : un effet visuel et un bruitage par plan (les plans calmes restent discrets) ----------
+(() => {
+  const R = (u, v, ang, a = .32, col) => ({ sunbeams: { u, v, ang, a, n: 7, dust: 45, ...(col ? { col } : {}) } });          // rayons
+  const L = (u, v, r, col = '150,195,255', pulse = .25, a = .4) => ({ glow: { u, v, r, col, pulse, flick: .12, a } });       // halo
+  const T = (max = .35, end = 3, t = 0) => ({ tunnel: { t, end, max } });                                                    // vignette
+  const H = (a = .4, b = 5) => ({ heartbeat: [a, b] });
+  const S = (...l) => ({ sfx: l.map(([type, t, amp]) => ({ type, t, amp })) });
+  const D = d => ({ darken: d });
+  const CHAUD = '255,214,150', ROUGE = '255,70,55', FROID = '190,212,245';
+  const PLUS = {
+    1: [S(['thunder', 1.4, .5])], 8: [S(['gong', .4, .4])], 12: [{ scan: { a: .2 } }], 18: [L(.92, .45, .28)], 30: [L(.88, .42, .22, ROUGE, .9, .4)], 31: [R(.95, .1, 2.6, .3, '255,205,190')], 32: [L(.6, .4, .4, '110,240,160', .4, .32)],
+    36: [R(.35, .08, 1, .24)], 38: [R(.08, .08, .8, .24)], 45: [R(.08, .08, .8, .24)], 48: [L(.84, .25, .2, '255,140,120', .4, .32)], 51: [L(.72, .28, .2, '200,222,255', .3, .32)], 65: [R(.95, .02, 2.25, .38)],
+    69: [S(['glint', .8, .35], ['murmur', .4, .2])], 75: [L(.54, .36, .26, '190,110,255', .5, .5)], 76: [S(['clunk', .5, .5], ['whoosh', .2, .25])], 81: [S(['whoosh', .3, .4])]
+  };
+  for (const [n, L_] of Object.entries(PLUS)) { const sh = window.SHOTS[n - 1], f = sh.fx = sh.fx || {};
+    for (const e of L_) for (const [k, v] of Object.entries(e)) if (k === 'sfx') f.sfx = (f.sfx || []).concat(v.filter(s => !(s.type === 'glint' && f.glint || s.type === 'thunder' && f.lightning || f.logo !== undefined || f.nextEp)));  // ces effets ont déjà leur son
+      else if (f[k] === undefined) f[k] = v; }
+})();

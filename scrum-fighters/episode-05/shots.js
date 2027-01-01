@@ -220,3 +220,30 @@ window.SHOTS = [
   // ---------------- TEASER ----------------
   { img: '39', cam: 'push', mood: 'teaser', min: 12, fx: { darken: .35, nextEp: { t: .6, title: 'LE RETOUR' }, logo2: 7.0, fadeOut: 1.4 } },
 ];
+
+// ---------- compléments d'effets : un effet visuel et un bruitage par plan (les plans calmes restent discrets) ----------
+(() => {
+  const R = (u, v, ang, a = .32, col) => ({ sunbeams: { u, v, ang, a, n: 7, dust: 45, ...(col ? { col } : {}) } });          // rayons
+  const L = (u, v, r, col = '150,195,255', pulse = .25, a = .4) => ({ glow: { u, v, r, col, pulse, flick: .12, a } });       // halo
+  const T = (max = .35, end = 3, t = 0) => ({ tunnel: { t, end, max } });                                                    // vignette
+  const H = (a = .4, b = 5) => ({ heartbeat: [a, b] });
+  const S = (...l) => ({ sfx: l.map(([type, t, amp]) => ({ type, t, amp })) });
+  const D = d => ({ darken: d });
+  const CHAUD = '255,214,150', ROUGE = '255,70,55', FROID = '190,212,245';
+  const PLUS = {
+    3: [R(.67, .25, 1.6, .22), S(['clunk', 1, .18], ['clunk', 2, .18], ['clunk', 3, .18], ['clunk', 4, .18])], 4: [R(.61, .25, 1.15, .36), S(['clunk', 1, .18], ['clunk', 2, .18], ['clunk', 3, .18])], 5: [L(.35, .62, .3)],
+    7: [R(.77, .03, 2.25, .36, FROID), H(.5, 5)], 8: [S(['gong', .4, .4])], 9: [S(['murmur', .3, .4], ['whoosh', 1.2, .25])], 10: [R(.98, .08, 2.5, .28), S(['clunk', .5, .25])], 11: [R(.98, .1, 2.6, .26), S(['clunk', .7, .35])],
+    12: [R(.98, .1, 2.6, .24), H(.5, 4.5)], 13: [L(.95, .2, .35, CHAUD, .12, .3), S(['glint', .8, .2])], 14: [R(.95, 0, 2.3, .28), S(['clunk', .5, .3])], 15: [S(['whoosh', .5, .25], ['glint', 2, .3])], 16: [L(.71, .5, .2, CHAUD, .2, .45)],
+    17: [L(.5, .62, .35, CHAUD, .15, .32), S(['clunk', .2, .4], ['glint', 1.2, .35])], 18: [L(.6, .14, .28, CHAUD, .12, .38), S(['clunk', .8, .2], ['glint', 1.6, .2])], 19: [L(.6, .14, .28, CHAUD, .12, .38), S(['heartbeat', 1, .4])],
+    20: [L(.9, .3, .32, CHAUD, .1, .3), H(.6, 5)], 21: [L(.85, .15, .32, CHAUD, .1, .3), S(['whoosh', .5, .2])], 22: [L(.72, .03, .32, '255,190,110', .1, .5), S(['clunk', .8, .25], ['clunk', 1.5, .2])],
+    23: [L(.72, .32, .25, '255,180,100', .1, .45), S(['clunk', .5, .22], ['clunk', 1.1, .22], ['clunk', 1.7, .22], ['clunk', 2.3, .22])], 25: [L(.6, .55, .3, '255,170,90', .2, .35), H(.3, 4.5)], 26: [L(.92, .06, .28, '255,185,105', .1, .5), S(['glint', 1, .35])],
+    28: [L(.71, .31, .28, '90,230,140', .3, .4), S(['beep', .8, .25], ['beep', 2.2, .2])], 29: [R(.08, .08, .8, .24, FROID)], 30: [{ glint: [{ t: .9, x: .17, y: .68 }] }, S(['glint', .9, .4], ['heartbeat', 2.4, .4])], 31: [T(.38, 3), S(['sting', .3, .3])],
+    32: [L(.87, .47, .24), S(['heartbeat', .6, .45], ['heartbeat', 2.2, .4])], 33: [L(.56, .73, .14), S(['murmur', .3, .15], ['clunk', .6, .25])], 34: [L(.56, .73, .14), S(['clunk', .6, .3])], 36: [L(.68, .5, .3, CHAUD, .12, .35)],
+    38: [R(.85, .1, 2.35, .32)], 39: [R(.3, 0, 1.15, .3), S(['glint', 1, .3])], 41: [S(['clunk', .6, .2], ['clunk', 1.8, .2])], 42: [S(['glint', .8, .3])], 43: [R(.3, 0, 1.15, .3), S(['glint', .8, .3])],
+    45: [R(.72, .3, 2.4, .22, '255,200,190'), S(['heartbeat', .4, .6], ['heartbeat', 1.4, .55], ['heartbeat', 2.4, .5])], 46: [R(.3, .05, .95, .28), S(['glint', 1.2, .22])], 47: [R(.15, 0, .85, .28)], 48: [R(.72, .4, 2.4, .46, '255,214,150'), S(['whoosh', .3, .3], ['fanfare', .8, .22])],
+    49: [R(.85, .05, 2.4, .28), S(['clunk', .5, .2], ['glint', 1.8, .22])], 51: [S(['glint', .5, .2])], 53: [S(['whoosh', .4, .5], ['glint', 1.2, .4])], 54: [S(['glint', .8, .4])], 55: [R(.5, .05, 1.3, .32)], 58: [S(['whoosh', .3, .4])]
+  };
+  for (const [n, L_] of Object.entries(PLUS)) { const sh = window.SHOTS[n - 1], f = sh.fx = sh.fx || {};
+    for (const e of L_) for (const [k, v] of Object.entries(e)) if (k === 'sfx') f.sfx = (f.sfx || []).concat(v.filter(s => !(s.type === 'glint' && f.glint || s.type === 'thunder' && f.lightning || f.logo !== undefined || f.nextEp)));  // ces effets ont déjà leur son
+      else if (f[k] === undefined) f[k] = v; }
+})();

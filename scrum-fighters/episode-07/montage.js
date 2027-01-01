@@ -323,6 +323,10 @@ function drawShot(sh, T) {
   // effets
   if (fx.wave) waveWarp(fx.wave, lt);
   if (fx.tunnel) tunnel(fx.tunnel, lt);
+  if (fx.heartbeat && lt >= fx.heartbeat[0] && lt < fx.heartbeat[1] + .6) {  // battement de cœur : les bords s'assombrissent à chaque coup
+    const q = (lt - fx.heartbeat[0]) % .85, a = .34 * (Math.exp(-q * 9) + .6 * (q > .18 ? Math.exp(-(q - .18) * 9) : 0));
+    const g = c.createRadialGradient(W / 2, H / 2, H * .42, W / 2, H / 2, H * 1.05); g.addColorStop(0, 'rgba(40,0,0,0)'); g.addColorStop(1, `rgba(40,0,0,${Math.min(.5, a)})`); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  }
   if (fx.darken) black(fx.darken);
   if (fx.muffle) muffle(fx.muffle, lt);
   if (fx.dim) black(lerp(fx.dim.from || 0, fx.dim.to, easeIO(P(lt, fx.dim.t || 0, fx.dim.end || sh.dur))));

@@ -162,10 +162,16 @@ def s_applause(a):
         i = int(t0 * SR); s[i:i + n] += (c - smooth(c, 3)) * (.4 + rng.random() * .6)
     return s * env(len(t), .5, 1.6) * .5 * a
 
+def bell(f, a, d=2.4):  # lame de carillon frappée : fondamentale longue, partiels inharmoniques brefs, petit choc du marteau
+    t = ta(d); s = sum(np.sin(2 * np.pi * f * r * t) * np.exp(-t * k) * g for r, k, g in ((1, 1.9, 1), (1.003, 2.1, .5), (2.0, 3.2, .3), (2.76, 6, .28), (5.4, 13, .12)))
+    n = int(SR * .012); s[:n] += noise(1)[:n] * np.linspace(.35, 0, n)
+    return s * (1 - np.exp(-t * 900)) * env(len(t), .001, .4) * a
+def s_ding(a): return bell(659.26, .62 * a)   # sonnette de porte : mi…
+def s_dong(a): return bell(523.25, .7 * a)    # …do
 def s_gong(a):
     t = ta(3.0); return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * g for f, d, g in ((110, 1.1, 1), (164, 1.6, .6), (231, 2.2, .45), (297, 3, .3), (412, 4, .2))) * (1 - np.exp(-t * 300)) * .55 * a
 SFX = dict(impact=s_impact, bam=lambda a: s_impact(1.3 * a), whoosh=s_whoosh, beep=s_beep, alarm=s_alarm, thunder=s_thunder, glint=s_glint, gong=s_gong,
-           crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur, applause=s_applause)
+           crunch=s_crunch, sting=s_sting, fanfare=s_fanfare, riser=s_riser, glass=s_glass, clunk=s_clunk, heartbeat=s_heartbeat, fax=s_fax, murmur=s_murmur, ding=s_ding, dong=s_dong, applause=s_applause)
 for e in data['events']:
     add(sfx, e['t'], SFX[e['type']](e.get('amp', 1)))
 

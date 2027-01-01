@@ -323,6 +323,10 @@ function drawShot(sh, T) {
   // effets
   if (fx.wave) waveWarp(fx.wave, lt);
   if (fx.tunnel) tunnel(fx.tunnel, lt);
+  if (fx.heartbeat && lt >= fx.heartbeat[0] && lt < fx.heartbeat[1] + .6) {  // battement de cœur : les bords s'assombrissent à chaque coup
+    const q = (lt - fx.heartbeat[0]) % .85, a = .34 * (Math.exp(-q * 9) + .6 * (q > .18 ? Math.exp(-(q - .18) * 9) : 0));
+    const g = c.createRadialGradient(W / 2, H / 2, H * .42, W / 2, H / 2, H * 1.05); g.addColorStop(0, 'rgba(40,0,0,0)'); g.addColorStop(1, `rgba(40,0,0,${Math.min(.5, a)})`); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  }
   if (fx.darken) black(fx.darken);
   if (fx.muffle) muffle(fx.muffle, lt);
   if (fx.dim) black(lerp(fx.dim.from || 0, fx.dim.to, easeIO(P(lt, fx.dim.t || 0, fx.dim.end || sh.dur))));
@@ -336,17 +340,17 @@ function drawShot(sh, T) {
   if (fx.breath) breathCircle(fx.breath, lt, sh);
   if (fx.scouter) scouterHUD(T, lt, fx.scouter, tf);
   (fx.labels || []).forEach(L => { if (lt < L.t) return; c.save(); c.globalAlpha = easeOut(P(lt, L.t, L.t + .2)); font(22); const w = c.measureText(L.text).width + 26, x = L.x * W, y = L.y * H; c.fillStyle = 'rgba(0,0,0,0.65)'; c.fillRect(x, y, w, 40); c.strokeStyle = 'rgba(90,255,160,0.95)'; c.lineWidth = 2; c.strokeRect(x, y, w, 40); c.fillStyle = 'rgba(120,255,170,1)'; c.textBaseline = 'middle'; c.fillText(L.text, x + 13, y + 21); c.restore(); });
-  (fx.posterLabels || []).forEach(([t, u, v, tt], i) => { const t0 = tt ?? .6 + i * .5, a = easeOut(P(lt, t0, t0 + .3)); if (a <= 0) return; const [x, y] = tf.map(u, v); c.save(); c.globalAlpha = a; font(24); c.textAlign = 'center'; c.textBaseline = 'middle'; const w = c.measureText(t).width + 24; c.fillStyle = 'rgba(20,20,30,0.85)'; rr(x - w / 2, y - 18, w, 36, 6); c.fill(); c.fillStyle = '#fff'; c.fillText(t, x, y); c.restore(); });
+  (fx.posterLabels || []).forEach(([t, u, v], i) => { const a = easeOut(P(lt, .6 + i * .5, .9 + i * .5)); if (a <= 0) return; const [x, y] = tf.map(u, v); c.save(); c.globalAlpha = a; font(24); c.textAlign = 'center'; c.textBaseline = 'middle'; const w = c.measureText(t).width + 24; c.fillStyle = 'rgba(20,20,30,0.85)'; rr(x - w / 2, y - 18, w, 36, 6); c.fill(); c.fillStyle = '#fff'; c.fillText(t, x, y); c.restore(); });
   if (fx.board) { const b = fx.board, [x0, y0] = tf.map(b.u0, b.v0), [x1, y1] = tf.map(b.u1, b.v1); c.save(); c.fillStyle = '#f4f6f4'; c.fillRect(x0, y0, x1 - x0, y1 - y0); font(b.size || 30, 'RC', 700, 'italic'); c.fillStyle = '#1b2a6b'; c.textAlign = 'center'; c.textBaseline = 'middle'; const ls = wrap(b.text, x1 - x0 - 24); typed(ls, P(lt, b.t, b.t + b.text.length * .05)).forEach((l, i) => c.fillText(l, (x0 + x1) / 2, (y0 + y1) / 2 + (i - (ls.length - 1) / 2) * (b.size || 30) * 1.25)); c.restore(); }
   if (fx.auras) auras(fx.auras, lt, tf);
   (fx.glint || []).forEach(g => { const q = P(lt, g.t, g.t + .6); if (q > 0 && q < 1) { const [x, y] = tf.map(g.x, g.y); sparkle(x, y, 50 * Math.sin(q * Math.PI)); } });
   (fx.impact || []).forEach(m => impactText(lt, m));
   if (fx.namecard) { const n = fx.namecard, q = easeOut(P(lt, n.t, n.t + .5)) * (1 - P(lt, (n.out || 99) - .4, n.out || 99)); if (q > 0) { c.save(); c.translate(lerp(W + 50, 0, q), 0); c.fillStyle = 'rgba(0,0,0,0.88)'; c.beginPath(); c.moveTo(760, 500); c.lineTo(W, 480); c.lineTo(W, 640); c.lineTo(720, 660); c.closePath(); c.fill(); c.font = '68px Bangers'; c.fillStyle = '#fff'; c.textBaseline = 'alphabetic'; c.fillText(n.title, 790, 570); font(24); c.fillStyle = n.col; c.fillText(n.sub, 796, 614); c.restore(); } }
   if (fx.logo !== undefined && lt > fx.logo) { const s = lerp(1.8, 1, easeOut(P(lt, fx.logo, fx.logo + .25))); speedLines(W / 2, H / 2 - 20, 90, 'rgba(255,255,255,0.18)', 260, T); logo(W / 2, H / 2 - 30, s * .95); }
-  if (fx.subtitle && lt > fx.subtitle.t) { c.save(); c.globalAlpha = easeOut(P(lt, fx.subtitle.t, fx.subtitle.t + .5)); c.fillStyle = 'rgba(0,0,0,0.75)'; const sy = fx.subtitle.y ?? 590; c.fillRect(0, sy, W, 64); font(38); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(fx.subtitle.text, W / 2, sy + 32); c.restore(); }
+  if (fx.subtitle && lt > fx.subtitle.t) { c.save(); c.globalAlpha = easeOut(P(lt, fx.subtitle.t, fx.subtitle.t + .5)); c.fillStyle = 'rgba(0,0,0,0.75)'; c.fillRect(0, 590, W, 64); font(38); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(fx.subtitle.text, W / 2, 622); c.restore(); }
   if (fx.nextEp && lt > fx.nextEp.t) { c.save(); c.globalAlpha = P(lt, fx.nextEp.t, fx.nextEp.t + .5); font(34); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('PROCHAIN ÉPISODE', W / 2, 150); c.restore(); impactText(lt, { t: fx.nextEp.t + .6, text: fx.nextEp.title, x: .5, y: .35, size: 96, grad: ['#f0e0ff', '#a070d0', '#4a2070'] }); }
   if (fx.gauge !== undefined) { const g = typeof fx.gauge === 'number' ? { t: fx.gauge, from: 0, to: 1 } : fx.gauge; if (lt > g.t) gauge(g.x || 260, g.y || 470, lerp(g.from, g.to, easeIO(P(lt, g.t + .5, g.t + 2.2))), P(lt, g.t, g.t + .4), g.to < g.from && lt > g.t + 2.2 && Math.floor(lt * 3) % 2 === 0, g.col, g.label); }
-  if (fx.logo2 && lt > fx.logo2) logo(W / 2, fx.logo2y ?? 640, fx.logo2y ? .5 : .34, P(lt, fx.logo2, fx.logo2 + .5));
+  if (fx.logo2 && lt > fx.logo2) logo(W / 2, 640, .34, P(lt, fx.logo2, fx.logo2 + .5));
   if (fx.doors) { const d = easeIO(P(lt, sh.dur - 3.2, sh.dur - .9)) * W / 2; if (d > 0) for (const s of [-1, 1]) { const x0 = s < 0 ? 0 : W - d, g = c.createLinearGradient(x0, 0, x0 + d, 0); g.addColorStop(0, '#8a9099'); g.addColorStop(.5, '#c9ced6'); g.addColorStop(1, '#7b818a'); c.fillStyle = g; c.fillRect(x0, 0, d, H); c.strokeStyle = '#222'; c.lineWidth = 4; c.strokeRect(x0, 0, d, H); } if (lt > sh.dur - .9) black(1); }
   // textes centrés (narrateur sur fond noir)
   let ci = 0;
