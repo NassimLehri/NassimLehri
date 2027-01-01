@@ -46,15 +46,15 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 3:16 Minuit avec Jo
 3:37 La clé USB
 4:07 Pendant ce temps, à la Tour Monolithe
-5:07 Il manque le début
-5:38 Kevin a tout entendu
-5:58 Un appel venu de loin
-6:28 Flashback
-6:46 Sois l'eau
-7:23 Remonter la pente
-8:39 La jauge
-8:53 Bonjour, le monde
-9:16 Prochain épisode
+5:09 Il manque le début
+5:39 Kevin a tout entendu
+6:00 Un appel venu de loin
+6:30 Flashback
+6:48 Sois l'eau
+7:25 Remonter la pente
+8:41 La jauge
+8:55 Bonjour, le monde
+9:18 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 6 : « Le retour ».
 💬 S'arrêter, ce n'est pas perdre. Qu'est-ce qui t'a aidé, toi, à souffler quand le travail prenait toute la place ? Raconte en commentaire.

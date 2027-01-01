@@ -44,11 +44,11 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 4:08 L'offre faite à Marco
 4:55 Sprint Review
 5:17 Chez Hélène
-5:48 Yuki
+5:49 Yuki
 6:05 Le toit
 6:31 Jo
 7:02 Lundi matin
-7:50 Prochain épisode
+7:52 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 4 : « Le craquage ».
 💬 Tu as déjà vécu une réunion « décalée » trois fois de suite ? Raconte en commentaire (sans donner de noms 😉).

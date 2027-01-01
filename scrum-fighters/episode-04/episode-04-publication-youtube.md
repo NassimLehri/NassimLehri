@@ -39,18 +39,18 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 1:26 Jour J
 1:50 La caméra de Kevin
 2:12 L'ascenseur
-2:48 Le PI Planning
-3:36 La question de Ren
-4:41 Sur l'estrade
-5:41 « Regardez-les »
-6:28 Le craquage
-7:47 Le montage
-8:14 La vidéo tourne
-8:38 Chez Hélène
-9:00 Le carton
-9:11 Seul
-9:51 Un message de Jo
-10:18 Prochain épisode
+2:49 Le PI Planning
+3:37 La question de Ren
+4:42 Sur l'estrade
+5:45 « Regardez-les »
+6:32 Le craquage
+7:52 Le montage
+8:18 La vidéo tourne
+8:43 Chez Hélène
+9:04 Le carton
+9:15 Seul
+9:55 Un message de Jo
+10:22 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 5 : « Au fond du trou ».
 💬 Tu as déjà vu quelqu'un se faire pousser à bout en réunion, puis passer pour « le problème » ? Raconte en commentaire (sans donner de noms 😉).
