@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 5 : « Au fond du trou »
 
-Durée : 9:39 — 58 plans. Généré automatiquement depuis `shots.js`.
+Durée : 9:40 — 58 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (6.4 s) — fond noir
@@ -184,106 +184,106 @@ Durée : 9:39 — 58 plans. Généré automatiquement depuis `shots.js`.
 - **KEVIN** (pensée) : Il manque le début…  `E05-072`
 - **KEVIN** (pensée) : Évidemment qu’il manque le début. C’est moi qui l’ai coupé.  `E05-073`
 
-### Plan 37 — 5:44 (12.7 s) — illustration 29 — Kevin dans l’ascenseur, pouce au-dessus de « Supprimer »
+### Plan 37 — 5:44 (13.6 s) — illustration 29 — Kevin dans l’ascenseur, pouce au-dessus de « Supprimer »
 
 - **GÉRARD** (chuchotement, souvenir, voix lointaine) : « Tu coupes au moment où il se lève. Le reste, tu effaces. »  `E05-074`
 - **KEVIN** (pensée) : Supprime. Et oublie.  `E05-075`
 - **KEVIN** (pensée) : …Je n’y arrive pas.  `E05-076`
 
-### Plan 38 — 5:57 (10.7 s) — illustration 30 — Appartement, rideaux à moitié ouverts, appel vidéo
+### Plan 38 — 5:58 (10.7 s) — illustration 30 — Appartement, rideaux à moitié ouverts, appel vidéo
 
 - **NARRATEUR** (récitatif) : J+15. Un appel venu de loin.  `E05-077`
 - **OKABE** (dialogue, malicieux) : Ren. Tu as une tête de chat tombé dans une rivière.  `E05-078`
 
-### Plan 39 — 6:07 (19.8 s) — illustration 31 — Okabe à l’écran, dans son jardin, tasse de thé
+### Plan 39 — 6:08 (19.8 s) — illustration 31 — Okabe à l’écran, dans son jardin, tasse de thé
 
 - **REN** (dialogue) : Maître Okabe… J’ai perdu. Tout. Il a gagné.  `E05-079`
 - **OKABE** (dialogue) : Hm. Tu as déjà dit ça une fois. Tu t’en souviens ?  `E05-080`
 - **OKABE** (dialogue) : Ta première équipe. Tu avais vingt-six ans. Et tu avais raison sur tout.  `E05-081`
 
-### Plan 40 — 6:27 (6.5 s) — illustration 32 — Flashback N&B : jeune Ren frappe la table
+### Plan 40 — 6:28 (6.5 s) — illustration 32 — Flashback N&B : jeune Ren frappe la table
 
 - **REN** (dialogue, jeune, furieux, souvenir) : Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !  `E05-082`
 
-### Plan 41 — 6:34 (11.0 s) — illustration 33 — Flashback N&B : Okabe ramasse les post-its
+### Plan 41 — 6:35 (11.0 s) — illustration 33 — Flashback N&B : Okabe ramasse les post-its
 
 - **OKABE** (voix off) : Ce jour-là, tu as gagné l’argument.  `E05-083`
 - **OKABE** (voix off) : Et tu as perdu l’homme en face de toi. Puis toute l’équipe.  `E05-084`
 
-### Plan 42 — 6:45 (16.6 s) — illustration 34 — Flashback N&B : Okabe verse de l’eau dans une tasse
+### Plan 42 — 6:46 (16.6 s) — illustration 34 — Flashback N&B : Okabe verse de l’eau dans une tasse
 
 - **OKABE** (voix off, lent, apaisant) : Regarde l’eau.  `E05-085`
 - **OKABE** (voix off) : Elle ne se bat pas contre la tasse. Elle prend sa forme… et elle reste de l’eau.  `E05-086`
 - **OKABE** (voix off) : Elle ne frappe pas le rocher. Mais au bout de mille ans, c’est le rocher qui a cédé.  `E05-087`
 
-### Plan 43 — 7:01 (14.0 s) — illustration 31 — Retour au présent : Okabe sourit
+### Plan 43 — 7:02 (14.0 s) — illustration 31 — Retour au présent : Okabe sourit
 
 - **OKABE** (dialogue) : Gérard est un rocher. Tu t’es jeté contre lui. Tu t’es brisé.  `E05-088`
 - **OKABE** (dialogue) : La colère te rend prévisible. Le calme te rend imprenable.  `E05-089`
 
-### Plan 44 — 7:15 (7.0 s) — illustration 35 — Très gros plan : reflet bleu dans l’œil de Ren
+### Plan 44 — 7:16 (7.0 s) — illustration 35 — Très gros plan : reflet bleu dans l’œil de Ren
 
 - **OKABE** (voix off, murmuré) : Sois l’eau, Ren.  `E05-090`
 - **REN** (pensée) : Être l’eau…  `E05-091`
 
-### Plan 45 — 7:22 (9.0 s) — illustration 36 — Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé
+### Plan 45 — 7:23 (9.0 s) — illustration 36 — Parc à l’aube, semaine 1 : Ren plié en deux, essoufflé
 
 - **REN** (pensée) : Deux cents mètres. Pathétique.  `E05-092`
 - **REN** (pensée) : …Non. Deux cents mètres de plus qu’hier.  `E05-093`
 
-### Plan 46 — 7:31 (13.4 s) — illustration 37 — Psychologue : les mains de Ren se détendent
+### Plan 46 — 7:32 (13.4 s) — illustration 37 — Psychologue : les mains de Ren se détendent
 
 - **NARRATEUR** (voix off) : Le mardi, une psychologue. Le jeudi aussi.  `E05-094`
 - **REN** (dialogue, lentement, il découvre) : Je croyais que ma valeur, c’était ce que je livrais. Que si j’arrêtais, je n’étais plus rien.  `E05-095`
 
-### Plan 47 — 7:45 (7.0 s) — illustration 38 — Téléphone posé écran contre la table, 19h
+### Plan 47 — 7:46 (7.0 s) — illustration 38 — Téléphone posé écran contre la table, 19h
 
 - **REN** (pensée) : Après dix-neuf heures, le monde peut attendre.  `E05-096`
 
-### Plan 48 — 7:52 (12.6 s) — illustration 39 — Parc, semaine 4 : Ren court, soleil levant
+### Plan 48 — 7:53 (12.6 s) — illustration 39 — Parc, semaine 4 : Ren court, soleil levant
 
 - **NARRATEUR** (récitatif) : Il ne s’entraîne pas pour revenir plus fort que Gérard.  `E05-097`
 - **NARRATEUR** (récitatif) : Il s’entraîne pour revenir… lui-même.  `E05-098`
 
-### Plan 49 — 8:04 (11.9 s) — illustration 40 — Le carnet : Ren écrit ses limites
+### Plan 49 — 8:05 (11.9 s) — illustration 40 — Le carnet : Ren écrit ses limites
 
 - **REN** (voix off) : L’équipe d’abord. Mais moi aussi.  `E05-099`
 
-### Plan 50 — 8:16 (7.7 s) — illustration 41 — Dimanche 22h14 : le téléphone vibre, Ren respire
+### Plan 50 — 8:17 (7.7 s) — illustration 41 — Dimanche 22h14 : le téléphone vibre, Ren respire
 
 - **REN** (pensée) : Avant, ce message m’aurait volé ma nuit.  `E05-100`
 
-### Plan 51 — 8:24 (13.9 s) — illustration 41 — Même plan, resserré : Ren inspire, expire
+### Plan 51 — 8:25 (13.9 s) — illustration 41 — Même plan, resserré : Ren inspire, expire
 
 - **NARRATEUR** (récitatif) : Inspire. Quatre secondes.  `E05-101`
 - **NARRATEUR** (récitatif) : Expire. Six secondes.  `E05-102`
 - **REN** (pensée) : Ce n’est qu’un message. Je répondrai lundi. À 9h30.  `E05-103`
 
-### Plan 52 — 8:38 (14.5 s) — parallaxe (45 sur 42)
+### Plan 52 — 8:39 (14.5 s) — parallaxe (45 sur 42)
 
 - **NARRATEUR** (récitatif) : La jauge ne remonte pas en flèche.  `E05-104`
 - **NARRATEUR** (récitatif) : Elle se remplit lentement. Comme une tasse qu’on remplit d’eau.  `E05-105`
 
-### Plan 53 — 8:52 (8.5 s) — illustration 42 — Ren ouvre grand les rideaux, la lumière inonde la pièce
+### Plan 53 — 8:53 (8.5 s) — illustration 42 — Ren ouvre grand les rideaux, la lumière inonde la pièce
 
 - **NARRATEUR** (récitatif) : J+28.  `E05-106`
 - **REN** (pensée) : Bonjour, le monde. Ça faisait longtemps.  `E05-107`
 
-### Plan 54 — 9:01 (8.0 s) — illustration 43 — La clé USB sur le rebord de la fenêtre, dans la lumière
+### Plan 54 — 9:02 (8.0 s) — illustration 43 — La clé USB sur le rebord de la fenêtre, dans la lumière
 
 - **REN** (pensée) : Je vais m’en servir.  `E05-108`
 - **REN** (pensée) : Pas pour me venger. Pour qu’ils puissent voir.  `E05-109`
 
-### Plan 55 — 9:09 (6.0 s) — illustration 43 — Même plan : message envoyé à Jo
+### Plan 55 — 9:10 (6.0 s) — illustration 43 — Même plan : message envoyé à Jo
 
 
-### Plan 56 — 9:15 (7.0 s) — illustration 44 — Ren se retourne vers la porte, surpris (sonnette)
+### Plan 56 — 9:16 (7.0 s) — illustration 44 — Ren se retourne vers la porte, surpris (sonnette)
 
 - **REN** (pensée) : Un dimanche matin ? Qui…  `E05-110`
 
-### Plan 57 — 9:22 (5.0 s) — fond noir
+### Plan 57 — 9:23 (5.0 s) — fond noir
 
 - **KEVIN** (voix off, derrière la porte, nerveux) : Monsieur Takeda ? Il faut que je vous montre quelque chose. Le début.  `E05-111`
 
-### Plan 58 — 9:27 (12.0 s) — illustration 39
+### Plan 58 — 9:28 (12.0 s) — illustration 39
 
