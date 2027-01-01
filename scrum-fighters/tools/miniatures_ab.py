@@ -1,4 +1,4 @@
-"""Nouvelles miniatures A et B des épisodes 2 à 7 (d'après l'analyse de YouTube Studio), 1280x720.
+"""Nouvelles miniatures A et B des épisodes 1 à 7 (d'après l'analyse de YouTube Studio), 1280x720.
 Ne remplace pas les miniatures actuelles : écrit episode-NN/miniatures-ab/. Usage : python3 tools/miniatures_ab.py [NN ...]"""
 import glob, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
@@ -42,6 +42,10 @@ def fini(im, ep, v, parts, size=210, badge=None, y=584):
         d = ImageDraw.Draw(im); w = F(60).getlength(badge); d.rounded_rectangle((24, 20, 72 + w, 104), 14, fill=(220, 20, 30), outline=(0, 0, 0), width=6)
         d.text((48, 62), badge, font=F(60), fill=BLANC, anchor='lm', stroke_width=4, stroke_fill=(0, 0, 0))
     D = R + f'episode-0{ep}/miniatures-ab/'; os.makedirs(D, exist_ok=True); im.convert('RGB').save(D + f'episode-0{ep}-miniature-{v}.jpg', quality=92)
+def ep1():
+    fini(coupe(pose(rd(1, '29'), .56, .42, 1.25, 320, 270), teinte(pose(rd(1, '31'), .5, .42, 1.1, 950, 260), RGE, .2)), 1, 'a', [('IL A ', JAUNE), ('3 MOIS', ROUGE)], 250, 'ÉP. 1')
+    im = fondu(pose(rd(1, '29'), .56, .42, 1.15, 300, 270), pose(rd(1, '34'), .48, .3, 2.0, 900, 260), 520, 680)
+    fini(vignette(im, .6), 1, 'b', [('IL NE ', JAUNE), ('TIENDRA PAS', ROUGE)], 220, 'ÉP. 1')
 def ep2():
     g = rd(2, '27')
     fini(coupe(teinte(pose(g, .52, .33, 1.35, 300, 250), RGE, .12), teinte(pose(rd(2, '22'), .47, .2, 1.5, 950, 210), BLEU, .12)), 2, 'a', [('PIÈGE ', JAUNE), ('SILENCIEUX', ROUGE)])
@@ -73,4 +77,4 @@ def ep7():
     fini(coupe(teinte(pose(rd(7, '53'), .52, .25, 1.9, 340, 260), RGE, .1), pose(rd(7, '45'), .6, .33, 1.5, 970, 260)), 7, 'a', [('LA ', JAUNE), ('CHUTE', ROUGE)], 270, 'FINAL')
     im = fondu(pose(rd(7, '60'), .44, .42, 1.5, 300, 290), pose(rd(7, '56'), .5, .33, 1.08, 960, 238), 590, 720)
     fini(vignette(im, .6), 7, 'b', [('SUSPENDU', ROUGE)], 280, 'FINAL')
-for n in sys.argv[1:] or '234567': globals()['ep' + str(int(n))]()
+for n in sys.argv[1:] or '1234567': globals()['ep' + str(int(n))]()
