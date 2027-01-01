@@ -1,6 +1,6 @@
 # SCRUM FIGHTERS, saison 3 : « Les Maîtres »
 
-Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que la saison 2. Les scripts restent à écrire.
+Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que la saison 2. Script écrit : épisode 1 (`episode-01/s3-episode-01-script.md`). Fiches : `s3-prompts-fiches.md`.
 
 **Validé par l'utilisateur** : la chute de Léo à l'épisode 5, et Ren absent du dernier plan sur le toit (épisode 7).
 
@@ -90,6 +90,7 @@ Il faut que Ren soit en partie responsable, sinon ce n'est pas son histoire.
 
 - **Ouverture** : l'aéroport de Tokyo. Un écran géant montre Ren, bras croisés, aura dorée. Il passe dessous sans lever la tête. Sofia, elle, s'arrête.
 - **Acte 1** : dans une entreprise qui les a reconnus, une équipe entière se tait dix secondes, boit un verre d'eau, puis s'incline. « On fait comme vous, maître. » Ren demande pourquoi le verre d'eau. Personne ne sait. « C'est page 40. »
+- **La cliente** : Haruto, un jeune développeur de cette équipe, n'ose plus rien signaler. Ren et Sofia l'emmènent voir sa cliente, une fleuriste qui attend depuis onze semaines. La panne se corrige en une heure.
 - **Acte 2** : le jardin d'Okabe. Les quatre autres élèves sont là. Ren croit venir recevoir quelque chose. Okabe pose le livre sur la table et demande : « Qui est cet homme ? »
 - **Acte 3** : flash-back à Lyon : Clara, les notes, la signature. Daichi, au téléphone : « C'est comme ça que j'ai commencé. »
 - **La Tour** : un jeune homme roux en blazer trop grand se présente à l'accueil. Léo vient faire l'audit de conformité demandé par le gros client.
