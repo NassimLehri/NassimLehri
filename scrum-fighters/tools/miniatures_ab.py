@@ -32,7 +32,7 @@ def viseur(im, x0=30, y0=28, x1=W - 30, y1=690):  # viseur de caméra : coins et
         for y, sy in ((y0, 1), (y1, -1)):
             for w, c in ((14, (0, 0, 0)), (8, BLANC)): d.line([(x + sx * q, y), (x, y), (x, y + sy * q)], fill=c, width=w, joint='curve')
     d.ellipse((x0 + 34, y0 + 30, x0 + 82, y0 + 78), fill=ROUGE, outline=(0, 0, 0), width=5); txt(im, (x0 + 100, y0 + 54), 'REC', 66, BLANC, 6, 'lm')
-def fini(im, ep, v, parts, size=210, badge=None, y=584):
+def fini(im, ep, v, parts, size=210, badge=None, y=584, dest=None):
     im = im.convert('RGBA'); o = Image.new('L', (1, H)); [o.putpixel((0, j), max(0, min(190, (j - 430) * 190 // 200))) for j in range(H)]
     n = Image.new('RGBA', (W, H), (0, 0, 0, 255)); n.putalpha(o.resize((W, H))); im.alpha_composite(n)
     while F(size).getlength(''.join(t for t, _ in parts)) > W - 80: size -= 4
@@ -41,6 +41,7 @@ def fini(im, ep, v, parts, size=210, badge=None, y=584):
     if badge:
         d = ImageDraw.Draw(im); w = F(60).getlength(badge); d.rounded_rectangle((24, 20, 72 + w, 104), 14, fill=(220, 20, 30), outline=(0, 0, 0), width=6)
         d.text((48, 62), badge, font=F(60), fill=BLANC, anchor='lm', stroke_width=4, stroke_fill=(0, 0, 0))
+    if dest: im.convert('RGB').save(dest, quality=92); return
     D = R + f'episode-0{ep}/miniatures-ab/'; os.makedirs(D, exist_ok=True); im.convert('RGB').save(D + f'episode-0{ep}-miniature-{v}.jpg', quality=92)
 def ep1():
     fini(coupe(pose(rd(1, '29'), .56, .42, 1.25, 320, 270), teinte(pose(rd(1, '31'), .5, .42, 1.1, 950, 260), RGE, .2)), 1, 'a', [('IL A ', JAUNE), ('3 MOIS', ROUGE)], 250, 'ÉP. 1')
@@ -77,4 +78,5 @@ def ep7():
     fini(coupe(teinte(pose(rd(7, '53'), .52, .25, 1.9, 340, 260), RGE, .1), pose(rd(7, '45'), .6, .33, 1.5, 970, 260)), 7, 'a', [('LA ', JAUNE), ('CHUTE', ROUGE)], 270, 'FINAL')
     im = fondu(pose(rd(7, '60'), .44, .42, 1.5, 300, 290), pose(rd(7, '56'), .5, .33, 1.08, 960, 238), 590, 720)
     fini(vignette(im, .6), 7, 'b', [('SUSPENDU', ROUGE)], 280, 'FINAL')
-for n in sys.argv[1:] or '1234567': globals()['ep' + str(int(n))]()
+if __name__ == '__main__':
+    for n in sys.argv[1:] or '1234567': globals()['ep' + str(int(n))]()
