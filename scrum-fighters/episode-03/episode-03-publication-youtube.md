@@ -1,7 +1,7 @@
 # Épisode 3 : publication YouTube (mardi 5 janvier, 17 h)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-03-1080p.mp4` (8 min 24, voix Gemini, motion design)
+- Vidéo : `scrum-fighters-episode-03-1080p.mp4` (8 min 26, voix Gemini, motion design)
 - Miniature : `miniature-episode-03.jpg` (1280x720)
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-03-textes-shorts.md`)
 
@@ -48,7 +48,7 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 6:05 Le toit
 6:31 Jo
 7:02 Lundi matin
-7:48 Prochain épisode
+7:50 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 4 : « Le craquage ».
 💬 Tu as déjà vécu une réunion « décalée » trois fois de suite ? Raconte en commentaire (sans donner de noms 😉).

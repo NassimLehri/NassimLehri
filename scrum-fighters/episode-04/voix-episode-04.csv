@@ -29,25 +29,25 @@ E04-037;5:05;27;GÉRARD;dialogue;"Les autres équipes y arrivent, elles.";
 E04-038;5:10;28;REN;dialogue;"Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.";
 E04-039;5:17;29;GÉRARD;dialogue;"Toujours la faute des autres, Ren. N’est-ce pas ?";voix basse au micro
 E04-040;5:20;29;GÉRARD;dialogue;"Comme dans votre ancienne entreprise.";
-E04-041;5:34;31;YUKI;chuchotement;"Ne le laisse pas te provoquer.";souvenir
-E04-042;5:41;32;GÉRARD;chuchotement;"Personne ne vous croit, Ren. Même pas votre équipe.";chuchoté, hors micro
-E04-043;5:46;32;GÉRARD;chuchotement;"Regardez-les.";
-E04-044;6:09;35;GÉRARD;dialogue;"Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.";
-E04-045;6:46;39;REN;voix off;"VOUS SABOTEZ TOUT DEPUIS LE PREMIER JOUR !";la voix qui se brise
-E04-046;6:49;39;REN;voix off;"LES MESSAGES À MINUIT, LES RÉUNIONS FANTÔMES, LES RUMEURS !!!";
-E04-047;6:53;39;REN;voix off;"ET TOUT LE MONDE VOUS LAISSE FAIRE !!!";
-E04-048;7:08;41;REN;pensée;"…Qu’est-ce que j’ai fait ?";à peine audible
-E04-049;7:22;43;GÉRARD;dialogue;"Ren… je pense que vous devriez prendre du repos.";voix douce, au micro
-E04-050;7:27;43;GÉRARD;dialogue;"On s’inquiète tous beaucoup pour vous.";
-E04-052;7:47;45;GÉRARD;dialogue;"Coupez ici. Et ici.";
-E04-054;8:00;46;KEVIN;dialogue;"Monsieur, c’est… c’est pas un peu sorti de son contexte ?";mal à l’aise
-E04-055;8:04;46;GÉRARD;voix off;"Votre stage se termine bien en juin, Kevin ?";sans le regarder
-E04-056;8:07;46;GÉRARD;voix off;"Ce serait dommage de ne pas avoir de lettre de recommandation.";
-E04-057;8:26;48;SOFIA;chuchotement;"…Il manque le début.";murmure
-E04-059;8:37;49;HÉLÈNE;dialogue;"Expliquez-moi ça, Ren.";
-E04-060;8:40;49;REN;dialogue;"Il m’a provoqué. Il y avait tout un contexte, la vidéo est coupée…";
-E04-061;8:44;49;HÉLÈNE;dialogue;"J’ai cent vingt témoins qui vous ont vu hurler sur un collègue en public.";
-E04-062;8:48;49;REN;dialogue;"Et aucun ne vous dira ce qu’il m’a chuchoté.";
-E04-063;8:51;49;HÉLÈNE;dialogue;"Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.";fatiguée
-E04-064;9:00;50;COLLÈGUE;chuchotement;"C’est lui, celui de la vidéo…";
-E04-065;9:03;50;GÉRARD;pensée;"À la vôtre, Scrum Master.";
+E04-041;5:35;31;YUKI;chuchotement;"Ne le laisse pas te provoquer.";souvenir
+E04-042;5:42;32;GÉRARD;chuchotement;"Personne ne vous croit, Ren. Même pas votre équipe.";chuchoté, hors micro
+E04-043;5:48;32;GÉRARD;chuchotement;"Regardez-les.";
+E04-044;6:10;35;GÉRARD;dialogue;"Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.";
+E04-045;6:47;39;REN;voix off;"VOUS SABOTEZ TOUT DEPUIS LE PREMIER JOUR !";la voix qui se brise
+E04-046;6:50;39;REN;voix off;"LES MESSAGES À MINUIT, LES RÉUNIONS FANTÔMES, LES RUMEURS !!!";
+E04-047;6:55;39;REN;voix off;"ET TOUT LE MONDE VOUS LAISSE FAIRE !!!";
+E04-048;7:10;41;REN;pensée;"…Qu’est-ce que j’ai fait ?";à peine audible
+E04-049;7:24;43;GÉRARD;dialogue;"Ren… je pense que vous devriez prendre du repos.";voix douce, au micro
+E04-050;7:29;43;GÉRARD;dialogue;"On s’inquiète tous beaucoup pour vous.";
+E04-052;7:48;45;GÉRARD;dialogue;"Coupez ici. Et ici.";
+E04-054;8:01;46;KEVIN;dialogue;"Monsieur, c’est… c’est pas un peu sorti de son contexte ?";mal à l’aise
+E04-055;8:05;46;GÉRARD;voix off;"Votre stage se termine bien en juin, Kevin ?";sans le regarder
+E04-056;8:08;46;GÉRARD;voix off;"Ce serait dommage de ne pas avoir de lettre de recommandation.";
+E04-057;8:27;48;SOFIA;chuchotement;"…Il manque le début.";murmure
+E04-059;8:39;49;HÉLÈNE;dialogue;"Expliquez-moi ça, Ren.";
+E04-060;8:41;49;REN;dialogue;"Il m’a provoqué. Il y avait tout un contexte, la vidéo est coupée…";
+E04-061;8:46;49;HÉLÈNE;dialogue;"J’ai cent vingt témoins qui vous ont vu hurler sur un collègue en public.";
+E04-062;8:50;49;REN;dialogue;"Et aucun ne vous dira ce qu’il m’a chuchoté.";
+E04-063;8:52;49;HÉLÈNE;dialogue;"Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.";fatiguée
+E04-064;9:01;50;COLLÈGUE;chuchotement;"C’est lui, celui de la vidéo…";
+E04-065;9:04;50;GÉRARD;pensée;"À la vôtre, Scrum Master.";

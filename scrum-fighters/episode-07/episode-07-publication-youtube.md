@@ -1,7 +1,7 @@
 # Épisode 7 : publication YouTube (final de la saison 1)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-07-1080p.mp4` (environ 13 min, voix Gemini, motion design). Le rendu se fera quand les 94 répliques seront en voix Gemini ou AI Studio.
+- Vidéo : `scrum-fighters-episode-07-1080p.mp4` (13 min 05, voix Gemini, motion design)
 - Miniature : `episode-07-miniature.jpg` (1280x720)
 - Shorts : dossier `shorts/` (4 vidéos verticales à rendre après l'épisode, 4 couvertures prêtes, `episode-07-textes-shorts.md`)
 
@@ -41,25 +41,25 @@ Le dernier épisode de la saison 1 de SCRUM FIGHTERS, la série animée original
 0:00 Dix heures avant le Codir
 0:47 « Pas cette fois »
 1:03 Huit fonctionnalités, on en garde deux
-2:03 Le bug de Yuki
+1:55 Le bug de Yuki
 2:39 Les messages de Gérard
-3:19 Le dôme
-3:52 « Bonne nuit, Gérard »
+3:20 Le dôme
+3:53 « Bonne nuit, Gérard »
 4:39 La ligne 212
 5:03 Tout est vert
 5:45 La confession de Kevin
-6:19 Le Codir
-6:54 Ren ne présentera pas
-7:31 Le produit, en direct
+6:18 Le Codir
+6:53 Ren ne présentera pas
+7:30 Le produit, en direct
 7:56 23 h 04
-8:21 Le badge de Marco
-9:13 Le cri
-9:47 Un verre d'eau
-10:10 La décision d'Hélène
-10:59 Six mois plus tard
-12:01 Plus jamais seul
-12:31 Fin de la saison 1
-12:50 Post-générique
+8:20 Le badge de Marco
+9:10 Le cri
+9:44 Un verre d'eau
+10:05 La décision d'Hélène
+10:40 Six mois plus tard
+11:34 Plus jamais seul
+11:56 Fin de la saison 1
+12:11 Post-générique
 
 🔔 Abonne-toi pour la saison 2 : « L'Empire Hegemon ».
 💬 Ren laisse l'équipe présenter le produit à sa place. Toi, tu aurais résisté à l'envie de prendre la parole ? Raconte en commentaire.

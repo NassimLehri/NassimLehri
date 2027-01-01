@@ -1,6 +1,6 @@
 # Scrum Fighters — Épisode 4 : « Le craquage »
 
-Durée : 10:33 — 58 plans. Généré automatiquement depuis `shots.js`.
+Durée : 10:35 — 58 plans. Généré automatiquement depuis `shots.js`.
 
 
 ### Plan 1 — 0:00 (12.9 s) — illustration 01 — Appartement de Ren, nuit, écran bleu et post-its froissés
@@ -125,87 +125,87 @@ Durée : 10:33 — 58 plans. Généré automatiquement depuis `shots.js`.
 
 - **REN** (dialogue) : Les autres équipes n’ont pas reçu ces urgences. Elles venaient toutes de votre bureau.  `E04-038`
 
-### Plan 29 — 5:16 (8.4 s) — illustration 19 — Gérard, faussement peiné, en confidence
+### Plan 29 — 5:16 (9.7 s) — illustration 19 — Gérard, faussement peiné, en confidence
 
 - **GÉRARD** (dialogue, voix basse au micro) : Toujours la faute des autres, Ren. N’est-ce pas ?  `E04-039`
 - **GÉRARD** (dialogue) : Comme dans votre ancienne entreprise.  `E04-040`
 
-### Plan 30 — 5:25 (8.6 s) — illustration 20 — Acouphène : le son de la salle s’étouffe
+### Plan 30 — 5:26 (8.6 s) — illustration 20 — Acouphène : le son de la salle s’étouffe
 
 
-### Plan 31 — 5:33 (6.4 s) — illustration 21 — La main de Ren se crispe sur le pupitre
+### Plan 31 — 5:35 (6.4 s) — illustration 21 — La main de Ren se crispe sur le pupitre
 
 - **YUKI** (chuchotement, souvenir) : Ne le laisse pas te provoquer.  `E04-041`
 
-### Plan 32 — 5:40 (11.0 s) — illustration 22 — Gérard chuchote à l’oreille de Ren
+### Plan 32 — 5:41 (11.0 s) — illustration 22 — Gérard chuchote à l’oreille de Ren
 
 - **GÉRARD** (chuchotement, chuchoté, hors micro) : Personne ne vous croit, Ren. Même pas votre équipe.  `E04-042`
 - **GÉRARD** (chuchotement) : Regardez-les.  `E04-043`
 
-### Plan 33 — 5:51 (9.6 s) — illustration 23 — Vue subjective : Sofia détourne les yeux, des inconnus filment
+### Plan 33 — 5:52 (9.6 s) — illustration 23 — Vue subjective : Sofia détourne les yeux, des inconnus filment
 
 
-### Plan 34 — 6:00 (8.1 s) — illustration 24 — Très gros plan : yeux de Ren, pupilles rétractées
+### Plan 34 — 6:02 (8.1 s) — illustration 24 — Très gros plan : yeux de Ren, pupilles rétractées
 
 
-### Plan 35 — 6:09 (8.8 s) — illustration 19 — Gérard reprend le micro, voix forte et compatissante
+### Plan 35 — 6:10 (8.8 s) — illustration 19 — Gérard reprend le micro, voix forte et compatissante
 
 - **GÉRARD** (dialogue) : Je crois qu’on sait tous, ici, pourquoi votre équipe ne vous fait pas confiance.  `E04-044`
 
-### Plan 36 — 6:17 (9.6 s) — parallaxe (42 sur 11)
+### Plan 36 — 6:19 (9.6 s) — parallaxe (42 sur 11)
 
 
-### Plan 37 — 6:27 (8.6 s) — illustration 25 — L’aura rouge sombre et chaotique jaillit
+### Plan 37 — 6:28 (8.6 s) — illustration 25 — L’aura rouge sombre et chaotique jaillit
 
 
-### Plan 38 — 6:36 (10.1 s) — illustration 26 — BAM : Ren frappe le pupitre et hurle
+### Plan 38 — 6:37 (10.1 s) — illustration 26 — BAM : Ren frappe le pupitre et hurle
 
 
-### Plan 39 — 6:46 (12.0 s) — illustration 27 — Toute la salle sursaute
+### Plan 39 — 6:47 (12.0 s) — illustration 27 — Toute la salle sursaute
 
 - **REN** (voix off, la voix qui se brise) : VOUS SABOTEZ TOUT DEPUIS LE PREMIER JOUR !  `E04-045`
 - **REN** (voix off) : LES MESSAGES À MINUIT, LES RÉUNIONS FANTÔMES, LES RUMEURS !!!  `E04-046`
 - **REN** (voix off) : ET TOUT LE MONDE VOUS LAISSE FAIRE !!!  `E04-047`
 
-### Plan 40 — 6:58 (7.1 s) — illustration 08 — Le voyant REC clignote, impassible
+### Plan 40 — 6:59 (7.1 s) — illustration 08 — Le voyant REC clignote, impassible
 
 
-### Plan 41 — 7:05 (8.6 s) — illustration 28 — Ren essoufflé, l’aura retombe
+### Plan 41 — 7:06 (8.6 s) — illustration 28 — Ren essoufflé, l’aura retombe
 
 - **REN** (pensée, à peine audible) : …Qu’est-ce que j’ai fait ?  `E04-048`
 
-### Plan 42 — 7:13 (8.1 s) — illustration 29 — Sofia, la main sur la bouche
+### Plan 42 — 7:15 (8.1 s) — illustration 29 — Sofia, la main sur la bouche
 
 
-### Plan 43 — 7:21 (12.1 s) — illustration 30 — Gérard, compassion parfaite, main sur l’épaule de Ren
+### Plan 43 — 7:23 (12.1 s) — illustration 30 — Gérard, compassion parfaite, main sur l’épaule de Ren
 
 - **GÉRARD** (dialogue, voix douce, au micro) : Ren… je pense que vous devriez prendre du repos.  `E04-049`
 - **GÉRARD** (dialogue) : On s’inquiète tous beaucoup pour vous.  `E04-050`
 
-### Plan 44 — 7:33 (12.5 s) — illustration 31 — Plongée zénithale : Ren tout petit au centre de l’estrade
+### Plan 44 — 7:35 (12.5 s) — illustration 31 — Plongée zénithale : Ren tout petit au centre de l’estrade
 
 - **NARRATEUR** (récitatif) : Il pose le micro au sol. Il sort par la porte latérale.  `E04-051`
 
-### Plan 45 — 7:46 (13.1 s) — illustration 32 — Gérard et Kevin devant le logiciel de montage
+### Plan 45 — 7:47 (13.1 s) — illustration 32 — Gérard et Kevin devant le logiciel de montage
 
 - **GÉRARD** (dialogue) : Coupez ici. Et ici.  `E04-052`
 - **NARRATEUR** (récitatif) : Les provocations. L’ancienne entreprise. Le chuchotement. Tout disparaît.  `E04-053`
 
-### Plan 46 — 7:59 (13.4 s) — illustration 33 — Gros plan Kevin, mal à l’aise
+### Plan 46 — 8:00 (13.4 s) — illustration 33 — Gros plan Kevin, mal à l’aise
 
 - **KEVIN** (dialogue, mal à l’aise) : Monsieur, c’est… c’est pas un peu sorti de son contexte ?  `E04-054`
 - **GÉRARD** (voix off, sans le regarder) : Votre stage se termine bien en juin, Kevin ?  `E04-055`
 - **GÉRARD** (voix off) : Ce serait dommage de ne pas avoir de lettre de recommandation.  `E04-056`
 
-### Plan 47 — 8:12 (11.6 s) — illustration 34 — Mur de téléphones et d’écrans qui diffusent la vidéo
+### Plan 47 — 8:14 (11.6 s) — illustration 34 — Mur de téléphones et d’écrans qui diffusent la vidéo
 
 
-### Plan 48 — 8:24 (12.7 s) — illustration 35 — Sofia regarde la vidéo et fronce les sourcils
+### Plan 48 — 8:25 (12.7 s) — illustration 35 — Sofia regarde la vidéo et fronce les sourcils
 
 - **SOFIA** (chuchotement, murmure) : …Il manque le début.  `E04-057`
 - **NARRATEUR** (récitatif) : Elle hésite. Puis elle verrouille son téléphone. Elle ne dit rien.  `E04-058`
 
-### Plan 49 — 8:37 (22.0 s) — illustration 36 — Bureau d’Hélène : Ren debout, Hélène assise, vidéo en pause
+### Plan 49 — 8:38 (22.0 s) — illustration 36 — Bureau d’Hélène : Ren debout, Hélène assise, vidéo en pause
 
 - **HÉLÈNE** (dialogue) : Expliquez-moi ça, Ren.  `E04-059`
 - **REN** (dialogue) : Il m’a provoqué. Il y avait tout un contexte, la vidéo est coupée…  `E04-060`
@@ -213,34 +213,34 @@ Durée : 10:33 — 58 plans. Généré automatiquement depuis `shots.js`.
 - **REN** (dialogue) : Et aucun ne vous dira ce qu’il m’a chuchoté.  `E04-062`
 - **HÉLÈNE** (dialogue, fatiguée) : Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.  `E04-063`
 
-### Plan 50 — 8:59 (10.4 s) — illustration 37 — Couloir : Ren porte son carton, Gérard lève sa tasse
+### Plan 50 — 9:00 (10.4 s) — illustration 37 — Couloir : Ren porte son carton, Gérard lève sa tasse
 
 - **COLLÈGUE** (chuchotement) : C’est lui, celui de la vidéo…  `E04-064`
 - **GÉRARD** (pensée) : À la vôtre, Scrum Master.  `E04-065`
 
-### Plan 51 — 9:09 (10.9 s) — illustration 38 — Appartement de Ren en plein jour, rideaux tirés, carton fermé
+### Plan 51 — 9:10 (10.9 s) — illustration 38 — Appartement de Ren en plein jour, rideaux tirés, carton fermé
 
 - **NARRATEUR** (récitatif) : Le lendemain. Les rideaux sont restés tirés.  `E04-066`
 
-### Plan 52 — 9:20 (9.6 s) — illustration 39 — Le téléphone vibre sur la table basse
+### Plan 52 — 9:21 (9.6 s) — illustration 39 — Le téléphone vibre sur la table basse
 
 
-### Plan 53 — 9:30 (10.7 s) — illustration 40 — Ren allongé sur le canapé, regard vide
+### Plan 53 — 9:31 (10.7 s) — illustration 40 — Ren allongé sur le canapé, regard vide
 
 - **NARRATEUR** (récitatif) : Il ne pleure pas. Il est vide.  `E04-067`
 
-### Plan 54 — 9:40 (9.6 s) — illustration 41 — Au sol : le carnet de post-its ouvert
+### Plan 54 — 9:42 (9.6 s) — illustration 41 — Au sol : le carnet de post-its ouvert
 
 
-### Plan 55 — 9:50 (11.6 s) — illustration 39 — Un dernier message : Jo
+### Plan 55 — 9:51 (11.6 s) — illustration 39 — Un dernier message : Jo
 
 
-### Plan 56 — 10:02 (8.6 s) — illustration 40 — L’œil de Ren glisse vers l’écran, un reflet bleu
+### Plan 56 — 10:03 (8.6 s) — illustration 40 — L’œil de Ren glisse vers l’écran, un reflet bleu
 
 
-### Plan 57 — 10:10 (6.6 s) — fond noir
+### Plan 57 — 10:12 (6.6 s) — fond noir
 
 
-### Plan 58 — 10:17 (16.6 s) — illustration R01
+### Plan 58 — 10:18 (16.6 s) — illustration R01
 
 - **NARRATEUR** (récitatif) : On ne se relève pas en un jour. Mais on ne se relève jamais seul.  `E04-068`

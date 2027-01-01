@@ -108,7 +108,7 @@ Durée : 8:26 — 45 plans. Généré automatiquement depuis `shots.js`.
 - **NARRATEUR** (récitatif) : Et un matin, un inconnu dans le miroir.  `E03-038`
 - **REN** (pensée) : Tiens bon. Encore un sprint. Après, ils verront les résultats.  `E03-039`
 
-### Plan 23 — 4:08 (22.8 s) — illustration 19 — Gérard propose à Marco le poste de RTE
+### Plan 23 — 4:08 (22.9 s) — illustration 19 — Gérard propose à Marco le poste de RTE
 
 - **NARRATEUR** (récitatif) : Pendant ce temps, dans un couloir.  `E03-040`
 - **GÉRARD** (dialogue, chaleureux, la main sur son épaule) : Release Train Engineer, Marco. Un vrai titre. Une vraie prime.  `E03-041`

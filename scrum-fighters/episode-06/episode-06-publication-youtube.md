@@ -1,7 +1,7 @@
 # Épisode 6 : publication YouTube (mardi 26 janvier, 17 h)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-06-1080p.mp4` (10 min 18, voix Gemini, motion design)
+- Vidéo : `scrum-fighters-episode-06-1080p.mp4` (10 min 19, voix Gemini, motion design)
 - Miniature : `miniature-episode-06.jpg` (1280x720)
 - Shorts : dossier `shorts/` (4 vidéos verticales + 4 couvertures + `episode-06-textes-shorts.md`)
 
@@ -40,24 +40,24 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 0:00 La vidéo complète
 0:20 Ce qu'ils ont coupé
 1:10 Alors je reviens
-1:37 Lundi matin
+1:38 Lundi matin
 1:53 Les rumeurs s'écartent
-2:32 Gérard lit le mail
-2:56 Round 1 : la réunion fantôme
-3:10 Round 2 : la nuit
-3:31 Round 3 : « Je ne vous ai jamais demandé ça »
+2:33 Gérard lit le mail
+2:55 Round 1 : la réunion fantôme
+3:09 Round 2 : la nuit
+3:30 Round 3 : « Je ne vous ai jamais demandé ça »
 3:59 Round 4 : la cafétéria
 4:52 La jauge de Gérard
 5:07 Une seule salle allumée
-5:48 Des excuses
-6:26 Les preuves
+5:49 Des excuses
+6:27 Les preuves
 7:27 Pas de vengeance
 8:06 Le bureau d'Hélène
 8:30 Le couloir
 8:58 23 h 04
-9:16 Alerte rouge
-9:54 Vendredi, 10 h
-10:03 Prochain épisode
+9:17 Alerte rouge
+9:55 Vendredi, 10 h
+10:04 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater le dernier épisode : « Le Sprint Ultime ».
 💬 Ren commence par s'excuser avant de montrer ses preuves. Toi, tu aurais fait pareil ? Raconte en commentaire.

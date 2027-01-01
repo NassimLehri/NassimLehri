@@ -1,7 +1,7 @@
 # Épisode 5 : publication YouTube (mardi 19 janvier, 17 h)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-05-1080p.mp4` (9 min 38, voix Gemini et AI Studio, motion design)
+- Vidéo : `scrum-fighters-episode-05-1080p.mp4` (9 min 40, voix Gemini et AI Studio, motion design)
 - Miniature : `miniature-episode-05.jpg` (1280x720)
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-05-textes-shorts.md`)
 
@@ -46,15 +46,15 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 3:16 Minuit avec Jo
 3:37 La clé USB
 4:07 Pendant ce temps, à la Tour Monolithe
-5:06 Il manque le début
-5:37 Kevin a tout entendu
-5:56 Un appel venu de loin
-6:26 Flashback
-6:44 Sois l'eau
-7:21 Remonter la pente
-8:37 La jauge
-8:51 Bonjour, le monde
-9:14 Prochain épisode
+5:07 Il manque le début
+5:38 Kevin a tout entendu
+5:58 Un appel venu de loin
+6:28 Flashback
+6:46 Sois l'eau
+7:23 Remonter la pente
+8:39 La jauge
+8:53 Bonjour, le monde
+9:16 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 6 : « Le retour ».
 💬 S'arrêter, ce n'est pas perdre. Qu'est-ce qui t'a aidé, toi, à souffler quand le travail prenait toute la place ? Raconte en commentaire.

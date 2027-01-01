@@ -42,24 +42,24 @@ E03-052;5:23;28;HÉLÈNE;dialogue;"Et on me rapporte certaines choses. Des réun
 E03-053;5:33;29;REN;dialogue;"Ces choses… elles viennent de qui ?";mâchoire serrée, il se retient
 E03-054;5:39;30;HÉLÈNE;dialogue;"Peu importe d’où elles viennent.";froide
 E03-055;5:42;30;HÉLÈNE;dialogue;"Je vous ai donné trois mois. Il en reste deux. Les résultats parleront.";
-E03-056;5:48;31;YUKI;dialogue;"Tiens. Tu as dormi combien d’heures, cette nuit ?";inquiète, douce
+E03-056;5:49;31;YUKI;dialogue;"Tiens. Tu as dormi combien d’heures, cette nuit ?";inquiète, douce
 E03-057;5:52;31;REN;dialogue;"Assez.";
 E03-058;5:53;31;YUKI;dialogue;"Ren. Combien ?";
 E03-059;5:57;32;REN;dialogue;"Ça va, Yuki. Vraiment. Je gère.";sourire forcé
-E03-060;6:00;32;YUKI;pensée;"Tu mens tellement mal, Ren.";
+E03-060;6:01;32;YUKI;pensée;"Tu mens tellement mal, Ren.";
 E03-062;6:11;33;REN;pensée;"Les post-its de la première rétro. « On veut être fiers de ce qu’on livre. »";
 E03-063;6:15;33;REN;pensée;"Je les ai laissés tomber. Tous.";
 E03-064;6:22;34;JO;voix off;"Il pleut, Scrum Master. Même les héros rentrent quand il pleut.";calme, amusé
-E03-065;6:27;34;REN;dialogue;"Qui… qui êtes-vous ?";
+E03-065;6:28;34;REN;dialogue;"Qui… qui êtes-vous ?";
 E03-066;6:31;35;JO;dialogue;"Jo. Sous-sol. Les serveurs. Personne ne me voit, et je vois tout.";calme
-E03-067;6:37;35;JO;dialogue;"Ton message de 23h47 ? Effacé de ta boîte.";
+E03-067;6:38;35;JO;dialogue;"Ton message de 23h47 ? Effacé de ta boîte.";
 E03-068;6:42;35;JO;dialogue;"Pas de mes serveurs.";
 E03-069;6:46;36;REN;dialogue;"Alors je ne suis pas fou.";souffle coupé
 E03-070;6:48;36;JO;voix off;"Non. Tu es fatigué. Ce n’est pas pareil.";
-E03-071;6:54;37;JO;dialogue;"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.";
+E03-071;6:55;37;JO;dialogue;"Les fantômes laissent des traces, Ren. Il suffit de savoir où regarder.";
 E03-073;7:14;39;YUKI;chuchotement;"Il a dit que j’étais « trop proche du Scrum Master ».";la voix qui tremble
 E03-074;7:22;40;REN;dialogue;"Yuki ! Attends !";trop tard
-E03-075;7:23;40;YUKI;dialogue;"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.";
+E03-075;7:24;40;YUKI;dialogue;"Ce n’est pas ta faute, Ren. Ne le laisse pas te faire croire ça.";
 E03-076;7:31;41;GÉRARD;pensée;"Isoler, ce sera pour la semaine prochaine.";
 E03-077;7:34;41;GÉRARD;pensée;"Mais on peut prendre un peu d’avance.";
 E03-078;8:04;44;REN;pensée;"La moitié. Il m’en reste la moitié.";

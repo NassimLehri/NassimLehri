@@ -1,7 +1,7 @@
 # Épisode 4 : publication YouTube (mardi 12 janvier, 17 h)
 
 Fichiers :
-- Vidéo : `scrum-fighters-episode-04-1080p.mp4` (10 min 31, voix Gemini, motion design)
+- Vidéo : `scrum-fighters-episode-04-1080p.mp4` (10 min 35, voix Gemini, motion design)
 - Miniature : `miniature-episode-04.jpg` (1280x720)
 - Shorts : dossier `Shorts/` (4 vidéos verticales + 4 couvertures + `episode-04-textes-shorts.md`)
 
@@ -40,17 +40,17 @@ SCRUM FIGHTERS est une série animée originale en 7 épisodes, style anime des 
 1:50 La caméra de Kevin
 2:12 L'ascenseur
 2:48 Le PI Planning
-3:35 La question de Ren
+3:36 La question de Ren
 4:41 Sur l'estrade
-5:40 « Regardez-les »
-6:24 Le craquage
-7:43 Le montage
-8:10 La vidéo tourne
-8:34 Chez Hélène
-8:56 Le carton
-9:07 Seul
-9:48 Un message de Jo
-10:15 Prochain épisode
+5:41 « Regardez-les »
+6:28 Le craquage
+7:47 Le montage
+8:14 La vidéo tourne
+8:38 Chez Hélène
+9:00 Le carton
+9:11 Seul
+9:51 Un message de Jo
+10:18 Prochain épisode
 
 🔔 Abonne-toi pour ne pas rater l'épisode 5 : « Au fond du trou ».
 💬 Tu as déjà vu quelqu'un se faire pousser à bout en réunion, puis passer pour « le problème » ? Raconte en commentaire (sans donner de noms 😉).
