@@ -2,6 +2,8 @@
 
 Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que la saison 2. Les scripts restent à écrire.
 
+**Validé par l'utilisateur** : la chute de Léo à l'épisode 5, et Ren absent du dernier plan sur le toit (épisode 7).
+
 ---
 
 ## 1. Le pitch
