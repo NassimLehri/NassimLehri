@@ -43,7 +43,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 7
          'SATO': 'Sadaltager', 'MIKA': 'Callirrhoe', 'AOI': 'Autonoe', 'POTIÈRE': 'Gacrux',
          # hors-série 8
-         'PETITE YUKI': 'Leda', 'JEUNE YUKI': 'Leda', 'HANA': 'Achernar', 'PAPA': 'Achird', 'LENOIR': 'Fenrir', 'CHAUFFEUSE': 'Vindemiatrix'}
+         'PETITE YUKI': 'Leda', 'JEUNE YUKI': 'Leda', 'HANA': 'Achernar', 'PAPA': 'Achird', 'LENOIR': 'Fenrir', 'CHAUFFEUSE': 'Vindemiatrix',
+         # hors-série 9
+         'JEUNE HÉLÈNE': 'Kore', 'ARMAND': 'Algieba', 'DELORME': 'Alnilam', 'ASSISTANT': 'Zubenelgenubi', 'JEUNE GARDIEN': 'Iapetus'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -93,7 +95,12 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'HANA': "fillette de 9 ans, voix enfantine, toute petite, inquiète",
                'PAPA': "marin au long cours, père de famille, voix grave, chaude, douce et un peu malicieuse",
                'LENOIR': "patron de 40 ans, voix pressée, énergique, toujours en mouvement",
-               'CHAUFFEUSE': "conductrice de bus de 55 ans, voix forte, bourrue et chaleureuse"})
+               'CHAUFFEUSE': "conductrice de bus de 55 ans, voix forte, bourrue et chaleureuse",
+               'JEUNE HÉLÈNE': "jeune femme de 24 ans, standardiste, voix claire, vive, rayonnante et franche",
+               'ARMAND': "gardien de nuit de 55 ans, voix basse, rocailleuse, lente, malicieuse et tendre",
+               'DELORME': "vieux président d'entreprise de 68 ans, voix grave, digne, un peu traînante, lasse",
+               'ASSISTANT': "assistant de direction de 30 ans, voix aimable, lisse et empressée",
+               'JEUNE GARDIEN': "jeune gardien de 25 ans, voix polie et gênée"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

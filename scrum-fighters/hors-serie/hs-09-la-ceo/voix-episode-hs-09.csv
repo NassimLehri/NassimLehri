@@ -1,0 +1,50 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS09-001;0:01;1;NARRATEUR;voix off;"Demain, la coopérative choisira qui la dirige. Ce soir, Hélène Vasseur vide son bureau.";
+HS09-002;0:14;2;HÉLÈNE;pensée;"Elle est ouverte. Donc je l’ai lue.";glacée
+HS09-003;0:23;3;NARRATEUR;voix off;"Douze ans au fond d’un tiroir.";
+HS09-004;0:37;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. La CEO.";
+HS09-005;0:45;5;JEUNE HÉLÈNE;dialogue;"Tour Monolithe, bonjour ! Je vous écoute.";rayonnante
+HS09-006;0:55;6;CLIENTE;voix off;"C’est la troisième fois que j’appelle !";excédée, au téléphone
+HS09-007;0:59;6;NARRATEUR;voix off;"Au standard, les gens disent tout. Et elle écrit tout.";
+HS09-008;1:08;7;ARMAND;dialogue;"Tu sais, petite, une tour, ça s’entend par le bas.";malicieux
+HS09-009;1:19;8;JEUNE HÉLÈNE;dialogue;"Vos clients ne partent pas à cause du prix. Ils partent parce que personne ne rappelle.";essoufflée, décidée
+HS09-010;1:33;9;DELORME;dialogue;"Qui vous a demandé ça ?";intrigué
+HS09-011;1:37;9;JEUNE HÉLÈNE;dialogue;"Personne. C’est bien le problème.";droite
+HS09-012;1:44;10;ARMAND;voix off;"Et reviens me dire bonjour !";de loin, chaleureux
+HS09-013;1:59;11;JEUNE HÉLÈNE;dialogue;"Je peux vous lire ce qu’ils disent ?";droite
+HS09-014;2:10;12;NARRATEUR;voix off;"À chaque étage, un peu plus de dossiers. Un peu moins de voix.";
+HS09-015;2:25;13;ASSISTANT;dialogue;"Je vous ai tout résumé, madame. Pour vous protéger.";serviable
+HS09-016;2:39;14;DELORME;dialogue;"Ma porte était toujours ouverte. En quinze ans, personne n’est entré.";las
+HS09-017;2:53;15;HÉLÈNE;dialogue;"Dites-moi ce qui ne va pas.";sincère
+HS09-018;3:08;16;GÉRARD;dialogue;"Tout est vert, madame.";rassurant
+HS09-019;3:12;16;HÉLÈNE;pensée;"Enfin quelqu’un de solide.";soulagée
+HS09-020;3:20;17;NARRATEUR;voix off;"Au troisième étage, ce rapport était rouge. Au douzième, orange.";
+HS09-021;3:33;18;JEUNE GARDIEN;dialogue;"Armand ? À la retraite, madame. Depuis trois mois.";gêné
+HS09-022;3:38;18;HÉLÈNE;pensée;"Personne ne me l’a dit. Et je ne l’ai pas demandé.";honteuse
+HS09-023;3:48;19;INÈS;voix off;"Madame, vous ne me connaissez pas. On fait croire que je suis fragile. Bientôt, on le fera à d’autres.";posée, elle lit sa lettre
+HS09-024;4:03;20;HÉLÈNE;dialogue;"Cette Inès, au douzième…";hésitante
+HS09-025;4:07;20;GÉRARD;dialogue;"Une personne fragile. Rien de grave.";doux
+HS09-026;4:17;21;HÉLÈNE;pensée;"La lettre me demande d’agir. Le rapport, de ne rien faire.";déchirée
+HS09-027;4:30;22;HÉLÈNE;voix off;"J’ai choisi le rapport.";sans excuse
+HS09-028;4:39;23;NARRATEUR;voix off;"D’ici, on ne distingue pas les visages.";
+HS09-029;4:52;24;HÉLÈNE;dialogue;"Des faits, Gérard. Pas des impressions.";
+HS09-030;4:59;25;HÉLÈNE;dialogue;"Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.";fatiguée
+HS09-031;5:10;26;HÉLÈNE;dialogue;"Monsieur Takeda. Je vous dois des excuses. À vous tous.";sincère
+HS09-032;5:21;27;HÉLÈNE;pensée;"Tous. Sauf sept.";dans un souffle
+HS09-033;5:41;29;JO;dialogue;"Vos anciens rapports, madame. Verts dehors…";le couteau en l’air, rieur
+HS09-034;5:46;29;MARCO;dialogue;"…et rouges dedans. Tout le monde le savait.";pince-sans-rire
+HS09-035;5:53;30;HÉLÈNE;dialogue;"Pourquoi personne ne me l’a dit ?";blessée
+HS09-036;5:57;30;JO;voix off;"Quelqu’un vous l’a écrit.";doux
+HS09-037;6:07;31;HÉLÈNE;dialogue;"Vous ne me connaissez pas. Vous m’avez écrit, il y a douze ans.";droite, la voix basse
+HS09-038;6:20;32;INÈS;dialogue;"J’ai toujours cru qu’elle s’était perdue.";à voix basse
+HS09-039;6:31;33;HÉLÈNE;dialogue;"Non. Je l’ai lue. Et je l’ai rangée.";nue, sans excuse
+HS09-040;6:46;34;INÈS;dialogue;"Nous étions sept, madame. Ne venez pas chercher un seul pardon.";sans colère
+HS09-041;7:00;35;KEVIN;dialogue;"Pas de candidat. Chacun écrit un nom. Et pourquoi.";au micro, souriant
+HS09-042;7:14;36;HÉLÈNE;dialogue;"Je n’ai pas de discours. J’ai une lettre. Elle a douze ans, et je n’ai pas répondu.";au micro, la voix nue
+HS09-043;7:30;37;NARRATEUR;voix off;"Elle les avait appelés. Un par un. Toute la journée.";
+HS09-044;7:45;38;HÉLÈNE;dialogue;"Je vous écoute.";simplement
+HS09-045;7:57;39;NARRATEUR;voix off;"Ce soir-là, elle n’a pas demandé leurs voix. Elle les a écoutées.";
+HS09-046;8:11;40;MARCO;dialogue;"« Hélène. Parce qu’elle a lu la lettre jusqu’au bout. »";il lit, touché
+HS09-047;8:25;41;HÉLÈNE;dialogue;"Tour Monolithe, bonjour ! Je vous écoute.";souriante
+HS09-048;8:36;42;ARMAND;voix off;"Alors, petite ? On entend mieux, d’en bas ?";très vieux, malicieux, au téléphone
+HS09-049;8:52;43;NARRATEUR;voix off;"Plus on monte, moins on entend. Alors, de temps en temps, il faut redescendre.";

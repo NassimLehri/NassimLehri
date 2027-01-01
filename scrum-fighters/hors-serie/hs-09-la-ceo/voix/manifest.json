@@ -1,0 +1,48 @@
+[
+ {
+  "id": "HS09-029",
+  "order": 29,
+  "character": "HÉLÈNE",
+  "voice": "HÉLÈNE.wav",
+  "intention": "",
+  "text": "Des faits, Gérard. Pas des impressions.",
+  "filename": "HS09-029.wav",
+  "model": "aistudio",
+  "durationSeconds": 2.72,
+  "durationMs": 2720,
+  "sizeBytes": 130638,
+  "fidelity": 1.0,
+  "heard": "des faits gerard pas des impressions",
+  "reprise": "E02-068"
+ },
+ {
+  "id": "HS09-030",
+  "order": 30,
+  "character": "HÉLÈNE",
+  "voice": "Kore",
+  "intention": "fatiguée",
+  "text": "Je ne peux pas laisser passer ça. Le pilote est suspendu. Prenez quelques jours.",
+  "filename": "HS09-030.wav",
+  "model": "gemini-3.1-flash-tts-preview",
+  "durationSeconds": 5.36,
+  "durationMs": 5360,
+  "sizeBytes": 257358,
+  "fidelity": 1.0,
+  "heard": "Je ne peux pas laisser passer ça.  Le pilote est suspendu.  Prenez quelques jours.",
+  "reprise": "E04-063"
+ },
+ {
+  "id": "HS09-031",
+  "order": 31,
+  "character": "HÉLÈNE",
+  "voice": "Kore",
+  "intention": "sincère",
+  "text": "Monsieur Takeda. Je vous dois des excuses. À vous tous.",
+  "filename": "HS09-031.wav",
+  "model": "gemini-2.5-flash-preview-tts",
+  "durationSeconds": 3.46,
+  "durationMs": 3460,
+  "sizeBytes": 166158,
+  "reprise": "E07-099"
+ }
+]
