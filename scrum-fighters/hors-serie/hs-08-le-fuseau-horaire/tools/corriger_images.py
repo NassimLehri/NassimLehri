@@ -21,15 +21,17 @@ if __name__ == '__main__':
         p, im = berceau(n, 1, 795, 280, None or op(n)[1].getpixel((786, 330))); im.save(p)
     p, im = berceau('08', 2.01, 1062, 258, op('08')[1].getpixel((1046, 360)))
     a = np.array(im); o = a.copy()                                      # fil en boucle → un seul brin, qui sort du cadre
-    a[496:523, 1074:1094] = o[498:525, 1128:1148]  # bas du socle, sans l'ancien brin gauche
-    m = np.zeros(a.shape[:2], np.float32); m[524:700, 1060:1146] = 1; f = a.astype(np.float32); k = (1 - m)[..., None]; k[:, :1000] = 0; k[:524] = 0
-    fond = cv2.GaussianBlur(f * k, (0, 0), 40) / (cv2.GaussianBlur(k[..., 0], (0, 0), 40)[..., None] + 1e-6); g = f[560:740, 1160:1246] - cv2.GaussianBlur(f[560:740, 1160:1246], (0, 0), 6)
-    f[524:700, 1060:1146] = fond[524:700, 1060:1146] + g[:176]
-    s = cv2.GaussianBlur(m, (0, 0), 2)[..., None]; f = np.where(m[..., None] > 0, f, f)
+    for y0, y1, xa, xb in ((502, 521, 1071, 1096), (521, 546, 1050, 1099)):   # bas du socle et ombre, sans l'ancien brin gauche
+        g0, g1 = a[y0:y1, xa - 3:xa + 1].mean(1), a[y0:y1, xb:xb + 3].mean(1)
+        for x in range(xa + 1, xb): a[y0:y1, x] = g0 + (g1 - g0) * (x - xa) / (xb - xa)
+    m = np.zeros(a.shape[:2], np.float32); m[546:700, 1044:1146] = 1; f = a.astype(np.float32); k = (1 - m)[..., None]; k[:, :1000] = 0; k[:524] = 0
+    fond = cv2.GaussianBlur(f * k, (0, 0), 40) / (cv2.GaussianBlur(k[..., 0], (0, 0), 40)[..., None] + 1e-6); g = f[560:740, 1160:1262] - cv2.GaussianBlur(f[560:740, 1160:1262], (0, 0), 6)
+    f[546:700, 1044:1146] = fond[546:700, 1044:1146] + g[:154]
+    s = np.clip(cv2.GaussianBlur(cv2.erode(m, np.ones((9, 9))), (0, 0), 3), 0, 1)[..., None]; s[546:700, 1054:1138] = 1; s[:546] = 0; f = f * s + a * (1 - s)
     brin = o[520:640, 1106:1137].astype(np.float32); ref = np.median(o[540:700, 1150:1180].reshape(-1, 3), 0); al = np.clip((np.abs(brin - ref).sum(2) - 50) / 60, 0, 1)
     al = cv2.morphologyEx(al, cv2.MORPH_CLOSE, np.ones((5, 5))); tor = slice(50, 120)
     cor = [np.abs(brin[50:50 + 120 - 50 - d] - brin[50 + d:120]).mean() + .0 * d for d in range(7, 40)]; per = 7 + int(np.argmin(cor)); n = (70 // per) * per; print('pas du fil', per)
-    for y in range(520, 756):
+    for y in range(546, 756):
         yy = y - 520 if y < 640 else 120 - n + (y - 640) % n
         f[y, 1106:1137] = f[y, 1106:1137] * (1 - al[yy][:, None]) + brin[yy] * al[yy][:, None]
     Image.fromarray(f.clip(0, 255).astype(np.uint8)).save(p)
@@ -43,3 +45,10 @@ if __name__ == '__main__':
             xx = x + s * w * 1.5; d.ellipse((xx, y, xx + 4, y + 4.5), fill=C); d.line((xx - 2, y - 5, xx + 6, y - 5), fill=C, width=2)
         d.line((x + w * .6, y + 15, x + w * 1.4, y + 15), fill=(120, 66, 60, 200), width=2)
     ov = ov.filter(ImageFilter.GaussianBlur(1.1)); hair = im.crop((534, 330, 560, 470)); im.paste(ov, (0, 0), ov); im.paste(hair, (534, 330)); im.save(p)
+    def nettoie(n, zones, seuil, ligne=1):                              # griffonnages effacés, feuille gardée
+        p, im = op(n); a = np.array(im); m = np.zeros(a.shape[:2], np.uint8)
+        for z in zones: cv2.fillPoly(m, [np.array(z)], 255)
+        loc = cv2.medianBlur(a, 31); d = (loc.astype(int) - a).max(2); mm = cv2.dilate(((d > seuil) & (m > 0)).astype(np.uint8) * 255, np.ones((3, 3), np.uint8)) & m
+        return p, cv2.inpaint(a, mm, 3, cv2.INPAINT_TELEA)
+    p, a = nettoie('38', [[(312, 108), (420, 122), (420, 200), (312, 190)], [(390, 160), (432, 150), (484, 150), (484, 222), (432, 224), (392, 205)], [(425, 440), (478, 430), (478, 462), (425, 464)]], 14); Image.fromarray(a).save(p)
+    p, a = nettoie('37', [[(558, 480), (590, 474), (592, 482), (559, 492)], [(696, 507), (707, 500), (718, 507), (715, 512)], [(682, 543), (704, 538), (706, 543), (683, 553)], [(660, 550), (682, 548), (693, 557), (692, 570), (670, 574), (661, 567)], [(680, 572), (691, 571), (698, 577), (695, 579)], [(738, 540), (764, 527), (768, 535), (739, 547)]], 12); Image.fromarray(a).save(p)
