@@ -42,7 +42,7 @@ def end_png(ep, path):
 
 tmp = tempfile.mkdtemp()
 m = re.search(r'(s\d+-)?(episode|bonus|hs)-(\d\d)', os.path.basename(src)); pre = m.group(0) + '-' if m else ''  # saison 2+ : s2-episode-01-
-LIBRE = {'s2-bonus-01': '« LA VEILLE »', 'hs-01': '« TROP JUNIOR »', 'hs-02': '« PREMIER JOUR »', 'hs-03': '« LE BADGE »', 'hs-04': '« DOUZE ANS DE NUITS »', 'hs-05': '« LE GARDIEN DU GANTT »', 'hs-06': '« L’ANCIENNE ENTREPRISE »'}  # bonus et hors-série : leur titre au lieu du numéro
+LIBRE = {'hs-07': '« VINGT-SIX ANS »', 's2-bonus-01': '« LA VEILLE »', 'hs-01': '« TROP JUNIOR »', 'hs-02': '« PREMIER JOUR »', 'hs-03': '« LE BADGE »', 'hs-04': '« DOUZE ANS DE NUITS »', 'hs-05': '« LE GARDIEN DU GANTT »', 'hs-06': '« L’ANCIENNE ENTREPRISE »'}  # bonus et hors-série : leur titre au lieu du numéro
 ep = LIBRE.get(m.group(0)) or f'ÉPISODE {int(m.group(3))}' if m else 'ÉPISODE'
 endp = os.path.join(tmp, 'end.png'); end_png(ep, endp)
 VERT = ('split[a{i}][b{i}];[a{i}]scale=-2:{H},crop={W}:{H},gblur=sigma=30,eq=brightness=-0.25[bg{i}];'

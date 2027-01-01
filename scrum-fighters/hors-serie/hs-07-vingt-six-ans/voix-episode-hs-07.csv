@@ -1,0 +1,62 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS07-001;0:01;1;DAICHI;dialogue;"Tokyo ? Qui t’écrit encore sur du papier ?";amusé
+HS07-002;0:11;2;REN;pensée;"Il les avait gardés.";bouleversé
+HS07-003;0:18;3;REN;dialogue;"J’avais vingt-six ans. Et j’avais raison sur tout.";à voix basse
+HS07-004;0:31;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. Vingt-six ans.";
+HS07-005;0:39;5;NARRATEUR;voix off;"Sa première équipe. Et un guide qu’il connaît par cœur.";
+HS07-006;0:45;5;JEUNE REN;dialogue;"Le daily, c’est quinze minutes. Pas seize.";sûr de lui
+HS07-007;0:52;6;MIKA;dialogue;"Et si on essayait plutôt…";avec espoir
+HS07-008;0:55;6;JEUNE REN;dialogue;"Non. Ce n’est pas dans le guide.";sec
+HS07-009;1:03;7;OKABE;pensée;"Vingt réponses. Pas une seule question.";calme
+HS07-010;1:15;8;JEUNE REN;dialogue;"Voilà. Là, c’est juste.";satisfait
+HS07-011;1:21;9;MIKA;dialogue;"Où est passé notre travail ?";perdue
+HS07-012;1:25;9;SATO;dialogue;"Ce n’est plus notre tableau. C’est le sien.";las
+HS07-013;1:33;10;SATO;dialogue;"Il y a un problème. Un vrai. J’aimerais qu’on en parle.";posé
+HS07-014;1:39;10;JEUNE REN;dialogue;"Ce n’est pas à l’ordre du jour.";sans le regarder
+HS07-015;1:45;11;REN;dialogue;"Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !";furieux
+HS07-016;1:55;12;SATO;dialogue;"Vous avez sûrement raison, monsieur Takeda. Mais je n’ai plus envie de vous parler.";sans colère
+HS07-017;2:06;13;NARRATEUR;voix off;"Sato est parti le premier. En six semaines, tous les autres ont suivi.";
+HS07-018;2:18;14;JEUNE REN;dialogue;"J’avais raison !";les poings serrés
+HS07-019;2:21;14;OKABE;dialogue;"Oui. Et maintenant, avec qui ?";sans lever les yeux
+HS07-020;2:30;15;JEUNE REN;dialogue;"Vous allez m’apprendre quoi ? Une méthode ?";impatient
+HS07-021;2:35;15;OKABE;dialogue;"Regarde l’eau.";doux
+HS07-022;2:44;16;JEUNE REN;voix off;"C’est de l’eau.";excédé
+HS07-023;2:47;16;OKABE;voix off;"Très bien. Reviens demain.";paisible
+HS07-024;2:56;17;OKABE;pensée;"Il reviendra. Il a oublié sa veste.";malicieux
+HS07-025;3:06;18;JEUNE REN;pensée;"Elle se trompe. Elle se trompe. Ne dis rien.";au supplice
+HS07-026;3:16;19;AOI;dialogue;"Attendez… C’est faux ! J’ai trouvé !";ravie
+HS07-027;3:25;20;JEUNE REN;dialogue;"Pourquoi gardez-vous les ratées ?";étonné
+HS07-028;3:29;20;POTIÈRE;dialogue;"Ce sont elles qui m’ont appris les autres.";rieuse
+HS07-029;3:38;21;JEUNE REN;dialogue;"Je ne sais pas. Vous feriez comment, vous ?";avec effort
+HS07-030;3:49;22;JEUNE REN;dialogue;"Vous aviez un problème à me signaler. Je vous écoute.";humble
+HS07-031;3:55;22;SATO;dialogue;"Il vous a fallu un an. Asseyez-vous.";un temps, puis doux
+HS07-032;4:03;23;OKABE;dialogue;"Tu veux qu’ils fassent ce que tu dis.";tranquille
+HS07-033;4:07;23;OKABE;dialogue;"Moi, je veux qu’ils n’aient plus besoin de moi.";tranquille
+HS07-034;4:16;24;OKABE;dialogue;"Il te reste une leçon. Tu ne sais pas demander de l’aide.";sérieux et tendre
+HS07-035;4:22;24;JEUNE REN;dialogue;"Je m’en sors très bien.";souriant
+HS07-036;4:29;25;NARRATEUR;voix off;"Une autre entreprise. Et quatorze cartes, cachées derrière un tableau.";
+HS07-037;4:40;26;NARRATEUR;voix off;"Il a perdu son travail, et le sommeil. Il ne lui reste qu’une adresse.";
+HS07-038;4:51;27;OKABE;dialogue;"Tu es en retard. Le thé est froid.";comme s’il l’attendait
+HS07-039;5:01;28;REN;dialogue;"C’est vous qui êtes venu, à l’hôpital ?";la voix cassée
+HS07-040;5:07;28;OKABE;dialogue;"… Bois.";un long temps
+HS07-041;5:15;29;OKABE;voix off;"Qu’est-ce que tu fais ?";placide
+HS07-042;5:19;29;REN;dialogue;"Je me repose !";essoufflé
+HS07-043;5:24;30;OKABE;dialogue;"Même un jardin a une limite. Une seule chose à la fois. Aujourd’hui : t’asseoir.";malicieux
+HS07-044;5:39;31;REN;pensée;"Quatre minutes. C’est long, quatre minutes.";au supplice
+HS07-045;5:47;32;NARRATEUR;voix off;"Une branche. Un thé. Une nuit entière. Six semaines comme ça.";
+HS07-046;5:58;33;OKABE;dialogue;"Regarde l’eau.";doux
+HS07-047;6:09;34;REN;pensée;"Elle ne force rien. Et elle est toujours là.";lentement
+HS07-048;6:20;35;REN;dialogue;"Je suis fatigué, maître.";dans un souffle
+HS07-049;6:24;35;OKABE;voix off;"Enfin.";très doux
+HS07-050;6:34;36;OKABE;pensée;"Un jour, il voudra savoir d’où il vient.";tendre
+HS07-051;6:43;37;NARRATEUR;voix off;"Onze ans. Des équipes, ici et là. Et chaque printemps, le jardin.";
+HS07-052;6:55;38;REN;dialogue;"Une tour. Douze mille personnes. Ils disent que l’équipe est en train de mourir.";hésitant
+HS07-053;7:07;39;OKABE;dialogue;"Alors vas-y. Mais n’y va pas pour gagner.";posé
+HS07-054;7:16;40;OKABE;dialogue;"Vas-y pour qu’ils n’aient plus besoin de toi.";doux
+HS07-055;7:26;41;REN;voix off;"On va voir s’ils le pensent vraiment.";
+HS07-056;7:34;42;DAICHI;voix off;"Il y a quelque chose au dos.";intrigué
+HS07-057;7:46;43;SOFIA;dialogue;"J’ai toujours voulu voir ce jardin.";malicieuse
+HS07-058;7:55;44;DAICHI;dialogue;"Partez. Ici, on n’a plus besoin de toi.";sourire en coin
+HS07-059;8:00;44;REN;dialogue;"C’est la plus belle chose qu’on m’ait dite.";ému
+HS07-060;8:09;45;OKABE;voix off;"Il a mis le temps. C’est bon signe.";amusé, tendre
+HS07-061;8:19;46;NARRATEUR;voix off;"Un bon maître, c’est quelqu’un dont on finit par ne plus avoir besoin.";

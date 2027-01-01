@@ -1,0 +1,32 @@
+[
+ {
+  "id": "HS07-015",
+  "order": 15,
+  "character": "REN",
+  "voice": "Orus",
+  "intention": "jeune, furieux, souvenir",
+  "text": "Vous ne comprenez rien ! C’est évident, ce qu’il faut faire !",
+  "filename": "HS07-015.wav",
+  "model": "gemini-3.1-flash-tts-preview",
+  "durationSeconds": 4.04,
+  "durationMs": 4040,
+  "sizeBytes": 193998,
+  "fidelity": 1.0,
+  "heard": "Vous ne comprenez rien. C'est évident. Ce qu'il faut faire.",
+  "reprise": "E05-082"
+ },
+ {
+  "filename": "HS07-055.wav",
+  "id": "HS07-055",
+  "order": 55,
+  "character": "REN",
+  "voice": "Orus",
+  "model": "gemini-3.8-flash-lite-tts",
+  "durationSeconds": 1.93,
+  "durationMs": 1930,
+  "sizeBytes": 100400,
+  "intention": "voix off, narrée, posée",
+  "text": "On va voir s’ils le pensent vraiment.",
+  "reprise": "E01-008"
+ }
+]
