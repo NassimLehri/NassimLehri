@@ -670,8 +670,8 @@ La planche jointe donne les personnages, leurs vêtements et les décors de la s
 Personnages :
 - DAICHI (sur la planche des décors) : longs cheveux NOIRS en queue de cheval basse, costume ANTHRACITE, col roulé noir, sans épinglette.
 
-Daichi est seul. Temps gris, gouttes sur la vitre. Papiers et post-it sans texte. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Lumière d'automne claire par les grandes vitres. Format paysage 16:9.
+Daichi est seul. Gouttes sur la vitre. Papiers et post-it sans texte. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
+Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Jour de pluie gris-bleu, lampe de bureau chaude. Format paysage 16:9.
 ```
 
 ## Image 43
@@ -1047,6 +1047,6 @@ Personnages :
 - CLARA : 42 ans, grande, cheveux BLONDS en chignon bas, tailleur-PANTALON IVOIRE, foulard DORÉ noué au cou, boucles en perle, stylo DORÉ. Chaleureuse et sincère, jamais méchante.
 - L'ASSISTANT (pas sur la planche) : homme de 28 ans, cheveux blonds foncés bien peignés, gilet IVOIRE sur une chemise blanche, pantalon gris.
 
-Exactement deux personnes. Lettres et carton sans texte. Nuit derrière les vitres, lampe dorée. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
-Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Souvenir : soir doré et chaud, léger flou sur les bords. Format paysage 16:9.
+Exactement deux personnes. Lettres et carton sans texte. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
+Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Nuit bleue derrière les vitres, lampe dorée à l'intérieur. Format paysage 16:9.
 ```
