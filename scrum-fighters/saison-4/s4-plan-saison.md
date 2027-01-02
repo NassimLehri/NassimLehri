@@ -6,9 +6,11 @@ Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à
 
 ## 1. Le pitch
 
-Un an et demi après la saison 3, Kevin part pour sa première mission **sans Ren**. Dans une entreprise qui aide les voyageurs à prendre le train, tout est vert, tout est à l'heure, et personne ne parle.
+Un an et demi après la saison 3, Kevin part pour sa première mission **sans Ren** : il devient Release Train Engineer (RTE), à la tête d'un train. Dans une entreprise qui aide les voyageurs à prendre le train, tout est vert, tout est à l'heure, et personne ne parle.
 
-La raison s'appelle **Fabien Kessler**, Release Train Engineer. Il coupe la parole, vole les idées, insulte les équipes et fait surveiller chaque ticket par son logiciel, **KATANA**. Tout le monde en souffre. Tout le monde le dit, **mais seulement dans le couloir**.
+La raison s'appelle **Fabien Kessler**, Solution Train Engineer (STE) : il dirige tous les trains, et donc tous les RTE. Il en a déjà usé **quatre en trois ans**. Tous sont partis. **Kevin est le cinquième.**
+
+Kessler coupe la parole, vole les idées, insulte les équipes et fait surveiller chaque ticket par son logiciel, **KATANA**. Tout le monde en souffre. Tout le monde le dit, **mais seulement dans le couloir**.
 
 Vingt-cinq ans plus tard, une jeune femme trouve le carnet que Kevin a rempli cette année-là. Elle aussi vient de se taire.
 
@@ -48,14 +50,30 @@ Vingt-cinq ans plus tard, une jeune femme trouve le carnet que Kevin a rempli ce
 
 | Personnage | Qui | Apparence (à garder partout) | Ce qu'il porte |
 |---|---|---|---|
-| **Fabien Kessler** | 38 ans, RTE, « le Conducteur » | grand, maigre, cernes, cheveux noirs plaqués, **sweat noir à capuche sous une veste grise**, sifflet de chef de gare en métal | Il croit être le seul à avoir raison. Une nuit de panne, il a appelé à l'aide et personne n'est venu |
+| **Fabien Kessler** | 38 ans, STE, « le Conducteur », le supérieur direct de Kevin | grand, maigre, cernes, cheveux noirs plaqués, **sweat noir à capuche sous une veste grise**, sifflet de chef de gare en métal | Il croit être le seul à avoir raison. Une nuit de panne, il a appelé à l'aide et personne n'est venu |
 | **KATANA** | son logiciel, qui inspecte tous les tickets | une **lame de lumière rouge** sur les écrans, jamais un robot à visage | La forme avant le fond |
 | **Antoine Royer** | 56 ans, directeur des opérations | carrure ronde, crâne dégarni, **costume bleu clair**, tablette toujours à la main | Il aime Kessler parce que tout est vert. Il regarde l'écran, jamais les gens |
 
 - **Kessler n'est pas Gérard.** Gérard manipulait avec le sourire, en coulisses. Kessler humilie devant tout le monde, et il est sincère.
-- **Ses phrases** : « Non. » (avant la fin de la vôtre) ; « On automatise. » (quelle que soit la question) ; « Ne recommencez plus jamais ça. » ; « Mon train. »
+- **Ses phrases** : « Non. » (avant la fin de la vôtre) ; « On automatise. » (quelle que soit la question) ; « Ne recommencez plus jamais ça. » ; « Mes trains. »
+- **Ce qu'il dit des RTE partis** : « Pas assez solides. » Il ne se demande jamais pourquoi ils étaient quatre.
 - **Ses manies** : il redresse les post-its au millimètre, impose l'ordre des mots dans les tickets et fait valider par lui la moindre idée.
 - **Ses grossièretés** : on les entend venir, on voit les visages, et le coup de sifflet couvre le mot. C'est plus fort, et la chaîne reste tout public.
+
+### Les quatre d'avant : les RTE partis
+
+Ils n'apparaissent d'abord que par leurs traces : un badge oublié, une plante morte, une chaise réglée trop haut, quatre écritures au fond d'un tiroir. Ils entrent vraiment dans l'histoire à l'épisode 5.
+
+| RTE | Combien de temps | Comment la personne est partie | Apparence | Trace laissée |
+|---|---|---|---|---|
+| **Paola Conti**, 51 ans | 14 mois | Elle a tenu tête, seule. On l'a dite « difficile » | cheveux gris argent bouclés, **manteau camel** | un badge retourné |
+| **Idriss Koné**, 39 ans | 9 mois | Il a démissionné un vendredi, sans rien dire | grand, barbe courte, **pull bleu pétrole** | un pot de fleurs vide |
+| **Julien Aubry**, 31 ans | 6 mois | Arrêt maladie. Il n'est jamais revenu | blond, mince, **gilet beige** | un agenda qui s'arrête en plein mois |
+| **Maud Ferrand**, 44 ans | 5 mois | Partie deux mois avant l'arrivée de Kevin | cheveux bruns courts, **blouson vert sapin** | un mot sous le clavier : « Ne reste pas seul. » |
+
+- **De plus en plus vite** : 14 mois, 9, 6, 5. Le compteur le montre sans commentaire.
+- **Ce que tout le monde raconte** : « Il n'a pas tenu. » « Elle n'était pas faite pour ça. » Personne ne dit : « Nous les avons laissés seuls. »
+- **Leur rôle** : chacun se croyait le seul. Ensemble, ils prouvent que le problème n'a jamais été la personne sur la chaise.
 
 ### Les témoins
 
@@ -87,7 +105,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 
 ### Les héros
 
-- **Kevin** : 25 ans, lunettes rondes, chemise bleu ciel, et maintenant une veste **gris ardoise**. Il connaît le silence de l'intérieur : en saison 1, il a coupé la vidéo qui accusait Ren. Son arc : de « je vais le battre » à « qui d'autre l'a vu ? ».
+- **Kevin** : 25 ans, nouveau RTE d'Altavia, lunettes rondes, chemise bleu ciel, et maintenant une veste **gris ardoise**. Il connaît le silence de l'intérieur : en saison 1, il a coupé la vidéo qui accusait Ren. Son arc : de « je vais le battre » à « qui d'autre l'a vu ? ».
 - **Nadia** : sa complice à distance, depuis la Tour. Elle pose la question qui débloque, à chaque appel.
 - **Jo** et **Inès** : Inès a été lâchée par ses collègues, et Jo était l'un d'eux. Ils savent exactement ce que Kevin et les témoins vivent.
 - **Gérard** : professeur. Il a été Kessler, en plus habile. Lui seul peut dire : « On ne m'a pas arrêté parce que tout le monde m'a vu, et que personne ne l'a dit. »
@@ -108,6 +126,8 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 ## 4. Les fils rouges visuels
 
 - **Le compteur « TÉMOINS »** : combien ont vu, combien ont parlé. « 9 ONT VU · 0 A PARLÉ. » Il revient à chaque épisode et ne bouge presque pas avant la fin.
+- **Le compteur « RTE N° 5 »** : il suit Kevin, avec le nombre de jours depuis son arrivée. Le décompte des quatre précédents s'affiche dessous, en gris.
+- **La chaise** : celle du RTE, toujours la même. Quatre silhouettes grises y apparaissent parfois derrière Kevin.
 - **Le compteur « TICKETS REJETÉS »** de KATANA : 312 au début, plus de 4 000 à la fin.
 - **La jauge de Kevin s'appelle « VOIX »**. Elle baisse quand il se tait, et aussi quand il crie. Elle remonte quand quelqu'un parle avec lui.
 - **Les regards au sol** : à chaque humiliation, un plan sur des chaussures, toujours les mêmes. Au dernier épisode, les chaussures se mettent à marcher.
@@ -123,13 +143,13 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 ### Épisode 1 : « Non. »
 
 - **Ouverture, plus tard** : une réunion à distance. Un chef humilie un jeune collègue, Milo. Un à un, tous coupent leur caméra. La jeune femme au blouson prune ouvre la bouche, puis coupe la sienne. Sur son bureau, un carnet bleu : « Commence par la page où j'ai honte. »
-- **Acte 1** : Kevin arrive chez Altavia. Tout est vert sur les écrans. En réunion, Naïma propose de rappeler les voyageurs dont l'aide n'est pas confirmée. Kessler la coupe : « Non. C'est ridicule. Ne recommencez plus jamais ça. » Neuf personnes regardent leurs chaussures.
-- **Acte 2** : Kevin se tait, lui aussi. C'est son premier jour, il n'est pas sûr. Le soir, il écrit sa première page : « J'ai vu. Je n'ai rien dit. » Retour éclair : la vidéo coupée en saison 1.
+- **Acte 1** : Kevin arrive chez Altavia. Tout est vert sur les écrans. À l'accueil, on lui prépare son badge : « Ah, le nouveau RTE. » La femme ouvre un tiroir, et il y voit **quatre badges**. « Ils sont en congé ? » Silence. « On ne vous a pas dit ? » En réunion, Naïma propose de rappeler les voyageurs dont l'aide n'est pas confirmée. Kessler la coupe : « Non. C'est ridicule. Ne recommencez plus jamais ça. » Neuf personnes regardent leurs chaussures.
+- **Acte 2** : Kevin se tait, lui aussi. C'est son premier jour, il n'est pas sûr. Le soir, il écrit sa première page : « J'ai vu. Je n'ai rien dit. » Retour éclair : la vidéo coupée en saison 1. En branchant son clavier, il trouve un mot, d'une autre écriture : « Ne reste pas seul. »
 - **Acte 3** : trois jours plus tard, devant Royer, Kessler sourit : « J'ai eu une idée cette nuit. » C'est celle de Naïma, mot pour mot. Royer applaudit. Corinne et Hugo, les deux product managers, applaudissent : ils étaient là, ils savent. Kevin tourne la tête vers Naïma. Elle applaudit aussi.
 - **Le soir** : il appelle Ren et Sofia. Ils repeignent une pièce. « C'est pour quoi, cette pièce ? » Sofia change de sujet.
 - **Dernière image** : Kevin la rattrape. « C'était votre idée. » Elle : « Vous êtes gentil. Ne dites ça à personne. »
 - **Pratiques** : sécurité psychologique ; rendre visible qui propose quoi ; observer avant d'agir.
-- **Compteurs** : 9 ont vu, 0 a parlé. Voix de Kevin : 100 → 80 %. Tickets rejetés : 312.
+- **Compteurs** : RTE n° 5, jour 1. 9 ont vu, 0 a parlé. Voix de Kevin : 100 → 80 %. Tickets rejetés : 312.
 - **Effets** : « NON » qui explose à l'écran, silence soudain, chaussures, couleurs qui s'éteignent, sifflet.
 - **Accroche de Short** : « C'était votre idée. – Ne dites ça à personne. »
 
@@ -138,7 +158,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Ouverture, plus tard** : elle tourne une page. Un ticket rouge, coupé en deux, y est collé. Elle sourit : le même rouge clignote encore sur son propre écran.
 - **Acte 1** : Kessler présente KATANA. Chaque titre, chaque champ, chaque virgule. La lame tombe : cent tickets tranchés en une minute, envoyés en copie à tout le monde avec le nom de leur auteur.
 - **Acte 2** : Corinne réécrit onze fois la même demande. Le ticket d'Astrid Vallet est rejeté parce qu'il ne commence pas par « En tant que ». Un ticket parfait, sans aucun sens, passe du premier coup : Étienne l'a rempli avec une recette de crêpes.
-- **Acte 3** : Kevin dessine le flux réel. Une seule colonne déborde : « À valider par Fabien. » Le goulot, c'est lui. Il lui montre le tableau en tête-à-tête, avec respect. Kessler redresse un post-it de deux centimètres. « On automatise la validation. »
+- **Acte 3** : Kevin dessine le flux réel. Une seule colonne déborde : « À valider par Fabien. » Le goulot, c'est lui. Il lui montre le tableau en tête-à-tête, avec respect. « Maud m'a fait le même dessin. Elle n'est plus là. » Kessler redresse un post-it de deux centimètres. « On automatise la validation. »
 - **Acte 4** : Kevin trouve, sous onze versions du même ticket, la phrase d'origine : « Je suis restée sur le quai. » Il propose à Corinne et à Hugo de venir la voir : c'est leur produit. « Envoie-moi un résumé », dit Hugo. Il y va seul.
 - **Dernière image** : Astrid sort son propre cahier. « Trente et une demandes. Une seule réponse. Elle disait : format incorrect. »
 - **Pratiques** : Kanban (goulot, limite de travail en cours), lean (automatiser un travail inutile, c'est le faire plus vite), voix du client, gemba.
@@ -152,7 +172,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Acte 1** : le PI Planning. Quatre-vingts personnes, des fils rouges partout. Kessler a déjà rempli le tableau la veille : les équipes n'ont plus qu'à signer. Les chiffres ne tiennent pas.
 - **Acte 2** : 18 h, ce n'est pas fini. Sifflet. « Vous êtes des incapables. Personne ne sort tant que ce n'est pas terminé. » Le téléphone d'Étienne vibre : l'école. Une fois. Quatre fois. Zoé attend dans la loge du gardien.
 - **Acte 3** : le vote de confiance. KATANA vote à la place des gens : cinq doigts pour tout le monde. Naïma avait levé un doigt. L'écran affiche cinq.
-- **Acte 4** : 20 h 40. Kevin se lève, ouvre la porte et la tient. « Étienne, votre fille vous attend. Le reste attendra aussi. » Étienne part en courant. Personne d'autre ne bouge. Sandrine, la delivery manager, connaissait les vrais chiffres. Elle consulte ses trois téléphones. Kessler, à voix basse : « Vous venez de vous faire un ennemi. »
+- **Acte 4** : 20 h 40. Kevin se lève, ouvre la porte et la tient. « Étienne, votre fille vous attend. Le reste attendra aussi. » Étienne part en courant. Personne d'autre ne bouge. Sandrine, la delivery manager, connaissait les vrais chiffres. Elle consulte ses trois téléphones. Kessler, à voix basse : « Paola aussi tenait les portes. Quatorze mois. Vous ne tiendrez pas aussi longtemps. »
 - **Dernière image** : Zoé, assise sur son cartable, dessine un train. Il y a tout le monde dedans, sauf son papa.
 - **Pratiques** : planifier selon la capacité réelle ; vote de confiance honnête ; no estimate (prévoir par le débit) ; dire non à un plan impossible. Les métiers ne sont pas coupables non plus (voir Sofia). Le cadre n'est pas le coupable : en saison 1, Marco a montré un PI Planning réussi.
 - **Compteurs** : 80 ont vu, 1 a tenu la porte. Voix : 76 → 88 %. Tickets rejetés : 1 940.
@@ -164,11 +184,11 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 *L'épisode le plus dur, et le plus important. Il doit sonner vrai pour quiconque l'a vécu.*
 
 - **Ouverture, plus tard** : elle appelle Milo. Elle tombe sur sa messagerie et raccroche sans rien dire.
-- **Acte 1** : le lendemain, tous viennent féliciter Kevin. À la machine à café, dans l'escalier, aux toilettes. « Enfin quelqu'un ! » Puis les trois qui comptent : Corinne, Hugo et Sandrine l'invitent à déjeuner. « Il est invivable. » « Il faudrait que quelqu'un lui parle. » Kevin : « On y va ensemble ? » Corinne : « Ah non. Vas-y, toi. Tu es doué pour ça. » Hugo : « On sera derrière toi. » Sandrine ne dit rien.
+- **Acte 1** : le lendemain, tous viennent féliciter Kevin. À la machine à café, dans l'escalier, aux toilettes. « Enfin quelqu'un ! » Puis les trois qui comptent : Corinne, Hugo et Sandrine l'invitent à déjeuner. « Il est invivable. Il en est à son quatrième RTE. » « Il faudrait que quelqu'un lui parle. » Kevin : « On y va ensemble ? » Corinne : « Ah non. Vas-y, toi. Tu es doué pour ça. » Hugo : « On sera derrière toi. » Sandrine ne dit rien.
 - **Acte 2** : ils promettent quand même d'être là. Réunion, quatorze heures. Kevin parle : les faits, calmement. Kessler se tourne vers la salle. « Quelqu'un d'autre a un problème avec moi ? » Kevin se retourne. Quatorze paires de chaussures. Les trois du déjeuner sont au premier rang. Hugo : « Moi, je découvre le sujet. »
 - **Acte 3** : Kessler sourit. « Vous voyez. C'est vous, le problème. » Dix secondes de silence, à l'image, sans musique.
-- **Acte 4** : le soir, Kevin revient chercher sa veste. C'est la réunion du jeudi. Derrière la porte vitrée : Kessler, Corinne, Hugo, Sandrine et Bastien. Corinne : « C'est lui qui met une mauvaise ambiance. » Hugo : « Je l'avais prévenu, pourtant. » Bastien : « Il se croit chez Takeda. » Ils rient. Sandrine ne rit pas, mais elle ajoute : « Il ralentit la livraison. » C'est la phrase qui fait le plus mal.
-- **Dernière image** : Kevin, seul sur le quai. Il appelle Ren et raconte tout. Long silence. Ren : « Qui d'autre l'a vu ? » Kevin : « Tout le monde. » Ren : « Alors tu n'es pas seul. Ils ne le savent pas encore. » Il raccroche, et prend déjà son manteau. Sofia, sans lever la voix : « S'il te voit arriver, qui le croira capable ? » Ren repose le manteau.
+- **Acte 4** : le soir, Kevin revient chercher sa veste. C'est la réunion du jeudi. Derrière la porte vitrée : Kessler, Corinne, Hugo, Sandrine et Bastien. Corinne : « C'est lui qui met une mauvaise ambiance. » Hugo : « Je l'avais prévenu, pourtant. » Bastien : « Il se croit chez Takeda. » Ils rient. Sandrine ne rit pas, mais elle ajoute : « Il ralentit la livraison. » C'est la phrase qui fait le plus mal. Kessler, tranquille : « Comme les quatre autres. Je lui donne jusqu'à l'été. » Corinne rit, un peu trop fort : elle a dit « vas-y, toi » à chacun d'eux.
+- **Dernière image** : Kevin, seul sur le quai. Il appelle Ren et raconte tout. Long silence. Ren : « Qui d'autre l'a vu ? » Kevin : « Tout le monde. » Ren : « Et avant toi ? » Kevin se tait. Il pense aux quatre badges. Ren : « Alors tu n'es pas seul. Ils ne le savent pas encore. » Il raccroche, et prend déjà son manteau. Sofia, sans lever la voix : « S'il te voit arriver, qui le croira capable ? » Ren repose le manteau.
 - **Pratiques** : l'effet témoin ; parler de faits et non de personnes ; ne jamais confondre un soutien de couloir avec un engagement.
 - **Compteurs** : 14 ont promis, 0 a parlé. Voix : 88 → 34 %.
 - **Effets** : couloir aux couleurs chaudes et fausses, chuchotements en écho, chaussures, vide total du son, reflet dans la vitre, quai désert.
@@ -185,8 +205,9 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Acte 3** : Kessler se venge sur Bastien, accusé d'avoir donné l'accès. Insultes, sifflet, menaces. Bastien, qui riait toujours, s'assoit par terre dans la salle des serveurs et ne se relève pas.
 - **Acte 4** : Naïma trouve le carnet ouvert. Elle lit son propre nom, avec trois croix. « Lui, il flique nos tickets. Vous, vous fliquez nos peurs. » Elle raconte enfin : elle a parlé, une fois, dans une autre entreprise. On lui avait promis d'être là.
 - **Acte 5** : Jo et Inès prennent le train pour venir. Jo : « J'ai mis douze ans à lui dire que j'avais vu. » Inès : « Je n'attendais pas des excuses. J'attendais quelqu'un à côté de moi. » Kevin arrache la page des noms. Il ne garde que les faits, les dates et les mots exacts.
+- **Acte 6** : il compose enfin le numéro de Maud, resté au dos du mot. « Je m'appelle Kevin. J'ai votre chaise. » Long silence. « Combien de mois ? » « Quatre. » « Il t'a déjà dit que tu n'étais pas solide ? » Elle a le numéro de Julien. Julien a celui d'Idriss. Idriss a celui de Paola. Ce soir-là, cinq visages sur un écran. **Chacun se croyait le seul.** Ils ont noté les mêmes phrases, mot pour mot.
 - **Dernière image** : il va s'asseoir à côté de Bastien, et ne lui demande rien.
-- **Pratiques** : faits contre jugements ; documenter honnêtement ; chercher comment, pas qui ; la vengeance ne répare pas.
+- **Pratiques** : faits contre jugements ; documenter honnêtement ; lire les départs comme un signal du système, pas comme des faiblesses ; chercher comment, pas qui ; la vengeance ne répare pas.
 - **Compteurs** : 14 noms barrés un à un. Voix : 34 → 12 → 40 %.
 - **Effets** : l'écriture du carnet qui devient une lame rouge, reflet de Kevin avec la capuche de Kessler, écran « VS » Kevin contre Kevin, page déchirée, lumière de train au petit matin.
 - **Accroche de Short** : « Lui, il flique nos tickets. Vous, vous fliquez nos peurs. »
@@ -211,16 +232,17 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Ouverture** : on reprend à la seconde près. « C'est Naïma. » Dix secondes de silence. Les chaussures. On croit que tout recommence.
 - **Acte 1** : Naïma se lève, elle tremble. « Non. » C'est le mot de Kessler, et il change de camp. « Et l'idée du rappel, c'était la mienne. » Il siffle. **Le sifflet ne fait plus aucun bruit.**
 - **Acte 2** : Étienne se lève et déplie sa page. « Le 12 mars, à 20 h 40, ma fille attendait dans une loge. » Bastien se lève. Puis Sandrine : « C'était mon travail de vous protéger. J'ai protégé la date. » Puis un cinquième, un dixième. Chacun dit une date, un fait, une phrase exacte. Personne n'insulte. **Les chaussures avancent.** Le compteur s'emballe : 1, 3, 9, 14, 80. Hugo se lève à son tour, dès que le vent a tourné : « Je l'ai toujours dit ! » Silence. Nadia, sur l'écran : « À qui ? » Il se rassoit. Corinne est la dernière. « J'ai dit vas-y, toi. Et j'ai menti sur lui le soir même. Moi aussi, j'ai vu. »
-- **Acte 3** : Kessler cherche Royer des yeux. Royer pose sa tablette, éteinte. « J'ai vu aussi. J'ai appelé ça des résultats. » Il le suspend, et reconnaît sa propre faute devant tous. Les pages partent à la direction des ressources humaines et aux représentants du personnel : pas de justice à la sauvette.
-- **Acte 4** : Kessler, seul devant ses trois écrans. Kevin pose un verre d'eau. « Une nuit, j'ai appelé onze personnes. Aucune n'est venue. » Kevin : « Je vous crois. Ça n'excuse rien. » Il supprime la liste des exceptions, puis, pour la première fois : « Je ne sais pas comment on fait. » Il s'excuse auprès de Naïma. Elle entend, et ne pardonne pas. Elle en a le droit.
-- **Acte 5** : quelques semaines après. KATANA a perdu sa lame : il ne surveille plus personne et prévient quand un voyageur attend sans réponse. Il a un autre nom, choisi par l'équipe : « QUAI ». Les idées portent le nom de ceux qui les ont eues. Corinne et Hugo passent une journée par semaine en gare, avec les voyageurs. Il n'y a plus de réunion du jeudi. Astrid monte dans le train et rencontre son petit-fils. Étienne va chercher Zoé à l'heure : le train du dessin a un passager de plus.
+- **Les quatre d'avant** : la porte de la salle s'ouvre. Paola, Idriss, Julien, Maud. Julien tremble et reste près de la sortie, et c'est déjà immense. Paola : « Quatorze mois. » Idriss : « Neuf. » Julien : « Six. » Maud : « Cinq. » Kevin : « On nous a dit que nous n'étions pas solides. » Maud regarde la salle : « Cinq personnes sur la même chaise. Et si c'était la chaise ? »
+- **Acte 3** : Kessler cherche Royer des yeux. Royer pose sa tablette, éteinte. « J'ai signé quatre départs. Je n'ai pas posé une seule question. J'ai appelé ça des résultats. » Il le suspend, et reconnaît sa propre faute devant tous. Les pages partent à la direction des ressources humaines et aux représentants du personnel : pas de justice à la sauvette.
+- **Acte 4** : Kessler, seul devant ses trois écrans. Kevin pose un verre d'eau. « Une nuit, j'ai appelé onze personnes. Aucune n'est venue. » Kevin : « Je vous crois. Ça n'excuse rien. » Il supprime la liste des exceptions, puis, pour la première fois : « Je ne sais pas comment on fait. » Il s'excuse auprès de Naïma, puis des quatre RTE. Elle entend, et ne pardonne pas. Elle en a le droit. Idriss, lui, part sans répondre.
+- **Acte 5** : quelques semaines après. KATANA a perdu sa lame : il ne surveille plus personne et prévient quand un voyageur attend sans réponse. Il a un autre nom, choisi par l'équipe : « QUAI ». Les idées portent le nom de ceux qui les ont eues. Corinne et Hugo passent une journée par semaine en gare, avec les voyageurs. Il n'y a plus de réunion du jeudi. Les quatre badges sortent du tiroir et sont rendus à leurs propriétaires. Kevin décide de rester : il est le premier RTE à choisir la date de son départ. Astrid monte dans le train et rencontre son petit-fils. Étienne va chercher Zoé à l'heure : le train du dessin a un passager de plus.
 - **Acte 6** : Kevin frappe à la porte de Ren et Sofia. Un bébé. Il pose son carnet bleu sur la table. Sofia : « Elle s'appelle Lwiz. » Ren : « C'est quoi, ce carnet ? » Kevin : « Ce que j'aurais voulu qu'on me dise. »
 - **Acte 7, vingt-cinq ans plus tard** : la réunion. Le même chef, le même Milo. Une caméra s'éteint, puis deux. Elle allume la sienne. « Non. J'ai vu. Et la dernière fois aussi, et je me suis tue. Pardon, Milo. » « Et vous êtes qui, vous ? » Elle retourne enfin sa carte : « **Lwiz Takeda.** » Son aura s'allume : ni bleue comme celle de Ren, ni verte comme celle de Sofia, mais **violette**. Une autre caméra se rallume. Puis toutes.
 - **Dernière image** : elle ouvre le carnet à la première page blanche et écrit la date.
 - **Pratiques** : parole collective par les faits, responsabilité du management, outil au service du client, rétrospective.
 - **Compteurs** : 80 ont vu, 80 ont parlé. Voix de Kevin : 100 %, et la jauge se partage entre tous. Tickets rejetés : 4 012, puis effacé.
 - **Effets** : silence total, pas qui résonnent, couleurs qui reviennent une à une, sifflet muet, auras multiples, soleil sur le quai, aura violette ; écran « VS » Kessler contre quatre-vingts personnes.
-- **Accroche de Short** : « Moi aussi, j'ai vu. »
+- **Accroche de Short** : « Cinq personnes sur la même chaise. Et si c'était la chaise ? »
 - **Post-générique, 15 secondes** : Kevin, 50 ans, reçoit un message de Lwiz : « J'ai fini le carnet. Il manque une page. » Sur son bureau, une invitation à un « Sommet Takeda » : la méthode est revenue.
 
 ---
@@ -233,7 +255,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 | 2 | KATANA | Il tranche les tickets | Ils s'adaptent | Goulot, voix du client | Elle lit | 80 → 76 |
 | 3 | Personne ne sort | Il enferme | Ils restent | Capacité réelle | Elle éteint son téléphone | 76 → 88 |
 | 4 | Vas-y, toi | Il isole Kevin | Les product managers et la delivery manager le lâchent | L'effet témoin | Elle raccroche | 88 → 34 |
-| 5 | La page où j'ai honte | Il se venge sur Bastien | Naïma dit sa vérité | Faits contre jugements | Elle lit la liste | 34 → 40 |
+| 5 | La page où j'ai honte | Il se venge sur Bastien | Naïma dit sa vérité, les quatre anciens RTE répondent | Faits contre jugements | Elle lit la liste | 34 → 40 |
 | 6 | Le train fou | Il automatise tout | Ils rappellent 214 personnes | Andon, humain dans la boucle | Elle écrit « J'ai vu » | 40 → 60 |
 | 7 | Les Témoins | Il n'a plus de silence | Ils se lèvent | Parole collective | Elle dit son nom | 60 → 100 |
 
@@ -244,7 +266,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Saison 1** : Kevin a coupé la vidéo ; sa honte vient de là. Marco a montré un PI Planning réussi : on critique l'abus, pas le cadre.
 - **Saison 2** : ARGUS mesurait les gens en croyant les protéger, et venait d'en haut. KATANA juge la **forme** de leur travail, et un seul homme l'a écrit. Ne pas refaire les mêmes scènes : pas de stress mesuré, pas de classement.
 - **Saison 3** : Ren a disparu de la scène, et il tient parole. Il n'entre jamais chez Altavia. Sofia, elle, y vient une fois.
-- **Hors-série 4** : Jo s'est tu quand Inès a été attaquée. Il est donc à publier **avant** l'épisode 5.
+- **Hors-série 4** : Jo s'est tu quand Inès a été attaquée. Les sept Scrum Masters partis avant Ren et les quatre RTE partis avant Kevin se répondent : c'est Jo qui fait le lien à voix haute (épisode 5), pour que l'écho soit voulu. Il est donc à publier **avant** l'épisode 5.
 - **Épilogue de la saison 3** : la petite fille feuilletait un carnet plein de questions, celui de Ren, **brun**. Celui de Kevin est **bleu**. Lwiz aura les deux.
 - **Dates** : saison 4 environ un an et demi après la saison 3 ; les scènes de Lwiz vingt-cinq ans après la saison 4. Lwiz a 24 ans, Kevin 50. Ren et Sofia n'apparaissent pas âgés : on les réserve pour la suite.
 - **La suite** : la saison 4 ouvre la porte à l'histoire de Lwiz (`plan-serie.md`, partie 3). « La Méthode Takeda » revient, et Ren lui dira : « Casse-la. Je l'aurais fait. »
@@ -264,10 +286,10 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 ## 9. Production
 
 - **Images** : environ 330 à 350, soit 45 à 50 par épisode.
-- **Fiches à créer** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Lwiz, Kevin à 50 ans. Puis une planche unique `ref-planche-temoins.jpg` pour respecter les 10 fichiers de Gemini.
+- **Fiches à créer** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Lwiz, Kevin à 50 ans, et une planche commune pour les quatre anciens RTE (Paola, Idriss, Julien, Maud). Puis une planche unique `ref-planche-temoins.jpg` pour respecter les 10 fichiers de Gemini.
 - **Lwiz** : joindre les fiches de Ren et de Sofia pour créer la sienne, afin que la ressemblance soit réelle.
 - **Attention aux couleurs** : Naïma porte une veste en jean moutarde, Nadia un sweat moutarde. Elles ne sont jamais dans le même plan, sauf par écran ; sinon, passer Naïma en orange brûlé.
 - **Décors nouveaux** : open space d'Altavia, grande salle du PI Planning, quai de gare, salle des serveurs, bureau de Kessler, loge de l'école, bureau de Lwiz.
 - **Effets nouveaux à programmer** : lame de KATANA, compteur de témoins, voile gris et retour des couleurs, sifflet qui couvre un mot, aura violette.
-- **Voix nouvelles** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Lwiz, Kevin à 50 ans, Milo, Zoé, le chef de Lwiz.
+- **Voix nouvelles** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Paola, Idriss, Julien, Maud, Lwiz, Kevin à 50 ans, Milo, Zoé, le chef de Lwiz.
 - **Ordre conseillé** : finir d'abord les épisodes 2 à 7 de la saison 3, dont le script reste à écrire.

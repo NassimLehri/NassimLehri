@@ -11,7 +11,7 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 | 1 (publiée et en cours) | **L'Éveil du Sprint** | Gérard Bastion, un manager | Le contrôle par la peur, les rumeurs et l'épuisement | Ne plus se battre seul |
 | 2 (scriptée) | **L'Empire Hegemon** | Hegemon et Monsieur H. : un système qui a racheté l'agilité | La mesure qui devient un objectif, la surveillance, le pardon | Aider même ceux qui l'ont détruit |
 | 3 (plan détaillé écrit, scripts à écrire) | **Les Maîtres** | Ren lui-même, devenu une légende | Le culte du héros, l'agilité devenue un produit à son nom | Disparaître pour que les autres continuent |
-| 4 (plan détaillé écrit) | **Les Témoins** | Fabien Kessler, un RTE que personne n'ose contredire | Le contrôle grâce au silence des autres | C'est Kevin qui apprend : ne pas lutter seul, réunir les témoins |
+| 4 (plan détaillé écrit) | **Les Témoins** | Fabien Kessler, un STE qui a déjà usé quatre RTE et que personne n'ose contredire | Le contrôle grâce au silence des autres | C'est Kevin qui apprend : ne pas lutter seul, réunir les témoins |
 
 > Saison 4, épisode par épisode : `saison-4/s4-plan-saison.md`. Kevin en est le héros, et Lwiz, la fille de Ren et Sofia, y apparaît vingt-cinq ans plus tard.
 
