@@ -2,7 +2,7 @@
 
 À générer **avant toute image de l'épisode 1**. Six messages séparés, dans six conversations neuves de préférence.
 
-**Une seule image à joindre à chaque prompt** : `ref-fiche-00_REF_Sofia.png` pour les femmes, `ref-fiche-00_REF_Ren_Takeda.png` pour les hommes. Elle donne le style et la mise en page, jamais le visage.
+**Une seule image à joindre à chaque prompt** (deux pour Kenji) : `ref-fiche-00_REF_Sofia.png` pour les femmes, `ref-fiche-00_REF_Ren_Takeda.png` pour les hommes. Elle donne le style et la mise en page, jamais le visage.
 
 | Personnage | Couleur | Signe distinctif | À ne pas confondre avec |
 |---|---|---|---|
@@ -47,10 +47,10 @@ Use the attached sheet ONLY for the drawing style and the layout. Do NOT copy th
 ## S3 · fiche 4 · Kenji, le chef d’atelier
 
 - **Fichier à me renvoyer** : `00_REF_KENJI.png`
-- **À joindre** : `ref-fiche-00_REF_Ren_Takeda.png` (style seulement)
+- **À joindre** : 1) `ref-fiche-00_REF_Ren_Takeda.png` (style et mise en page seulement) ; 2) `ref-kenji-jeune.jpg` (le même Kenji à 19 ans, dans « L'eau et la pierre »)
 
 ```
-Use the attached sheet ONLY for the drawing style and the layout. Do NOT copy the man on it: this is a completely different person. Character reference sheet of Kenji, a 61-year-old Japanese workshop foreman in a water pump factory. Very tall and thin, slightly stooped, long arms, tanned skin, many FRECKLES on his nose and cheeks, very short cropped GREY hair, grey eyebrows, clean-shaven, deep smile wrinkles around dark eyes. Clothes: a GREY-BLUE buttoned work jacket with two chest pockets, matching GREY-BLUE work trousers, a plain GREY-BLUE cap, black safety shoes, a white cotton towel around his neck. No beard, no moustache, no glasses, no badge, no logo on the cap. Calm and mischievous. Four portraits: gentle grateful smile with half-closed eyes, serious and attentive, laughing like a young boy with the cap pushed back, sad and thoughtful. Layout exactly like the attached sheet: on the left three full-body views (front, three-quarter, side), on the right four bust portraits in a 2x2 grid. Always the same face, hair and clothes in all seven views, five natural fingers on each hand, bare hands, feet fully visible, plain white background. 1990s Japanese shonen anime style, clean confident bold ink lines, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no letters, no numbers, no logo, no watermark, 16:9
+Two attached images. Image 1 (character sheet): use it ONLY for the drawing style and the layout, do NOT copy the man on it. Image 2 shows KENJI at 19 years old: draw the SAME MAN more than forty years later. Keep his face recognizable: the same oval face, the same ears, the same straight nose, the same freckles in the same places, the same wide boyish laugh; only older. Do NOT copy his black messy hair, the yellow rope or the background. Character reference sheet of Kenji, a 61-year-old Japanese workshop foreman in a water pump factory. Very tall and thin, slightly stooped, long arms, tanned skin, many FRECKLES on his nose and cheeks, very short cropped GREY hair, grey eyebrows, clean-shaven, deep smile wrinkles around dark eyes. Clothes: a GREY-BLUE buttoned work jacket with two chest pockets, matching GREY-BLUE work trousers, a plain GREY-BLUE cap, black safety shoes, a white cotton towel around his neck. No beard, no moustache, no glasses, no badge, no logo on the cap. Calm and mischievous. Four portraits: gentle grateful smile with half-closed eyes, serious and attentive, laughing like a young boy with the cap pushed back, sad and thoughtful. Layout exactly like the attached sheet: on the left three full-body views (front, three-quarter, side), on the right four bust portraits in a 2x2 grid. Always the same face, hair and clothes in all seven views, five natural fingers on each hand, bare hands, feet fully visible, plain white background. 1990s Japanese shonen anime style, clean confident bold ink lines, flat cel shading with a single hard shadow tone, vivid but grounded colors, hand-drawn cel animation look, no text, no letters, no numbers, no logo, no watermark, 16:9
 ```
 
 ## S3 · fiche 5 · Ingrid Solheim, la directrice d’école

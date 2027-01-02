@@ -41,32 +41,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS10-033**  
 À coller : `Say in French from France, acting as: jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu, un vrai sourire dans la voix: "Merci, Kenji."`
 
-## OKABE — voix : Gacrux (8 répliques)
-
-**HS10-002**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, hilare, puis malicieux: "Moi ? J’étais la pierre."`
-
-**HS10-003**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, songeur: "J’avais vingt-six ans. Et un chronomètre."`
-
-**HS10-038**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, pensée intérieure, voix intime, proche du micro, heureux: "Ils n’ont plus besoin de moi."`
-
-**HS10-040**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, souriant: "Maintenant ? Je vais chercher d’autres pierres."`
-
-**HS10-041**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, amusé, tendre: "J’en ai trouvé une. Elle avait vingt-six ans, elle aussi."`
-
-**HS10-043**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, lent, tendre: "Regarde-la bien. Elle n’a pas perdu. Elle a appris à porter l’eau."`
-
-**HS10-045**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, tendre: "La sienne. La mienne. La tienne."`
-
-**HS10-046**  
-À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, chaleureux: "Entrez. L’eau est prête."`
-
 ## FUMI — voix : Sulafat (8 répliques)
 
 **HS10-008**  
@@ -92,6 +66,32 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **HS10-036**  
 À coller : `Say in French from France, acting as: vieille ouvrière de 60 ans, voix douce, lente, tranquille et malicieuse, malicieuse et émue: "Vous n’avez plus besoin de moi, chef. C’est ce que je voulais."`
+
+## OKABE — voix : Gacrux (8 répliques)
+
+**HS10-002**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, hilare, puis malicieux: "Moi ? J’étais la pierre."`
+
+**HS10-003**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, songeur: "J’avais vingt-six ans. Et un chronomètre."`
+
+**HS10-038**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, pensée intérieure, voix intime, proche du micro, heureux: "Ils n’ont plus besoin de moi."`
+
+**HS10-040**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, souriant: "Maintenant ? Je vais chercher d’autres pierres."`
+
+**HS10-041**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, amusé, tendre: "J’en ai trouvé une. Elle avait vingt-six ans, elle aussi."`
+
+**HS10-043**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, voix off, narrée, lent, tendre: "Regarde-la bien. Elle n’a pas perdu. Elle a appris à porter l’eau."`
+
+**HS10-045**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, tendre: "La sienne. La mienne. La tienne."`
+
+**HS10-046**  
+À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, chaleureux: "Entrez. L’eau est prête."`
 
 ## NARRATEUR — voix : Charon (8 répliques)
 
@@ -119,7 +119,7 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS10-047**  
 À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "La pierre veut gagner. L’eau veut passer. Un jour, la pierre apprend à porter l’eau."`
 
-## KENJI — voix : Achird (5 répliques)
+## JEUNE KENJI — voix : Achird (5 répliques)
 
 **HS10-010**  
 À coller : `Say in French from France, acting as: apprenti de 19 ans, voix jeune, sincère et un peu tremblante, pensée intérieure, voix intime, proche du micro, le souffle coupé: "Une fissure…"`

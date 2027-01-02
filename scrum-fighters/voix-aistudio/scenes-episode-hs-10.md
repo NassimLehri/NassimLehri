@@ -126,20 +126,20 @@ Répliques : HS10-008, HS10-009
 
 | Nom | Voix |
 |---|---|
-| Kenji | Achird |
+| JeuneKenji | Achird |
 
-**Bloc 1 — Kenji** (Achird) — Style : *pensée intérieure, voix intime, proche du micro, le souffle coupé*  
+**Bloc 1 — JeuneKenji** (Achird) — Style : *pensée intérieure, voix intime, proche du micro, le souffle coupé*  
 `Une fissure…`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kenji découvre une fissure sur une pompe ; sa main monte vers la corde. Kenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (Kenji) pensée intérieure, voix intime, proche du micro, le souffle coupé. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Kenji découvre une fissure sur une pompe ; sa main monte vers la corde. JeuneKenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneKenji) pensée intérieure, voix intime, proche du micro, le souffle coupé. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Kenji: Une fissure…
+JeuneKenji: Une fissure…
 ```
 </details>
 
@@ -151,20 +151,20 @@ Répliques : HS10-010
 
 | Nom | Voix |
 |---|---|
-| Kenji | Achird |
+| JeuneKenji | Achird |
 
-**Bloc 1 — Kenji** (Achird) — Style : *pensée intérieure, voix intime, proche du micro, honteux*  
+**Bloc 1 — JeuneKenji** (Achird) — Style : *pensée intérieure, voix intime, proche du micro, honteux*  
 `Quelqu’un d’autre le verra.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Très gros plan ; la main de Kenji redescend, la pompe fissurée s’en va sur le tapis. Kenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (Kenji) pensée intérieure, voix intime, proche du micro, honteux. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Très gros plan ; la main de Kenji redescend, la pompe fissurée s’en va sur le tapis. JeuneKenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneKenji) pensée intérieure, voix intime, proche du micro, honteux. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Kenji: Quelqu’un d’autre le verra.
+JeuneKenji: Quelqu’un d’autre le verra.
 ```
 </details>
 
@@ -211,12 +211,12 @@ Répliques : HS10-012, HS10-013, HS10-014
 | Nom | Voix |
 |---|---|
 | JeuneOkabe | Alnilam |
-| Kenji | Achird |
+| JeuneKenji | Achird |
 
 **Bloc 1 — JeuneOkabe** (Alnilam) — Style : *il crie*  
 `Qui a laissé passer ça ?!`
 
-**Bloc 2 — Kenji** (Achird) — Style : *tremblant*  
+**Bloc 2 — JeuneKenji** (Achird) — Style : *tremblant*  
 `Moi. J’ai regardé la corde. Et puis j’ai regardé vos yeux.`
 
 **Bloc 3 — JeuneOkabe** (Alnilam) — Style : *glacial*  
@@ -226,12 +226,12 @@ Répliques : HS10-012, HS10-013, HS10-014
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’atelier ; Okabe lève la pompe fissurée devant tous / Kenji fait un pas, la casquette serrée contre lui / Okabe, le bras tendu vers la porte ; Kenji pose sa casquette. JeuneOkabe : jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu. Kenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneOkabe) il crie ; réplique 2 (Kenji) tremblant ; réplique 3 (JeuneOkabe) glacial. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : L’atelier ; Okabe lève la pompe fissurée devant tous / Kenji fait un pas, la casquette serrée contre lui / Okabe, le bras tendu vers la porte ; Kenji pose sa casquette. JeuneOkabe : jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu. JeuneKenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneOkabe) il crie ; réplique 2 (JeuneKenji) tremblant ; réplique 3 (JeuneOkabe) glacial. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 JeuneOkabe: Qui a laissé passer ça ?!
-Kenji: Moi. J’ai regardé la corde. Et puis j’ai regardé vos yeux.
+JeuneKenji: Moi. J’ai regardé la corde. Et puis j’ai regardé vos yeux.
 JeuneOkabe: Dehors.
 ```
 </details>
@@ -488,12 +488,12 @@ Répliques : HS10-030, HS10-031
 | Nom | Voix |
 |---|---|
 | JeuneOkabe | Alnilam |
-| Kenji | Achird |
+| JeuneKenji | Achird |
 
 **Bloc 1 — JeuneOkabe** (Alnilam) — Style : *humble*  
 `Tu avais vu juste. J’ai eu tort. Reviens nous aider à voir.`
 
-**Bloc 2 — Kenji** (Achird) — Style : *hilare*  
+**Bloc 2 — JeuneKenji** (Achird) — Style : *hilare*  
 `Désolé, chef !`
 
 **Bloc 3 — JeuneOkabe** (Alnilam) — Style : *un vrai sourire dans la voix*  
@@ -503,12 +503,12 @@ Répliques : HS10-030, HS10-031
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Un petit restaurant de nouilles ; Okabe incliné devant Kenji en tablier / Kenji, hilare, pendu à la corde ; tout l’atelier lève les bras au ciel. JeuneOkabe : jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu. Kenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneOkabe) humble ; réplique 2 (Kenji) hilare ; réplique 3 (JeuneOkabe) un vrai sourire dans la voix. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Un petit restaurant de nouilles ; Okabe incliné devant Kenji en tablier / Kenji, hilare, pendu à la corde ; tout l’atelier lève les bras au ciel. JeuneOkabe : jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu. JeuneKenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Jeu : réplique 1 (JeuneOkabe) humble ; réplique 2 (JeuneKenji) hilare ; réplique 3 (JeuneOkabe) un vrai sourire dans la voix. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 JeuneOkabe: Tu avais vu juste. J’ai eu tort. Reviens nous aider à voir.
-Kenji: Désolé, chef !
+JeuneKenji: Désolé, chef !
 JeuneOkabe: Merci, Kenji.
 ```
 </details>
@@ -606,10 +606,10 @@ Répliques : HS10-037, HS10-038
 
 | Nom | Voix |
 |---|---|
-| Kenji | Achird |
+| JeuneKenji | Achird |
 | Okabe | Gacrux |
 
-**Bloc 1 — Kenji** (Achird) — Style : *ému*  
+**Bloc 1 — JeuneKenji** (Achird) — Style : *ému*  
 `Et maintenant, chef ?`
 
 **Bloc 2 — Okabe** (Gacrux) — Style : *souriant*  
@@ -622,11 +622,11 @@ Répliques : HS10-037, HS10-038
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le portail ; Okabe s’en va, le tissu indigo à la main, un rouleau de corde jaune sur l’épaule ; Kenji le salue / Saison 1 ; Okabe ramasse les post-its de Ren. Kenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Okabe : vieux maître japonais, ancien coach, voix lente, douce et profonde. Jeu : réplique 1 (Kenji) ému ; réplique 2 (Okabe) souriant ; réplique 3 (Okabe) voix off, narrée, posée, amusé, tendre. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le portail ; Okabe s’en va, le tissu indigo à la main, un rouleau de corde jaune sur l’épaule ; Kenji le salue / Saison 1 ; Okabe ramasse les post-its de Ren. JeuneKenji : apprenti de 19 ans, voix jeune, sincère et un peu tremblante. Okabe : vieux maître japonais, ancien coach, voix lente, douce et profonde. Jeu : réplique 1 (JeuneKenji) ému ; réplique 2 (Okabe) souriant ; réplique 3 (Okabe) voix off, narrée, posée, amusé, tendre. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Kenji: Et maintenant, chef ?
+JeuneKenji: Et maintenant, chef ?
 Okabe: Maintenant ? Je vais chercher d’autres pierres.
 Okabe: J’en ai trouvé une. Elle avait vingt-six ans, elle aussi.
 ```

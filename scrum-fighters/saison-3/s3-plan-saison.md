@@ -213,7 +213,7 @@ Il faut que Ren soit en partie responsable, sinon ce n'est pas son histoire.
 
 - **Hors-série 7** (« Vingt-six ans », juste avant) : la saison part de sa dernière scène. Le feutre de l'épisode 6 répond au tableau refait la nuit, et le message de la fin à la leçon d'Okabe.
 - **« La veille »** : l'offre de Lyon trouve enfin son explication. Rien à modifier dans le bonus.
-- **Hors-série 10** (après la saison) : Kenji et la corde jaune y trouvent leur origine. Dans la saison, on ne dit ni pourquoi Okabe l'a renvoyé, ni que la corde vient de l'époque d'Okabe. **La main qui tire la corde, au plan 42, pourra être celle de Léo** : le prochain élève d'Okabe.
+- **Hors-série 10** (après la saison) : Kenji et la corde jaune y trouvent leur origine. **C'est le même Kenji** (confirmé par l'utilisateur) : 19 ans en 1985, 34 ans au départ d'Okabe, 61 ans dans la saison 3. Voix : « JEUNE KENJI » dans le hors-série, « KENJI » dans la saison, même timbre (Achird), plus grave et plus lent. Dans la saison, on ne dit ni pourquoi Okabe l'a renvoyé, ni que la corde vient de l'époque d'Okabe. **La main qui tire la corde, au plan 42, pourra être celle de Léo** : le prochain élève d'Okabe.
 - **Hors-série 9** (après la saison, mais situé avant) : la saison montre Hélène présidente, donc élue. Il garde son émotion, mais plus son suspense.
 - **Hors-série 4** : Inès, la première Scrum Master de la Tour, peut apparaître au Sommet de l'épisode 7.
 - **Héritage (Lwiz)** : Clara arrête tout, mais des exemplaires circulent encore. C'est assez pour que la « méthode » renaisse vingt ans plus tard. Ne pas donner le prénom de la petite fille.

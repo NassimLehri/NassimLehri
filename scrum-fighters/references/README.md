@@ -66,3 +66,4 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 
 - `ref-planche-personnages.jpg` : **tous les personnages de la saison 2 en un seul fichier** (16 vignettes, dont les deux développeurs, Okabe et Ren et Daichi jeunes). À joindre seule, ou avec la planche des décors de l’épisode (`saison-2/episode-06/references/s2e06-ref-planche-decors.jpg`). Générée par `saison-2/tools/planches_minimales.py`.
 - `ref-decor-42_Archives_sous_sol.png` : le sous-sol des archives (S2E05, image 42).
+- `ref-kenji-jeune.jpg` : Kenji à 19 ans (hors-série 10), pour dessiner le même homme âgé dans la saison 3.
