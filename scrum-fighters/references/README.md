@@ -69,3 +69,5 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 - `ref-kenji-jeune.jpg` : Kenji à 19 ans (hors-série 10), pour dessiner le même homme âgé dans la saison 3.
 - `ref-fiche-00_REF_KENJI.png` : Kenji à 61 ans (saison 3).
 - `ref-fiche-00_REF_CLARA.png`, `ref-fiche-00_REF_AWA.png`, `ref-fiche-00_REF_INGRID.png`, `ref-fiche-00_REF_TIAGO.png` : Clara, Awa, Ingrid et Tiago (saison 3).
+- `ref-fiche-00_REF_LEO.png` : Léo (saison 3).
+- `ref-planche-maitres.jpg` : **la planche de la saison 3** : Ren, Sofia, Okabe, Awa, Kenji, Ingrid, Tiago, Clara, Léo. Générée par `saison-3/tools/planches_s3.py` (à relancer si une fiche change).
