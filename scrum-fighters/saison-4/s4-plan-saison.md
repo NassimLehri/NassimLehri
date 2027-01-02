@@ -353,6 +353,7 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 - **Saison 2** : ARGUS mesurait les gens en croyant les protéger, et venait d'en haut. KATANA juge la **forme** de leur travail, et un seul homme l'a écrit. Ne pas refaire les mêmes scènes : pas de stress mesuré, pas de classement.
 - **Gérard** : sa rédemption (saison 2) et son métier de professeur (saison 3) ne sont pas annulés. Il a écrit la lettre **avant** sa chute. En saison 3, ne rien dire qui empêche ce passé, et surtout ne pas écrire qu'il a tout réparé.
 - **Hors-série 7** (« Vingt-six ans ») : à publier **avant** la saison 4, pour que le verre d'eau et la porte sous la pluie soient reconnus.
+- **L'appel de Gérard** : à l'épisode 4 de la saison 3 (plans 53 et 54), Gérard ne répond pas à « un ancien élève, très doué ». Un reflet rouge passe sur ses lunettes. C'était Kessler : le rappeler à l'épisode 6, quand Gérard reconnaît sa dette.
 - **Les quatre maîtres** : Kevin les a croisés à l'épisode 7 de la saison 3. Dans ce script, montrer qu'ils se voient **sans vraiment se parler** : la page des noms en dépend.
 - **Saison 3** : Ren a disparu de la scène, et il tient parole. Son atelier ne porte pas son nom, et il n'entre jamais chez Altavia. Sofia, elle, y vient une fois.
 - **Hors-série 4** : Jo s'est tu quand Inès a été attaquée. Les sept Scrum Masters partis avant Ren et les quatre RTE partis avant Kevin se répondent : c'est Jo qui fait le lien à voix haute (épisode 5), pour que l'écho soit voulu. Il est donc à publier **avant** l'épisode 5.
@@ -381,4 +382,4 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 - **Décors nouveaux** : open space d'Altavia, grande salle du PI Planning, quai de gare, salle des serveurs, bureau de Kessler, loge de l'école, bureau de Lwiz, l'ancienne laverie de l'atelier du mardi.
 - **Effets nouveaux à programmer** : lame de KATANA, compteur de témoins, voile gris et retour des couleurs, sifflet qui couvre un mot, aura violette.
 - **Voix nouvelles** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Paola, Idriss, Julien, Maud, Lwiz, Kevin à 50 ans, Milo, Zoé, Monsieur Lopes, le chef de Lwiz.
-- **Ordre conseillé** : finir d'abord les épisodes 2 à 7 de la saison 3, dont le script reste à écrire.
+- **Ordre conseillé** : les 7 scripts de la saison 3 sont écrits ; ceux de la saison 4 peuvent suivre.

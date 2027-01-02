@@ -388,7 +388,7 @@ Suite de l'épisode 4. Ren et Sofia sont à Lisbonne, chez Tiago. Pendant ce tem
 - **Léo** : pas de geste médical, pas de sirène, pas de gros plan sur un corps à terre. On montre des gens à genoux autour de lui. Le plan 63 doit rassurer.
 - **Personne n'a été indifférent.** Kevin a demandé, Jo a veillé, et Léo est tombé quand même. L'épisode ne cherche pas un coupable. C'est Ren qui s'en désigne un.
 - **« Ren »** : Kevin l'appelle « monsieur Takeda » depuis la saison 1. Le prénom, au plan 58, doit s'entendre.
-- **Cohérence** : Kevin lui a déjà envoyé les chiffres, et Ren ne lui a pas parlé du contrat. Le nom de famille d'Hélène est Vasseur. Le « livre de Maja » vient de l'épisode 4, plan 70.
+- **Cohérence** : Kevin lui a déjà envoyé les chiffres, et Ren ne lui a pas parlé du contrat. Le nom de famille d'Hélène est Vasseur. Le « livre de Maja » vient de l'épisode 4, plan 64.
 - **Texte de publication** : rappeler qu'on peut parler à un proche, à un médecin ou à un médecin du travail quand on n'y arrive plus.
 - **Textes, compteurs et jauges** : ajoutés au montage, jamais dans les images.
 - **Fiches** : à créer, une planche commune pour Beatriz, Rui, Graça, Monsieur Valente et Monsieur Carel.
