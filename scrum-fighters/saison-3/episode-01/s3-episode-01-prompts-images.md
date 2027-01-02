@@ -350,7 +350,7 @@ Les planches jointes donnent les personnages, leurs vêtements et les décors de
 
 Personnages :
 - OKABE : vieux maître japonais, cheveux BLANCS longs en queue de cheval basse, barbe et moustache blanches courtes, veste large INDIGO sur un kimono GRIS. Jamais de lunettes.
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 - KENJI : 61 ans, TRÈS grand et maigre, un peu voûté, taches de rousseur, cheveux GRIS ras, sans barbe, tenue d'atelier et casquette GRIS-BLEU, serviette blanche autour du cou.
 - INGRID : 55 ans, trapue et vive, cheveux BLANCS très courts en bataille, joues roses, gros pull de laine ROUGE VIF, pantalon en velours brun, BOTTES DE PLUIE JAUNES, crayon sur l'oreille.
 - TIAGO : 29 ans, boucles BRUNES, courte barbe brune, surchemise ORANGE TERRACOTTA ouverte sur un t-shirt BLANC, pantalon beige, post-it dans la poche.
@@ -369,7 +369,7 @@ Scène : même terrasse. Awa, assise très droite, pose sa tasse déjà VIDE sur
 La planche jointe donne les personnages, leurs vêtements et les décors de la série. L'autre image jointe sert de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène.
 
 Personnages :
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 
 Awa est seule nette. Laisse de la place vide à droite : j'ajoute son nom. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Automne japonais : érable ROUGE, bois chaud, lumière douce de l'après-midi. Format paysage 16:9.
@@ -451,7 +451,7 @@ La planche jointe donne les personnages, leurs vêtements et les décors de la s
 
 Personnages :
 - REN : 31 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE ouvert et à sa taille, chemise GRISE à col, pantalon marine. PAS de cravate, pas de badge, pas de t-shirt.
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 - KENJI : 61 ans, TRÈS grand et maigre, un peu voûté, taches de rousseur, cheveux GRIS ras, sans barbe, tenue d'atelier et casquette GRIS-BLEU, serviette blanche autour du cou.
 - INGRID : 55 ans, trapue et vive, cheveux BLANCS très courts en bataille, joues roses, gros pull de laine ROUGE VIF, pantalon en velours brun, BOTTES DE PLUIE JAUNES, crayon sur l'oreille.
 - TIAGO : 29 ans, boucles BRUNES, courte barbe brune, surchemise ORANGE TERRACOTTA ouverte sur un t-shirt BLANC, pantalon beige, post-it dans la poche.
@@ -461,7 +461,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 30
-**S3E01 · image 30 · fichier `30_Quatre_livres.png` · à joindre : ref-planche-maitres.jpg + ton image 22 + ton image 27**
+**S3E01 · image 30 · fichier `30_Quatre_livres.png` · à joindre : ref-planche-maitres.jpg + ton image 22 + ton image 23 + ton image 27**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -471,7 +471,7 @@ La planche jointe donne les personnages, leurs vêtements et les décors de la s
 
 Personnages :
 - REN : 31 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE ouvert et à sa taille, chemise GRISE à col, pantalon marine. PAS de cravate, pas de badge, pas de t-shirt.
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 - KENJI : 61 ans, TRÈS grand et maigre, un peu voûté, taches de rousseur, cheveux GRIS ras, sans barbe, tenue d'atelier et casquette GRIS-BLEU, serviette blanche autour du cou.
 - INGRID : 55 ans, trapue et vive, cheveux BLANCS très courts en bataille, joues roses, gros pull de laine ROUGE VIF, pantalon en velours brun, BOTTES DE PLUIE JAUNES, crayon sur l'oreille.
 - TIAGO : 29 ans, boucles BRUNES, courte barbe brune, surchemise ORANGE TERRACOTTA ouverte sur un t-shirt BLANC, pantalon beige, post-it dans la poche.
@@ -906,7 +906,7 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 56
-**S3E01 · image 56 · fichier `56_Tu_regardes.png` · à joindre : ref-planche-maitres.jpg + ton image 54 + ton image 22**
+**S3E01 · image 56 · fichier `56_Tu_regardes.png` · à joindre : ref-planche-maitres.jpg + ton image 54 + ton image 22 + ton image 23**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
@@ -917,7 +917,7 @@ La planche jointe donne les personnages, leurs vêtements et les décors de la s
 Personnages :
 - REN : 31 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE ouvert et à sa taille, chemise GRISE à col, pantalon marine. PAS de cravate, pas de badge, pas de t-shirt.
 - OKABE : vieux maître japonais, cheveux BLANCS longs en queue de cheval basse, barbe et moustache blanches courtes, veste large INDIGO sur un kimono GRIS. Jamais de lunettes.
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 - KENJI : 61 ans, TRÈS grand et maigre, un peu voûté, taches de rousseur, cheveux GRIS ras, sans barbe, tenue d'atelier et casquette GRIS-BLEU, serviette blanche autour du cou.
 - INGRID : 55 ans, trapue et vive, cheveux BLANCS très courts en bataille, joues roses, gros pull de laine ROUGE VIF, pantalon en velours brun, BOTTES DE PLUIE JAUNES, crayon sur l'oreille.
 - TIAGO : 29 ans, boucles BRUNES, courte barbe brune, surchemise ORANGE TERRACOTTA ouverte sur un t-shirt BLANC, pantalon beige, post-it dans la poche.
@@ -927,17 +927,17 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 57
-**S3E01 · image 57 · fichier `57_Laisse_ton_feutre.png` · à joindre : ref-planche-maitres.jpg + ton image 54**
+**S3E01 · image 57 · fichier `57_Laisse_ton_feutre.png` · à joindre : ref-planche-maitres.jpg + ton image 54 + ton image 23**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
 Scène : même nuit. Awa met un gros SAC de voyage sur son épaule et passe devant Ren sans s'arrêter, un sourire en coin. Ren, pris de court, tient un FEUTRE à la main. Plan moyen.
 
-La planche jointe donne les personnages, leurs vêtements et les décors de la série. L'autre image jointe sert de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène.
+La planche jointe donne les personnages, leurs vêtements et les décors de la série. Les autres images jointes servent de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène.
 
 Personnages :
 - REN : 31 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE ouvert et à sa taille, chemise GRISE à col, pantalon marine. PAS de cravate, pas de badge, pas de t-shirt.
-- AWA : Sénégalaise de 45 ans, solide, peau brun foncé, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
+- AWA : Sénégalaise de 45 ans, solide, visage MÛR aux traits marqués (jamais une jeune femme), peau brun foncé, petites boucles d'oreilles claires, FOULARD JAUNE noué sur la tête, tunique d'infirmière BLEU CANARD à manches courtes, pantalon assorti, baskets blanches, petite montre ronde épinglée sur la poitrine.
 
 Exactement deux personnes. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Nuit bleue, lanternes orange, lune. Format paysage 16:9.
