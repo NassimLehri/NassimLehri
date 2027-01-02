@@ -1,0 +1,48 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+HS10-001;0:04;1;REN;dialogue;"Maître. Vous êtes né calme ?";curieux
+HS10-002;0:12;2;OKABE;dialogue;"Moi ? J’étais la pierre.";hilare, puis malicieux
+HS10-003;0:21;3;OKABE;voix off;"J’avais vingt-six ans. Et un chronomètre.";songeur
+HS10-004;0:32;4;NARRATEUR;voix off;"Scrum Fighters. Hors-série. L’eau et la pierre.";
+HS10-005;0:41;5;NARRATEUR;voix off;"Une usine de pompes à eau. Le plus jeune chef d’atelier du pays.";
+HS10-006;0:53;6;JEUNE OKABE;dialogue;"Cinquante-deux secondes. Hier, cinquante et une.";coupant
+HS10-007;1:03;7;NARRATEUR;voix off;"Une corde jaune. Qui voit un défaut la tire, et tout s’arrête. Personne ne l’a jamais tirée.";
+HS10-008;1:16;8;FUMI;dialogue;"Un peu d’eau, chef ?";tranquille
+HS10-009;1:20;8;JEUNE OKABE;dialogue;"Pas le temps.";sec
+HS10-010;1:27;9;KENJI;pensée;"Une fissure…";le souffle coupé
+HS10-011;1:44;11;KENJI;pensée;"Quelqu’un d’autre le verra.";honteux
+HS10-012;1:54;12;DIRECTEUR D'USINE;dialogue;"Trois cent douze ! On vous appelle « la Pierre », Okabe. Rien ne vous arrête.";ravi
+HS10-013;2:07;13;MADAME ONO;dialogue;"Votre record est dans mon champ. Il ne pompe rien.";sèche
+HS10-014;2:18;14;MADAME ONO;voix off;"Trois semaines que j’attends. Le riz, lui, n’attend pas.";grave
+HS10-015;2:31;15;JEUNE OKABE;dialogue;"Qui a laissé passer ça ?!";il crie
+HS10-016;2:40;16;KENJI;dialogue;"Moi. J’ai regardé la corde. Et puis j’ai regardé vos yeux.";tremblant
+HS10-017;2:53;17;JEUNE OKABE;dialogue;"Dehors.";glacial
+HS10-018;3:04;18;NARRATEUR;voix off;"Le lendemain, personne ne se trompe. Personne ne parle. Et personne ne l’aide.";
+HS10-019;3:20;19;FUMI;dialogue;"Ce n’est pas la corde qui leur fait peur, chef.";douce
+HS10-020;3:32;20;FUMI;dialogue;"Regardez l’eau.";tranquille
+HS10-021;3:35;20;JEUNE OKABE;dialogue;"Elle ne fait rien.";agacé
+HS10-022;3:38;20;FUMI;dialogue;"Si. Depuis mille ans.";amusée
+HS10-023;3:59;22;FUMI;dialogue;"Restez là. Toute la journée. Sans rien dire.";ferme et douce
+HS10-024;4:09;23;NARRATEUR;voix off;"La première heure, il compte les secondes. À la huitième, il voit les gens.";
+HS10-025;4:24;24;JEUNE OKABE;pensée;"Six cents fois par jour. Et moi, je chronométrais.";bouleversé
+HS10-026;4:37;25;FUMI;dialogue;"Dix centimètres. Je l’ai demandé à trois chefs.";émue, souriante
+HS10-027;5:00;27;OUVRIER;chuchotement;"Qui a fait ça ?";stupéfait
+HS10-028;5:09;28;JEUNE OKABE;dialogue;"Je ne sais pas comment faire. Aidez-moi.";la voix qui tremble
+HS10-029;5:22;29;OUVRIER;dialogue;"C’est le joint, chef.";bourru
+HS10-030;5:25;29;FUMI;dialogue;"Il casse quand on va trop vite. On le savait tous.";simplement
+HS10-031;5:34;30;JEUNE OKABE;dialogue;"Tu avais vu juste. J’ai eu tort. Reviens nous aider à voir.";humble
+HS10-032;5:48;31;KENJI;dialogue;"Désolé, chef !";hilare
+HS10-033;5:51;31;JEUNE OKABE;dialogue;"Merci, Kenji.";un vrai sourire dans la voix
+HS10-034;6:01;32;NARRATEUR;voix off;"Une pompe à la fois. Moins vite. Et beaucoup plus tôt.";
+HS10-035;6:14;33;MADAME ONO;dialogue;"Elle pompe !";triomphante
+HS10-036;6:26;34;FUMI;dialogue;"Vous n’avez plus besoin de moi, chef. C’est ce que je voulais.";malicieuse et émue
+HS10-037;6:40;35;NARRATEUR;voix off;"Ce soir-là, il a pris le temps.";
+HS10-038;6:55;36;OKABE;pensée;"Ils n’ont plus besoin de moi.";heureux
+HS10-039;7:05;37;KENJI;dialogue;"Et maintenant, chef ?";ému
+HS10-040;7:08;37;OKABE;dialogue;"Maintenant ? Je vais chercher d’autres pierres.";souriant
+HS10-041;7:19;38;OKABE;voix off;"J’en ai trouvé une. Elle avait vingt-six ans, elle aussi.";amusé, tendre
+HS10-042;7:32;39;REN;dialogue;"Le rocher… c’était vous.";à voix basse
+HS10-043;7:43;40;OKABE;voix off;"Regarde-la bien. Elle n’a pas perdu. Elle a appris à porter l’eau.";lent, tendre
+HS10-044;7:57;41;REN;dialogue;"Cette tasse… c’était la sienne ?";ému
+HS10-045;8:01;41;OKABE;dialogue;"La sienne. La mienne. La tienne.";tendre
+HS10-046;8:22;43;OKABE;dialogue;"Entrez. L’eau est prête.";chaleureux
+HS10-047;8:34;44;NARRATEUR;voix off;"La pierre veut gagner. L’eau veut passer. Un jour, la pierre apprend à porter l’eau.";

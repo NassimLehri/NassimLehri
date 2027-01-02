@@ -1,4 +1,4 @@
-# HS10 « L'eau et la pierre » : une retouche, l'image 27
+# HS10 « L'eau et la pierre » : une retouche, l'image 27 (reçue et installée)
 
 **HS10 · image 27 · fichier `27_Tout_s_arrete.png` · à joindre : `hs-10-ref-image-27_a_retoucher.png` (rien d'autre)**
 ```

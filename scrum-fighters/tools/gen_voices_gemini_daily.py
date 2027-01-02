@@ -45,7 +45,9 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 8
          'PETITE YUKI': 'Leda', 'JEUNE YUKI': 'Leda', 'HANA': 'Achernar', 'PAPA': 'Achird', 'LENOIR': 'Fenrir', 'CHAUFFEUSE': 'Vindemiatrix',
          # hors-série 9
-         'JEUNE HÉLÈNE': 'Kore', 'ARMAND': 'Algieba', 'DELORME': 'Alnilam', 'ASSISTANT': 'Zubenelgenubi', 'JEUNE GARDIEN': 'Iapetus'}
+         'JEUNE HÉLÈNE': 'Kore', 'ARMAND': 'Algieba', 'DELORME': 'Alnilam', 'ASSISTANT': 'Zubenelgenubi', 'JEUNE GARDIEN': 'Iapetus',
+         # hors-série 10
+         'JEUNE OKABE': 'Alnilam', 'FUMI': 'Sulafat', 'KENJI': 'Achird', 'MADAME ONO': 'Vindemiatrix', "DIRECTEUR D'USINE": 'Sadaltager', 'OUVRIER': 'Schedar'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -100,7 +102,13 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'ARMAND': "gardien de nuit de 55 ans, voix basse, rocailleuse, lente, malicieuse et tendre",
                'DELORME': "vieux président d'entreprise de 68 ans, voix grave, digne, un peu traînante, lasse",
                'ASSISTANT': "assistant de direction de 30 ans, voix aimable, lisse et empressée",
-               'JEUNE GARDIEN': "jeune gardien de 25 ans, voix polie et gênée"})
+               'JEUNE GARDIEN': "jeune gardien de 25 ans, voix polie et gênée",
+               'JEUNE OKABE': "jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu",
+               'FUMI': "vieille ouvrière de 60 ans, voix douce, lente, tranquille et malicieuse",
+               'KENJI': "apprenti de 19 ans, voix jeune, sincère et un peu tremblante",
+               'MADAME ONO': "rizicultrice de 65 ans, voix rocailleuse, sèche et directe, au grand cœur",
+               "DIRECTEUR D'USINE": "directeur d'usine de 60 ans, voix ronde, joviale et satisfaite",
+               'OUVRIER': "ouvrier de 45 ans, voix grave, bourrue et franche"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}
