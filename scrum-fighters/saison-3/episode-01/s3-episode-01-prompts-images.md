@@ -612,19 +612,15 @@ Style anime shonen japonais des années 1990, traits d'encre nets, aplats de cou
 ```
 
 ## Image 39
-**S3E01 · image 39 · fichier `39_Le_carnet_change_de_mains.png` · à joindre : ref-planche-maitres.jpg + ton image 34 + ton image 37**
+**S3E01 · image 39 · fichier `39_Le_carnet_change_de_mains.png` · à joindre : ref-planche-maitres.jpg + ton image 37**
 ```
 Génère UNE SEULE image, puis arrête-toi. N'invente pas de suite, pas d'histoire, pas de carton de titre.
 
-Scène : même bureau. Gros plan : le vieux carnet brun passe des mains de Ren (manches marine) à celles de Clara (manches ivoire), dans un rayon de soleil couchant. Leurs visages, souriants, sont flous au-dessus.
+Scène : même bureau, le soir. TRÈS GROS PLAN sur le vieux CARNET brun, au centre : à gauche, DEUX mains d'homme (manches de blazer MARINE, poignets de chemise GRIS) le tendent ; à droite, DEUX mains de femme (manches IVOIRE) le reçoivent. Une lampe dorée éclaire le cuir usé. Derrière, seulement le bureau en bois et la fenêtre, très flous.
 
-La planche jointe donne les personnages, leurs vêtements et les décors de la série. Les autres images jointes servent de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène.
+La planche jointe donne les personnages, leurs vêtements et les décors de la série. L'autre image jointe sert de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène.
 
-Personnages :
-- REN : 31 ans, cheveux courts en pointes BLEU NUIT, yeux bleus, blazer BLEU MARINE ouvert et à sa taille, chemise GRISE à col, pantalon marine. PAS de cravate, pas de badge, pas de t-shirt.
-- CLARA : 42 ans, grande, cheveux BLONDS en chignon bas, tailleur-PANTALON IVOIRE, foulard DORÉ noué au cou, boucles en perle, stylo DORÉ. Chaleureuse et sincère, jamais méchante.
-
-Quatre mains seulement, naturelles, cinq doigts chacune. Le carnet est net. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
+AUCUN visage, AUCUN corps, aucune silhouette à l'arrière-plan : seulement quatre mains et quatre avant-bras, qui entrent par la gauche et par la droite. Le carnet est celui de l'image 37. Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.
 Style anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Souvenir : soir doré et chaud, léger flou sur les bords. Format paysage 16:9.
 ```
 
