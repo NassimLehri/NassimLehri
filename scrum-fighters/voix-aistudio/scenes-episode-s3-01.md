@@ -148,10 +148,10 @@ Répliques : S3E01-010
 
 | Nom | Voix |
 |---|---|
-| Chef d’équipe | Achird |
+| ChefEquipe | Sadaltager |
 | Sofia | Zephyr |
 
-**Bloc 1 — Chef d’équipe** (Achird) — Style : *solennel*  
+**Bloc 1 — ChefEquipe** (Sadaltager) — Style : *solennel*  
 `C’est un honneur. Nous vous appliquons depuis trois mois.`
 
 **Bloc 2 — Sofia** (Zephyr) — Style : *en chuchotant, à l’oreille de Ren*  
@@ -161,11 +161,11 @@ Répliques : S3E01-010
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Une salle de réunion ; huit blazers marine, le chef d’équipe s’incline. Chef d’équipe : . Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Chef d’équipe) solennel ; réplique 2 (Sofia) en chuchotant, à l’oreille de Ren. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Une salle de réunion ; huit blazers marine, le chef d’équipe s’incline. ChefEquipe : chef d'équipe de 50 ans, voix solennelle, fière et rayonnante. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (ChefEquipe) solennel ; réplique 2 (Sofia) en chuchotant, à l’oreille de Ren. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Chef d’équipe: C’est un honneur. Nous vous appliquons depuis trois mois.
+ChefEquipe: C’est un honneur. Nous vous appliquons depuis trois mois.
 Sofia: Ils t’ appliquent .
 ```
 </details>
@@ -243,12 +243,12 @@ Répliques : S3E01-014, S3E01-015
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
-| Chef d’équipe | Achird |
+| ChefEquipe | Sadaltager |
 
 **Bloc 1 — Ren** (Orus) — Style : *naturel*  
 `Pourquoi le verre d’eau ?`
 
-**Bloc 2 — Chef d’équipe** (Achird) — Style : *fier*  
+**Bloc 2 — ChefEquipe** (Sadaltager) — Style : *fier*  
 `C’est page quarante, maître.`
 
 **Bloc 3 — Ren** (Orus) — Style : *il lit, incrédule*  
@@ -267,12 +267,12 @@ Répliques : S3E01-014, S3E01-015
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Les huit lèvent un verre d’eau exactement en même temps / Gros plan ; le livre blanc et or ouvert, un dessin de verre au milieu de la page / Souvenir ; Ren pose un verre d’eau devant Monsieur H.. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Chef d’équipe : . Jeu : réplique 2 (Chef d’équipe) fier ; réplique 3 (Ren) il lit, incrédule ; réplique 4 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 5 (Ren) voix off, narrée, posée, doux, il se souvient ; réplique 6 (Ren) voix off, narrée, posée, plus bas. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Les huit lèvent un verre d’eau exactement en même temps / Gros plan ; le livre blanc et or ouvert, un dessin de verre au milieu de la page / Souvenir ; Ren pose un verre d’eau devant Monsieur H.. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. ChefEquipe : chef d'équipe de 50 ans, voix solennelle, fière et rayonnante. Jeu : réplique 2 (ChefEquipe) fier ; réplique 3 (Ren) il lit, incrédule ; réplique 4 (Ren) pensée intérieure, voix intime, proche du micro ; réplique 5 (Ren) voix off, narrée, posée, doux, il se souvient ; réplique 6 (Ren) voix off, narrée, posée, plus bas. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Ren: Pourquoi le verre d’eau ?
-Chef d’équipe: C’est page quarante, maître.
+ChefEquipe: C’est page quarante, maître.
 Ren: Le maître boit. Alors, la réunion peut commencer.
 Ren: Je n’ai jamais dit ça.
 Ren: Un jour, j’ai posé un verre devant un homme qui avait peur.
@@ -319,24 +319,24 @@ Répliques : S3E01-021, S3E01-022
 | Nom | Voix |
 |---|---|
 | Haruto | Enceladus |
-| Chef d’équipe | Achird |
+| ChefEquipe | Sadaltager |
 
 **Bloc 1 — Haruto** (Enceladus) — Style : *sourire figé*  
 `Non, madame. Je suis serein.`
 
-**Bloc 2 — Chef d’équipe** (Achird) — Style : *rayonnant*  
+**Bloc 2 — ChefEquipe** (Sadaltager) — Style : *rayonnant*  
 `Zéro problème en trois mois. Pas un seul.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Haruto lève la main à moitié, puis la baisse / Le tableau parfaitement aligné ; le chef d’équipe le montre, rayonnant. Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. Chef d’équipe : . Jeu : réplique 1 (Haruto) sourire figé ; réplique 2 (Chef d’équipe) rayonnant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Haruto lève la main à moitié, puis la baisse / Le tableau parfaitement aligné ; le chef d’équipe le montre, rayonnant. Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. ChefEquipe : chef d'équipe de 50 ans, voix solennelle, fière et rayonnante. Jeu : réplique 1 (Haruto) sourire figé ; réplique 2 (ChefEquipe) rayonnant. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Haruto: Non, madame. Je suis serein.
-Chef d’équipe: Zéro problème en trois mois. Pas un seul.
+ChefEquipe: Zéro problème en trois mois. Pas un seul.
 ```
 </details>
 
@@ -348,10 +348,10 @@ Répliques : S3E01-022, S3E01-023
 
 | Nom | Voix |
 |---|---|
-| Chef d’équipe | Achird |
+| ChefEquipe | Sadaltager |
 | Haruto | Enceladus |
 
-**Bloc 1 — Chef d’équipe** (Achird) — Style : *rayonnant*  
+**Bloc 1 — ChefEquipe** (Sadaltager) — Style : *rayonnant*  
 `Zéro problème en trois mois. Pas un seul.`
 
 **Bloc 2 — Haruto** (Enceladus) — Style : *à voix basse, essoufflé*  
@@ -361,11 +361,11 @@ Répliques : S3E01-022, S3E01-023
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le tableau parfaitement aligné ; le chef d’équipe le montre, rayonnant / Le couloir ; Haruto les rattrape, essoufflé, un dossier serré contre lui. Chef d’équipe : . Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. Jeu : réplique 1 (Chef d’équipe) rayonnant ; réplique 2 (Haruto) à voix basse, essoufflé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le tableau parfaitement aligné ; le chef d’équipe le montre, rayonnant / Le couloir ; Haruto les rattrape, essoufflé, un dossier serré contre lui. ChefEquipe : chef d'équipe de 50 ans, voix solennelle, fière et rayonnante. Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. Jeu : réplique 1 (ChefEquipe) rayonnant ; réplique 2 (Haruto) à voix basse, essoufflé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Chef d’équipe: Zéro problème en trois mois. Pas un seul.
+ChefEquipe: Zéro problème en trois mois. Pas un seul.
 Haruto: Ma cliente attend depuis onze semaines. Je ne sais plus à qui le dire.
 ```
 </details>
@@ -468,24 +468,24 @@ Répliques : S3E01-027, S3E01-028
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
-| Madame hayashi | Vindemiatrix |
+| MadameHayashi | Vindemiatrix |
 
 **Bloc 1 — Ren** (Orus) — Style : *décidé*  
 `On ne va pas en parler ici. On va la voir. C’est à dix minutes.`
 
-**Bloc 2 — Madame hayashi** (Vindemiatrix) — Style : *étonnée*  
+**Bloc 2 — MadameHayashi** (Vindemiatrix) — Style : *étonnée*  
 `Onze semaines que j’écris à une adresse. Et vous, vous avez un visage ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La boutique de fleurs ; Madame Hayashi derrière des dizaines de commandes écrites à la main. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Madame hayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Jeu : réplique 1 (Ren) décidé ; réplique 2 (Madame hayashi) étonnée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La boutique de fleurs ; Madame Hayashi derrière des dizaines de commandes écrites à la main. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. MadameHayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Jeu : réplique 1 (Ren) décidé ; réplique 2 (MadameHayashi) étonnée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Ren: On ne va pas en parler ici. On va la voir. C’est à dix minutes.
-Madame hayashi: Onze semaines que j’écris à une adresse. Et vous, vous avez un visage ?
+MadameHayashi: Onze semaines que j’écris à une adresse. Et vous, vous avez un visage ?
 ```
 </details>
 
@@ -497,29 +497,29 @@ Répliques : S3E01-028, S3E01-029
 
 | Nom | Voix |
 |---|---|
-| Madame hayashi | Vindemiatrix |
+| MadameHayashi | Vindemiatrix |
 | Sofia | Zephyr |
 
-**Bloc 1 — Madame hayashi** (Vindemiatrix) — Style : *lasse, sans colère*  
+**Bloc 1 — MadameHayashi** (Vindemiatrix) — Style : *lasse, sans colère*  
 `J’appuie ici, et la commande disparaît. Alors j’écris tout. La nuit, je recopie. Trois cent quarante bouquets.`
 
 **Bloc 2 — Sofia** (Zephyr) — Style : *attentive*  
 `Et qu’est-ce que vous avez perdu, pendant ces onze semaines ?`
 
-**Bloc 3 — Madame hayashi** (Vindemiatrix) — Style : *plus bas*  
+**Bloc 3 — MadameHayashi** (Vindemiatrix) — Style : *plus bas*  
 `Deux mariages. Et l’anniversaire de ma petite-fille.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Madame Hayashi montre son écran, puis le mur de papiers. Madame hayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (Madame hayashi) lasse, sans colère ; réplique 2 (Sofia) attentive ; réplique 3 (Madame hayashi) plus bas. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Madame Hayashi montre son écran, puis le mur de papiers. MadameHayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Sofia : femme de 30 ans, Product Owner débordée, débit rapide, énergique. Jeu : réplique 1 (MadameHayashi) lasse, sans colère ; réplique 2 (Sofia) attentive ; réplique 3 (MadameHayashi) plus bas. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Madame hayashi: J’appuie ici, et la commande disparaît. Alors j’écris tout. La nuit, je recopie. Trois cent quarante bouquets.
+MadameHayashi: J’appuie ici, et la commande disparaît. Alors j’écris tout. La nuit, je recopie. Trois cent quarante bouquets.
 Sofia: Et qu’est-ce que vous avez perdu, pendant ces onze semaines ?
-Madame hayashi: Deux mariages. Et l’anniversaire de ma petite-fille.
+MadameHayashi: Deux mariages. Et l’anniversaire de ma petite-fille.
 ```
 </details>
 
@@ -531,10 +531,10 @@ Répliques : S3E01-030, S3E01-031, S3E01-032
 
 | Nom | Voix |
 |---|---|
-| Madame hayashi | Vindemiatrix |
+| MadameHayashi | Vindemiatrix |
 | Haruto | Enceladus |
 
-**Bloc 1 — Madame hayashi** (Vindemiatrix) — Style : *plus bas*  
+**Bloc 1 — MadameHayashi** (Vindemiatrix) — Style : *plus bas*  
 `Deux mariages. Et l’anniversaire de ma petite-fille.`
 
 **Bloc 2 — Haruto** (Enceladus) — Style : *vif, il revit*  
@@ -547,11 +547,11 @@ Répliques : S3E01-030, S3E01-031, S3E01-032
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Madame Hayashi montre son écran, puis le mur de papiers / Haruto devant l’ordinateur ; il comprend, les yeux grands ouverts. Madame hayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. Jeu : réplique 1 (Madame hayashi) plus bas ; réplique 2 (Haruto) vif, il revit ; réplique 3 (Haruto) il s’arrête, la gorge serrée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Madame Hayashi montre son écran, puis le mur de papiers / Haruto devant l’ordinateur ; il comprend, les yeux grands ouverts. MadameHayashi : fleuriste de 72 ans, voix fine, digne et lasse, sans colère. Haruto : jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire. Jeu : réplique 1 (MadameHayashi) plus bas ; réplique 2 (Haruto) vif, il revit ; réplique 3 (Haruto) il s’arrête, la gorge serrée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Madame hayashi: Deux mariages. Et l’anniversaire de ma petite-fille.
+MadameHayashi: Deux mariages. Et l’anniversaire de ma petite-fille.
 Haruto: Ce n’est pas le bouton ! C’est la confirmation. Je peux corriger ça ce soir. Une heure, peut-être deux.
 Haruto: Onze semaines. Pour une heure. Il suffisait que je le dise.
 ```
@@ -752,12 +752,12 @@ Répliques : S3E01-048, S3E01-049, S3E01-050
 | Nom | Voix |
 |---|---|
 | Okabe | Gacrux |
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 
 **Bloc 1 — Okabe** (Gacrux) — Style : *amusé*  
 `Des élèves. Tu croyais être le seul ?`
 
-**Bloc 2 — Awa** (Gacrux) — Style : *directe, ferme, sans agressivité*  
+**Bloc 2 — Awa** (Pulcherrima) — Style : *directe, ferme, sans agressivité*  
 `Awa. Urgences de Dakar. Dans mon service, si je parle trop, quelqu’un attend. Alors, bonjour.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -781,10 +781,10 @@ Répliques : S3E01-050, S3E01-051
 
 | Nom | Voix |
 |---|---|
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 | Kenji | Achird |
 
-**Bloc 1 — Awa** (Gacrux) — Style : *directe, ferme, sans agressivité*  
+**Bloc 1 — Awa** (Pulcherrima) — Style : *directe, ferme, sans agressivité*  
 `Awa. Urgences de Dakar. Dans mon service, si je parle trop, quelqu’un attend. Alors, bonjour.`
 
 **Bloc 2 — Kenji** (Achird) — Style : *malicieux, lent*  
@@ -961,12 +961,12 @@ Répliques : S3E01-056, S3E01-057, S3E01-058
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 
 **Bloc 1 — Ren** (Orus) — Style : *à peine audible*  
 `… C’est moi.`
 
-**Bloc 2 — Awa** (Gacrux) — Style : *nette*  
+**Bloc 2 — Awa** (Pulcherrima) — Style : *nette*  
 `Non. Lui, il n’a jamais peur.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -990,10 +990,10 @@ Répliques : S3E01-058, S3E01-059
 
 | Nom | Voix |
 |---|---|
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 | Kenji | Achird |
 
-**Bloc 1 — Awa** (Gacrux) — Style : *nette*  
+**Bloc 1 — Awa** (Pulcherrima) — Style : *nette*  
 `Non. Lui, il n’a jamais peur.`
 
 **Bloc 2 — Kenji** (Achird) — Style : *sec*  
@@ -1111,12 +1111,12 @@ Répliques : S3E01-062, S3E01-063
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 
 **Bloc 1 — Ren** (Orus) — Style : *naturel*  
 `Vous l’avez tous lu ?`
 
-**Bloc 2 — Awa** (Gacrux) — Style : *naturel*  
+**Bloc 2 — Awa** (Pulcherrima) — Style : *naturel*  
 `Mon directeur me l’a offert. Il pensait que j’étais trop bruyante.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -1140,10 +1140,10 @@ Répliques : S3E01-063, S3E01-064
 
 | Nom | Voix |
 |---|---|
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 | Ingrid | Sulafat |
 
-**Bloc 1 — Awa** (Gacrux) — Style : *naturel*  
+**Bloc 1 — Awa** (Pulcherrima) — Style : *naturel*  
 `Mon directeur me l’a offert. Il pensait que j’étais trop bruyante.`
 
 **Bloc 2 — Ingrid** (Sulafat) — Style : *hilare*  
@@ -1477,24 +1477,24 @@ Répliques : S3E01-084, S3E01-085, S3E01-086, S3E01-087
 | Nom | Voix |
 |---|---|
 | Daichi | Algieba |
-| Réceptionniste | Autonoe |
+| Receptionniste | Autonoe |
 
 **Bloc 1 — Daichi** (Algieba) — Style : *plus bas*  
 `Un matin, elle marche sans toi. Le lendemain, elle marche sur les gens.`
 
-**Bloc 2 — Réceptionniste** (Autonoe) — Style : *étonnée*  
+**Bloc 2 — Receptionniste** (Autonoe) — Style : *étonnée*  
 `Monsieur Takeda ? Vous êtes déjà rentré ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi au téléphone ; le même livre sous sa tasse / Le hall de la Tour ; un homme de dos, blazer marine. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Réceptionniste : réceptionniste de 28 ans, voix claire, aimable et étonnée. Jeu : réplique 1 (Daichi) plus bas ; réplique 2 (Réceptionniste) étonnée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Daichi au téléphone ; le même livre sous sa tasse / Le hall de la Tour ; un homme de dos, blazer marine. Daichi : homme de 32 ans, coach charismatique, voix chaleureuse, douce et assurée, mais froide au fond. Receptionniste : réceptionniste de 28 ans, voix claire, aimable et étonnée. Jeu : réplique 1 (Daichi) plus bas ; réplique 2 (Receptionniste) étonnée. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Daichi: Un matin, elle marche sans toi. Le lendemain, elle marche sur les gens.
-Réceptionniste: Monsieur Takeda ? Vous êtes déjà rentré ?
+Receptionniste: Monsieur Takeda ? Vous êtes déjà rentré ?
 ```
 </details>
 
@@ -1506,25 +1506,25 @@ Répliques : S3E01-087, S3E01-088
 
 | Nom | Voix |
 |---|---|
-| Réceptionniste | Autonoe |
-| Léo | Zubenelgenubi |
+| Receptionniste | Autonoe |
+| Leo | Sadachbia |
 
-**Bloc 1 — Réceptionniste** (Autonoe) — Style : *étonnée*  
+**Bloc 1 — Receptionniste** (Autonoe) — Style : *étonnée*  
 `Monsieur Takeda ? Vous êtes déjà rentré ?`
 
-**Bloc 2 — Léo** (Zubenelgenubi) — Style : *très raide*  
+**Bloc 2 — Leo** (Sadachbia) — Style : *très raide*  
 `Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le hall de la Tour ; un homme de dos, blazer marine / Il se retourne : cheveux roux, blazer bien trop grand, le livre sous le bras. Réceptionniste : réceptionniste de 28 ans, voix claire, aimable et étonnée. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Réceptionniste) étonnée ; réplique 2 (Léo) très raide. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Le hall de la Tour ; un homme de dos, blazer marine / Il se retourne : cheveux roux, blazer bien trop grand, le livre sous le bras. Receptionniste : réceptionniste de 28 ans, voix claire, aimable et étonnée. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Receptionniste) étonnée ; réplique 2 (Leo) très raide. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Réceptionniste: Monsieur Takeda ? Vous êtes déjà rentré ?
-Léo: Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.
+Receptionniste: Monsieur Takeda ? Vous êtes déjà rentré ?
+Leo: Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.
 ```
 </details>
 
@@ -1536,10 +1536,10 @@ Répliques : S3E01-088, S3E01-089
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Helene | Kore |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *très raide*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *très raide*  
 `Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.`
 
 **Bloc 2 — Helene** (Kore) — Style : *grave*  
@@ -1549,11 +1549,11 @@ Répliques : S3E01-088, S3E01-089
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Il se retourne : cheveux roux, blazer bien trop grand, le livre sous le bras / L’open space ; Hélène face à l’équipe, une lettre à la main. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Jeu : réplique 1 (Léo) très raide ; réplique 2 (Helene) grave. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Il se retourne : cheveux roux, blazer bien trop grand, le livre sous le bras / L’open space ; Hélène face à l’équipe, une lettre à la main. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Helene : femme de 50 ans, PDG, voix ferme et autoritaire, phrases nettes. Jeu : réplique 1 (Leo) très raide ; réplique 2 (Helene) grave. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.
+Leo: Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.
 Helene: Notre plus gros client ne signe plus sans le label Takeda.
 ```
 </details>
@@ -1767,24 +1767,24 @@ Répliques : S3E01-097, S3E01-098, S3E01-099, S3E01-100, S3E01-101
 | Nom | Voix |
 |---|---|
 | Kevin | Puck |
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 
 **Bloc 1 — Kevin** (Puck) — Style : *en chuchotant*  
 `Je crois qu’il fait Renne.`
 
-**Bloc 2 — Léo** (Zubenelgenubi) — Style : *il récite*  
+**Bloc 2 — Leo** (Sadachbia) — Style : *il récite*  
 `Page trois.  Le maître arrive les mains vides.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Léo au milieu de l’open space, bras croisés, yeux fermés ; Nadia et Kevin l’observent / Nadia, carnet en main, devant Léo ; Marco derrière elle. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Kevin) en chuchotant ; réplique 2 (Léo) il récite. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Léo au milieu de l’open space, bras croisés, yeux fermés ; Nadia et Kevin l’observent / Nadia, carnet en main, devant Léo ; Marco derrière elle. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Kevin) en chuchotant ; réplique 2 (Leo) il récite. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Kevin: Je crois qu’il fait Renne.
-Léo: Page trois.  Le maître arrive les mains vides.
+Leo: Page trois.  Le maître arrive les mains vides.
 ```
 </details>
 
@@ -1796,10 +1796,10 @@ Répliques : S3E01-101, S3E01-102
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Nadia | Laomedeia |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *il récite*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *il récite*  
 `Page trois.  Le maître arrive les mains vides.`
 
 **Bloc 2 — Nadia** (Laomedeia) — Style : *curieuse*  
@@ -1809,11 +1809,11 @@ Répliques : S3E01-101, S3E01-102
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, carnet en main, devant Léo ; Marco derrière elle. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Léo) il récite ; réplique 2 (Nadia) curieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, carnet en main, devant Léo ; Marco derrière elle. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Leo) il récite ; réplique 2 (Nadia) curieuse. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: Page trois.  Le maître arrive les mains vides.
+Leo: Page trois.  Le maître arrive les mains vides.
 Nadia: Il l’a dit, ou il l’a fait ?
 ```
 </details>
@@ -1857,24 +1857,24 @@ Répliques : S3E01-103, S3E01-104
 | Nom | Voix |
 |---|---|
 | Marco | Rasalgethi |
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 
 **Bloc 1 — Marco** (Rasalgethi) — Style : *pince-sans-rire*  
 `Ici, il arrive avec sept cafés.`
 
-**Bloc 2 — Léo** (Zubenelgenubi) — Style : *appliqué*  
+**Bloc 2 — Leo** (Sadachbia) — Style : *appliqué*  
 `Il vous manque neuf colonnes.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, carnet en main, devant Léo ; Marco derrière elle / Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Marco) pince-sans-rire ; réplique 2 (Léo) appliqué. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Nadia, carnet en main, devant Léo ; Marco derrière elle / Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Marco) pince-sans-rire ; réplique 2 (Leo) appliqué. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Marco: Ici, il arrive avec sept cafés.
-Léo: Il vous manque neuf colonnes.
+Leo: Il vous manque neuf colonnes.
 ```
 </details>
 
@@ -1886,29 +1886,29 @@ Répliques : S3E01-104, S3E01-105
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Yuki | Leda |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *appliqué*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *appliqué*  
 `Il vous manque neuf colonnes.`
 
 **Bloc 2 — Yuki** (Leda) — Style : *fière*  
 `On en a cinq. C’est nous qui les avons choisies.`
 
-**Bloc 3 — Léo** (Zubenelgenubi) — Style : *sincère, émerveillé*  
+**Bloc 3 — Leo** (Sadachbia) — Style : *sincère, émerveillé*  
 `On a le droit ?`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Jeu : réplique 1 (Léo) appliqué ; réplique 2 (Yuki) fière ; réplique 3 (Léo) sincère, émerveillé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Jeu : réplique 1 (Leo) appliqué ; réplique 2 (Yuki) fière ; réplique 3 (Leo) sincère, émerveillé. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: Il vous manque neuf colonnes.
+Leo: Il vous manque neuf colonnes.
 Yuki: On en a cinq. C’est nous qui les avons choisies.
-Léo: On a le droit ?
+Leo: On a le droit ?
 ```
 </details>
 
@@ -1920,10 +1920,10 @@ Répliques : S3E01-105, S3E01-106, S3E01-107
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Marco | Rasalgethi |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *sincère, émerveillé*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *sincère, émerveillé*  
 `On a le droit ?`
 
 **Bloc 2 — Marco** (Rasalgethi) — Style : *scandalisé, hilare*  
@@ -1933,11 +1933,11 @@ Répliques : S3E01-105, S3E01-106, S3E01-107
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt / Marco à son bureau, le livre couvert de marques rouges. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Léo) sincère, émerveillé ; réplique 2 (Marco) scandalisé, hilare. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Yuki devant le tableau Kanban ; Léo compte les colonnes du doigt / Marco à son bureau, le livre couvert de marques rouges. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Jeu : réplique 1 (Leo) sincère, émerveillé ; réplique 2 (Marco) scandalisé, hilare. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: On a le droit ?
+Leo: On a le droit ?
 Marco: Cent douze défauts, et je n’en suis qu’au chapitre deux. Il dit qu’un bon testeur ne contredit jamais. Trente ans que je fais mal mon métier !
 ```
 </details>
@@ -1951,24 +1951,24 @@ Répliques : S3E01-107, S3E01-108
 | Nom | Voix |
 |---|---|
 | Marco | Rasalgethi |
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 
 **Bloc 1 — Marco** (Rasalgethi) — Style : *scandalisé, hilare*  
 `Cent douze défauts, et je n’en suis qu’au chapitre deux. Il dit qu’un bon testeur ne contredit jamais. Trente ans que je fais mal mon métier !`
 
-**Bloc 2 — Léo** (Zubenelgenubi) — Style : *il écrit*  
+**Bloc 2 — Leo** (Sadachbia) — Style : *il écrit*  
 `Rires : deux. Tensions exprimées : une.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco à son bureau, le livre couvert de marques rouges / Toute l’équipe éclate de rire ; Léo, à l’écart, prend des notes. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Marco) scandalisé, hilare ; réplique 2 (Léo) il écrit. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco à son bureau, le livre couvert de marques rouges / Toute l’équipe éclate de rire ; Léo, à l’écart, prend des notes. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Marco) scandalisé, hilare ; réplique 2 (Leo) il écrit. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Marco: Cent douze défauts, et je n’en suis qu’au chapitre deux. Il dit qu’un bon testeur ne contredit jamais. Trente ans que je fais mal mon métier !
-Léo: Rires : deux. Tensions exprimées : une.
+Leo: Rires : deux. Tensions exprimées : une.
 ```
 </details>
 
@@ -1980,33 +1980,33 @@ Répliques : S3E01-108, S3E01-109
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Kevin | Puck |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *il écrit*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *il écrit*  
 `Rires : deux. Tensions exprimées : une.`
 
 **Bloc 2 — Kevin** (Puck) — Style : *amusé*  
 `C’est grave ?`
 
-**Bloc 3 — Léo** (Zubenelgenubi) — Style : *un temps, désarmé*  
+**Bloc 3 — Leo** (Sadachbia) — Style : *un temps, désarmé*  
 `Je ne sais pas. J’ai audité trente et une équipes. C’est la première que j’entends rire.`
 
-**Bloc 4 — Léo** (Zubenelgenubi) — Style : *pensée intérieure, voix intime, proche du micro, il lutte, souffle court*  
+**Bloc 4 — Leo** (Sadachbia) — Style : *pensée intérieure, voix intime, proche du micro, il lutte, souffle court*  
 `Reste calme. Lui, il reste toujours calme.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe éclate de rire ; Léo, à l’écart, prend des notes / Le couloir ; Léo seul, le front contre le mur. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Léo) il écrit ; réplique 2 (Kevin) amusé ; réplique 3 (Léo) un temps, désarmé ; réplique 4 (Léo) pensée intérieure, voix intime, proche du micro, il lutte, souffle court. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Toute l’équipe éclate de rire ; Léo, à l’écart, prend des notes / Le couloir ; Léo seul, le front contre le mur. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Kevin : stagiaire de 22 ans, voix jeune, nerveuse et sincère. Jeu : réplique 1 (Leo) il écrit ; réplique 2 (Kevin) amusé ; réplique 3 (Leo) un temps, désarmé ; réplique 4 (Leo) pensée intérieure, voix intime, proche du micro, il lutte, souffle court. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: Rires : deux. Tensions exprimées : une.
+Leo: Rires : deux. Tensions exprimées : une.
 Kevin: C’est grave ?
-Léo: Je ne sais pas. J’ai audité trente et une équipes. C’est la première que j’entends rire.
-Léo: Reste calme. Lui, il reste toujours calme.
+Leo: Je ne sais pas. J’ai audité trente et une équipes. C’est la première que j’entends rire.
+Leo: Reste calme. Lui, il reste toujours calme.
 ```
 </details>
 
@@ -2107,12 +2107,12 @@ Répliques : S3E01-120, S3E01-121, S3E01-122
 | Nom | Voix |
 |---|---|
 | Okabe | Gacrux |
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 
 **Bloc 1 — Okabe** (Gacrux) — Style : *très simple*  
 `Tu regardes.`
 
-**Bloc 2 — Awa** (Gacrux) — Style : *sourire en coin, décidée*  
+**Bloc 2 — Awa** (Pulcherrima) — Style : *sourire en coin, décidée*  
 `On commence chez moi. Nuit de samedi, quarante personnes qui attendent. Prends de bonnes chaussures. Et laisse ton feutre ici.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
@@ -2136,10 +2136,10 @@ Répliques : S3E01-122, S3E01-123
 
 | Nom | Voix |
 |---|---|
-| Awa | Gacrux |
+| Awa | Pulcherrima |
 | Okabe | Gacrux |
 
-**Bloc 1 — Awa** (Gacrux) — Style : *sourire en coin, décidée*  
+**Bloc 1 — Awa** (Pulcherrima) — Style : *sourire en coin, décidée*  
 `On commence chez moi. Nuit de samedi, quarante personnes qui attendent. Prends de bonnes chaussures. Et laisse ton feutre ici.`
 
 **Bloc 2 — Okabe** (Gacrux) — Style : *à voix basse*  
@@ -2256,24 +2256,24 @@ Répliques : S3E01-127
 | Nom | Voix |
 |---|---|
 | Ren | Orus |
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 
 **Bloc 1 — Ren** (Orus) — Style : *apaisé, souriant*  
 `Rien. C’est un début.`
 
-**Bloc 2 — Léo** (Zubenelgenubi) — Style : *mal à l’aise, sincère*  
+**Bloc 2 — Leo** (Sadachbia) — Style : *mal à l’aise, sincère*  
 `J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.`
 
 <details><summary>Ancienne interface (tout en un)</summary>
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Ren ouvre un carnet neuf ; la première page est blanche / La Tour, le soir ; Léo, la télécommande à la main, devant le grand écran éteint. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Ren) apaisé, souriant ; réplique 2 (Léo) mal à l’aise, sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Ren ouvre un carnet neuf ; la première page est blanche / La Tour, le soir ; Léo, la télécommande à la main, devant le grand écran éteint. Ren : homme de 30 ans, voix posée, calme et déterminée, tension retenue. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Jeu : réplique 1 (Ren) apaisé, souriant ; réplique 2 (Leo) mal à l’aise, sincère. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
 Ren: Rien. C’est un début.
-Léo: J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.
+Leo: J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.
 ```
 </details>
 
@@ -2285,10 +2285,10 @@ Répliques : S3E01-128, S3E01-129
 
 | Nom | Voix |
 |---|---|
-| Léo | Zubenelgenubi |
+| Leo | Sadachbia |
 | Nadia | Laomedeia |
 
-**Bloc 1 — Léo** (Zubenelgenubi) — Style : *mal à l’aise, sincère*  
+**Bloc 1 — Leo** (Sadachbia) — Style : *mal à l’aise, sincère*  
 `J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.`
 
 **Bloc 2 — Nadia** (Laomedeia) — Style : *stupéfaite*  
@@ -2298,11 +2298,11 @@ Répliques : S3E01-128, S3E01-129
 
 Consignes :
 ```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La Tour, le soir ; Léo, la télécommande à la main, devant le grand écran éteint / L’écran s’allume, rouge ; l’équipe de dos. Léo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Léo) mal à l’aise, sincère ; réplique 2 (Nadia) stupéfaite. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
+Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : La Tour, le soir ; Léo, la télécommande à la main, devant le grand écran éteint / L’écran s’allume, rouge ; l’équipe de dos. Leo : jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure. Nadia : stagiaire de 20 ans, voix vive, curieuse et spontanée. Jeu : réplique 1 (Leo) mal à l’aise, sincère ; réplique 2 (Nadia) stupéfaite. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
 ```
 Texte :
 ```
-Léo: J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.
+Leo: J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.
 Nadia: Attendez. L’équipe de Renne… n’est pas conforme à Renne ?
 ```
 </details>

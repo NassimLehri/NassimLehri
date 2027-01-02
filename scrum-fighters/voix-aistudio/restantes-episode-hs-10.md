@@ -41,6 +41,32 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 **HS10-033**  
 À coller : `Say in French from France, acting as: jeune chef d'atelier de 26 ans, voix grave, sèche et coupante, qui s'adoucit peu à peu, un vrai sourire dans la voix: "Merci, Kenji."`
 
+## NARRATEUR — voix : Charon (8 répliques)
+
+**HS10-004**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Scrum Fighters. Hors-série. L’eau et la pierre."`
+
+**HS10-005**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une usine de pompes à eau. Le plus jeune chef d’atelier du pays."`
+
+**HS10-007**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une corde jaune. Qui voit un défaut la tire, et tout s’arrête. Personne ne l’a jamais tirée."`
+
+**HS10-018**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Le lendemain, personne ne se trompe. Personne ne parle. Et personne ne l’aide."`
+
+**HS10-024**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "La première heure, il compte les secondes. À la huitième, il voit les gens."`
+
+**HS10-034**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une pompe à la fois. Moins vite. Et beaucoup plus tôt."`
+
+**HS10-037**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce soir-là, il a pris le temps."`
+
+**HS10-047**  
+À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "La pierre veut gagner. L’eau veut passer. Un jour, la pierre apprend à porter l’eau."`
+
 ## FUMI — voix : Sulafat (8 répliques)
 
 **HS10-008**  
@@ -92,32 +118,6 @@ par les autres personnages et finit par Ren, pour que vous ne fassiez pas les m�
 
 **HS10-046**  
 À coller : `Say in French from France, acting as: vieux maître japonais, ancien coach, voix lente, douce et profonde, chaleureux: "Entrez. L’eau est prête."`
-
-## NARRATEUR — voix : Charon (8 répliques)
-
-**HS10-004**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Scrum Fighters. Hors-série. L’eau et la pierre."`
-
-**HS10-005**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une usine de pompes à eau. Le plus jeune chef d’atelier du pays."`
-
-**HS10-007**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une corde jaune. Qui voit un défaut la tire, et tout s’arrête. Personne ne l’a jamais tirée."`
-
-**HS10-018**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Le lendemain, personne ne se trompe. Personne ne parle. Et personne ne l’aide."`
-
-**HS10-024**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "La première heure, il compte les secondes. À la huitième, il voit les gens."`
-
-**HS10-034**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Une pompe à la fois. Moins vite. Et beaucoup plus tôt."`
-
-**HS10-037**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "Ce soir-là, il a pris le temps."`
-
-**HS10-047**  
-À coller : `Say in French from France, acting as: narrateur de bande-annonce d'anime, voix grave, dramatique, voix off, narrée: "La pierre veut gagner. L’eau veut passer. Un jour, la pierre apprend à porter l’eau."`
 
 ## JEUNE KENJI — voix : Achird (5 répliques)
 

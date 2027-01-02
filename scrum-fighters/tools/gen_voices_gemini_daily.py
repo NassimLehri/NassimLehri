@@ -49,7 +49,7 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 10
          'JEUNE OKABE': 'Alnilam', 'FUMI': 'Sulafat', 'JEUNE KENJI': 'Achird', 'MADAME ONO': 'Vindemiatrix', "DIRECTEUR D'USINE": 'Sadaltager', 'OUVRIER': 'Schedar',
          # saison 3
-         'AWA': 'Gacrux', 'KENJI': 'Achird', 'INGRID': 'Sulafat', 'TIAGO': 'Iapetus', 'CLARA': 'Despina', 'LÉO': 'Zubenelgenubi',
+         'AWA': 'Pulcherrima', 'KENJI': 'Achird', 'INGRID': 'Sulafat', 'TIAGO': 'Iapetus', 'CLARA': 'Despina', 'LÉO': 'Sadachbia',
          'VOYAGEUSE': 'Callirrhoe', "CHEF D'ÉQUIPE": 'Sadaltager', 'HARUTO': 'Enceladus', 'MADAME HAYASHI': 'Vindemiatrix', 'RÉCEPTIONNISTE': 'Autonoe'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
@@ -123,6 +123,8 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'HARUTO': "jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire",
                'MADAME HAYASHI': "fleuriste de 72 ans, voix fine, digne et lasse, sans colère",
                'RÉCEPTIONNISTE': "réceptionniste de 28 ans, voix claire, aimable et étonnée"})
+for _d in (VOICE, g.DESC):  # les scripts écrivent l'apostrophe courbe : même voix avec ’ ou '
+    _d.update({k.replace("'", '’'): v for k, v in list(_d.items()) if "'" in k})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

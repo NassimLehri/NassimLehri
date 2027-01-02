@@ -22,7 +22,8 @@ SPEAKER = {'GÉRARD': 'Gerard', 'HÉLÈNE': 'Helene', 'COLLÈGUE': 'Collegue', '
            'JEUNE GÉRARD': 'JeuneGerard', 'CHEFFE DE GARE': 'CheffeDeGare', 'ÉTUDIANTE': 'Etudiante',
            'INFIRMIÈRE': 'Infirmiere', 'POTIÈRE': 'Potiere', 'PETITE YUKI': 'PetiteYuki', 'JEUNE YUKI': 'JeuneYuki',
            'JEUNE HÉLÈNE': 'JeuneHelene', 'JEUNE GARDIEN': 'JeuneGardien',
-           'JEUNE OKABE': 'JeuneOkabe', 'JEUNE KENJI': 'JeuneKenji', 'MADAME ONO': 'MadameOno', "DIRECTEUR D'USINE": 'DirecteurUsine'}
+           'JEUNE OKABE': 'JeuneOkabe', 'JEUNE KENJI': 'JeuneKenji', 'MADAME ONO': 'MadameOno', "DIRECTEUR D'USINE": 'DirecteurUsine', 'DIRECTEUR D’USINE': 'DirecteurUsine',
+           'LÉO': 'Leo', "CHEF D'ÉQUIPE": 'ChefEquipe', 'CHEF D’ÉQUIPE': 'ChefEquipe', 'MADAME HAYASHI': 'MadameHayashi', 'RÉCEPTIONNISTE': 'Receptionniste'}
 DIRECTION = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
              'voix off': 'voix off, narrée, posée'}
 
