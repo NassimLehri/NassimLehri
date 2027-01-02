@@ -830,5 +830,31 @@
     "durationSeconds": 1.82,
     "durationMs": 1820,
     "sizeBytes": 87438
+  },
+  {
+    "id": "HS02-064",
+    "order": 64,
+    "character": "KEVIN",
+    "voice": "Puck",
+    "intention": "ému",
+    "text": "Et si je tire dessus ?",
+    "filename": "HS02-064.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 1.56,
+    "durationMs": 1560,
+    "sizeBytes": 74958
+  },
+  {
+    "id": "HS02-065",
+    "order": 65,
+    "character": "JO",
+    "voice": "Umbriel",
+    "intention": "sourire en coin",
+    "text": "On s’arrête. Et on te dit merci.",
+    "filename": "HS02-065.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.091,
+    "durationMs": 2090,
+    "sizeBytes": 100444
   }
 ]
