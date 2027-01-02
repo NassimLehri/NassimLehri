@@ -111,7 +111,7 @@ out = [f"""# S3E01 « La Méthode Takeda » : prompts des {len(I)} images
 
 Neuf images servent de modèle à beaucoup d'autres, soigne-les : **02** (l'aéroport), **03** (l'homme de l'affiche), **06** (la salle de Tokyo), **14** (la boutique de fleurs), **22** (le jardin et les quatre maîtres, la plus importante), **34** (le bureau de Lyon), **44** (Léo), **45** (l'open space) et **54** (le jardin la nuit).
 
-**Léo** : avant de commencer, fais la petite retouche de sa fiche (`s3-retouche-fiche-leo.md`). Son blazer trop grand doit se voir à chaque image.
+**Léo** : son blazer trop grand doit se voir à chaque image : épaules qui tombent, manches jusqu'au milieu des mains.
 
 **Les auras, les jauges, les noms et les compteurs** sont ajoutés au montage. Seuls l'homme de l'affiche (03, 18, 32b) et le livre (28) ont une lueur dorée dessinée.
 
