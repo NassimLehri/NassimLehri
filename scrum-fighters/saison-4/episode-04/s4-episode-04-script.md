@@ -254,7 +254,7 @@ Suite directe de l'épisode 3. Même format que les épisodes. Pour la synthèse
 
 ### Plan 48 : Étienne, devant l'ascenseur, les yeux rouges ; il tourne son bracelet recousu ; les portes s'ouvrent et se referment entre eux
 - *Effets* : portes, perles, un battement de cœur
-- **ÉTIENNE** (dialogue) : J'étais au troisième rang. J'avais la phrase prête. J'avais même l'heure.
+- **ÉTIENNE** (dialogue) : J'étais au fond, près de la porte. J'avais la phrase prête. J'avais même l'heure.
 - **KEVIN** (dialogue) : Et ?
 - **ÉTIENNE** (dialogue) : Et j'ai pensé à mon crédit. Vous êtes la seule personne qui m'ait ouvert une porte, et j'ai pensé à mon crédit.
 
@@ -388,5 +388,5 @@ Suite directe de l'épisode 3. Même format que les épisodes. Pour la synthèse
 - **Textes, compteurs et jauges** : ajoutés au montage, jamais dans les images.
 - **Décors** : restaurant à nappes à carreaux, petite salle vitrée du jeudi, terrasse de Ren et de Sofia, quai numéro quatre la nuit.
 - **Voix à ajouter à la synthèse** : COLLÈGUE 1 (femme), COLLÈGUE 2 (homme), LA CONTRÔLEUSE.
-- **Shorts possibles** : 1) plans 13 à 20 puis 34 à 43, accroche « On y va ensemble ? – Ah non. Vas-y, toi. » ; 2) plans 50 à 56, accroche « Il y a une réunion, le jeudi ? »
+- **Shorts possibles** : 1) plans 13 à 20 puis 36 à 45, accroche « On y va ensemble ? – Ah non. Vas-y, toi. » ; 2) plans 50 à 56, accroche « Il y a une réunion, le jeudi ? »
 - **Effets** : chaque plan a ses effets visuels et sonores, à reprendre un par un dans `shots.js`. Nouveaux à programmer : couleurs chaudes « fausses » qui vacillent, visages qui grisent un par un, son entièrement aspiré, ombres multiples sous une lampe.
