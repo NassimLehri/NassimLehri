@@ -247,6 +247,19 @@
     "sizeBytes": 243484
   },
   {
+    "id": "HS02-020",
+    "order": 20,
+    "character": "KEVIN",
+    "voice": "Puck",
+    "intention": "pensée intérieure, voix intime, proche du micro, heureux",
+    "text": "Les gens. J’ai adoré ça.",
+    "filename": "HS02-020.wav",
+    "model": "gemini-2.5-flash-preview-tts",
+    "durationSeconds": 2.3,
+    "durationMs": 2300,
+    "sizeBytes": 110478
+  },
+  {
     "id": "HS02-046",
     "order": 46,
     "character": "GÉRARD",
