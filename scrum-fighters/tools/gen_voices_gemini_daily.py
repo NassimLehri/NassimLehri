@@ -47,7 +47,10 @@ VOICE = {'NARRATEUR': 'Charon', 'REN': 'Orus', 'GARDIEN': 'Schedar', 'EMPLOYÉ':
          # hors-série 9
          'JEUNE HÉLÈNE': 'Kore', 'ARMAND': 'Algieba', 'DELORME': 'Alnilam', 'ASSISTANT': 'Zubenelgenubi', 'JEUNE GARDIEN': 'Iapetus',
          # hors-série 10
-         'JEUNE OKABE': 'Alnilam', 'FUMI': 'Sulafat', 'JEUNE KENJI': 'Achird', 'MADAME ONO': 'Vindemiatrix', "DIRECTEUR D'USINE": 'Sadaltager', 'OUVRIER': 'Schedar'}
+         'JEUNE OKABE': 'Alnilam', 'FUMI': 'Sulafat', 'JEUNE KENJI': 'Achird', 'MADAME ONO': 'Vindemiatrix', "DIRECTEUR D'USINE": 'Sadaltager', 'OUVRIER': 'Schedar',
+         # saison 3
+         'AWA': 'Gacrux', 'KENJI': 'Achird', 'INGRID': 'Sulafat', 'TIAGO': 'Iapetus', 'CLARA': 'Despina', 'LÉO': 'Zubenelgenubi',
+         'VOYAGEUSE': 'Callirrhoe', "CHEF D'ÉQUIPE": 'Sadaltager', 'HARUTO': 'Enceladus', 'MADAME HAYASHI': 'Vindemiatrix', 'RÉCEPTIONNISTE': 'Autonoe'}
 g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'OKABE': "vieux maître japonais, ancien coach, voix lente, douce et profonde",
                'DR MOREL': "médecin de 50 ans, voix calme, attentive et bienveillante",
@@ -108,7 +111,18 @@ g.DESC.update({'KEVIN': "stagiaire de 22 ans, voix jeune, nerveuse et sincère",
                'JEUNE KENJI': "apprenti de 19 ans, voix jeune, sincère et un peu tremblante",
                'MADAME ONO': "rizicultrice de 65 ans, voix rocailleuse, sèche et directe, au grand cœur",
                "DIRECTEUR D'USINE": "directeur d'usine de 60 ans, voix ronde, joviale et satisfaite",
-               'OUVRIER': "ouvrier de 45 ans, voix grave, bourrue et franche"})
+               'OUVRIER': "ouvrier de 45 ans, voix grave, bourrue et franche",
+               'AWA': "infirmière cheffe sénégalaise de 45 ans, voix chaude, ferme et directe, jamais agressive",
+               'KENJI': "chef d'atelier japonais de 61 ans, voix grave, lente, posée et malicieuse",
+               'INGRID': "directrice d'école norvégienne de 58 ans, voix vive, enjouée et chaleureuse",
+               'TIAGO': "développeur portugais de 32 ans, voix détendue, souriante et franche",
+               'CLARA': "directrice d'institut de 44 ans, voix élégante, douce et sincère, passionnée, jamais menaçante",
+               'LÉO': "jeune auditeur de 26 ans, voix appliquée et raide, touchante, qui se fissure",
+               'VOYAGEUSE': "voyageuse de 35 ans, voix émue et admirative",
+               "CHEF D'ÉQUIPE": "chef d'équipe de 50 ans, voix solennelle, fière et rayonnante",
+               'HARUTO': "jeune développeur japonais de 28 ans, voix basse, polie et fatiguée, qui s'éclaire",
+               'MADAME HAYASHI': "fleuriste de 72 ans, voix fine, digne et lasse, sans colère",
+               'RÉCEPTIONNISTE': "réceptionniste de 28 ans, voix claire, aimable et étonnée"})
 KIND = {'chuchotement': 'en chuchotant', 'pensée': 'pensée intérieure, voix intime, proche du micro',
         'voix off': 'voix off, narrée'}
 PRIO = {'REN': 0, 'GÉRARD': 1}

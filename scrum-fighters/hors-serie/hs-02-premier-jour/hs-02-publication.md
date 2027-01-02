@@ -70,14 +70,14 @@ scrum fighters, premier jour, stage, stagiaire, premier emploi, onboarding, int�
 
 Tous deux finissent sur « PREMIER JOUR » COMPLET SUR LA CHAÎNE. Vidéo associée : « Premier jour ».
 
-### Short 1 : `hs-02-short-01-le-dernier.mp4` (plans 5 à 8, environ 45 s)
+### Short 1 : `hs-02-short-01-le-dernier.mp4` (plans 5 à 8, 50 s)
 - Ouverture : « Premier jour ? — Oui ! — Moi, c'est le dernier. Bon courage, petit. » (plan 6), puis la scène depuis le banc, jusqu'à « Il connaît mon prénom. »
 - Texte à l'image : MOI, C'EST / LE DERNIER
 - Couverture : `shorts/hs-02-miniature-short-01.jpg`
 - Titre YouTube : « Premier jour ? Moi, c'est le dernier. » #Shorts
 - Description : Deux heures sur un banc, et personne ne l'attendait. L'épisode complet est sur la chaîne. #ScrumFighters #PremierJour #anime
 
-### Short 2 : `hs-02-short-02-juste-coupe.mp4` (plans 18 à 23, environ 1 min 05)
+### Short 2 : `hs-02-short-02-juste-coupe.mp4` (plans 18 à 23, 1 min 06)
 - Ouverture : « Je n'ai rien inventé. J'ai juste coupé. » (Kevin, plan 23), puis les coupes depuis le début
 - Texte à l'image : J'AI JUSTE / COUPÉ
 - Couverture : `shorts/hs-02-miniature-short-02.jpg`

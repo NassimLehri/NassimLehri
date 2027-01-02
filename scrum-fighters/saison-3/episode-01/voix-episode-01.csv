@@ -1,0 +1,135 @@
+﻿id;minutage;plan;personnage;type;réplique;intention
+S3E01-001;0:01;1;NARRATEUR;voix off;"Tokyo. Un post-it, un seul mot : « Viens. »";
+S3E01-002;0:06;1;NARRATEUR;voix off;"Il pensait être attendu par son maître. Il était attendu par tout le monde.";
+S3E01-003;0:16;2;SOFIA;dialogue;"Ren… Ne te retourne pas.";figée
+S3E01-004;0:19;2;REN;dialogue;"Pourquoi ?";
+S3E01-005;0:22;2;SOFIA;dialogue;"Parce que tu es déjà là.";à voix basse
+S3E01-006;0:31;3;REN;pensée;"Je n’ai jamais croisé les bras comme ça.";abasourdi
+S3E01-007;0:38;4;VOYAGEUSE;dialogue;"Maître Takeda ! Je suis certifiée niveau deux !";émue
+S3E01-008;0:43;4;REN;dialogue;"Ren. Juste Ren.";gêné
+S3E01-009;0:46;4;VOYAGEUSE;dialogue;"« Juste Ren. » Merci, maître.";elle note, avec ferveur
+S3E01-010;0:54;5;NARRATEUR;voix off;"Scrum Fighters. Saison trois. Les Maîtres.";
+S3E01-011;1:02;6;CHEF D’ÉQUIPE;dialogue;"C’est un honneur. Nous vous appliquons depuis trois mois.";solennel
+S3E01-012;1:08;6;SOFIA;chuchotement;"Ils t’« appliquent ».";à l’oreille de Ren
+S3E01-013;1:16;7;REN;chuchotement;"Ils attendent quoi ?";
+S3E01-014;1:19;7;SOFIA;chuchotement;"Toi, je crois.";
+S3E01-015;1:27;8;REN;dialogue;"Pourquoi le verre d’eau ?";
+S3E01-016;1:30;8;CHEF D’ÉQUIPE;dialogue;"C’est page quarante, maître.";fier
+S3E01-017;1:36;9;REN;dialogue;"« Le maître boit. Alors, la réunion peut commencer. »";il lit, incrédule
+S3E01-018;1:42;9;REN;pensée;"Je n’ai jamais dit ça.";
+S3E01-019;1:48;10;REN;voix off;"Un jour, j’ai posé un verre devant un homme qui avait peur.";doux, il se souvient
+S3E01-020;1:54;10;REN;voix off;"C’était pour lui. Pas pour la réunion.";plus bas
+S3E01-021;2:02;11;SOFIA;dialogue;"Vous vouliez dire quelque chose ?";douce
+S3E01-022;2:06;11;HARUTO;dialogue;"Non, madame. Je suis serein.";sourire figé
+S3E01-023;2:13;12;CHEF D’ÉQUIPE;dialogue;"Zéro problème en trois mois. Pas un seul.";rayonnant
+S3E01-024;2:17;12;SOFIA;pensée;"Zéro. Chez nous, c’est un mauvais signe.";
+S3E01-025;2:24;13;HARUTO;dialogue;"Ma cliente attend depuis onze semaines. Je ne sais plus à qui le dire.";à voix basse, essoufflé
+S3E01-026;2:31;13;REN;dialogue;"À votre équipe. Ce matin. Maintenant.";direct
+S3E01-027;2:35;13;HARUTO;dialogue;"Je ne voulais pas vous décevoir, maître.";il baisse les yeux
+S3E01-028;2:41;14;REN;dialogue;"On ne va pas en parler ici. On va la voir. C’est à dix minutes.";décidé
+S3E01-029;2:48;14;MADAME HAYASHI;dialogue;"Onze semaines que j’écris à une adresse. Et vous, vous avez un visage ?";étonnée
+S3E01-030;2:56;15;MADAME HAYASHI;dialogue;"J’appuie ici, et la commande disparaît. Alors j’écris tout. La nuit, je recopie. Trois cent quarante bouquets.";lasse, sans colère
+S3E01-031;3:05;15;SOFIA;dialogue;"Et qu’est-ce que vous avez perdu, pendant ces onze semaines ?";attentive
+S3E01-032;3:11;15;MADAME HAYASHI;dialogue;"Deux mariages. Et l’anniversaire de ma petite-fille.";plus bas
+S3E01-033;3:18;16;HARUTO;dialogue;"Ce n’est pas le bouton ! C’est la confirmation. Je peux corriger ça ce soir. Une heure, peut-être deux.";vif, il revit
+S3E01-034;3:27;16;HARUTO;dialogue;"Onze semaines. Pour une heure. Il suffisait que je le dise.";il s’arrête, la gorge serrée
+S3E01-035;3:35;17;HARUTO;dialogue;"C’est à quelle page, maître ? Aller voir les gens ?";sincère
+S3E01-036;3:41;17;REN;dialogue;"Je ne crois pas que ce soit dans le livre.";troublé
+S3E01-037;3:45;17;HARUTO;dialogue;"Alors pourquoi vous ne l’avez pas écrit ?";sans reproche
+S3E01-038;3:54;18;REN;pensée;"Onze semaines de silence. Il croyait me faire honneur.";saisi
+S3E01-039;3:59;18;SOFIA;voix off;"Ren. Combien ils sont, comme lui ?";
+S3E01-040;4:04;18;REN;dialogue;"Douze mille. C’était écrit sur l’écran.";la voix blanche
+S3E01-041;4:12;19;SOFIA;dialogue;"C’est plus petit que dans tes histoires.";amusée
+S3E01-042;4:17;19;REN;dialogue;"Lui aussi. Ne le lui dis pas.";un sourire
+S3E01-043;4:22;20;OKABE;dialogue;"Tu es en retard. Le thé est froid.";impassible
+S3E01-044;4:27;20;REN;dialogue;"Vous dites ça chaque fois.";
+S3E01-045;4:30;20;OKABE;dialogue;"Tu es en retard chaque fois.";
+S3E01-046;4:36;21;OKABE;dialogue;"Et vous êtes la dame aux quatre cents exigences.";malicieux
+S3E01-047;4:41;21;SOFIA;dialogue;"Il en reste deux.";
+S3E01-048;4:44;21;OKABE;dialogue;"Ah. Alors c’est vous, le maître.";ravi
+S3E01-049;4:52;22;REN;dialogue;"Vous avez des invités.";surpris
+S3E01-050;4:56;22;OKABE;dialogue;"Des élèves. Tu croyais être le seul ?";amusé
+S3E01-051;5:03;23;AWA;dialogue;"Awa. Urgences de Dakar. Dans mon service, si je parle trop, quelqu’un attend. Alors, bonjour.";directe, ferme, sans agressivité
+S3E01-052;5:14;24;KENJI;dialogue;"Kenji. Je fabrique des pompes à eau. Il m’a renvoyé, une fois. Demande-lui pourquoi.";malicieux, lent
+S3E01-053;5:21;24;OKABE;voix off;"Bois ton thé.";sec, affectueux
+S3E01-054;5:26;25;INGRID;dialogue;"Ingrid. J’ai cent quatre-vingts collègues. Ils ont entre six et douze ans.";enjouée
+S3E01-055;5:36;26;TIAGO;dialogue;"Tiago. On est cinq. On a déjà jeté quatre produits. Le cinquième est pas mal.";détendu
+S3E01-056;5:45;27;REN;pensée;"Je suis venu recevoir une leçon.";
+S3E01-057;5:49;27;OKABE;dialogue;"Explique-moi. Qui est cet homme ?";calme, tranchant
+S3E01-058;5:56;28;REN;dialogue;"… C’est moi.";à peine audible
+S3E01-059;5:59;28;AWA;dialogue;"Non. Lui, il n’a jamais peur.";nette
+S3E01-060;6:05;29;KENJI;dialogue;"Il n’a jamais tort.";sec
+S3E01-061;6:09;30;INGRID;dialogue;"Il ne rit pas une seule fois. J’ai vérifié.";grave, pour une fois
+S3E01-062;6:14;31;TIAGO;dialogue;"Deux cents pages. Et pas un seul client.";désarmé
+S3E01-063;6:21;32;REN;dialogue;"Vous l’avez tous lu ?";
+S3E01-064;6:24;32;AWA;dialogue;"Mon directeur me l’a offert. Il pensait que j’étais trop bruyante.";
+S3E01-065;6:31;32;INGRID;dialogue;"Un parent d’élève. Mes enfants ont dessiné des moustaches sur toutes les photos. Tu es très bien, en moustache.";hilare
+S3E01-066;6:40;32;TIAGO;dialogue;"Un investisseur. Il a dit : « Faites comme lui, et je signe. »";
+S3E01-067;6:46;32;KENJI;dialogue;"Moi, c’est un apprenti. Il l’avait caché dans son casier. Comme s’il avait honte de ne pas y arriver.";plus grave
+S3E01-068;6:58;33;SOFIA;dialogue;"Il n’y a pas Yuki. Ni Marco, ni Jo, ni Kevin. La nuit de la grande panne, tu l’as passée tout seul, d’après eux.";blessée
+S3E01-069;7:07;33;SOFIA;dialogue;"Ren… il n’y a personne.";la voix qui se brise
+S3E01-070;7:15;34;NARRATEUR;voix off;"Face à lui : un homme sans peur, sans erreur, et sans équipe.";
+S3E01-071;7:21;34;NARRATEUR;voix off;"Son pire adversaire porte son nom.";
+S3E01-072;7:28;35;OKABE;dialogue;"Les livres ne poussent pas tout seuls. Qui l’a arrosé ?";sans le regarder
+S3E01-073;7:37;36;CLARA;dialogue;"Le poste est à vous, monsieur Takeda. Un institut entier, toute une équipe, et personne au-dessus de vous.";chaleureuse, sincère
+S3E01-074;7:46;36;REN;dialogue;"Merci. Mais on m’attend chez moi. Pour les cafés.";souriant
+S3E01-075;7:53;37;CLARA;dialogue;"À trente ans, je suis tombée dans un ascenseur. Quatorzième étage. On a cru que j’étais fatiguée.";plus bas, elle se souvient
+S3E01-076;8:02;37;CLARA;dialogue;"Combien de gens sont dans cet ascenseur, ce soir ?";très sincère
+S3E01-077;8:11;38;REN;pensée;"Quatre cents entreprises attendent, et j’ai promis : une équipe à la fois. Il me faudrait trois vies.";touché, pressé
+S3E01-078;8:23;39;CLARA;dialogue;"Alors, prêtez-moi vos notes. J’en ferai un petit livre. Il ira là où vous n’irez jamais, chez des gens que personne ne vient voir.";douce, passionnée
+S3E01-079;8:33;40;MONSIEUR H.;voix off;"Votre nom sur chaque bureau. Vous serez riche. Et célèbre.";glacé, en écho
+S3E01-080;8:39;40;REN;voix off;"À lui, j’avais dit non. Il voulait la vendre.";
+S3E01-081;8:47;41;REN;voix off;"Elle, elle voulait aider. Alors, je n’ai pas eu peur.";doux, et un peu triste
+S3E01-082;8:55;42;CLARA;voix off;"Lisez quand même la dernière page.";bienveillante
+S3E01-083;9:00;42;REN;voix off;"Mon train part dans neuf minutes. Je vous fais confiance.";pressé
+S3E01-084;9:09;43;SOFIA;dialogue;"Elle disait quoi, la dernière page ?";
+S3E01-085;9:15;43;SOFIA;dialogue;"Tu ne l’as pas lue.";à voix basse, sans colère
+S3E01-086;9:22;44;DAICHI;dialogue;"C’est comme ça que j’ai commencé. Une bonne idée, et quelqu’un de gentil pour la multiplier par quatre cents.";grave, sans reproche
+S3E01-087;9:31;44;DAICHI;dialogue;"Un matin, elle marche sans toi. Le lendemain, elle marche sur les gens.";plus bas
+S3E01-088;9:42;45;RÉCEPTIONNISTE;dialogue;"Monsieur Takeda ? Vous êtes déjà rentré ?";étonnée
+S3E01-089;9:50;46;LÉO;dialogue;"Pas encore. Enfin, non. Léo Marchand. Takeda Certified. Niveau trois.";très raide
+S3E01-090;9:59;47;HÉLÈNE;dialogue;"Notre plus gros client ne signe plus sans le label Takeda.";grave
+S3E01-091;10:05;47;JO;dialogue;"Le label de Ren. Pour l’équipe de Ren.";sec
+S3E01-092;10:09;47;HÉLÈNE;dialogue;"Je leur ai dit. Ils m’ont demandé si Ren avait son certificat.";lasse
+S3E01-093;10:18;48;YUKI;dialogue;"Un tiers de ce qu’on gagne. Si on dit non, on ne paie pas tout le monde au printemps.";inquiète
+S3E01-094;10:26;48;MARCO;dialogue;"Et si on dit oui, on demande à un livre la permission de travailler comme on travaille déjà.";révolté
+S3E01-095;10:34;48;JO;dialogue;"On pourrait appeler Ren.";
+S3E01-096;10:40;49;KEVIN;dialogue;"Il est à Tokyo pour apprendre quelque chose. On peut bien faire un audit sans lui.";calme
+S3E01-097;10:47;49;KEVIN;dialogue;"On ne change rien, on ne cache rien. On se montre comme on est. Et on regarde ce que ça donne.";décidé
+S3E01-098;10:56;49;NADIA;dialogue;"Et si on rate ?";petite voix
+S3E01-099;10:59;49;KEVIN;dialogue;"On ne peut pas rater Ren. On travaille avec lui depuis le début.";un sourire inquiet
+S3E01-100;11:08;50;NADIA;chuchotement;"Il fait quoi, là ?";
+S3E01-101;11:11;50;KEVIN;chuchotement;"Je crois qu’il fait Ren.";
+S3E01-102;11:17;51;LÉO;dialogue;"Page trois. « Le maître arrive les mains vides. »";il récite
+S3E01-103;11:22;51;NADIA;dialogue;"Il l’a dit, ou il l’a fait ?";curieuse
+S3E01-104;11:26;51;MARCO;dialogue;"Ici, il arrive avec sept cafés.";pince-sans-rire
+S3E01-105;11:33;52;LÉO;dialogue;"Il vous manque neuf colonnes.";appliqué
+S3E01-106;11:37;52;YUKI;dialogue;"On en a cinq. C’est nous qui les avons choisies.";fière
+S3E01-107;11:43;52;LÉO;dialogue;"On a le droit ?";sincère, émerveillé
+S3E01-108;11:48;53;MARCO;dialogue;"Cent douze défauts, et je n’en suis qu’au chapitre deux. Il dit qu’un bon testeur ne contredit jamais. Trente ans que je fais mal mon métier !";scandalisé, hilare
+S3E01-109;12:02;54;LÉO;dialogue;"Rires : deux. Tensions exprimées : une.";il écrit
+S3E01-110;12:06;54;KEVIN;dialogue;"C’est grave ?";amusé
+S3E01-111;12:09;54;LÉO;dialogue;"Je ne sais pas. J’ai audité trente et une équipes. C’est la première que j’entends rire.";un temps, désarmé
+S3E01-112;12:21;55;LÉO;pensée;"Reste calme. Lui, il reste toujours calme.";il lutte, souffle court
+S3E01-113;12:31;56;REN;dialogue;"Donnez-moi une semaine. J’arrête tout, et j’écris le vrai livre.";tendu
+S3E01-114;12:38;56;OKABE;dialogue;"Et qui lira le vrai ?";paisible
+S3E01-115;12:41;56;REN;dialogue;"Ceux qui… suivent le faux.";il s’entend parler
+S3E01-116;12:45;56;OKABE;dialogue;"Hm.";
+S3E01-117;12:49;57;OKABE;dialogue;"Tu as vu un homme se taire, ce matin. Et toi, ce soir, tu veux parler plus fort que le livre.";lent
+S3E01-118;12:57;57;REN;dialogue;"Il souffre à cause de moi. Je ne peux pas rester assis.";blessé
+S3E01-119;13:03;57;OKABE;dialogue;"Tu veux réparer. C’est gentil. Mais tu ne sais pas encore ce qui est cassé.";doux, précis
+S3E01-120;13:15;58;OKABE;dialogue;"Trois mois. Quatre maisons. Pas de titre. Pas de conseil.";solennel
+S3E01-121;13:21;58;REN;dialogue;"Et je fais quoi ?";
+S3E01-122;13:24;58;OKABE;dialogue;"Tu regardes.";très simple
+S3E01-123;13:29;59;AWA;dialogue;"On commence chez moi. Nuit de samedi, quarante personnes qui attendent. Prends de bonnes chaussures. Et laisse ton feutre ici.";sourire en coin, décidée
+S3E01-124;13:42;60;OKABE;dialogue;"Vous n’avez rien vu.";à voix basse
+S3E01-125;13:45;60;SOFIA;dialogue;"Je ne lui mens pas, monsieur.";douce et ferme
+S3E01-126;13:49;60;OKABE;dialogue;"Alors dites-lui que j’ai ri.";il sourit
+S3E01-127;13:57;61;SOFIA;voix off;"Tu écris quoi ?";tendre
+S3E01-128;14:00;61;REN;dialogue;"Rien. C’est un début.";apaisé, souriant
+S3E01-129;14:07;62;LÉO;dialogue;"J’ai recompté trois fois. J’ai même compté les sourires. Je suis désolé.";mal à l’aise, sincère
+S3E01-130;14:20;63;NADIA;dialogue;"Attendez. L’équipe de Ren… n’est pas conforme à Ren ?";stupéfaite
+S3E01-131;14:30;64;KEVIN;dialogue;"Monsieur Takeda ? C’est Kevin. On vous a raté. De cinquante-neuf pour cent.";pince-sans-rire
+S3E01-132;14:46;65;NARRATEUR;voix off;"Scrum Fighters. À suivre : « La file ».";
+S3E01-133;14:54;66;ASSISTANT;dialogue;"Le kit pour l’hôpital de Dakar est prêt.";
+S3E01-134;14:58;66;CLARA;dialogue;"Envoyez-le vite. Il y a des gens qui attendent.";sincère, émue
