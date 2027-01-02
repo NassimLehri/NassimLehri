@@ -73,7 +73,7 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 
 | Personnage | Qui | Apparence | Sa façon de se défiler |
 |---|---|---|---|
-| **Corinne Vasseur** | 52 ans, Product Manager, la plus ancienne | carré blond cendré, **foulard violet**, lunettes en demi-lune | « Tu as raison. Vas-y, toi. » Puis elle répète tout à Kessler. Elle a peur qu'on lui retire son produit |
+| **Corinne Lambert** | 52 ans, Product Manager, la plus ancienne | carré blond cendré, **foulard violet**, lunettes en demi-lune | « Tu as raison. Vas-y, toi. » Puis elle répète tout à Kessler. Elle a peur qu'on lui retire son produit |
 | **Hugo Delcourt** | 36 ans, Product Manager, ambitieux | cheveux châtains coiffés en arrière, **pull vert d'eau**, montre voyante | « Ce n'est pas le bon moment. » Il rit avec Kessler et vise la place de Royer |
 | **Sandrine Maillard** | 47 ans, Delivery Manager | cheveux courts poivre et sel, **veste bordeaux**, trois téléphones | « Moi, tant que ça livre… » C'est son rôle de protéger les équipes. Elle le sait, et c'est ce qui la ronge |
 

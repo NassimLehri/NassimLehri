@@ -1,6 +1,6 @@
 # SCRUM FIGHTERS, saison 3 : « Les Maîtres »
 
-Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que la saison 2. Script écrit : épisode 1 (`episode-01/s3-episode-01-script.md`). Fiches : `s3-prompts-fiches.md`.
+Plan détaillé, épisode par épisode. 7 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que la saison 2. Scripts écrits : épisode 1 (`episode-01/s3-episode-01-script.md`) et épisode 2 (`episode-02/s3-episode-02-script.md`). Une fois les 7 scripts écrits, passer à la saison 4 (`../saison-4/s4-plan-saison.md`). Fiches : `s3-prompts-fiches.md`.
 
 **Validé par l'utilisateur** : la chute de Léo à l'épisode 5, et Ren absent du dernier plan sur le toit (épisode 7).
 
