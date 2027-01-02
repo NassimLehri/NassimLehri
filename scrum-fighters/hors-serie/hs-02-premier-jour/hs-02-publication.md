@@ -3,9 +3,9 @@
 **À publier entre les saisons 1 et 2**, après « Trop junior » et avant « Le badge ». Il ne dévoile rien de la saison 2, mais il reprend des moments de la saison 1 (dont l'épisode 7) : à sortir après elle.
 
 Fichiers :
-- Vidéo : `scrum-fighters-hs-02-1080p.mp4` (environ 8 min). Rendu quand les 72 répliques seront en voix Gemini ou AI Studio.
+- Vidéo : `scrum-fighters-hs-02-1080p.mp4` (environ 8 min). Rendue : les 72 répliques sont en voix Gemini ou AI Studio.
 - Miniature : `hs-02-miniature-b.jpg` (1280x720, « 6 MINUTES EFFACÉES »), dans `miniatures-ab/`
-- Shorts : 2 vidéos à rendre après l'épisode, couvertures prêtes dans `shorts/`
+- Shorts : 2 vidéos rendues, couvertures dans `shorts/`
 
 ## Titre (à copier)
 
@@ -24,20 +24,20 @@ SCRUM FIGHTERS est une série animée originale, style anime des années 90, sur
 ▶️ Toute la saison 1 : [colle ici le lien de la playlist]
 ▶️ Épisode 4, où la vidéo coupée fait basculer l'histoire : [colle ici le lien de l'épisode 4]
 
-⏱️ Chapitres (provisoires, à recaler sur la vidéo finale)
+⏱️ Chapitres
 0:00 Pourquoi il a gardé la vidéo
 0:27 Au pied de la Tour
 0:40 Personne ne l'attendait
 0:52 « Moi, c'est le dernier »
-1:05 Le premier bonjour
+1:04 Le premier bonjour
 1:48 Un jour dans la Tour
 2:31 Le cordon rouge
-3:09 Une ou deux choses à enlever
-4:00 « J'ai juste coupé »
-4:12 Le nouveau Scrum Master
+3:08 Une ou deux choses à enlever
+3:59 « J'ai juste coupé »
+4:11 Le nouveau Scrum Master
 5:16 La nuit
-5:55 Tirer le cordon
-6:21 Ceux qui n'étaient pas descendus
+5:54 Tirer le cordon
+6:20 Ceux qui n'étaient pas descendus
 7:01 Le deuxième bonjour
 
 🔔 Abonne-toi pour la saison 2 : « L'Empire Hegemon ».
