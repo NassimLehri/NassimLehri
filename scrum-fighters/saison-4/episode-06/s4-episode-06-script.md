@@ -369,7 +369,7 @@ Suite directe de l'épisode 5. Même format que les épisodes. Pour la synthèse
 - **Chaque lieu a sa couleur et son bruit**, les mêmes qu'à la saison 3. Un seul plan doit suffire pour les reconnaître. Décors et fiches déjà prêts.
 - **Ne jamais expliquer une organisation.** Aucun nom de méthode n'est prononcé. Kevin voit, demande, et se trompe de question.
 - **La vraie découverte** est au plan 39 : ce n'est pas l'organisation qui protège les gens, c'est qu'ils regardent, et qu'ils le disent.
-- **Miroirs** : 5 et 9 (la porte claquée, le verre d'eau de l'épisode 2), 10 et 45 (le métier), 15 et 46 (la page des noms), 23 et l'épisode 1 (« j'ai un doute » contre « Non »), 26 et l'épisode 1 (les applaudissements), 64 et l'épisode 2 (23 h 52).
+- **Miroirs** : 5 et 9 (la porte claquée, le verre d'eau de l'épisode 2), 10 et 45 (le métier), 15 et 46 (la page des noms), 23 et l'épisode 1 (« j'ai un doute » contre « Non »), 26 et l'épisode 1 (les applaudissements), 64 et l'épisode 2 (23 h 50).
 - **Hors-série 7** : le publier avant la saison. La porte sous la pluie et « plus besoin de moi » en viennent.
 - **Sofia** reste assise, loin de la table, sous un gros pull. Personne ne demande pourquoi.
 - **Gérard** ne demande pas pardon à Kevin ici : il l'a fait en son temps. Sa dette est ailleurs.

@@ -1,6 +1,6 @@
 # SCRUM FIGHTERS, saison 4 : « Les Témoins »
 
-Plan détaillé, épisode par épisode. 8 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que les saisons 2 et 3. Aucun script écrit à ce jour.
+Plan détaillé, épisode par épisode. 8 épisodes d'environ 11 minutes (110 à 120 répliques, 50 à 55 plans chacun), même style et même moteur que les saisons 2 et 3. **Les 8 scripts sont écrits** (`episode-0N/s4-episode-0N-script.md`) : en cas de différence avec ce plan, c'est le script qui fait foi.
 
 ---
 
