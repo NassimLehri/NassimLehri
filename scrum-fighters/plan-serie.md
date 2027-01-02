@@ -4,13 +4,16 @@ Document de travail : la feuille de route de la série. On y note les idées à 
 
 ---
 
-## 1. Les 3 saisons (trilogie)
+## 1. Les saisons
 
 | Saison | Titre | Adversaire | Thème | Ce que Ren apprend |
 |---|---|---|---|---|
 | 1 (publiée et en cours) | **L'Éveil du Sprint** | Gérard Bastion, un manager | Le contrôle par la peur, les rumeurs et l'épuisement | Ne plus se battre seul |
 | 2 (scriptée) | **L'Empire Hegemon** | Hegemon et Monsieur H. : un système qui a racheté l'agilité | La mesure qui devient un objectif, la surveillance, le pardon | Aider même ceux qui l'ont détruit |
 | 3 (plan détaillé écrit, scripts à écrire) | **Les Maîtres** | Ren lui-même, devenu une légende | Le culte du héros, l'agilité devenue un produit à son nom | Disparaître pour que les autres continuent |
+| 4 (plan détaillé écrit) | **Les Témoins** | Fabien Kessler, un RTE que personne n'ose contredire | Le contrôle grâce au silence des autres | C'est Kevin qui apprend : ne pas lutter seul, réunir les témoins |
+
+> Saison 4, épisode par épisode : `saison-4/s4-plan-saison.md`. Kevin en est le héros, et Lwiz, la fille de Ren et Sofia, y apparaît vingt-cinq ans plus tard.
 
 ### Saison 3 : « Les Maîtres » (proposition)
 > Plan détaillé, épisode par épisode : `saison-3/s3-plan-saison.md`. En cas de différence, c'est lui qui fait foi.
@@ -96,7 +99,9 @@ Cet épisode est celui qui relie tous les autres : il explique qui est Ren avant
 
 **L'idée** : après la saison 3, une suite qui se passe 20 à 25 ans plus tard. Ren a fondé une famille, et **sa fille** devient l'héritière de sa façon de faire, dans un monde du travail qui a encore changé (IA, télétravail, équipes dispersées dans le monde entier).
 
-**Avec qui ?** Deux pistes, à choisir avant la saison 3 pour semer les indices :
+**Décision de l'utilisateur** : Lwiz est la fille de Ren et de **Sofia**. Elle apparaît dès la saison 4.
+
+**Avec qui ?** Les deux pistes étudiées :
 
 | | **Sofia** | **Yuki** |
 |---|---|---|
