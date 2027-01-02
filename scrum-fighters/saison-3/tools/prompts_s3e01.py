@@ -99,6 +99,89 @@ im('61', 'Quarante_et_un', "même salle. L'équipe de DOS, en rang, face au gran
 im('62', 'On_vous_a_rate', "même salle. Au premier plan, Kevin, le téléphone à l'oreille, pince-sans-rire. Au fond, Léo s'est assis PAR TERRE, seul, sous l'écran rouge, la tête basse, le livre à côté de lui. Plan moyen, grande profondeur.", 'KEVIN LEO', 'ecran', "Exactement deux personnes.", [M, E], ['61', '44'])
 im('64', 'Le_kit_de_Dakar', "l'INSTITUT LUMEN, la nuit : le bureau vitré de Clara, un mur entier couvert de LETTRES et de cartes de remerciement. Clara les regarde, sincèrement émue. Son assistant entre, un gros CARTON dans les bras. Plan moyen large.", 'CLARA ASSIST', 'lumen', "Exactement deux personnes. Lettres et carton sans texte.", [M], ['34'])
 
+# --- NOUVEAU FORMAT (images 45 et suivantes) : la scène dès la première ligne, le lieu, la place de chacun, les absents.
+TOUR = "Ce n'est PAS le Japon : aucun jardin, aucun érable, aucune maison en bois."
+OPEN = "l'OPEN SPACE de la Tour, comme sur ton image 45 : grandes vitres, bureaux, tableau blanc avec des post-it. Lumière d'automne claire. " + TOUR
+NUIT = "la terrasse en bois et le JARDIN JAPONAIS d'Okabe, LA NUIT, comme sur ton image 54 : lanternes orange, érable rouge, lune, ciel bleu nuit."
+ECRAN = "une salle de la Tour, LE SOIR, comme sur ton image 60 : pièce sombre, grand ÉCRAN au mur, ville de nuit derrière les vitres. " + TOUR
+AT, AN = "Ren, Sofia, Daichi et Okabe ne sont PAS dans cette image.", "Léo, Clara et l'équipe de la Tour ne sont PAS dans cette image."
+N = {}
+def nv(n, une, lieu, places, absents, fin, refs, modele=()): N[n] = dict(une=une, lieu=lieu, places=places, absents=absents, fin=fin, refs=refs, modele=modele)
+nv('45', "dans un bureau moderne, une femme aux cheveux auburn tient une LETTRE et parle à cinq collègues debout face à elle.",
+   "l'OPEN SPACE de la planche des décors (case « L'OPEN SPACE ») : grandes vitres, bureaux, tableau blanc avec des post-it. Lumière d'automne claire. " + TOUR,
+   [("À gauche, debout, l'air lasse, la lettre à la main", 'HELENE'), ("À droite, debout, tous tournés vers Hélène, inquiets", 'JO YUKI MARCO KEVIN NADIA')],
+   AT, "Exactement six personnes. Plan moyen large. Aucune écriture lisible sur la lettre.", [E, D])
+nv('46', "six collègues debout en CERCLE dans un bureau regardent une LETTRE posée sur un tabouret, au centre.", OPEN,
+   [("En cercle autour du tabouret, tous tournés vers la lettre. Yuki est inquiète, Marco croise les bras, Jo se gratte la nuque", 'YUKI MARCO JO KEVIN NADIA HELENE')],
+   AT, "Exactement six personnes. Vue légèrement de haut. La lettre est seule sur le tabouret, sans écriture lisible.", [E], ['45'])
+nv('47', "gros plan sur un jeune homme à lunettes RONDES qui vient de prendre une décision, et une jeune femme à côté de lui qui le regarde.", OPEN,
+   [("Au centre, de face, calme, il remonte ses lunettes d'un doigt, petit sourire inquiet", 'KEVIN'), ("À droite, tournée vers lui, attentive", 'NADIA')],
+   AT, "Exactement deux personnes. Plan rapproché, le bureau est flou derrière eux.", [E], ['45'])
+nv('48', "scène COMIQUE : un jeune homme ROUX, seul au milieu d'un bureau, BRAS CROISÉS et YEUX FERMÉS, essaie d'avoir l'air d'un sage ; deux collègues l'espionnent derrière une plante verte.", OPEN,
+   [("Au centre, debout, le front crispé d'effort, un verre d'eau posé sur un bureau à côté de lui", 'LEO'), ("Au premier plan à gauche, accroupis derrière la plante, perplexes", 'NADIA KEVIN')],
+   AT, "Exactement trois personnes. Plan moyen large.", [M, E], ['44', '45'])
+nv('49', "un jeune homme ROUX lit à voix haute un LIVRE BLANC, un doigt en l'air, devant une jeune femme qui prend des notes.", OPEN,
+   [("À gauche, très sérieux, le livre ouvert dans une main, l'index levé", 'LEO'), ("Au milieu, face à lui, le carnet ouvert et le crayon prêt, elle lui pose une question", 'NADIA'), ("À droite, derrière Nadia, amusé, il porte un PLATEAU avec des gobelets de café", 'MARCO')],
+   AT, "Exactement trois personnes. Plan moyen. Aucune écriture lisible dans le livre.", [M, E], ['44', '45'])
+nv('50', "une jeune femme en sweat VERT montre un TABLEAU BLANC à cinq colonnes à un jeune homme ROUX émerveillé.",
+   "devant le TABLEAU KANBAN de la planche des décors : CINQ colonnes et des post-it de couleur, tous vierges. Bureau clair, grandes vitres. " + TOUR,
+   [("À gauche du tableau, tranquille et fière, la main ouverte vers les colonnes", 'YUKI'), ("À droite, un doigt levé pour compter les colonnes, il s'est arrêté, les yeux grands ouverts d'admiration", 'LEO')],
+   AT, "Exactement deux personnes. Exactement cinq colonnes, sans aucun titre. Plan moyen.", [M, E, D], ['44'])
+nv('51', "un homme à barbe grise, un STYLO ROUGE à la main, corrige avec indignation un LIVRE BLANC déjà couvert de marques rouges.", OPEN,
+   [("Assis à son bureau, de face, hilare et scandalisé, la bouche ouverte, le livre ouvert devant lui", 'MARCO')],
+   AT, "Marco est SEUL. Plan rapproché. Le livre a une tranche DORÉE. Les marques rouges sont des traits, des croix et des cercles, aucune lettre.", [E], ['45'])
+nv('52', "cinq collègues debout devant un tableau ÉCLATENT DE RIRE ; à l'écart, un jeune homme ROUX prend des notes et a très envie de rire aussi.", OPEN,
+   [("À gauche et au centre, en demi-cercle devant le tableau, tous en train de rire", 'KEVIN YUKI JO MARCO NADIA'), ("À droite, à trois pas du groupe, le livre sous le bras, il écrit dans un petit carnet et retient un sourire", 'LEO')],
+   AT, "Exactement six personnes. Plan large.", [M, E], ['44', '45'])
+nv('53', "un jeune homme ROUX, seul dans un couloir vide, appuie son FRONT contre le mur et serre les poings.",
+   "un COULOIR de bureau vide et gris, portes fermées, lumière froide au plafond. " + TOUR,
+   [("De profil, les yeux serrés, ses manches trop longues froissées dans ses poings ; son livre blanc est tombé à ses pieds", 'LEO')],
+   AT, "Léo est SEUL. Émotion sincère et triste, pas comique. Plan moyen rapproché.", [M], ['44'])
+nv('54', "la NUIT, dans un jardin japonais, un homme en blazer marine, debout et agité, un téléphone à la main, parle à un vieux maître assis et calme.",
+   "la terrasse en bois et le JARDIN d'Okabe, comme sur ton image 22, mais LA NUIT : lanternes orange allumées, érable rouge, lune, ciel bleu nuit.",
+   [("À droite, debout sur la terrasse, tendu, une main ouverte, le téléphone dans l'autre", 'REN'), ("À gauche, assis en tailleur sur un coussin, immobile, il l'écoute", 'OKABE')],
+   "Sofia et les quatre maîtres ne sont PAS dans cette image.", "Exactement deux personnes. Plan moyen large. Écran du téléphone noir. Soigne ce jardin de nuit : il servira de modèle aux images suivantes.", [M], ['22'])
+nv('55', "gros plan, la NUIT, sur le visage grave et tendre d'un vieux maître japonais éclairé par une LANTERNE.", NUIT,
+   [("Au centre, de face, éclairé par la lanterne posée devant lui", 'OKABE'), ("Au premier plan à droite, flou, de profil, silencieux, la tête un peu baissée", 'REN')],
+   AN, "Exactement deux personnes. Gros plan. Seul Okabe est net.", [M], ['54'])
+nv('56', "la NUIT, un vieux maître japonais présente d'un grand geste quatre personnes debout côte à côte sous un ÉRABLE ROUGE, éclairées par des lanternes.", NUIT,
+   [("À gauche, debout, le bras tendu vers les quatre maîtres", 'OKABE'), ("Au fond, sous l'érable, de gauche à droite, debout, tournés vers Ren", 'AWA KENJI INGRID TIAGO'), ("Au premier plan, au centre, de DOS, il les regarde", 'REN')],
+   "Sofia, Léo et Clara ne sont PAS dans cette image.", "Exactement six personnes. Plan large, épique.", [M], ['54', '22', '23'])
+nv('57', "la NUIT, une infirmière au FOULARD JAUNE, un gros SAC de voyage sur l'épaule, passe devant un homme surpris qui tient un FEUTRE.", NUIT,
+   [("À gauche, en marche, sans s'arrêter, un sourire en coin, le sac sur l'épaule", 'AWA'), ("À droite, immobile, pris de court, un gros feutre noir à la main", 'REN')],
+   AN, "Exactement deux personnes. Plan moyen.", [M], ['54', '23'])
+nv('58', "la NUIT, la main d'un vieux maître TREMBLE sur une théière ; une femme pose doucement sa main sur la théière pour la lui prendre.", NUIT,
+   [("À gauche, assis devant la table basse, la main sur l'anse de la théière en fonte ; il sourit à Sofia pour la rassurer", 'OKABE'), ("À droite, agenouillée près de lui, le regard inquiet, une main sur la théière", 'SOFIA')],
+   "Ren, Léo et Clara ne sont PAS dans cette image.", "Exactement deux personnes et une seule théière. Plan rapproché. Un peu de thé renversé sur le bois. Mains très soignées.", [M], ['54'])
+nv('59', "la NUIT, sous la lune, un homme assis sur une terrasse en bois ouvre un CARNET NEUF à la première page toute BLANCHE.", NUIT,
+   [("Assis en tailleur, de trois quarts, le crayon suspendu au-dessus de la page, un petit sourire", 'REN')],
+   AN, "Ren est SEUL. Plan rapproché. La page est entièrement blanche.", [M], ['54'])
+nv('60', "le SOIR, un jeune homme ROUX, malheureux, une télécommande à la main, se tourne vers cinq collègues devant un grand ÉCRAN ÉTEINT.",
+   "l'open space de la planche des décors (case « LE GRAND ÉCRAN »), LE SOIR : pièce sombre, un très grand écran NOIR et vide au mur, ville de nuit derrière les vitres. " + TOUR,
+   [("À gauche, à côté de l'écran, le doigt sur le bouton, l'air désolé", 'LEO'), ("À droite, debout, ils attendent, tendus", 'KEVIN NADIA YUKI JO MARCO')],
+   AT, "Exactement six personnes. Plan moyen large. Soigne l'écran : il servira de modèle.", [M, E, D], ['44'])
+nv('61', "cinq personnes vues de DOS, en rang, face à un immense écran entièrement ROUGE qui éclaire la pièce.", ECRAN,
+   [("De gauche à droite, tous de dos, silhouettes découpées par la lumière rouge", 'KEVIN NADIA YUKI JO MARCO')],
+   "Léo, Ren et Sofia ne sont PAS dans cette image.", "Exactement cinq personnes, aucun visage visible. Plan large. L'écran est un aplat ROUGE uni, sans rien dessus : j'ajoute le chiffre.", [E], ['60'])
+nv('62', "au premier plan, un jeune homme à lunettes RONDES téléphone ; loin derrière lui, un jeune homme ROUX est assis PAR TERRE, seul, sous un écran rouge.", ECRAN + " L'écran est un aplat ROUGE uni, vide.",
+   [("Au premier plan à gauche, le téléphone à l'oreille, pince-sans-rire", 'KEVIN'), ("Au fond à droite, assis par terre contre le mur, la tête basse, le livre à côté de lui", 'LEO')],
+   AT, "Exactement deux personnes. Plan moyen, grande profondeur.", [M, E], ['60', '44'])
+nv('64', "la NUIT, une femme blonde en tailleur IVOIRE regarde avec émotion un mur entier de LETTRES de remerciement ; un assistant entre, un CARTON dans les bras.",
+   "le grand bureau vitré de Clara à Lyon, comme sur ton image 34, mais LA NUIT : ville allumée derrière les vitres, lampe dorée, un mur couvert de lettres et de cartes.",
+   [("Au centre, de trois quarts, une main posée près des lettres, sincèrement émue", 'CLARA'), ("À droite, sur le seuil, un gros carton fermé dans les bras", 'ASSIST')],
+   "Ren, Sofia et Léo ne sont PAS dans cette image.", "Exactement deux personnes. Plan moyen large. Lettres et carton sans écriture lisible.", [M], ['34'])
+
+def nouveau(d):
+    b = f"Dessine UNE SEULE image : {d['une']}\n\nLieu : {d['lieu']}\n"
+    for place, ps in d['places']: b += f"\n{place} :\n" + "\n".join("- " + C[q] for q in ps.split()) + "\n"
+    pl = "de la planche jointe ; ne recopie ni sa grille" if len(d['refs']) == 1 else "des planches jointes ; ne recopie ni leur grille"
+    b += f"\n{d['fin']} {d['absents']} Les visages et les vêtements viennent {pl} ni les légendes."
+    if d['modele']: b += (" L'image" if len(d['modele']) == 1 else " Les images") + " " + ", ".join(d["modele"]) + (" sert" if len(d['modele']) == 1 else " servent") + " seulement de modèle pour le lieu et les visages : dessine une NOUVELLE scène."
+    b = b.replace("ton image", "l'image jointe")
+    return b + "\n\nMains nues et naturelles à cinq doigts. Aucun texte lisible, chiffre ni logo.\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. Format paysage 16:9."
+for d in I:
+    if d['n'] in N: d.update(refs=N[d['n']]['refs'], modele=N[d['n']]['modele'], neuf=nouveau(N[d['n']]))
+
 out = [f"""# S3E01 « La Méthode Takeda » : prompts des {len(I)} images
 
 1. Ouvre une **nouvelle conversation** pour chaque image et colle un seul bloc.
@@ -129,8 +212,21 @@ for d in I:
     if d['modele']: t += (" L'autre image jointe sert" if len(d['modele']) == 1 else " Les autres images jointes servent") + " de modèle pour garder les mêmes visages, le même lieu et les mêmes objets. Ne recopie pas leur composition, dessine la nouvelle scène."
     if d['pers']: t += "\n\nPersonnages :\n" + "\n".join("- " + C[p] for p in d['pers'].split())
     t += f"\n\n{d['fin']} Mains nues et naturelles à cinq doigts. Aucun texte, chiffre ni logo dans l'image. Ne recopie pas les planches, leur grille ni leurs légendes : dessine une seule scène.\nStyle anime shonen japonais des années 1990, traits d'encre nets, aplats de couleur, lumière cinématographique. {d['lum']} Format paysage 16:9."
+    t = d.get('neuf', t)
     out.append(f"## Image {d['n']}\n**S3E01 · image {d['n']} · fichier `{fich}` · à joindre : {' + '.join(j)}**\n```\n{t}\n```\n")
 open('saison-3/episode-01/s3-episode-01-prompts-images.md', 'w').write('\n'.join(out))
 print(len(I), 'images ; fichiers max', max(len(d['refs']) + len(d['modele']) for d in I))
 S = open('saison-3/episode-01/s3-episode-01-script.md').read(); pl = {f'{int(x):02d}' for x in re.findall(r'^### Plan (\d+)', S, re.M)}
 print('plans sans image :', sorted(pl - {d['n'][:2] for d in I}))
+
+deb = """# S3E01 : les 19 prompts restants (45 à 64), nouveau format
+
+1. Une **nouvelle discussion** dans Gemini pour CHAQUE image (c'est ce qui l'empêche d'inventer une suite).
+2. Joins exactement les fichiers de la ligne « à joindre », puis colle le bloc entier.
+3. Commence par la **45** : elle sert de modèle à l'open space. Ensuite, soigne la **54** (le jardin la nuit) et la **60** (le grand écran).
+4. « Ton image 44 » est la version corrigée, au marbre gris.
+
+Le plan 63 est un fond noir : rien à générer.
+"""
+R = [o for o in out[1:] if int(re.match(r'## Image (\d+)', o).group(1)) >= 45]
+open('saison-3/episode-01/s3-episode-01-prompts-restants.md', 'w').write('\n'.join([deb] + R)); print(len(R), 'restants')
