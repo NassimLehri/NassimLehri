@@ -1,30 +1,6 @@
 [
  {
   "ids": [
-   "HS03-001",
-   "HS03-002",
-   "HS03-003",
-   "HS03-004"
-  ],
-  "texts": [
-   "Je le lui rends.",
-   "Ça t’a fait quoi, de rendre ton badge ?",
-   "Lequel ?",
-   "J’en ai posé deux, dans ma vie. Celui d’aujourd’hui, c’était le facile."
-  ]
- },
- {
-  "ids": [
-   "HS03-005",
-   "HS03-006"
-  ],
-  "texts": [
-   "Scrum Fighters. Hors-série. Le badge.",
-   "Trente ans plus tôt. La veille d’un premier jour."
-  ]
- },
- {
-  "ids": [
    "HS03-007",
    "HS03-008",
    "HS03-010"

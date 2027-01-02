@@ -1,4 +1,4 @@
-# Hors-série 3 : scènes à deux voix pour AI Studio (19 scènes, 49 répliques à faire)
+# Hors-série 3 : scènes à deux voix pour AI Studio (17 scènes, 44 répliques à faire)
 
 Pourquoi : en scène, les personnages se répondent avec le bon ton (au lieu de répliques jouées « dans le vide »).
 
@@ -18,74 +18,7 @@ ou <whisper> pour un chuchotement. Pas de balise au milieu d'un mot.
 Toutes les répliques de la scène sont jouées, même celles déjà faites (marquées ✓) : elles donnent la réplique,
 et la nouvelle prise remplace l'ancienne pour que le ton soit cohérent. « Ren » est écrit « Renne » exprès.
 
-## Scène 1 — plans 1, 2, 3 — Multi-speaker
-
-*Marco pose son badge sur la table du Codir (saison 1) / Marco et Yuki assis sur les marches, un café à la main / Dans sa paume, un vieux badge en laiton*
-
-| Nom | Voix |
-|---|---|
-| Marco | Rasalgethi |
-| Yuki | Leda |
-
-**Bloc 1 — Marco** (Rasalgethi) ✓ — Style : *naturel*  
-`Je le lui rends.`
-
-**Bloc 2 — Yuki** (Leda) — Style : *curieuse, douce*  
-`Ça t’a fait quoi, de rendre ton badge ?`
-
-**Bloc 3 — Marco** (Rasalgethi) — Style : *pensif*  
-`Lequel ?`
-
-**Bloc 4 — Marco** (Rasalgethi) — Style : *voix off, narrée, posée, grave*  
-`J’en ai posé deux, dans ma vie. Celui d’aujourd’hui, c’était le facile.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Marco pose son badge sur la table du Codir (saison 1) / Marco et Yuki assis sur les marches, un café à la main / Dans sa paume, un vieux badge en laiton. Marco : homme de 55 ans, testeur vétéran blasé et ironique, voix fatiguée. Yuki : jeune femme de 24 ans, très timide, voix douce et hésitante. Jeu : réplique 2 (Yuki) curieuse, douce ; réplique 3 (Marco) pensif ; réplique 4 (Marco) voix off, narrée, posée, grave. Les personnages se répondent : enchaîne naturellement, avec un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Marco: Je le lui rends.
-Yuki: Ça t’a fait quoi, de rendre ton badge ?
-Marco: Lequel ?
-Marco: J’en ai posé deux, dans ma vie. Celui d’aujourd’hui, c’était le facile.
-```
-</details>
-
-Répliques : HS03-001 ✓, HS03-002, HS03-003, HS03-004
-
-## Scène 2 — plans 4, 5 — Single-speaker
-
-*Trente ans plus tôt, la cuisine ; le père tend son badge*
-
-| Nom | Voix |
-|---|---|
-| Narrateur | Charon |
-
-**Bloc 1 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
-`Scrum Fighters. Hors-série. Le badge.`
-
-**Bloc 2 — Narrateur** (Charon) — Style : *voix off, narrée, posée*  
-`Trente ans plus tôt. La veille d’un premier jour.`
-
-<details><summary>Ancienne interface (tout en un)</summary>
-
-Consignes :
-```
-Scène de dessin animé, jouée en français de France, comme un vrai doublage. Contexte : Trente ans plus tôt, la cuisine ; le père tend son badge. Narrateur : narrateur de bande-annonce d'anime, voix grave, dramatique. Jeu : réplique 1 (Narrateur) voix off, narrée, posée ; réplique 2 (Narrateur) voix off, narrée, posée. Marque un court silence entre chaque réplique. Ne lis pas ces consignes, joue seulement le texte.
-```
-Texte :
-```
-Narrateur: Scrum Fighters. Hors-série. Le badge.
-Narrateur: Trente ans plus tôt. La veille d’un premier jour.
-```
-</details>
-
-Répliques : HS03-005, HS03-006
-
-## Scène 3 — plans 5, 6, 7 — Multi-speaker
+## Scène 1 — plans 5, 6, 7 — Multi-speaker
 
 *Trente ans plus tôt, la cuisine ; le père tend son badge / Même image, serrée sur le père / Le jeune Marco arrive dans le vieux bureau*
 
@@ -119,7 +52,7 @@ JeuneMarco: Donnez-moi tout ce que vous avez. Je vais le casser.
 
 Répliques : HS03-007, HS03-008, HS03-010
 
-## Scène 4 — plans 7 — Single-speaker
+## Scène 2 — plans 7 — Single-speaker
 
 *Le jeune Marco arrive dans le vieux bureau*
 
@@ -144,7 +77,7 @@ Narrateur: Marco. Vingt-deux ans. Testeur.
 
 Répliques : HS03-009
 
-## Scène 5 — plans 8, 9 — Multi-speaker
+## Scène 3 — plans 8, 9 — Multi-speaker
 
 *Marco triomphe, les collègues rient / Marco installe la lampe au mur ; la verte s’allume*
 
@@ -178,7 +111,7 @@ JeuneMarco: Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble
 
 Répliques : HS03-011, HS03-012, HS03-013
 
-## Scène 6 — plans 10, 11 — Multi-speaker
+## Scène 4 — plans 10, 11 — Multi-speaker
 
 *La lampe est rouge, toute l’équipe répare ; elle repasse au vert / Delmas entre, un dossier à la main*
 
@@ -208,7 +141,7 @@ Delmas: Un logiciel de paie. Pour l’usine. Huit cents ouvriers. Livraison avan
 
 Répliques : HS03-014, HS03-015
 
-## Scène 7 — plans 11, 12, 13, 14, 15, 16 — Multi-speaker
+## Scène 5 — plans 11, 12, 13, 14, 15, 16 — Multi-speaker
 
 *Delmas entre, un dossier à la main / Une nuit de décembre ; Marco seul devant l’écran, il neige / Même image, serrée ; la lueur rouge de la lampe sur son visage / Delmas pose un rapport et un stylo devant Marco / Delmas ouvre un écrin ; un badge neuf brille / Le stylo au-dessus du papier, le badge en laiton à côté*
 
@@ -262,7 +195,7 @@ JeuneMarco: Juste cette fois.
 
 Répliques : HS03-016, HS03-017, HS03-018, HS03-019, HS03-020, HS03-021, HS03-022, HS03-023
 
-## Scène 8 — plans 18, 19 — Multi-speaker
+## Scène 6 — plans 18, 19 — Multi-speaker
 
 *La cour de l’usine sous la neige ; les enveloppes / Le soir de Noël ; la fiche de paie sur la table*
 
@@ -296,7 +229,7 @@ Pere: Sûrement un jeune qui n’a pas vérifié.
 
 Répliques : HS03-024, HS03-025, HS03-026
 
-## Scène 9 — plans 20, 21 — Multi-speaker
+## Scène 7 — plans 20, 21 — Multi-speaker
 
 *Gros plan : le jeune Marco, livide / La nuit de Noël, Marco corrige seul ; la lampe passe au vert*
 
@@ -330,7 +263,7 @@ Narrateur: Ils seront payés le vingt-six. Personne ne saura pourquoi.
 
 Répliques : HS03-027, HS03-028, HS03-029
 
-## Scène 10 — plans 22 — Single-speaker
+## Scène 8 — plans 22 — Single-speaker
 
 *Il dépose le badge en laiton dans une boîte en fer*
 
@@ -355,7 +288,7 @@ Marco: Celui-là, je l’ai posé cette nuit-là. Je ne le méritais plus.
 
 Répliques : HS03-030
 
-## Scène 11 — plans 23, 24 — Multi-speaker
+## Scène 9 — plans 23, 24 — Multi-speaker
 
 *Le bureau de Delmas ; Marco debout (saison 2, épisode 3) / Même bureau, dix ans après ; une cheffe derrière la table*
 
@@ -385,7 +318,7 @@ Cheffe: L’année prochaine, Marco.
 
 Répliques : HS03-031, HS03-032
 
-## Scène 12 — plans 24, 25 — Multi-speaker
+## Scène 10 — plans 24, 25 — Multi-speaker
 
 *Même bureau, dix ans après ; une cheffe derrière la table / Même bureau, vingt ans après ; un chef plus jeune que lui*
 
@@ -415,7 +348,7 @@ JeuneChef: L’année prochaine… Marc, c’est ça ?
 
 Répliques : HS03-032, HS03-033
 
-## Scène 13 — plans 26 — Single-speaker
+## Scène 11 — plans 26 — Single-speaker
 
 *La vieille lampe éteinte, sous une pile de rapports*
 
@@ -440,7 +373,7 @@ Marco: Soixante-quatre rapports verts. Sur des projets rouges.
 
 Répliques : HS03-034
 
-## Scène 14 — plans 30, 31 — Single-speaker
+## Scène 12 — plans 30, 31 — Single-speaker
 
 *Marco, son badge neuf dans la main (saison 1) / Marco, surpris (saison 1)*
 
@@ -469,7 +402,7 @@ Marco: Et puis un petit s’est excusé. En trente ans, personne ne l’avait fa
 
 Répliques : HS03-038, HS03-039
 
-## Scène 15 — plans 34 — Single-speaker
+## Scène 13 — plans 34 — Single-speaker
 
 *La même cuisine ; le père a 85 ans, Marco debout, la boîte dans les mains*
 
@@ -494,7 +427,7 @@ Narrateur: Le dimanche suivant.
 
 Répliques : HS03-042
 
-## Scène 16 — plans 34, 35, 36, 37, 38 — Multi-speaker
+## Scène 14 — plans 34, 35, 36, 37, 38 — Multi-speaker
 
 *La même cuisine ; le père a 85 ans, Marco debout, la boîte dans les mains / Le vieux père déplie un papier jauni / Gros plan : Marco bouleversé / Deux mains, le badge en laiton entre elles / Le père et le fils rient à table*
 
@@ -548,7 +481,7 @@ Marco: … Je vérifierai.
 
 Répliques : HS03-043, HS03-044, HS03-045, HS03-046, HS03-047, HS03-048, HS03-049, HS03-050
 
-## Scène 17 — plans 39 — Multi-speaker
+## Scène 15 — plans 39 — Multi-speaker
 
 *La vieille lampe, éteinte, sur le bureau de l’équipe*
 
@@ -578,7 +511,7 @@ Marco: Vert, ça marche. Rouge, on s’arrête et on répare. Tous ensemble.
 
 Répliques : HS03-051, HS03-052
 
-## Scène 18 — plans 40, 41 — Multi-speaker
+## Scène 16 — plans 40, 41 — Multi-speaker
 
 *Elle est déjà rouge ; toute l’équipe éclate de rire / Marco, ravi, devant la lampe rouge*
 
@@ -608,7 +541,7 @@ Marco: Parfait. C’est qu’elle marche.
 
 Répliques : HS03-053, HS03-054
 
-## Scène 19 — plans 43 — Single-speaker
+## Scène 17 — plans 43 — Single-speaker
 
 | Nom | Voix |
 |---|---|
