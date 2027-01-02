@@ -68,3 +68,4 @@ Les noms sous chaque fiche servent seulement à identifier les personnages : les
 - `ref-decor-42_Archives_sous_sol.png` : le sous-sol des archives (S2E05, image 42).
 - `ref-kenji-jeune.jpg` : Kenji à 19 ans (hors-série 10), pour dessiner le même homme âgé dans la saison 3.
 - `ref-fiche-00_REF_KENJI.png` : Kenji à 61 ans (saison 3).
+- `ref-fiche-00_REF_CLARA.png`, `ref-fiche-00_REF_AWA.png`, `ref-fiche-00_REF_INGRID.png`, `ref-fiche-00_REF_TIAGO.png` : Clara, Awa, Ingrid et Tiago (saison 3).
