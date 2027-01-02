@@ -178,7 +178,7 @@ Il faut que Ren soit en partie responsable, sinon ce n'est pas son histoire.
 
 ### Épisode 7 : « Disparaître » (la Tour)
 
-- **Ouverture** : quatre arrivées sous la pluie devant la Tour, comme celle de Ren dans l'épisode 1 de la série : Awa, Kenji, Ingrid, Tiago. Puis un cinquième, très lent, avec sa tasse : Okabe.
+- **Ouverture** : quatre arrivées sous la pluie devant la Tour, comme celle de Ren dans l'épisode 1 de la série : Awa, Kenji, Ingrid, Tiago. Puis un cinquième, très lent, avec sa tasse : Okabe. Kevin leur ouvre la porte, leur tend des serviettes et n'ose pas leur parler (à préparer pour la saison 4 : Ren lui donnera un jour leurs noms).
 - **Acte 1** : Ren présente ses excuses à Kevin, devant tous. Il lui rend le feutre. « Qu'est-ce que tu ferais, toi ? » Il ne connaît pas la réponse, et cela se voit.
 - **Acte 2** : l'idée vient de Kevin et de Nadia. Dans trois jours a lieu le **Sommet Takeda**, deux mille personnes, un seul fauteuil sur scène. « Et si personne ne s'assoit dedans ? »
 - **Acte 3** : Sofia emmène Clara voir, pour la première fois, une équipe qui utilise son livre. Elle observe une matinée. Une femme lui dit qu'elle pleure dans sa voiture avant chaque daily « serein ». Clara referme son stylo.

@@ -120,20 +120,52 @@ Ils ont un titre, l'oreille de la direction et le droit de dire non. **Leur sile
 - **Jo** et **Inès** : Inès a été lâchée par ses collègues, et Jo était l'un d'eux. Ils savent exactement ce que Kevin et les témoins vivent.
 - **Gérard** : professeur, et il a changé. Mais Kessler est **son œuvre** : son ami, son élève, son recommandé. Il l'avait oublié, ou il faisait semblant. C'est sa dernière dette. Lui seul peut dire : « On ne m'a pas arrêté parce que tout le monde m'a vu, et que personne ne l'a dit. »
 - **Ren et Sofia** sont présents du début à la fin, en couple, chez eux ou au téléphone. Ils attendent un enfant, sans qu'on l'annonce : une main sur le ventre, un café remplacé par une tisane, une chambre repeinte.
-- **Ren** : il ne vient pas sauver Kevin, et cela lui coûte. Il écoute et pose une seule question : « Qui d'autre l'a vu ? » Son combat à lui est de **rester assis**.
+- **Ren** : le mentor de Kevin, comme Okabe a été le sien (voir ci-dessous). Il ne vient pas le sauver, et cela lui coûte : son combat à lui est de **rester assis**.
 - **Sofia** : elle, elle se déplace. Elle est du métier des product managers, et elle est la seule à pouvoir leur dire ce qu'ils doivent à leurs équipes (épisode 7).
+
+### Ren, le mentor : ce qu'Okabe a été pour lui
+
+Ren est devenu pour Kevin ce qu'Okabe a été pour lui. **Personne ne le dit avant l'épisode 8** : on le voit, parce que les gestes se répètent.
+
+| Okabe et Ren | Ren et Kevin |
+|---|---|
+| Il verse de l'eau dans une tasse, sans un mot. Ren s'énerve et s'en va (hors-série 10) | Il pose un verre d'eau. Kevin s'énerve et s'en va (épisode 2) |
+| Ren arrive sous la pluie, sans prévenir. La porte s'ouvre comme s'il était attendu (hors-série 10) | Kevin arrive sous la pluie, sans badge. La porte s'ouvre, et le couvert est déjà mis (épisode 6) |
+| Il lui présente quatre anciens élèves (saison 3) | Il lui donne leurs noms : **Awa, Kenji, Ingrid, Tiago** (épisode 6) |
+| « Je veux qu'ils n'aient plus besoin de moi. » (hors-série 10) | « Je veux que tu n'aies plus besoin de moi. » (épisode 6) |
+| Ren refuse le titre de maître : « Appelez-moi pour les cafés. » (saison 3) | « Appelle-moi pour les couches. » (épisode 8) |
+
+- **C'est lui qui lui fait voir ailleurs.** Kevin croit que son métier se résume aux trains. Ren : « Moi aussi, j'ai cru qu'il n'y avait qu'une façon de faire. Elle portait mon nom. »
+- **La page des noms** : il l'écrit dans le carnet bleu de Kevin. Quatre noms, quatre villes, pas une explication. En dessous, il trace **deux lignes vides** : « Celles-là, c'est à toi de les remplir. » Kevin y écrira Inès, puis Nadia.
+- **Il n'est pas une copie d'Okabe.** Okabe était serein. Ren, lui, se retient, et cela se voit : le manteau pris puis reposé, la mâchoire serrée, la vaisselle lavée deux fois. Il est plus drôle, plus maladroit, et il a peur pour Kevin.
+- **Son quotidien : l'atelier du mardi.** Dans une ancienne laverie de quartier, des inconnus réparent ensemble des vélos, des lampes et des grille-pain, et apprennent à s'entendre en le faisant. Pas de titre, pas d'affiche. Personne ne sait qui il est. Un habitué, **Monsieur Lopes**, 70 ans, lui a même conseillé un livre : « Ça s'appelle *La Méthode Takeda*. Vous devriez le lire. »
+- **La chaîne** : Okabe, Ren, Kevin, Lwiz. Chacun transmet sans jamais donner la réponse. Le verre d'eau passe de main en main.
+
+**Ses scènes, épisode par épisode**
+
+| Ép. | Lieu | Ce qu'il fait |
+|---|---|---|
+| 1 | chez lui, au téléphone | il écoute le premier soir de Kevin |
+| 2 | l'atelier du mardi | le verre d'eau ; Kevin s'en va fâché |
+| 4 | chez lui, au téléphone | « Qui d'autre l'a vu ? Et avant toi ? » ; le manteau reposé |
+| 6 | chez lui, à table | il ouvre la porte, et donne la page des noms |
+| 7 | l'atelier, la nuit | il donne du courage à Gérard |
+| 8 | chez lui | la porte, le bébé, et « Merci, maître » |
+
+Il est absent des épisodes 3 et 5 : Kevin doit s'y débrouiller avec Jo, Inès et les quatre anciens.
 
 ### D'autres horizons que SAFe
 
-Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, **toujours par une scène, jamais par un schéma** :
+Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec la page des noms. Il voit alors quatre autres façons, **toujours par une scène, jamais par un schéma** :
 
-| Horizon | Où il le voit | Ce qu'il comprend |
-|---|---|---|
-| **Flux tiré, Kanban à plusieurs niveaux** | chez Awa, à Dakar | On ne planifie pas dix semaines de patients : on limite, et on fait avancer |
-| **Un seul produit, une seule liste, plusieurs équipes** (esprit LeSS) | dans la coopérative d'Inès | Pas de chef de train : les équipes se parlent directement |
-| **Paris de six semaines** (esprit Shape Up) | chez Tiago, à Lisbonne | On choisit combien de temps l'idée mérite, puis on arrête, même si ce n'est pas fini |
-| **Place de marché, forum ouvert** (esprit FaST) | à la Tour, chez Nadia | Chacun va vers le travail où il est utile, et le dit à voix haute |
+| Horizon | Où il le voit | Qui le lui fait connaître | Ce qu'il comprend |
+|---|---|---|---|
+| **Flux tiré, Kanban à plusieurs niveaux** | chez Awa, à Dakar | la page de Ren | On ne planifie pas dix semaines de patients : on limite, et on fait avancer |
+| **Un seul produit, une seule liste, plusieurs équipes** (esprit LeSS) | dans la coopérative d'Inès | première ligne vide | Pas de chef de train : les équipes se parlent directement |
+| **Paris de six semaines** (esprit Shape Up) | chez Tiago, à Lisbonne | la page de Ren | On choisit combien de temps l'idée mérite, puis on arrête, même si ce n'est pas fini |
+| **Place de marché, forum ouvert** (esprit FaST) | à la Tour, chez Nadia | seconde ligne vide | Chacun va vers le travail où il est utile, et le dit à voix haute |
 
+- **Kenji et Ingrid** ne lui montrent pas une organisation, mais un droit : arrêter la ligne quand on voit un problème, et dire « je ne sais pas ». Ce sont les deux choses interdites chez Kessler.
 - **Le message** : on ne remplace pas une religion par une autre. On part du voyageur sur le quai, et on garde ce qui l'aide.
 - **Sans caricature** : SAFe est une route parmi d'autres. Ici, il a surtout servi d'uniforme à quelqu'un qui voulait commander.
 
@@ -184,6 +216,7 @@ Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, 
 - **Acte 2** : Corinne réécrit onze fois la même demande. Le ticket d'Astrid Vallet est rejeté parce qu'il ne commence pas par « En tant que ». Un ticket parfait, sans aucun sens, passe du premier coup : Étienne l'a rempli avec une recette de crêpes.
 - **Acte 3** : Kevin dessine le flux réel. Une seule colonne déborde : « À valider par Fabien. » Le goulot, c'est lui. Il lui montre le tableau en tête-à-tête, avec respect. « Maud m'a fait le même dessin. Elle n'est plus là. » Le soir, à 23 h 50, un message : « Il faut qu'on parle demain. » Le lendemain : « Parler de quoi ? » Kessler redresse un post-it de deux centimètres. « On automatise la validation. »
 - **Acte 4** : Kevin trouve, sous onze versions du même ticket, la phrase d'origine : « Je suis restée sur le quai. » Il propose à Corinne et à Hugo de venir la voir : c'est leur produit. « Envoie-moi un résumé », dit Hugo. Il y va seul.
+- **Avant d'y aller, l'atelier du mardi** : Ren, les mains pleines de cambouis, répare une lampe avec des inconnus. Kevin vide son sac et attend une solution. Ren pose devant lui **un verre d'eau**, et se tait. « J'ai besoin d'une réponse, pas d'un verre d'eau ! » Il part en claquant la porte. Monsieur Lopes : « Il est fâché, le petit. » Ren sourit, un peu triste : « J'étais pire. »
 - **Dernière image** : Astrid sort son propre cahier. « Trente et une demandes. Une seule réponse. Elle disait : format incorrect. »
 - **Pratiques** : Kanban (goulot, limite de travail en cours), lean (automatiser un travail inutile, c'est le faire plus vite), voix du client, gemba.
 - **Compteurs** : 14 ont vu, 0 a parlé. Voix : 80 → 76 %. Tickets rejetés : 1 180.
@@ -243,22 +276,25 @@ Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, 
 *L'épisode qui respire. Kevin n'est plus RTE, et le monde est plus grand que les trains.*
 
 - **Ouverture, plus tard** : elle tourne la page. Plus de colonnes ni de croix : des dessins, des billets, du sable. Elle rit, pour la première fois.
-- **Acte 1** : Kevin, chez Ren et Sofia, ne veut plus entendre parler d'équipes. « On m'a demandé de faire rouler des gens comme des wagons. Et je l'ai fait. » Ren ne le contredit pas. Il range la vaisselle. « Tu as un passeport ? »
+- **Acte 1** : Kevin, chez Ren et Sofia, ne veut plus entendre parler d'équipes. « On m'a demandé de faire rouler des gens comme des wagons. Et je l'ai fait. » Il est arrivé sous la pluie, sans prévenir, et le couvert était déjà mis. Ren pose un verre d'eau. Cette fois, Kevin le boit. « Je ne veux plus faire ce métier. » Ren ne le contredit pas. « Lequel ? » Il lave une assiette déjà propre. « Moi aussi, j'ai cru qu'il n'y avait qu'une façon de faire. Elle portait mon nom. »
+- **La page des noms** : Ren prend le carnet bleu et écrit : Awa, Dakar. Kenji, Japon. Ingrid, Bergen. Tiago, Lisbonne. « Tu les as vus une fois, trempés, devant la Tour. Tu ne leur as jamais posé une question. » Kevin : « Et je leur demande quoi ? » « Ça, je ne te le dirai pas. » Puis il trace deux lignes vides. « Et celles-là ? » « À toi. Je veux que tu n'aies plus besoin de moi. » Il referme le carnet. « Tu as un passeport ? »
 - **Acte 2, Dakar** : le mur d'Awa. « Ton plan de dix semaines, il sait qui va tomber malade mardi ? » Modou est maintenant responsable de nuit.
 - **Acte 3, Lisbonne** : Tiago jette un projet à la sixième semaine, sans drame, et ouvre une bouteille de limonade. « On a parié six semaines. Pas une de plus. On n'est pas fâchés avec l'idée. »
-- **Acte 4, la coopérative d'Inès** : huit équipes, un seul produit, une seule liste, aucun chef de train. Kevin cherche qui commande. Inès : « Tu cherches qui commande, ou qui décide ? »
-- **Acte 5, la Tour** : Nadia ouvre un forum. Des feuilles au mur, chacun va où il est utile. Kevin anime une heure, par plaisir, et s'en rend compte après coup.
+- **Entre les deux, deux haltes de quelques secondes** : chez Kenji, une apprentie tire la corde jaune, et toute la ligne s'arrête. « On la remercie, puis on regarde. » Chez Ingrid, un enfant de six ans dit « Je ne sais pas », et la classe applaudit. Kevin pense à la salle d'Altavia.
+- **Acte 4, la coopérative d'Inès** : sur la première ligne vide, Kevin a écrit son nom. Huit équipes, un seul produit, une seule liste, aucun chef de train. Kevin cherche qui commande. Inès : « Tu cherches qui commande, ou qui décide ? »
+- **Acte 5, la Tour** : sur la seconde, celui de Nadia. Elle ouvre un forum. Des feuilles au mur, chacun va où il est utile. Kevin anime une heure, par plaisir, et s'en rend compte après coup. Il envoie à Ren une photo de la page remplie. Réponse de Ren : un verre d'eau, mal cadré.
 - **Acte 6, le miroir** : il apporte la lettre à Gérard. Gérard s'assoit. « C'était mon ami. Je lui ai appris à trouver l'endroit où ça fait mal. » Long silence. « Je croyais avoir payé. J'avais laissé quelqu'un continuer à ma place. »
 - **Pendant ce temps, chez Altavia** : le poste de RTE reste vide. Kessler prend tout lui-même. Naïma fait ce que Kevin n'a pas su faire : elle va voir ses collègues un par un. « Et toi, tu as vu quoi ? Écris-le. Tu le gardes. » Corinne refuse. Étienne écrit une page et la plie en huit.
 - **Dernière image** : Kevin dort dans un train, apaisé. Son téléphone vibre : c'est Naïma. « Il branche KATANA cette nuit. Tout seul. »
 - **Pratiques** : flux tiré, paris limités dans le temps, produit unique et coordination entre équipes, forum ouvert, tests d'une autre organisation à petite échelle.
 - **Compteurs** : pages écrites chez Altavia : 1 → 7. Voix : 30 → 55 %.
-- **Effets** : couleurs des maîtres, soleil, mouettes, rubans, lumière de train ; puis retour au rouge pour la dernière image.
-- **Accroche de Short** : « Tu cherches qui commande, ou qui décide ? »
+- **Effets** : pluie sur la porte, onde dans le verre d'eau, les noms de la page qui s'allument un à un, couleurs des maîtres, soleil, mouettes, rubans, lumière de train ; puis retour au rouge pour la dernière image.
+- **Accroche de Short** : « Tu cherches qui commande, ou qui décide ? » ; seconde possibilité : « J'ai cru qu'il n'y avait qu'une façon de faire. Elle portait mon nom. »
 
 ### Épisode 7 : « Le train fou »
 
 - **Ouverture, plus tard** : elle écrit à Milo, pour la première fois : « J'ai vu. » Trois points clignotent, puis disparaissent.
+- **La veille, à l'atelier** : Gérard entre dans l'ancienne laverie, son manteau sur le bras. Les deux ennemis d'autrefois réparent un grille-pain, sans se regarder. « Et s'il ne m'écoute pas ? » Ren pose un verre d'eau devant lui. « Moi non plus, vous ne m'écoutiez pas. » Un temps. Gérard : « Vous ne venez pas ? » « Non. C'est Kevin, là-bas. Et c'est votre élève. » Gérard boit le verre, et se lève.
 - **Acte 1** : Kevin revient, sans badge et sans titre. « Je ne suis plus RTE. Je viens aider. » Gérard est avec lui. Face à face des deux amis. Kessler, ravi : « Gérard ! Dis-leur comment on fait avancer les faibles. » Gérard : « Je t'ai appris à faire craquer les gens. Je me trompais. Arrête. » Kessler : « Non. Toi, tu es devenu mou. »
 - **Acte 2** : Gérard, à voix basse, à l'équipe : « On ne m'a pas arrêté parce que tout le monde m'a vu, et que personne ne l'a dit. » Étienne touche la page pliée dans sa poche.
 - **La scène de Sofia** : elle vient voir Corinne, Hugo et Sandrine, sans hausser le ton. « Un product manager qui a peur de dire non n'a plus de produit. Une delivery manager qui ne protège que la date n'a plus d'équipe. » Puis : « Moi aussi, on m'a dit que j'étais trop junior. Ce qui m'a blessée, ce n'est pas lui. C'est ceux qui regardaient leur tasse. » Corinne se vexe. Hugo consulte sa montre. Sandrine reste seule avec elle et pleure.
@@ -282,7 +318,7 @@ Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, 
 - **Acte 4** : Kessler, seul devant ses trois écrans. Kevin pose un verre d'eau. « Une nuit, j'ai appelé onze personnes. Aucune n'est venue. » Kevin : « Je vous crois. Ça n'excuse rien. » Il supprime la liste des exceptions, puis, pour la première fois : « Je ne sais pas comment on fait. » Il s'excuse auprès de Naïma, puis des quatre RTE. Elle entend, et ne pardonne pas. Elle en a le droit. Idriss, lui, part sans répondre.
 - **Acte 5** : quelques semaines après. KATANA a perdu sa lame : il ne surveille plus personne et prévient quand un voyageur attend sans réponse. Il a un autre nom, choisi par l'équipe : « QUAI ». Les idées portent le nom de ceux qui les ont eues. Corinne et Hugo passent une journée par semaine en gare, avec les voyageurs. Il n'y a plus de réunion du jeudi. Les quatre badges sortent du tiroir et sont rendus à leurs propriétaires. **Le poste de RTE n'est pas remplacé.** Royer propose à Kevin celui de Kessler. « Non. » C'est son « non » à lui, sans colère : « Ne cherchez pas un meilleur conducteur. Demandez-leur comment ils veulent voyager. »
 - **Les autres quais, chez eux** : pendant six semaines, chaque groupe essaie sa façon : un flux tiré pour l'aide en gare, un pari de six semaines pour la nouvelle application, une seule liste pour trois équipes. À la fin, ils gardent ce qui fait attendre moins longtemps les voyageurs. Une équipe garde même sa grande planification commune, sans sifflet et sans porte fermée. Personne ne trouve cela étrange. Astrid monte dans le train et rencontre son petit-fils. Étienne va chercher Zoé à l'heure : le train du dessin a un passager de plus.
-- **Acte 6** : Kevin frappe à la porte de Ren et Sofia. Un bébé. Il pose son carnet bleu sur la table. Sofia : « Elle s'appelle Lwiz. » Ren : « C'est quoi, ce carnet ? » Kevin : « Ce que j'aurais voulu qu'on me dise. »
+- **Acte 6** : Kevin frappe à la porte de Ren et Sofia. Un bébé. Il pose son carnet bleu sur la table. Sofia : « Elle s'appelle Lwiz. » Ren : « C'est quoi, ce carnet ? » Kevin : « Ce que j'aurais voulu qu'on me dise. » Puis, plus bas : « Merci, maître. » Ren secoue la tête, un lange sur l'épaule, en nage : « Appelle-moi pour les couches. » Kevin éclate de rire, du même rire qu'Okabe. Sur la table, trois verres d'eau.
 - **Acte 7, vingt-cinq ans plus tard** : la réunion. Le même chef, le même Milo. Une caméra s'éteint, puis deux. Elle allume la sienne. « Non. J'ai vu. Et la dernière fois aussi, et je me suis tue. Pardon, Milo. » « Et vous êtes qui, vous ? » Elle retourne enfin sa carte : « **Lwiz Takeda.** » Son aura s'allume : ni bleue comme celle de Ren, ni verte comme celle de Sofia, mais **violette**. Une autre caméra se rallume. Puis toutes.
 - **Dernière image** : elle ouvre le carnet à la première page blanche et écrit la date.
 - **Pratiques** : parole collective par les faits, choisir son organisation par l'essai et non par le catalogue, responsabilité du management, outil au service du client, rétrospective.
@@ -313,7 +349,9 @@ Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, 
 - **Saison 1** : Kevin a coupé la vidéo ; sa honte vient de là. Marco a montré un PI Planning réussi : on ne caricature pas SAFe, mais on montre qu'il existe d'autres horizons.
 - **Saison 2** : ARGUS mesurait les gens en croyant les protéger, et venait d'en haut. KATANA juge la **forme** de leur travail, et un seul homme l'a écrit. Ne pas refaire les mêmes scènes : pas de stress mesuré, pas de classement.
 - **Gérard** : sa rédemption (saison 2) et son métier de professeur (saison 3) ne sont pas annulés. Il a écrit la lettre **avant** sa chute. En saison 3, ne rien dire qui empêche ce passé, et surtout ne pas écrire qu'il a tout réparé.
-- **Saison 3** : Ren a disparu de la scène, et il tient parole. Il n'entre jamais chez Altavia. Sofia, elle, y vient une fois.
+- **Hors-série 10** : à publier **avant** la saison 4, pour que le verre d'eau et la porte sous la pluie soient reconnus.
+- **Les quatre maîtres** : Kevin les a croisés à l'épisode 7 de la saison 3. Dans ce script, montrer qu'ils se voient **sans vraiment se parler** : la page des noms en dépend.
+- **Saison 3** : Ren a disparu de la scène, et il tient parole. Son atelier ne porte pas son nom, et il n'entre jamais chez Altavia. Sofia, elle, y vient une fois.
 - **Hors-série 4** : Jo s'est tu quand Inès a été attaquée. Les sept Scrum Masters partis avant Ren et les quatre RTE partis avant Kevin se répondent : c'est Jo qui fait le lien à voix haute (épisode 5), pour que l'écho soit voulu. Il est donc à publier **avant** l'épisode 5.
 - **Épilogue de la saison 3** : la petite fille feuilletait un carnet plein de questions, celui de Ren, **brun**. Celui de Kevin est **bleu**. Lwiz aura les deux.
 - **Dates** : saison 4 environ un an et demi après la saison 3 ; les scènes de Lwiz vingt-cinq ans après la saison 4. Lwiz a 24 ans, Kevin 50. Ren et Sofia n'apparaissent pas âgés : on les réserve pour la suite.
@@ -334,10 +372,10 @@ Kevin croyait qu'il n'y avait que les trains. Il en voit quatre autres façons, 
 ## 9. Production
 
 - **Images** : environ 380 à 400, soit 45 à 50 par épisode.
-- **Fiches à créer** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Lwiz, Kevin à 50 ans, et une planche commune pour les quatre anciens RTE (Paola, Idriss, Julien, Maud). Puis une planche unique `ref-planche-temoins.jpg` pour respecter les 10 fichiers de Gemini.
+- **Fiches à créer** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Lwiz, Kevin à 50 ans, et une planche commune pour les quatre anciens RTE (Paola, Idriss, Julien, Maud). Monsieur Lopes : casquette en velours marron, moustache blanche, gilet de laine gris. Puis une planche unique `ref-planche-temoins.jpg` pour respecter les 10 fichiers de Gemini.
 - **Lwiz** : joindre les fiches de Ren et de Sofia pour créer la sienne, afin que la ressemblance soit réelle.
 - **Attention aux couleurs** : Naïma porte une veste en jean moutarde, Nadia un sweat moutarde. Elles ne sont jamais dans le même plan, sauf par écran ; sinon, passer Naïma en orange brûlé.
-- **Décors nouveaux** : open space d'Altavia, grande salle du PI Planning, quai de gare, salle des serveurs, bureau de Kessler, loge de l'école, bureau de Lwiz.
+- **Décors nouveaux** : open space d'Altavia, grande salle du PI Planning, quai de gare, salle des serveurs, bureau de Kessler, loge de l'école, bureau de Lwiz, l'ancienne laverie de l'atelier du mardi.
 - **Effets nouveaux à programmer** : lame de KATANA, compteur de témoins, voile gris et retour des couleurs, sifflet qui couvre un mot, aura violette.
-- **Voix nouvelles** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Paola, Idriss, Julien, Maud, Lwiz, Kevin à 50 ans, Milo, Zoé, le chef de Lwiz.
+- **Voix nouvelles** : Kessler, Royer, Naïma, Étienne, Bastien, Corinne, Hugo, Sandrine, Astrid, Paola, Idriss, Julien, Maud, Lwiz, Kevin à 50 ans, Milo, Zoé, Monsieur Lopes, le chef de Lwiz.
 - **Ordre conseillé** : finir d'abord les épisodes 2 à 7 de la saison 3, dont le script reste à écrire.
