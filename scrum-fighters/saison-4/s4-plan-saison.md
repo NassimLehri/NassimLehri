@@ -67,6 +67,9 @@ Vingt-cinq ans plus tard, une jeune femme trouve le carnet que Kevin a rempli ce
 - **Kevin les reconnaît une à une** : il a été le stagiaire de Gérard (hors-série 2).
 - **Ses phrases** : « Non. » (avant la fin de la vôtre) ; « On automatise. » (quelle que soit la question) ; « Ne recommencez plus jamais ça. » ; « Mes trains. »
 - **Ce qu'il dit des RTE partis** : « Pas assez solides. » Il ne se demande jamais pourquoi ils étaient quatre.
+- **Ses vraies compétences** : les tableaux Excel, les présentations PowerPoint et le développement en C#. Il y est **excellent**, et c'est son piège : tout problème devient un tableau, une diapositive ou un programme. KATANA est écrit en C#, seul, la nuit. Parler à quelqu'un, il n'a jamais appris.
+- **Il aime trop la technique**, surtout le cloud, privé et public. Il peut débattre une heure de l'endroit où héberger KATANA, mais ne sait pas dire à quoi il sert à un voyageur. Il a deux copies de tout, dans les deux clouds, et aucune copie de la demande d'Astrid.
+- **La forme avant le fond, toujours.** Il corrige la police d'une diapositive qui annonce un accident. Il refuse une idée juste parce que le tableau est mal aligné, et applaudit une idée vide bien présentée. Gags à répéter, puis à faire mal : « La marge de gauche. » « Votre titre est sur deux lignes. » « Quelle est la couleur, ici ? » Jamais : « Qu'est-ce qui s'est passé ? »
 - **Ses manies** : il redresse les post-its au millimètre, impose l'ordre des mots dans les tickets et fait valider par lui la moindre idée.
 - **Ses grossièretés** : on les entend venir, on voit les visages, et le coup de sifflet couvre le mot. C'est plus fort, et la chaîne reste tout public.
 
@@ -129,10 +132,10 @@ Ren est devenu pour Kevin ce qu'Okabe a été pour lui. **Personne ne le dit ava
 
 | Okabe et Ren | Ren et Kevin |
 |---|---|
-| Il verse de l'eau dans une tasse, sans un mot. Ren s'énerve et s'en va (hors-série 10) | Il pose un verre d'eau. Kevin s'énerve et s'en va (épisode 2) |
-| Ren arrive sous la pluie, sans prévenir. La porte s'ouvre comme s'il était attendu (hors-série 10) | Kevin arrive sous la pluie, sans badge. La porte s'ouvre, et le couvert est déjà mis (épisode 6) |
+| Il verse de l'eau dans une tasse, sans un mot. Ren s'énerve et s'en va (hors-série 7) | Il pose un verre d'eau. Kevin s'énerve et s'en va (épisode 2) |
+| Ren arrive sous la pluie, sans prévenir. La porte s'ouvre comme s'il était attendu (hors-série 7) | Kevin arrive sous la pluie, sans badge. La porte s'ouvre, et le couvert est déjà mis (épisode 6) |
 | Il lui présente quatre anciens élèves (saison 3) | Il lui donne leurs noms : **Awa, Kenji, Ingrid, Tiago** (épisode 6) |
-| « Je veux qu'ils n'aient plus besoin de moi. » (hors-série 10) | « Je veux que tu n'aies plus besoin de moi. » (épisode 6) |
+| « Je veux qu'ils n'aient plus besoin de moi. » (hors-série 7) | « Je veux que tu n'aies plus besoin de moi. » (épisode 6) |
 | Ren refuse le titre de maître : « Appelez-moi pour les cafés. » (saison 3) | « Appelle-moi pour les couches. » (épisode 8) |
 
 - **C'est lui qui lui fait voir ailleurs.** Kevin croit que son métier se résume aux trains. Ren : « Moi aussi, j'ai cru qu'il n'y avait qu'une façon de faire. Elle portait mon nom. »
@@ -214,10 +217,10 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 - **Ouverture, plus tard** : elle tourne une page. Un ticket rouge, coupé en deux, y est collé. Elle sourit : le même rouge clignote encore sur son propre écran.
 - **Acte 1** : Kessler présente KATANA. Chaque titre, chaque champ, chaque virgule. La lame tombe : cent tickets tranchés en une minute, envoyés en copie à tout le monde avec le nom de leur auteur.
 - **Acte 2** : Corinne réécrit onze fois la même demande. Le ticket d'Astrid Vallet est rejeté parce qu'il ne commence pas par « En tant que ». Un ticket parfait, sans aucun sens, passe du premier coup : Étienne l'a rempli avec une recette de crêpes.
-- **Acte 3** : Kevin dessine le flux réel. Une seule colonne déborde : « À valider par Fabien. » Le goulot, c'est lui. Il lui montre le tableau en tête-à-tête, avec respect. « Maud m'a fait le même dessin. Elle n'est plus là. » Le soir, à 23 h 50, un message : « Il faut qu'on parle demain. » Le lendemain : « Parler de quoi ? » Kessler redresse un post-it de deux centimètres. « On automatise la validation. »
+- **Acte 3** : Kevin dessine le flux réel. Une seule colonne déborde : « À valider par Fabien. » Le goulot, c'est lui. Il lui montre le tableau en tête-à-tête, avec respect. « Maud m'a fait le même dessin. Elle n'est plus là. » Le soir, à 23 h 50, un message : « Il faut qu'on parle demain. » Le lendemain : « Parler de quoi ? » Kessler redresse un post-it de deux centimètres. « On automatise la validation. » Puis il parle quarante minutes de cloud privé et de cloud public. Kevin : « Et le voyageur, il est dans lequel ? » Kessler, sincère : « Quel voyageur ? »
 - **Acte 4** : Kevin trouve, sous onze versions du même ticket, la phrase d'origine : « Je suis restée sur le quai. » Il propose à Corinne et à Hugo de venir la voir : c'est leur produit. « Envoie-moi un résumé », dit Hugo. Il y va seul.
 - **Avant d'y aller, l'atelier du mardi** : Ren, les mains pleines de cambouis, répare une lampe avec des inconnus. Kevin vide son sac et attend une solution. Ren pose devant lui **un verre d'eau**, et se tait. « J'ai besoin d'une réponse, pas d'un verre d'eau ! » Il part en claquant la porte. Monsieur Lopes : « Il est fâché, le petit. » Ren sourit, un peu triste : « J'étais pire. »
-- **Dernière image** : Astrid sort son propre cahier. « Trente et une demandes. Une seule réponse. Elle disait : format incorrect. »
+- **Dernière image** : Astrid sort son propre cahier. « Trente et une demandes. Une seule réponse. Elle disait : format incorrect. » Au même moment, Kessler change la couleur d'une diapositive : « Satisfaction des voyageurs : 99 % ».
 - **Pratiques** : Kanban (goulot, limite de travail en cours), lean (automatiser un travail inutile, c'est le faire plus vite), voix du client, gemba.
 - **Compteurs** : 14 ont vu, 0 a parlé. Voix : 80 → 76 %. Tickets rejetés : 1 180.
 - **Effets** : lame rouge, acier, pluie de tickets coupés, écran « VS » Kevin contre KATANA, quai de gare sous la pluie.
@@ -298,7 +301,7 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 - **Acte 1** : Kevin revient, sans badge et sans titre. « Je ne suis plus RTE. Je viens aider. » Gérard est avec lui. Face à face des deux amis. Kessler, ravi : « Gérard ! Dis-leur comment on fait avancer les faibles. » Gérard : « Je t'ai appris à faire craquer les gens. Je me trompais. Arrête. » Kessler : « Non. Toi, tu es devenu mou. »
 - **Acte 2** : Gérard, à voix basse, à l'équipe : « On ne m'a pas arrêté parce que tout le monde m'a vu, et que personne ne l'a dit. » Étienne touche la page pliée dans sa poche.
 - **La scène de Sofia** : elle vient voir Corinne, Hugo et Sandrine, sans hausser le ton. « Un product manager qui a peur de dire non n'a plus de produit. Une delivery manager qui ne protège que la date n'a plus d'équipe. » Puis : « Moi aussi, on m'a dit que j'étais trop junior. Ce qui m'a blessée, ce n'est pas lui. C'est ceux qui regardaient leur tasse. » Corinne se vexe. Hugo consulte sa montre. Sandrine reste seule avec elle et pleure.
-- **Acte 3** : Kessler branche KATANA sur la mise en production, sans validation humaine et sans prévenir. « Plus besoin de personne. » À 6 h, le logiciel juge « mal rédigées » **214 demandes d'aide en gare** et les annule.
+- **Acte 3** : Kessler branche KATANA sur la mise en production, sans validation humaine et sans prévenir. « Plus besoin de personne. » Il le déploie dans les deux clouds à la fois, pour être sûr que rien ne puisse l'arrêter. À 6 h, le logiciel juge « mal rédigées » **214 demandes d'aide en gare** et les annule.
 - **Acte 4** : le matin. Des voyageurs seuls sur des quais, partout dans le pays. Astrid est l'un d'eux, avec son manteau rouge. Les téléphones sonnent, tout clignote vert. Royer, tablette en main : « Mais… tout va bien ? » Kevin la lui prend doucement et le conduit sur le quai.
 - **Acte 5** : Kessler tente de tout arrêter seul. Ses scripts se relancent les uns les autres. On revoit sa nuit de panne d'autrefois : le téléphone qui sonne dans le vide. Naïma, Étienne et Bastien connaissent la solution : couper, et rappeler les gens un par un, à la main. Sandrine pose ses trois téléphones au milieu de la table : « Prenez-les. » Toute l'équipe appelle. 214 appels.
 - **Dernière image** : Kessler, blanc, sur l'estrade : « Je veux un nom. Qui a fait ça ? » Le journal s'affiche derrière lui. Un seul nom, 214 fois : **F. KESSLER**. Et il dit quand même : « C'est Naïma. »
@@ -310,7 +313,7 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 ### Épisode 8 : « Les Témoins »
 
 - **Ouverture** : on reprend à la seconde près. « C'est Naïma. » Dix secondes de silence. Les chaussures. On croit que tout recommence.
-- **Acte 1** : Naïma se lève, elle tremble. « Non. » C'est le mot de Kessler, et il change de camp. « Et l'idée du rappel, c'était la mienne. » Il siffle. **Le sifflet ne fait plus aucun bruit.**
+- **Acte 1** : Naïma se lève, elle tremble. « Non. » C'est le mot de Kessler, et il change de camp. « Et l'idée du rappel, c'était la mienne. » Kessler regarde la page qu'elle tient : « Ce n'est même pas aligné. » Personne ne rit. Il siffle. **Le sifflet ne fait plus aucun bruit.**
 - **Acte 2** : Étienne se lève et déplie sa page. « Le 12 mars, à 20 h 40, ma fille attendait dans une loge. » Bastien se lève. Puis Sandrine : « C'était mon travail de vous protéger. J'ai protégé la date. » Puis un cinquième, un dixième. Chacun dit une date, un fait, une phrase exacte. Personne n'insulte. **Les chaussures avancent.** Le compteur s'emballe : 1, 3, 9, 14, 80. Hugo se lève à son tour, dès que le vent a tourné : « Je l'ai toujours dit ! » Silence. Nadia, sur l'écran : « À qui ? » Il se rassoit. Corinne est la dernière. « J'ai dit vas-y, toi. Et j'ai menti sur lui le soir même. Moi aussi, j'ai vu. »
 - **Les quatre d'avant** : la porte de la salle s'ouvre. Paola, Idriss, Julien, Maud. Julien tremble et reste près de la sortie, et c'est déjà immense. Paola : « Quatorze mois. » Idriss : « Neuf. » Julien : « Six. » Maud : « Cinq. » Kevin : « On nous a dit que nous n'étions pas solides. » Maud regarde la salle : « Cinq personnes sur la même chaise. Et si c'était la chaise ? »
 - **Gérard se lève à son tour** : « J'ai écrit la lettre qui l'a fait entrer ici. Ses méthodes, ce sont les miennes. Moi aussi, j'ai vu, et moi, je savais. » C'est le seul témoin qui s'accuse de plus que du silence.
@@ -349,7 +352,7 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 - **Saison 1** : Kevin a coupé la vidéo ; sa honte vient de là. Marco a montré un PI Planning réussi : on ne caricature pas SAFe, mais on montre qu'il existe d'autres horizons.
 - **Saison 2** : ARGUS mesurait les gens en croyant les protéger, et venait d'en haut. KATANA juge la **forme** de leur travail, et un seul homme l'a écrit. Ne pas refaire les mêmes scènes : pas de stress mesuré, pas de classement.
 - **Gérard** : sa rédemption (saison 2) et son métier de professeur (saison 3) ne sont pas annulés. Il a écrit la lettre **avant** sa chute. En saison 3, ne rien dire qui empêche ce passé, et surtout ne pas écrire qu'il a tout réparé.
-- **Hors-série 10** : à publier **avant** la saison 4, pour que le verre d'eau et la porte sous la pluie soient reconnus.
+- **Hors-série 7** (« Vingt-six ans ») : à publier **avant** la saison 4, pour que le verre d'eau et la porte sous la pluie soient reconnus.
 - **Les quatre maîtres** : Kevin les a croisés à l'épisode 7 de la saison 3. Dans ce script, montrer qu'ils se voient **sans vraiment se parler** : la page des noms en dépend.
 - **Saison 3** : Ren a disparu de la scène, et il tient parole. Son atelier ne porte pas son nom, et il n'entre jamais chez Altavia. Sofia, elle, y vient une fois.
 - **Hors-série 4** : Jo s'est tu quand Inès a été attaquée. Les sept Scrum Masters partis avant Ren et les quatre RTE partis avant Kevin se répondent : c'est Jo qui fait le lien à voix haute (épisode 5), pour que l'écho soit voulu. Il est donc à publier **avant** l'épisode 5.
@@ -362,7 +365,7 @@ Kevin croyait qu'il n'y avait que les trains. **Ren lui ouvre la porte**, avec l
 ## 8. Précautions
 
 - **Personne de réel ne doit être reconnaissable.** Kessler, KATANA, Altavia et toutes les situations sont inventés. Ne reprendre ni vrai nom de logiciel, ni date, ni lieu, ni phrase qui permettrait d'identifier quelqu'un.
-- **Aucune marque** d'outil de tickets à l'image ou dans les dialogues : dire « l'outil » ou « les tickets ».
+- **Aucune marque** à l'image ou dans les dialogues : dire « l'outil », « les tickets », « le tableau », « les diapositives ». Excel, PowerPoint et C# sont des repères pour l'écriture.
 - **Noms à vérifier** avant publication : Altavia, KATANA et QUAI, au cas où une entreprise ou un logiciel connu les porterait.
 - **Ne pas faire de la parole un devoir** : se taire peut être une protection. On montre aussi les recours : noter les faits, chercher un allié, prévenir les ressources humaines, les représentants du personnel ou le médecin du travail. Le texte de publication le rappellera.
 - **Fauteuil d'Astrid** : elle se déplace seule, et son histoire n'est jamais un spectacle.
